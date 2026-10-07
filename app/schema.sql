@@ -25,3 +25,11 @@ CREATE TABLE IF NOT EXISTS registros (
   dados TEXT NOT NULL
 );
 CREATE INDEX IF NOT EXISTS idx_registros_codigo ON registros (codigo);
+
+-- Lista de códigos de participante válidos (gerada por tools/gerar_codigos.py).
+-- Só o código: quem é quem fica na planilha-chave, com o pesquisador.
+CREATE TABLE IF NOT EXISTS codigos (
+  codigo TEXT PRIMARY KEY,
+  fase TEXT,
+  criado_em TEXT NOT NULL
+);

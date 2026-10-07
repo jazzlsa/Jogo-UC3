@@ -36,3 +36,7 @@ Thumbs.db
 # --- Documentos do projeto de pesquisa (não vão pro repo público) ---
 /*.docx
 /*.pdf
+
+# --- Códigos de participante (planilha-chave nunca vai pro repo) ---
+codigos-*.csv
+codigos-*.sql

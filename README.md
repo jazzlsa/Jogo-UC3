@@ -11,8 +11,10 @@ sorteados, que vira uma nota final (0-10, precisa de 5 pra passar — com
 direito a prova de recuperação) registrada no ranking.
 
 🎮 **Jogue agora, no navegador, sem instalar nada:**
-[jazzlsa.github.io/Jogo-UC3](https://jazzlsa.github.io/Jogo-UC3/) — versão em
-desenvolvimento contínuo, atualiza a cada push na `main`.
+[grand-round-uc3.pages.dev](https://grand-round-uc3.pages.dev/) (versão
+oficial, com o modo pesquisa; publicada com `cd app && npx wrangler pages deploy`).
+A versão antiga continua em [jazzlsa.github.io/Jogo-UC3](https://jazzlsa.github.io/Jogo-UC3/),
+congelada (o workflow `pages.yml` agora só roda manualmente).
 
 ## Estrutura do repo
 
@@ -25,8 +27,8 @@ desenvolvimento contínuo, atualiza a cada push na `main`.
   máquina de quem está criando conteúdo — nunca entra no jogo empacotado.
 - `.github/workflows/build-release.yml` — builda os três instaladores e
   publica numa GitHub Release.
-- `.github/workflows/pages.yml` — publica `app/src/` no GitHub Pages a cada
-  push na `main` (é o que serve o link jogável acima).
+- `.github/workflows/pages.yml` — publica `app/src/` no GitHub Pages, só
+  quando disparado manualmente (a versão de lá está congelada).
 
 ## Jogar em desenvolvimento
 
@@ -91,6 +93,12 @@ Nenhum nome, e-mail ou nº USP é coletado.
   eles também são enviados pro servidor da pesquisa; sem internet, ficam numa
   fila e são reenviados na próxima abertura do jogo. **Deixar vazio até a
   aprovação do CEP.**
+- Só códigos da lista de códigos distribuídos são aceitos: o jogo confere o
+  código na hora em que o participante digita (`/api/codigo`) e o servidor
+  recusa registros de qualquer outro código. Os códigos são gerados com
+  [`tools/gerar_codigos.py`](tools/gerar_codigos.py), que cria a planilha-chave
+  (fica só com o pesquisador, fora do repositório) e o `.sql` que carrega a
+  lista no banco: `npx wrangler d1 execute uc3-pesquisa --remote --file=<arquivo>.sql`.
 - O servidor é o próprio Cloudflare Pages: [`app/functions/api/registro.js`](app/functions/api/registro.js)
   recebe os registros e grava num banco D1 ([`app/schema.sql`](app/schema.sql));
   [`app/functions/api/exportar.js`](app/functions/api/exportar.js) baixa tudo

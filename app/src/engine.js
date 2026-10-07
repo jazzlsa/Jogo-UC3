@@ -151,6 +151,19 @@ async function enviarFilaPesquisa() {
   }
 }
 
+// O endereço de verificação mora ao lado do de envio (/api/registro -> /api/codigo).
+async function verificarCodigo(codigo) {
+  try {
+    const url = PESQUISA_API.replace(/\/registro$/, "/codigo") + "?c=" + encodeURIComponent(codigo);
+    const res = await fetch(url);
+    if (!res.ok) return "sem-conexao";
+    const { valido } = await res.json();
+    return valido ? "valido" : "invalido";
+  } catch (e) {
+    return "sem-conexao";
+  }
+}
+
 /* Resumo por etapa investigativa: quantos itens marcou, quantos dos
    relevantes do caso pegou e quantos distratores gastou. É o que permite
    analisar o "como" do raciocínio, não só se acertou o diagnóstico. */
@@ -557,12 +570,30 @@ function wirePesquisa() {
   const voltar = document.querySelector("[data-voltar-home]");
   if (voltar) voltar.addEventListener("click", voltarHome);
   const salvar = document.querySelector("[data-pesquisa-salvar]");
-  if (salvar) salvar.addEventListener("click", () => {
+  if (salvar) salvar.addEventListener("click", async () => {
     const campo = document.querySelector("[data-pesquisa-codigo]");
+    const erro = document.querySelector("[data-pesquisa-erro]");
     const valor = campo.value.trim().toUpperCase();
     if (!PESQUISA_CODIGO_REGEX.test(valor)) {
-      document.querySelector("[data-pesquisa-erro]").textContent = "Código inválido: use de 3 a 20 letras, números ou hífen, exatamente como recebeu.";
+      erro.textContent = "Código inválido: use de 3 a 20 letras, números ou hífen, exatamente como recebeu.";
       return;
+    }
+    // Com servidor configurado, o código só é aceito se estiver na lista de
+    // códigos distribuídos (tabela "codigos" do D1): um erro de digitação não
+    // vira um participante fantasma com dados que ninguém consegue vincular.
+    if (PESQUISA_API) {
+      salvar.disabled = true;
+      erro.textContent = "Verificando código...";
+      const situacao = await verificarCodigo(valor);
+      salvar.disabled = false;
+      if (situacao === "invalido") {
+        erro.textContent = "Código não encontrado. Confira se digitou exatamente como recebeu.";
+        return;
+      }
+      if (situacao === "sem-conexao") {
+        erro.textContent = "Não foi possível verificar o código agora. Conecte-se à internet e tente de novo.";
+        return;
+      }
     }
     try { localStorage.setItem(PESQUISA_KEY_CODIGO, valor); } catch (e) { /* best-effort */ }
     render();

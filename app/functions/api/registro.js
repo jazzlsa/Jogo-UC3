@@ -46,6 +46,15 @@ export async function onRequestPost({ request, env }) {
   );
   if (validos.length === 0) return resposta(400, { erro: "nenhum registro válido" });
 
+  // Só aceita códigos da lista de códigos distribuídos (tabela "codigos").
+  const unicos = [...new Set(validos.map(r => r.codigo))];
+  const { results: existentes } = await env.DB.prepare(
+    `SELECT codigo FROM codigos WHERE codigo IN (${unicos.map(() => "?").join(", ")})`
+  ).bind(...unicos).all();
+  const permitidos = new Set(existentes.map(r => r.codigo));
+  const aceitos = validos.filter(r => permitidos.has(r.codigo));
+  if (aceitos.length === 0) return resposta(200, { aceitos: 0, descartados: lote.length });
+
   const recebidoEm = new Date().toISOString();
   const stmt = env.DB.prepare(
     `INSERT OR IGNORE INTO registros
@@ -53,7 +62,7 @@ export async function onRequestPost({ request, env }) {
         duracao_seg, diag_certo, conduta_certa, eficiencia, nota, dicas_usadas, dados)
      VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`
   );
-  await env.DB.batch(validos.map(r => stmt.bind(
+  await env.DB.batch(aceitos.map(r => stmt.bind(
     r.id, recebidoEm, r.ts.slice(0, 40), r.codigo, r.tipo,
     r.versao ?? null, r.plataforma ?? null, r.casoId ?? null, r.prova ?? null, r.dificuldade ?? null, r.modo ?? null,
     inteiroOuNulo(r.duracaoSeg),
@@ -67,5 +76,7 @@ export async function onRequestPost({ request, env }) {
 
   // "aceitos" inclui repetidos (INSERT OR IGNORE): reenviar o mesmo lote
   // depois de uma falha de rede não duplica nada, e o jogo pode limpar a fila.
-  return resposta(200, { aceitos: validos.length, descartados: lote.length - validos.length });
+  // Registros de código fora da lista também saem da fila do jogo (resposta
+  // 200): reenviá-los nunca daria certo.
+  return resposta(200, { aceitos: aceitos.length, descartados: lote.length - aceitos.length });
 }

@@ -5,12 +5,11 @@ name: pages
 # enquanto o jogo continua sendo desenvolvido, sem precisar instalar nada.
 # Não depende do app/main.js (Electron) nem de tools/ (Python) — é só o
 # HTML/CSS/JS/JSON de app/src/ direto.
+#
+# Desde 07/10/2026 a versão oficial (com o modo pesquisa) fica no Cloudflare
+# Pages (grand-round-uc3.pages.dev). O GitHub Pages fica congelado na versão
+# antiga: este workflow só roda se disparado à mão na aba Actions.
 on:
-  push:
-    branches: [main]
-    paths:
-      - "app/src/**"
-      - ".github/workflows/pages.yml"
   workflow_dispatch: {}
 
 permissions:
