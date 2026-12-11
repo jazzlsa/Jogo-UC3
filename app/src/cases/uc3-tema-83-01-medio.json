@@ -55,40 +55,40 @@
   },
   "anamnese": [
     {
-      "texto": "Esse emagrecimento foi intencional, com dieta ou exercício?",
+      "texto": "Esse emagrecimento foi de propósito, com dieta ou exercício?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Não, não mudou nada na alimentação nem começou a se exercitar mais."
+      "resposta": "Não, não mudei nada na comida e nem comecei a me exercitar."
     },
     {
-      "texto": "Notou palpitações, tremores ou intolerância ao calor?",
+      "texto": "Sente o coração disparado, tremor ou calor demais?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Nenhum desses sintomas."
+      "resposta": "Não, nada disso."
     },
     {
-      "texto": "Teve tosse persistente, sangramento ou dor abdominal?",
+      "texto": "Tem tosse que não passa, sangramento ou dor na barriga?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Só uma tosse seca discreta ocasional, que atribuiu à poeira de casa, nada muito chamativo."
+      "resposta": "Só uma tosse seca fraquinha às vezes, que achei que fosse da poeira de casa."
     },
     {
-      "texto": "Tem histórico de tristeza importante, perda de interesse ou outros sintomas depressivos?",
+      "texto": "Anda triste ou sem vontade de fazer as coisas?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não se sente triste ou desanimada, só fisicamente fraca."
+      "resposta": "Não, não me sinto triste nem desanimada, só fraca no corpo."
     },
     {
-      "texto": "Notou fezes claras, gordurosas, ou alteração no hábito intestinal?",
+      "texto": "As fezes mudaram, ficaram claras ou gordurosas?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Hábito intestinal normal, sem alteração nas fezes."
+      "resposta": "Não, o intestino funciona normal."
     },
     {
-      "texto": "É tabagista ou ex-tabagista?",
+      "texto": "A senhora fuma ou já fumou?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Fumou por mais de 20 anos, parou há dez."
+      "resposta": "Fumei por mais de 20 anos e parei há 10."
     }
   ],
   "exameFisico": [

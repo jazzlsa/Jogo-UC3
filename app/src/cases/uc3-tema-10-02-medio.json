@@ -55,40 +55,40 @@
   },
   "anamnese": [
     {
-      "texto": "Usou algum antipsicótico recentemente, antes desses sintomas começarem?",
+      "texto": "Tomou algum remédio psiquiátrico recentemente, antes disso começar?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não usou nenhum antipsicótico ou medicação psiquiátrica recentemente."
+      "resposta": "Não, nenhum remédio psiquiátrico."
     },
     {
-      "texto": "Tem diagnóstico prévio de doença de tireoide? Qual e há quanto tempo?",
+      "texto": "Que problema de tireoide a senhora tem e desde quando?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Doença de Graves diagnosticada há 3 anos, em uso de metimazol, que suspendeu por conta própria há 2 meses."
+      "resposta": "Faz 3 anos que descobri a doença de Graves e tomava metimazol, mas parei por conta própria há uns 2 meses."
     },
     {
-      "texto": "Teve algum evento estressante recente (cirurgia, infecção, trauma)?",
+      "texto": "Aconteceu algo estressante pra senhora, como cirurgia ou infecção?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, apendicectomia há 5 dias."
+      "resposta": "Aconteceu. Operei o apêndice faz 5 dias."
     },
     {
-      "texto": "Notou tremores ou perda de peso recente?",
+      "texto": "Percebeu tremor nas mãos ou emagreceu?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, tremores nas mãos e perdeu peso nas últimas semanas mesmo comendo normalmente."
+      "resposta": "Percebi. Minhas mãos tremem e perdi peso nas últimas semanas, mesmo comendo normal."
     },
     {
-      "texto": "Teve dor abdominal ou vômitos junto com esse quadro?",
+      "texto": "Teve dor na barriga ou vômito junto com isso?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, náuseas e um episódio de vômito hoje pela manhã."
+      "resposta": "Tive enjoo, e hoje de manhã vomitei uma vez."
     },
     {
-      "texto": "Fez uso de contraste iodado ou amiodarona recentemente?",
+      "texto": "Tomou algum remédio pro coração ou fez exame com contraste recentemente?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não, nenhum dos dois."
+      "resposta": "Não, nenhuma das duas coisas."
     }
   ],
   "exameFisico": [

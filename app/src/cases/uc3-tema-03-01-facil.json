@@ -55,34 +55,34 @@
   },
   "anamnese": [
     {
-      "texto": "Teve algum trauma ou pancada nessa mama recentemente?",
+      "texto": "Levou alguma pancada nessa mama?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não teve nenhum trauma ou pancada na mama."
+      "resposta": "Não, nenhuma pancada."
     },
     {
-      "texto": "Há quanto tempo notou o nódulo e se houve modificação de tamanho?",
+      "texto": "Há quanto tempo percebeu o caroço e ele mudou de tamanho?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Notou há cerca de 30 dias e percebeu crescimento progressivo, indolor."
+      "resposta": "Percebi faz uns 30 dias e ele só cresce. Não dói."
     },
     {
-      "texto": "Existe histórico familiar de câncer de mama ou ovário na família?",
+      "texto": "Alguém da família teve câncer de mama ou de ovário?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, a mãe teve câncer de mama aos 49 anos."
+      "resposta": "Minha mãe teve câncer de mama com 49 anos."
     },
     {
-      "texto": "Apresenta saída de secreção purulenta ou vermelhidão intensa na mama?",
+      "texto": "Saiu pus pelo bico do peito ou a mama ficou muito vermelha?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não refere febre, secreção purulenta ou calor local."
+      "resposta": "Não, sem pus, sem febre e a mama não tá quente nem vermelha."
     },
     {
-      "texto": "Notou relação do aparecimento do nódulo com a alimentação?",
+      "texto": "O caroço aparece ou piora depois de certas comidas?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não notou qualquer relação com dieta."
+      "resposta": "Não, não tem nada a ver com comida."
     }
   ],
   "exameFisico": [
@@ -99,7 +99,17 @@
       "resposta": "Discreta retração de pele adjacente ao nódulo no quadrante superior externo esquerdo."
     },
     {
-      "audio": [{"src":"assets/ausculta-coracao-normal.mp3","legenda":"Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."},{"src":"assets/ausculta-pulmao-normal.mp3","legenda":"Pulmão normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). Fraiwan et al., CC BY 4.0, Mendeley Data."}], "texto": "Ausculta cardíaca e pulmonar",
+      "audio": [
+        {
+          "src": "assets/ausculta-coracao-normal.mp3",
+          "legenda": "Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."
+        },
+        {
+          "src": "assets/ausculta-pulmao-normal.mp3",
+          "legenda": "Pulmão normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). Fraiwan et al., CC BY 4.0, Mendeley Data."
+        }
+      ],
+      "texto": "Ausculta cardíaca e pulmonar",
       "custo": 3,
       "relevante": false,
       "resposta": "Bulhas cardíacas rítmicas, normofonéticas em 2 tempos, sem sopros; murmúrio vesicular preservado bilateralmente."

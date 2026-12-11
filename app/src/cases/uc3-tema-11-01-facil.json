@@ -55,40 +55,40 @@
   },
   "anamnese": [
     {
-      "texto": "Tem diagnóstico de doença renal crônica ou faz diálise?",
+      "texto": "O senhor tem problema nos rins ou faz hemodiálise?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem diagnóstico de doença renal crônica, função renal nunca alterada em exames prévios."
+      "resposta": "Não, nunca tive problema nos rins. Os exames sempre deram normais."
     },
     {
-      "texto": "Há quanto tempo tem pressão alta e como é o controle da medicação?",
+      "texto": "Há quanto tempo tem pressão alta e como toma o remédio?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Hipertenso há uns 15 anos, toma losartana mas admite esquecer bastante."
+      "resposta": "Tenho pressão alta há uns 15 anos. Tomo losartana, mas confesso que esqueço bastante."
     },
     {
-      "texto": "Fuma ou fumou por muitos anos?",
+      "texto": "O senhor fuma ou fumou muito tempo?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Nunca fumou."
+      "resposta": "Nunca fumei."
     },
     {
-      "texto": "Notou sangramento ou fraqueza progressiva que sugerisse anemia?",
+      "texto": "Tem notado sangramento ou fraqueza que pareça anemia?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não notou sangramento nem fraqueza fora do comum."
+      "resposta": "Não, nenhum sangramento nem fraqueza diferente."
     },
     {
-      "texto": "Acorda à noite com falta de ar, precisando de mais travesseiros pra dormir?",
+      "texto": "Acorda de noite com falta de ar ou precisa de mais travesseiro pra dormir?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, passou a usar dois travesseiros e às vezes acorda ofegante."
+      "resposta": "Sim. Passei a dormir com dois travesseiros e às vezes acordo sem ar."
     },
     {
-      "texto": "Perdeu peso, sente palpitação ou intolerância ao calor?",
+      "texto": "Emagreceu, sente o coração disparar ou tem intolerância ao calor?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não notou nada disso."
+      "resposta": "Não, nada disso."
     }
   ],
   "exameFisico": [

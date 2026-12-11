@@ -55,46 +55,46 @@
   },
   "anamnese": [
     {
-      "texto": "Tem histórico de arritmia cardíaca conhecida?",
+      "texto": "A senhora tem alguma doença do coração, com batimento irregular?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem histórico de arritmia cardíaca conhecida."
+      "resposta": "Não, nunca tive."
     },
     {
-      "texto": "Já teve episódio parecido de desmaio ao ver sangue ou durante outros procedimentos?",
+      "texto": "Já desmaiou ao ver sangue ou em outros procedimentos?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Nunca teve desmaio ao ver sangue ou durante outros procedimentos."
+      "resposta": "Nunca desmaiei nessas situações."
     },
     {
-      "texto": "Já teve alguma reação a contraste iodado antes?",
+      "texto": "Já teve reação a contraste antes?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Nunca tinha feito exame com contraste antes, essa foi a primeira vez."
+      "resposta": "Nunca tinha feito exame com contraste, foi a primeira vez."
     },
     {
-      "texto": "Tem histórico de asma?",
+      "texto": "A senhora tem asma?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Tem asma leve, controlada com bombinha eventual."
+      "resposta": "Tenho asma leve, uso bombinha só de vez em quando."
     },
     {
-      "texto": "Usa algum betabloqueador de uso contínuo?",
+      "texto": "Toma remédio contínuo pra pressão ou pro coração?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Usa um betabloqueador para controle de pressão."
+      "resposta": "Tomo um remédio pra pressão que é da família dos betabloqueadores."
     },
     {
-      "texto": "Quanto tempo depois do início da infusão os sintomas começaram?",
+      "texto": "Quanto tempo depois de começar o contraste começaram os sintomas?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Foi quase imediato, em menos de um minuto depois de começar a receber o contraste."
+      "resposta": "Foi quase na hora, em menos de um minuto depois de começarem a passar."
     },
     {
-      "texto": "Sentiu apenas uma sensação de calor no corpo, sem mais nada?",
+      "texto": "Foi só uma sensação de calor ou foi mais que isso?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sentiu uma onda de calor no início, mas rapidamente evoluiu pra falta de ar e tontura."
+      "resposta": "Primeiro veio uma onda de calor, mas logo depois veio falta de ar e tontura."
     }
   ],
   "exameFisico": [

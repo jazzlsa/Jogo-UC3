@@ -55,46 +55,46 @@
   },
   "anamnese": [
     {
-      "texto": "Há quanto tempo tem azia/pirose e como ela mudou recentemente?",
+      "texto": "Há quanto tempo tem azia e como ela mudou?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Pirose quase diária há mais de 10 anos; nas últimas semanas passou a sentir alimento sólido \"entalando\" no meio do caminho."
+      "resposta": "Tenho azia quase todo dia há mais de 10 anos. Nas últimas semanas comecei a sentir a comida sólida entalando no meio do caminho."
     },
     {
-      "texto": "Perdeu peso sem intenção nos últimos meses?",
+      "texto": "Emagreceu sem querer?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Perdeu uns 3 kg porque passou a evitar comida sólida com medo de entalar."
+      "resposta": "Perdi uns 3 quilos porque comecei a evitar comida sólida, com medo de entalar."
     },
     {
-      "texto": "A dificuldade é só com sólidos ou também com líquidos desde o início?",
+      "texto": "A dificuldade é só pra comida sólida ou também pra líquido?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Só com sólidos, e foi piorando aos poucos ao longo de semanas."
+      "resposta": "Só pra sólido, e foi piorando aos poucos ao longo de semanas."
     },
     {
-      "texto": "Já teve episódios de falta de ar tipo asma ou alergia alimentar conhecida?",
+      "texto": "Já teve asma ou alergia a alguma comida?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Nunca teve asma nem alergia alimentar diagnosticada."
+      "resposta": "Nunca tive asma nem alergia a comida."
     },
     {
-      "texto": "Fez tratamento contínuo pro refluxo (inibidor de bomba de prótons)?",
+      "texto": "Toma remédio pra azia todo dia?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Tomava omeprazol só quando a azia incomodava muito, nunca de forma contínua."
+      "resposta": "Tomava omeprazol só quando a azia incomodava muito, nunca direto."
     },
     {
-      "texto": "Tem histórico familiar de câncer gástrico?",
+      "texto": "Alguém da família teve câncer no estômago?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não, sem histórico familiar relevante."
+      "resposta": "Não, ninguém."
     },
     {
-      "texto": "Notou rouquidão persistente ou tosse crônica noturna?",
+      "texto": "Está rouca há muito tempo ou com tosse crônica à noite?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não notou rouquidão ou tosse crônica."
+      "resposta": "Não, sem rouquidão e sem tosse."
     }
   ],
   "exameFisico": [

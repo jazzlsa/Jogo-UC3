@@ -55,46 +55,46 @@
   },
   "anamnese": [
     {
-      "texto": "Notou atraso na queda do coto umbilical ao nascer?",
+      "texto": "O umbigo demorou pra cair quando ele nasceu?",
       "custo": 2,
       "relevante": false,
-      "resposta": "O coto umbilical caiu no tempo esperado, sem atraso."
+      "resposta": "Não, caiu no tempo certo."
     },
     {
-      "texto": "Algum hemograma anterior já mostrou contagem de neutrófilos muito baixa?",
+      "texto": "Algum exame de sangue dele já mostrou defesa muito baixa?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não há registro de neutropenia em exames anteriores."
+      "resposta": "Não, nenhum exame mostrou isso."
     },
     {
-      "texto": "Que tipo de infecções ele já teve desde pequeno?",
+      "texto": "Que tipo de infecção ele já teve desde pequeno?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Vários abscessos profundos (pele, linfonodo) precisando de drenagem cirúrgica, além de uma pneumonia grave por fungo no ano passado."
+      "resposta": "Teve vários abscessos fundos, na pele e nas ínguas, que o médico precisou abrir pra drenar, e uma pneumonia grave por fungo ano passado."
     },
     {
-      "texto": "Tem histórico familiar de infecções graves de repetição, principalmente em parentes homens do lado materno?",
+      "texto": "Algum menino do lado da mãe teve infecção grave de repetição?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Um tio materno teve infecções graves recorrentes na infância e não sobreviveu além da adolescência."
+      "resposta": "Um tio meu, irmão da minha mãe, teve infecção grave várias vezes quando criança e não passou da adolescência."
     },
     {
-      "texto": "Tem histórico de eczema grave de pele desde bebê?",
+      "texto": "Ele tem eczema ou pele muito sensível desde bebê?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não tem eczema, a pele é normal fora das áreas dos abscessos."
+      "resposta": "Não, a pele dele é normal, fora onde teve os abscessos."
     },
     {
-      "texto": "Os vômitos têm relação com as refeições, e ele sente saciedade muito rápido?",
+      "texto": "O vômito vem depois de comer? Ele fica cheio rápido?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, vomita pouco tempo depois de comer e sente que \"entope\" rápido, mesmo com pouca comida."
+      "resposta": "Vem, sim. Vomita pouco depois de comer e diz que fica cheio rápido, mesmo comendo pouco."
     },
     {
-      "texto": "Teve diarreia crônica associada?",
+      "texto": "Ele tem diarreia que não passa?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não tem diarreia crônica."
+      "resposta": "Não, não tem diarreia."
     }
   ],
   "exameFisico": [

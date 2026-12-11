@@ -55,34 +55,34 @@
   },
   "anamnese": [
     {
-      "texto": "Apresentou episódios de fezes escurecidas (melena) ou vômitos com sangue?",
+      "texto": "As fezes ficaram pretas? Já vomitou sangue?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, refere 3 episódios de fezes enegrecidas e fétidas nos últimos 4 dias, sem hematêmese."
+      "resposta": "Fiquei com as fezes pretas e fedidas 3 vezes nesses 4 dias. Vômito com sangue não teve."
     },
     {
-      "texto": "Teve perda de peso não intencional ou saciedade precoce?",
+      "texto": "Emagreceu sem querer? Fica cheio rápido quando come?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, perdeu cerca de 5 kg nos últimos 2 meses e sente empachamento logo no início das refeições."
+      "resposta": "Perdi uns 5 quilos em 2 meses e fico empanzinado já no começo da refeição."
     },
     {
-      "texto": "Usa anti-inflamatórios não esteroides (AINEs) ou aspirina diariamente?",
+      "texto": "Toma remédio pra dor, anti-inflamatório ou aspirina todo dia?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Nega uso frequente de analgésicos ou anti-inflamatórios."
+      "resposta": "Não, quase nunca tomo remédio pra dor."
     },
     {
-      "texto": "Possui histórico pessoal de doença de Chagas ou disfagia grave?",
+      "texto": "Já teve doença de Chagas ou dificuldade grande pra engolir?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Nega disfagia e não possui antecedentes para Chagas."
+      "resposta": "Não tenho dificuldade pra engolir e nunca tive Chagas."
     },
     {
-      "texto": "Há histórico familiar de câncer de estômago ou cólon em parentes de 1º grau?",
+      "texto": "Alguém da família teve câncer no estômago ou no intestino?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem histórico de neoplasias gastrointestinais conhecidas na família."
+      "resposta": "Que eu saiba, ninguém."
     }
   ],
   "exameFisico": [

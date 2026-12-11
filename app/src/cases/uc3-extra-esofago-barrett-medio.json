@@ -58,37 +58,37 @@
       "texto": "Há quanto tempo tem azia e com que frequência?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Azia diária há cerca de 12 anos, pior à noite e depois de refeições grandes."
+      "resposta": "Tenho azia todo dia faz uns 12 anos, pior à noite e depois de refeição grande."
     },
     {
-      "texto": "Usa algum remédio para a azia e ele resolve?",
+      "texto": "Toma algum remédio pra azia? Resolve?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Toma antiácido quando precisa, com alívio parcial e curto."
+      "resposta": "Tomo antiácido quando preciso, e alivia um pouco e por pouco tempo."
     },
     {
-      "texto": "Tem dificuldade para engolir, emagreceu ou teve vômito com sangue?",
+      "texto": "Tem dificuldade pra engolir, emagreceu ou vomitou sangue?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sente a comida sólida parar atrás do esterno há dois meses e perdeu 3 kg, sem vômito com sangue."
+      "resposta": "Sinto a comida sólida parar atrás do peito faz 2 meses e perdi 3 quilos. Vômito com sangue não teve."
     },
     {
-      "texto": "Fuma ou bebe álcool?",
+      "texto": "Fuma ou bebe?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Fuma um maço por dia há 30 anos e bebe aos finais de semana."
+      "resposta": "Fumo um maço por dia há 30 anos e bebo nos fins de semana."
     },
     {
-      "texto": "Alguém na família teve câncer de esôfago ou estômago?",
+      "texto": "Alguém da família teve câncer no esôfago ou no estômago?",
       "custo": 2,
       "relevante": false,
-      "resposta": "O pai teve câncer de estômago aos 70 anos."
+      "resposta": "Meu pai teve câncer de estômago aos 70 anos."
     },
     {
-      "texto": "Tem tosse crônica ou rouquidão?",
+      "texto": "Tem tosse que não passa ou rouquidão?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Tosse seca ocasional pela manhã, sem rouquidão."
+      "resposta": "Tenho uma tosse seca de vez em quando de manhã, mas sem rouquidão."
     }
   ],
   "exameFisico": [

@@ -55,46 +55,46 @@
   },
   "anamnese": [
     {
-      "texto": "Tem traços faciais como olhos oblíquos, ponte nasal achatada ou prega palmar única?",
+      "texto": "O rosto dele tem algum traço diferente, como olhos puxados ou a mão com uma linha só?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem esses traços faciais característicos."
+      "resposta": "Não, o rosto dele é normal."
     },
     {
-      "texto": "Tem excesso de apetite incontrolável ou obesidade importante desde criança?",
+      "texto": "Ele sempre teve muita fome ou ficou obeso desde pequeno?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Apetite normal, sem obesidade importante."
+      "resposta": "Não, come normal e não é obeso."
     },
     {
-      "texto": "Como foi o desenvolvimento da fala e do aprendizado dele desde pequeno?",
+      "texto": "Como foi o desenvolvimento dele na fala e na escola desde pequeno?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sempre teve atraso importante de fala e dificuldade de aprendizado na escola."
+      "resposta": "Sempre demorou muito pra falar e sempre teve dificuldade pra aprender na escola."
     },
     {
-      "texto": "Tem histórico familiar de parentes homens do lado materno com quadro parecido?",
+      "texto": "Algum parente homem do seu lado da família tem algo parecido?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Um tio materno teve deficiência intelectual e um jeito de ser bem parecido quando jovem."
+      "resposta": "Um tio meu, irmão da minha mãe, tinha dificuldade pra aprender e um jeito parecido quando era jovem."
     },
     {
-      "texto": "Como é a linguagem dele, ele repete frases ou tem dificuldade de manter conversas?",
+      "texto": "Como ele conversa? Repete frases ou tem dificuldade pra manter uma conversa?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, às vezes repete as mesmas frases várias vezes e tem dificuldade de manter uma conversa de ida e volta."
+      "resposta": "Às vezes repete a mesma frase várias vezes e tem dificuldade pra conversar de ida e volta."
     },
     {
-      "texto": "As características físicas dele mudaram muito depois da puberdade?",
+      "texto": "O corpo dele mudou muito depois da adolescência?",
       "custo": 2,
       "relevante": true,
-      "resposta": "A mãe notou que as orelhas ficaram mais proeminentes e o rosto mais alongado depois dos 12 anos."
+      "resposta": "Depois dos 12 anos as orelhas dele ficaram maiores e o rosto mais comprido."
     },
     {
-      "texto": "Teve complicações na gestação ou no parto?",
+      "texto": "A gravidez ou o parto tiveram algum problema?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Gestação e parto sem complicações relatadas."
+      "resposta": "Não, foi tudo tranquilo."
     }
   ],
   "exameFisico": [

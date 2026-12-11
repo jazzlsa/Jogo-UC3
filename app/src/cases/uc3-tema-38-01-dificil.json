@@ -55,52 +55,52 @@
   },
   "anamnese": [
     {
-      "texto": "Fez alguma cirurgia ortopédica ou infiltração recente nesse joelho?",
+      "texto": "O senhor fez alguma cirurgia ou aplicou injeção nesse joelho?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Nunca fez cirurgia ou infiltração nesse joelho."
+      "resposta": "Nunca fiz cirurgia nem injeção nesse joelho."
     },
     {
-      "texto": "Teve conjuntivite ou uretrite nas últimas semanas, junto ou antes da dor articular?",
+      "texto": "Teve olho vermelho ou ardência pra urinar nas últimas semanas?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não teve conjuntivite ou uretrite em nenhum momento."
+      "resposta": "Não, nenhuma das duas coisas."
     },
     {
-      "texto": "Teve algum contato sexual de risco ou corrimento uretral recente?",
+      "texto": "Teve relação sexual de risco ou corrimento?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Não teve nenhum contato de risco ou corrimento."
+      "resposta": "Não, nenhum risco nem corrimento."
     },
     {
-      "texto": "Existe alguma ferida, lesão de pele ou porta de entrada perto dessa articulação?",
+      "texto": "Tem alguma ferida ou machucado na pele perto do joelho?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Tem uma lesão de psoríase com pele rachada bem perto do joelho, que ele mexeu recentemente."
+      "resposta": "Tenho uma placa de psoríase com a pele rachada bem perto do joelho, que eu mexi há pouco tempo."
     },
     {
-      "texto": "Consome bastante álcool ou alimentos ricos em purina (carnes, frutos do mar) com frequência?",
+      "texto": "Bebe muito ou come muita carne e frutos do mar?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Bebe socialmente, sem excesso, e não tem hábito de comer muita carne vermelha ou frutos do mar."
+      "resposta": "Bebo socialmente, sem exagero, e não como muita carne vermelha nem frutos do mar."
     },
     {
-      "texto": "Já teve crise de gota confirmada antes?",
+      "texto": "Já teve crise de gota?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Nunca teve diagnóstico de gota antes."
+      "resposta": "Nunca me falaram que eu tinha gota."
     },
     {
-      "texto": "Notou inchaço ou vermelhidão na perna toda, ou só na região da articulação?",
+      "texto": "O inchaço e a vermelhidão estão só no joelho ou na perna toda?",
       "custo": 2,
       "relevante": true,
-      "resposta": "O inchaço e a vermelhidão são bem localizados ao redor do joelho, não na perna toda."
+      "resposta": "Só ao redor do joelho, a perna toda não."
     },
     {
-      "texto": "Notou febre alta associada a dor de garganta recentemente?",
+      "texto": "Teve dor de garganta junto com a febre?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem dor de garganta recente."
+      "resposta": "Não, a garganta está boa."
     }
   ],
   "exameFisico": [

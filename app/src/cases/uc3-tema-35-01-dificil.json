@@ -55,34 +55,34 @@
   },
   "anamnese": [
     {
-      "texto": "Há quanto tempo ela está usando o mesmo tampão vaginal, sem trocar?",
+      "texto": "Há quanto tempo ela está com o mesmo absorvente interno, sem trocar?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Ficou mais de 24 horas com o mesmo tampão, esqueceu de trocar por causa da correria do dia."
+      "resposta": "Passei mais de 24 horas com o mesmo absorvente interno, esqueci de trocar por causa da correria."
     },
     {
-      "texto": "Teve dor de garganta ou amigdalite nos últimos dias?",
+      "texto": "Teve dor de garganta ou amigdalite recentemente?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem dor de garganta ou amigdalite recente."
+      "resposta": "Não, a garganta está normal."
     },
     {
-      "texto": "Teve contato com carrapato ou esteve em área de mata recentemente?",
+      "texto": "Teve contato com carrapato ou foi a área de mata?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não teve contato com carrapato nem esteve em área de mata."
+      "resposta": "Não, nada disso."
     },
     {
-      "texto": "Notou dor muscular difusa junto com a febre?",
+      "texto": "Está com dor no corpo junto com a febre?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, dor muscular generalizada, como se tivesse tomado uma surra."
+      "resposta": "Estou, o corpo todo dói, como se tivesse apanhado."
     },
     {
-      "texto": "Já teve alergia importante a medicamento recentemente iniciada?",
+      "texto": "Começou algum remédio novo recentemente?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não iniciou nenhum medicamento novo recentemente."
+      "resposta": "Não, não comecei remédio nenhum."
     }
   ],
   "exameFisico": [

@@ -55,40 +55,40 @@
   },
   "anamnese": [
     {
-      "texto": "Como é a característica da dor (aperto, pontada, queimação)?",
+      "texto": "Como é essa dor: aperto, pontada ou queimação?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Descreve como um aperto forte, em peso, irradiando para o braço esquerdo e mandíbula."
+      "resposta": "É um aperto forte, como se tivesse um peso em cima do peito, e vai pro braço esquerdo e pro queixo."
     },
     {
-      "texto": "Tem fatores de risco cardiovascular (hipertensão, diabetes, tabagismo, dislipidemia)?",
+      "texto": "O senhor tem pressão alta, diabetes, fuma ou tem colesterol alto?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Hipertenso há 15 anos, fumante de longa data, colesterol alto sem tratamento regular."
+      "resposta": "Tenho pressão alta há 15 anos, fumo faz muito tempo e meu colesterol é alto, mas não tomo remédio direito."
     },
     {
-      "texto": "A dor piora com a respiração ou com a posição do corpo?",
+      "texto": "A dor muda quando respira ou muda de posição?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não, a dor é constante, não muda com respiração ou posição."
+      "resposta": "Não, ela é constante, não muda nem respirando nem mudando de posição."
     },
     {
-      "texto": "Já teve episódio parecido antes, mesmo que mais leve?",
+      "texto": "Já sentiu algo parecido antes, mesmo mais fraco?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, sentia um desconforto leve no peito ao subir escadas nas últimas semanas, que melhorava com o repouso."
+      "resposta": "Já. Nas últimas semanas dava um aperto leve no peito quando eu subia escada, e passava quando eu parava."
     },
     {
-      "texto": "Teve febre ou sintomas respiratórios associados?",
+      "texto": "Teve febre ou tosse?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não, sem febre ou sintomas respiratórios."
+      "resposta": "Não, nada de febre nem tosse."
     },
     {
-      "texto": "Notou edema de membros inferiores recente?",
+      "texto": "Suas pernas estão inchadas?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem edema de membros inferiores."
+      "resposta": "Não, as pernas estão normais."
     }
   ],
   "exameFisico": [

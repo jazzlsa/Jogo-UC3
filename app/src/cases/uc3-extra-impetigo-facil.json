@@ -55,28 +55,28 @@
   },
   "anamnese": [
     {
-      "texto": "Como começaram as lesões e há quanto tempo?",
+      "texto": "Como começaram as feridas e há quanto tempo?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Começou há quatro dias com uma pequena ferida ao lado do nariz, que cresceu e se espalhou para o queixo."
+      "resposta": "Começou há 4 dias com uma feridinha do lado do nariz, que cresceu e passou pro queixo."
     },
     {
-      "texto": "Alguém em casa ou na escola tem lesões parecidas?",
+      "texto": "Tem alguém em casa ou na escola com feridas parecidas?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Um colega da turma tem feridas parecidas, e o irmão de três anos começou com uma lesão perto da boca."
+      "resposta": "Um coleguinha da turma tem feridas parecidas, e o irmão de 3 anos começou com uma ferida perto da boca."
     },
     {
-      "texto": "Ele tem o hábito de coçar ou mexer no nariz?",
+      "texto": "Ele costuma coçar ou mexer no nariz?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Coça o nariz o tempo todo e teve uma coriza antes das lesões."
+      "resposta": "Mexe e coça o nariz toda hora, e antes das feridas ele estava com coriza."
     },
     {
-      "texto": "Tem alergia a algum medicamento?",
+      "texto": "Ele tem alergia a algum remédio?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Não tem alergia conhecida."
+      "resposta": "Não, que a gente saiba."
     },
     {
       "texto": "Teve vômito ou diarreia?",
@@ -85,10 +85,10 @@
       "resposta": "Não teve."
     },
     {
-      "texto": "Teve urina escura ou inchaço no rosto?",
+      "texto": "O xixi está escuro ou o rosto inchado?",
       "custo": 2,
       "relevante": false,
-      "resposta": "A urina está normal e não há inchaço."
+      "resposta": "Não, o xixi está normal e o rosto não está inchado."
     }
   ],
   "exameFisico": [

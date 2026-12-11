@@ -55,52 +55,52 @@
   },
   "anamnese": [
     {
-      "texto": "Tem histórico pessoal de trombose venosa profunda antes desse episódio?",
+      "texto": "A senhora já teve trombose antes?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Não, essa seria a primeira vez, nunca teve diagnóstico de trombose antes."
+      "resposta": "Nunca tive."
     },
     {
-      "texto": "Notou inchaço ou dor em uma das pernas?",
+      "texto": "Percebeu alguma perna inchada ou dolorida?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, a perna direita está inchada e um pouco dolorida desde ontem."
+      "resposta": "Percebi. A perna direita está inchada e dói um pouco desde ontem."
     },
     {
-      "texto": "Essa falta de ar começou de repente ou foi piorando aos poucos?",
+      "texto": "A falta de ar começou de uma vez ou foi piorando aos poucos?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Foi bem súbita, começou de uma hora para outra."
+      "resposta": "Foi de repente, de uma hora pra outra."
     },
     {
-      "texto": "Usa anticoncepcional hormonal ou tem câncer ativo em tratamento?",
+      "texto": "A senhora toma anticoncepcional ou faz tratamento pra câncer?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Usa anticoncepcional oral combinado há anos."
+      "resposta": "Tomo anticoncepcional há anos."
     },
     {
-      "texto": "Teve tosse com sangue?",
+      "texto": "Tossiu sangue?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Teve um episódio de escarro com raias de sangue hoje."
+      "resposta": "Hoje saiu um catarro com risquinhos de sangue."
     },
     {
-      "texto": "Tem histórico de ataques de pânico ou ansiedade diagnosticada antes?",
+      "texto": "Já teve ataque de pânico ou ansiedade?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Nunca teve diagnóstico de ansiedade ou pânico."
+      "resposta": "Nunca tive."
     },
     {
-      "texto": "Tem histórico familiar de trombose venosa?",
+      "texto": "Alguém da família teve trombose?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não, sem histórico familiar conhecido de trombose."
+      "resposta": "Não, ninguém."
     },
     {
-      "texto": "Notou febre alta associada?",
+      "texto": "Teve febre?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem febre associada."
+      "resposta": "Não tive febre."
     }
   ],
   "exameFisico": [

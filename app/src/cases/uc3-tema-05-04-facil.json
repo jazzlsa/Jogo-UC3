@@ -55,37 +55,37 @@
   },
   "anamnese": [
     {
-      "texto": "Notou inchaço, vermelhidão ou dor direto no testículo?",
+      "texto": "Tem inchaço, vermelhidão ou dor no saco?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não notou nenhuma alteração direto no testículo, a dor é mais nas costas e virilha."
+      "resposta": "Não, no saco não tem nada. A dor é nas costas e na virilha."
     },
     {
-      "texto": "A dor começou de forma súbita?",
+      "texto": "A dor começou de repente?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, começou de repente hoje de manhã, muito forte."
+      "resposta": "Começou de repente hoje de manhã, muito forte."
     },
     {
-      "texto": "Tem dor ou ardência para urinar?",
+      "texto": "Sente dor ou ardência pra urinar?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sinto uma vontade constante de ir ao banheiro, mas sai pouca urina e com um pouco de sangue."
+      "resposta": "Sinto vontade de ir ao banheiro toda hora, mas sai pouco xixi e com um pouco de sangue."
     },
     {
-      "texto": "Tem febre ou calafrios?",
+      "texto": "Teve febre ou calafrio?",
       "custo": 2,
       "relevante": true,
       "resposta": "Não, sem febre."
     },
     {
-      "texto": "A dor piora quando você come alimentos gordurosos?",
+      "texto": "A dor piora quando come coisa gordurosa?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não, não tem relação com comida."
+      "resposta": "Não, comida não tem nada a ver."
     },
     {
-      "texto": "Tem histórico familiar de problemas cardíacos?",
+      "texto": "Alguém da família teve problema no coração?",
       "custo": 2,
       "relevante": false,
       "resposta": "Meu pai teve infarto, mas eu nunca tive nada no coração."

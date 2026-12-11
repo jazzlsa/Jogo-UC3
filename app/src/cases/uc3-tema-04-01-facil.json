@@ -55,40 +55,40 @@
   },
   "anamnese": [
     {
-      "texto": "A dor melhora com o uso de antiácido ou protetor gástrico?",
+      "texto": "A dor melhora com remédio pra azia ou pro estômago?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não notou melhora com antiácido."
+      "resposta": "Não melhorou com remédio de azia."
     },
     {
-      "texto": "A dor tem relação com alimentos gordurosos?",
+      "texto": "A dor tem a ver com comida gordurosa?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, sempre piora depois de refeições gordurosas."
+      "resposta": "Tem, sim. Sempre piora depois de comer coisa gordurosa."
     },
     {
-      "texto": "A dor irradia pra alguma outra região, tipo ombro ou costas?",
+      "texto": "A dor vai pra algum outro lugar, tipo ombro ou costas?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Às vezes sente uma pontada que vai até a escápula direita."
+      "resposta": "Às vezes dá uma pontada que vai até a parte de cima das costas, do lado direito."
     },
     {
-      "texto": "Teve febre ou calafrios junto com a dor?",
+      "texto": "Teve febre ou calafrio junto com a dor?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Não, nunca teve febre nos episódios."
+      "resposta": "Não, nunca tive febre quando dá a dor."
     },
     {
-      "texto": "Teve alguma cirurgia abdominal anterior?",
+      "texto": "Já fez alguma cirurgia na barriga?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não, nunca operou nada."
+      "resposta": "Não, nunca operei nada."
     },
     {
-      "texto": "Tem histórico de úlcera péptica ou gastrite?",
+      "texto": "Já teve úlcera ou gastrite?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não, nunca teve diagnóstico de problema no estômago."
+      "resposta": "Não, nunca me falaram que eu tinha problema no estômago."
     }
   ],
   "exameFisico": [

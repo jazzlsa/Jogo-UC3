@@ -55,46 +55,46 @@
   },
   "anamnese": [
     {
-      "texto": "Teve pneumonia grave na infância que pudesse ter deixado uma cavidade cística congênita?",
+      "texto": "Teve pneumonia grave na infância ou alguém falou que o senhor nasceu com algum cisto no pulmão?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem histórico de pneumonia grave na infância ou cisto pulmonar conhecido."
+      "resposta": "Não, nunca tive pneumonia grave quando criança nem cisto no pulmão."
     },
     {
-      "texto": "Tem histórico de bronquiectasias ou infecções pulmonares de repetição desde jovem?",
+      "texto": "Teve infecção no pulmão repetidas vezes desde jovem?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem histórico de bronquiectasias ou infecções pulmonares de repetição na juventude."
+      "resposta": "Não, não tive infecção de pulmão toda hora."
     },
     {
       "texto": "Há quanto tempo fuma e quantos cigarros por dia?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Fuma cerca de 30 cigarros por dia há mais de 40 anos."
+      "resposta": "Fumo uns 30 cigarros por dia há mais de 40 anos."
     },
     {
-      "texto": "Essa falta de ar começou de repente, com dor no peito, ou foi piorando aos poucos?",
+      "texto": "A falta de ar começou de repente, com dor no peito, ou foi piorando aos poucos?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Foi piorando aos poucos ao longo de dois meses, sem dor torácica associada."
+      "resposta": "Foi piorando aos poucos, durante uns 2 meses, sem dor no peito."
     },
     {
-      "texto": "Teve febre, tosse produtiva ou emagrecimento importante recentes?",
+      "texto": "Teve febre, catarro ou emagreceu bastante?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Nega febre, emagrecimento ou tosse com catarro."
+      "resposta": "Não, nada de febre, de catarro nem de emagrecimento."
     },
     {
-      "texto": "Teve alguma infecção pulmonar grave recente (pneumonia, abscesso)?",
+      "texto": "Teve alguma pneumonia ou infecção grave no pulmão recentemente?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não teve nenhuma infecção pulmonar recente."
+      "resposta": "Não, nenhuma infecção no pulmão agora."
     },
     {
-      "texto": "Já tem diagnóstico de DPOC ou fez espirometria antes?",
+      "texto": "O senhor já foi diagnosticado com DPOC ou fez exame de sopro?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Tem diagnóstico de DPOC há uns 5 anos, mas não faz acompanhamento regular."
+      "resposta": "Falaram que tenho DPOC há uns 5 anos, mas não faço acompanhamento certinho."
     }
   ],
   "exameFisico": [

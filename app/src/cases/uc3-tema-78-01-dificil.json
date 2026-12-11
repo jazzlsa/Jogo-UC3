@@ -55,46 +55,46 @@
   },
   "anamnese": [
     {
-      "texto": "Como tem sido a adesão dele ao tratamento antirretroviral?",
+      "texto": "Como ele tem tomado o remédio do HIV?",
       "custo": 2,
       "relevante": true,
-      "resposta": "A mãe admite que ele fica meses sem tomar o remédio direito."
+      "resposta": "Eu admito que ele fica meses sem tomar direito."
     },
     {
-      "texto": "Ele tem sentido dor abdominal junto com o crescimento da barriga?",
+      "texto": "Ele sente dor na barriga junto com o inchaço?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, reclama de dor abdominal recorrente, principalmente depois de comer."
+      "resposta": "Sente. Reclama de dor na barriga toda hora, principalmente depois de comer."
     },
     {
-      "texto": "Teve febre ou sudorese noturna junto com o crescimento da barriga?",
+      "texto": "Ele teve febre ou suor de noite junto com a barriga crescendo?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, tem tido febre baixa intermitente e suor noturno nos últimos dias."
+      "resposta": "Teve uma febrinha que vai e volta e suor à noite nos últimos dias."
     },
     {
-      "texto": "Notou perda de apetite ou saciedade muito rápida ao comer?",
+      "texto": "Ele perdeu a fome ou fica cheio muito rápido?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, come muito pouco e já sente a barriga estufada rapidamente."
+      "resposta": "Come muito pouco e já se sente estufado."
     },
     {
-      "texto": "Teve algum trauma abdominal recente?",
+      "texto": "Ele levou alguma pancada na barriga recentemente?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Nenhum trauma abdominal recente."
+      "resposta": "Não, nenhuma pancada."
     },
     {
-      "texto": "Tem histórico familiar de câncer na infância?",
+      "texto": "Alguém da família teve câncer na infância?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem histórico familiar de câncer infantil."
+      "resposta": "Não, ninguém."
     },
     {
-      "texto": "Notou sangramento gengival ou nasal espontâneo?",
+      "texto": "Ele tem sangrado pelo nariz ou gengiva sem motivo?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem sangramento espontâneo."
+      "resposta": "Não, nada de sangramento."
     }
   ],
   "exameFisico": [

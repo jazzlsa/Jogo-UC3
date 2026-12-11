@@ -55,34 +55,34 @@
   },
   "anamnese": [
     {
-      "texto": "Tem diarreia crônica ou dor abdominal recorrente há meses?",
+      "texto": "A senhora tem diarreia por muito tempo ou dor de barriga que volta?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem diarreia crônica ou dor abdominal recorrente."
+      "resposta": "Não, nada disso."
     },
     {
-      "texto": "Teve contato conhecido com alguém com tuberculose?",
+      "texto": "Já ficou perto de alguém com tuberculose?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Não teve contato conhecido com ninguém com tuberculose."
+      "resposta": "Não, que eu saiba."
     },
     {
-      "texto": "Trabalha ou já trabalhou com exposição a metais como berílio (indústria aeroespacial, eletrônica)?",
+      "texto": "A senhora trabalha ou já trabalhou com metais, como em fábrica de aviões ou eletrônicos?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Trabalha em escritório, sem exposição ocupacional a metais."
+      "resposta": "Não, trabalho num escritório e nunca mexi com metais."
     },
     {
-      "texto": "Notou febre alta, sudorese noturna profusa ou emagrecimento importante?",
+      "texto": "Teve febre alta, suor forte de noite ou emagreceu muito?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sem febre alta, sudorese noturna leve ocasional, sem emagrecimento importante."
+      "resposta": "Não tive febre alta, de vez em quando sue um pouco à noite, e não emagreci muito."
     },
     {
-      "texto": "Notou dor nas articulações junto com essas manchas na perna?",
+      "texto": "Sente dor nas juntas junto com essas manchas nas pernas?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, sente dor leve nos tornozelos junto com as manchas."
+      "resposta": "Sinto, sim. Uma dor leve nos tornozelos junto com as manchas."
     }
   ],
   "exameFisico": [

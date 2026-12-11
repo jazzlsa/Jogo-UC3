@@ -55,46 +55,46 @@
   },
   "anamnese": [
     {
-      "texto": "Os pais são parentes entre si (primos, por exemplo)?",
+      "texto": "Vocês, pai e mãe, são parentes?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, os pais são primos de primeiro grau."
+      "resposta": "Somos, sim. Eu e meu marido somos primos de primeiro grau."
     },
     {
-      "texto": "Quanto tempo de exposição ao sol já é suficiente pra causar essas queimaduras?",
+      "texto": "Quanto tempo de sol já queima a pele dela?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Minutos de exposição direta já causam vermelhidão intensa e bolhas, bem menos do que o esperado para a idade e o fototipo dela."
+      "resposta": "Poucos minutos no sol já deixam a pele vermelha e com bolhas, muito mais do que o normal."
     },
     {
-      "texto": "Algum outro irmão ou parente próximo tem o mesmo problema de pele?",
+      "texto": "Algum irmão ou parente tem o mesmo problema de pele?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Um irmão mais velho tem o mesmo padrão de fotossensibilidade grave desde bebê."
+      "resposta": "Um irmão mais velho tem a mesma sensibilidade forte ao sol desde bebê."
     },
     {
-      "texto": "Ela usa alguma medicação de uso contínuo que possa causar fotossensibilidade?",
+      "texto": "Ela toma algum remédio todo dia?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não usa nenhuma medicação de uso contínuo."
+      "resposta": "Não toma nenhum."
     },
     {
-      "texto": "Notou dificuldade visual ou irritação ocular frequente?",
+      "texto": "Os olhos dela incomodam com a luz?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, os olhos ficam irritados e avermelhados com facilidade quando exposta à luz."
+      "resposta": "Incomodam, sim. Ficam irritados e vermelhos fácil quando ela está no claro."
     },
     {
-      "texto": "Já teve alguma infecção de pele recorrente nas lesões?",
+      "texto": "As feridas dela infeccionam toda hora?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem infecções de pele recorrentes nas lesões."
+      "resposta": "Não, as feridas não infeccionam."
     },
     {
-      "texto": "Notou dificuldade de aprendizado ou atraso no desenvolvimento?",
+      "texto": "Ela tem dificuldade na escola ou atraso pra aprender?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Desenvolvimento neurológico normal para a idade."
+      "resposta": "Não, ela aprende normal pra idade."
     }
   ],
   "exameFisico": [

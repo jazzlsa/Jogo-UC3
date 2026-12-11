@@ -55,52 +55,52 @@
   },
   "anamnese": [
     {
-      "texto": "Há quanto tempo essa mudança de comportamento está presente de forma contínua?",
+      "texto": "Há quanto tempo ela está assim, sem melhora?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Cerca de um ano e meio, piorando lentamente, sem períodos de melhora completa."
+      "resposta": "Faz um ano e meio e vem piorando devagar, sem nenhuma fase de melhora de verdade."
     },
     {
-      "texto": "Já teve tristeza profunda, choro frequente ou ideação de morte característicos de depressão?",
+      "texto": "Ela anda muito triste, chorando ou falando em morrer?",
       "custo": 2,
       "relevante": true,
-      "resposta": "A irmã diz que não é bem tristeza, é mais como se ela não sentisse nada, positivo ou negativo."
+      "resposta": "Não é bem tristeza. É como se ela não sentisse nada, nem coisa boa nem ruim."
     },
     {
-      "texto": "Ao investigar melhor a fala \"sem sentido\", existe algum conteúdo de crença estranha ou fora da realidade?",
+      "texto": "Quando ela fala coisa sem sentido, ela fala de alguma ideia estranha?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, às vezes comenta que sente que \"pensamentos são colocados\" na cabeça dela por alguém, de forma vaga e pouco elaborada."
+      "resposta": "Às vezes ela diz que sente que alguém coloca pensamentos na cabeça dela, mas fala de um jeito vago."
     },
     {
-      "texto": "Uso de maconha ou outras substâncias de forma crônica?",
+      "texto": "Ela usa maconha ou outra droga?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Nega uso de qualquer substância."
+      "resposta": "Ela diz que não usa nada."
     },
     {
-      "texto": "Notou intolerância ao frio, ganho de peso ou constipação recentes?",
+      "texto": "Ela tem sentido muito frio, ganhado peso ou ficado com o intestino preso?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Não notou nada disso, o apetite e o peso seguem praticamente iguais."
+      "resposta": "Não, o apetite e o peso estão iguais."
     },
     {
-      "texto": "Sempre foi uma pessoa mais fechada e reservada desde a infância?",
+      "texto": "Ela sempre foi reservada, desde pequena?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não, era bem sociável e ativa antes desse último ano e meio."
+      "resposta": "Não, antes desse último ano e meio ela era muito sociável e animada."
     },
     {
-      "texto": "Teve febre ou infecção recente antes dessa mudança de comportamento?",
+      "texto": "Ela teve febre ou alguma infecção antes de mudar?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem febre ou infecção recente."
+      "resposta": "Não, nada de febre nem infecção."
     },
     {
-      "texto": "Usa medicação de uso contínuo que possa causar sedação?",
+      "texto": "Ela toma algum remédio todo dia?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não usa nenhuma medicação de uso contínuo."
+      "resposta": "Não toma remédio nenhum."
     }
   ],
   "exameFisico": [

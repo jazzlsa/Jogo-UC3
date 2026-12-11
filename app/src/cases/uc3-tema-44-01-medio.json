@@ -55,46 +55,46 @@
   },
   "anamnese": [
     {
-      "texto": "Tem histórico pessoal ou familiar de vitiligo ou outra doença autoimune de pele?",
+      "texto": "O senhor ou alguém da família tem vitiligo ou doença de pele autoimune?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem histórico pessoal ou familiar de vitiligo ou doença autoimune de pele."
+      "resposta": "Não, ninguém."
     },
     {
-      "texto": "Tem histórico de eczema ou asma (atopia) desde criança?",
+      "texto": "Teve eczema ou asma desde criança?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem histórico de eczema ou asma na infância."
+      "resposta": "Não, nunca tive."
     },
     {
-      "texto": "As manchas coçam ou incomodam de alguma forma?",
+      "texto": "As manchas coçam ou incomodam?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Coça um pouco, principalmente quando transpira bastante."
+      "resposta": "Coçam um pouco, principalmente quando eu suo bastante."
     },
     {
-      "texto": "Notou coceira ou descamação fina nas manchas?",
+      "texto": "Percebeu coceira ou descamação fina nas manchas?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, sente uma coceira leve às vezes e nota uma descamação bem fina quando coça."
+      "resposta": "Percebi, sim. Coça de leve às vezes e, quando eu coço, sai uma casquinha bem fininha."
     },
     {
-      "texto": "Notou perda de sensibilidade (dormência) nessas manchas?",
+      "texto": "Sente dormência ou perde a sensibilidade nas manchas?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Não notou nenhuma perda de sensibilidade nas manchas."
+      "resposta": "Não, sinto normal."
     },
     {
-      "texto": "Teve contato conhecido com alguém com hanseníase?",
+      "texto": "Teve contato com alguém com hanseníase?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não teve contato conhecido com ninguém com hanseníase."
+      "resposta": "Não, ninguém que eu conheça."
     },
     {
-      "texto": "Transpira bastante ou usa óleos/cremes oleosos na pele com frequência?",
+      "texto": "Sua muito ou usa creme ou óleo na pele?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Transpira bastante por praticar esporte ao ar livre quase todo dia."
+      "resposta": "Suo bastante porque pratico esporte ao ar livre quase todo dia."
     }
   ],
   "exameFisico": [

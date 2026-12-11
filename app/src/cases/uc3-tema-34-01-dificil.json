@@ -55,40 +55,40 @@
   },
   "anamnese": [
     {
-      "texto": "Tem dor pélvica crônica associada, sem relação clara com as infecções urinárias?",
+      "texto": "A senhora tem dor crônica na parte baixa da barriga, fora das infecções?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem dor pélvica crônica, só desconforto durante os episódios de infecção mesmo."
+      "resposta": "Não, só sinto desconforto nas vezes em que estou com infecção."
     },
     {
-      "texto": "Tem diabetes ou uso de imunossupressor que justificasse infecção fúngica?",
+      "texto": "A senhora tem diabetes ou toma remédio que baixa a imunidade?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não tem diabetes nem usa imunossupressor."
+      "resposta": "Não tenho diabetes e não tomo remédio assim."
     },
     {
-      "texto": "Teve alguma internação recente antes desses sintomas voltarem?",
+      "texto": "A senhora ficou internada há pouco, antes disso voltar?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Ficou internada há três semanas por outro motivo, dividindo o quarto com outra paciente."
+      "resposta": "Fiquei internada há 3 semanas por outro motivo, num quarto dividido com outra paciente."
     },
     {
-      "texto": "Sabe se essa outra paciente do quarto tinha alguma infecção por bactéria resistente conhecida?",
+      "texto": "Sabe se a outra paciente do quarto tinha alguma infecção por bactéria difícil de tratar?",
       "custo": 2,
       "relevante": true,
-      "resposta": "A equipe de enfermagem."
+      "resposta": "A enfermagem comentou que ela estava com uma infecção por uma bactéria resistente, mas ninguém me explicou direito."
     },
     {
-      "texto": "Usou algum antibiótico de amplo espectro recentemente, antes dessa nova infecção?",
+      "texto": "Tomou algum antibiótico forte recentemente, antes dessa infecção?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Usou uma cefalosporina há duas semanas, para outro motivo."
+      "resposta": "Tomei um antibiótico (cefalosporina) há 2 semanas, por outro motivo."
     },
     {
-      "texto": "As infecções urinárias anteriores sempre foram tratadas com sucesso com a mesma cefalosporina?",
+      "texto": "As infecções de urina anteriores sempre passaram com o mesmo antibiótico?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, sempre respondeu bem à mesma cefalosporina em episódios anteriores."
+      "resposta": "Passaram. Sempre melhorei bem com esse mesmo remédio das outras vezes."
     }
   ],
   "exameFisico": [

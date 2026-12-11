@@ -55,40 +55,40 @@
   },
   "anamnese": [
     {
-      "texto": "Sente ardência ao urinar e vai ao banheiro com muita frequência?",
+      "texto": "Sente ardência pra urinar e vai muito ao banheiro?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Arde ao urinar e vai ao banheiro a cada meia hora, urinando pouco de cada vez, desde ontem."
+      "resposta": "Sinto, sim. Arde quando faço xixi e vou ao banheiro a cada meia hora, saindo pouquinho, desde ontem."
     },
     {
-      "texto": "Teve febre, calafrios ou dor nas costas?",
+      "texto": "Teve febre, calafrio ou dor nas costas?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sem febre, sem calafrios e sem dor lombar."
+      "resposta": "Não, sem febre, sem calafrio e sem dor nas costas."
     },
     {
-      "texto": "Já teve infecção urinária antes?",
+      "texto": "Já teve infecção de urina antes?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Teve um episódio há dois anos, tratado com antibiótico."
+      "resposta": "Tive uma há 2 anos e tratei com antibiótico."
     },
     {
-      "texto": "Está grávida ou atrasou a menstruação?",
+      "texto": "A senhora está grávida ou com a menstruação atrasada?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Menstruou há duas semanas, sem atraso, e usa anticoncepcional."
+      "resposta": "Menstruei há 2 semanas, sem atraso, e uso anticoncepcional."
     },
     {
-      "texto": "Tem corrimento vaginal ou coceira íntima?",
+      "texto": "Tem corrimento ou coceira nas partes íntimas?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem corrimento nem coceira."
+      "resposta": "Não, nada de corrimento nem de coceira."
     },
     {
       "texto": "Tem tosse ou dor de garganta?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não tem."
+      "resposta": "Não."
     }
   ],
   "exameFisico": [

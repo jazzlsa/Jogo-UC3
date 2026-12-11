@@ -55,34 +55,34 @@
   },
   "anamnese": [
     {
-      "texto": "Notou alguma alteração de personalidade, memória ou humor recentemente?",
+      "texto": "Notou mudança de personalidade, de memória ou de humor?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, a família notou que ele está mais esquecido e com o humor diferente do normal."
+      "resposta": "Notei. A família falou que estou mais esquecida e com o humor diferente do normal."
     },
     {
-      "texto": "Já teve diagnóstico de câncer em outro órgão no passado?",
+      "texto": "Já teve câncer em outro lugar do corpo?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Nunca teve diagnóstico de câncer antes."
+      "resposta": "Nunca tive câncer."
     },
     {
-      "texto": "Tem HIV ou alguma condição que reduza a imunidade?",
+      "texto": "Tem HIV ou alguma doença que baixe a imunidade?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não tem HIV nem outra condição que reduza a imunidade."
+      "resposta": "Não, nenhuma."
     },
     {
-      "texto": "Teve febre ou algum sinal de infecção nas últimas semanas?",
+      "texto": "Teve febre ou sinal de infecção nas últimas semanas?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem febre ou sinais de infecção."
+      "resposta": "Não, nada disso."
     },
     {
-      "texto": "Notou alguma fraqueza ou alteração de força em um lado do corpo?",
+      "texto": "Sentiu fraqueza ou diferença de força num lado do corpo?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Notou uma leve dificuldade para mexer a mão direita nos últimos dias."
+      "resposta": "Nos últimos dias estou com um pouco de dificuldade pra mexer a mão direita."
     }
   ],
   "exameFisico": [

@@ -55,40 +55,40 @@
   },
   "anamnese": [
     {
-      "texto": "Teve piora da dor abdominal ou diarreia, sintomas típicos de atividade da Crohn?",
+      "texto": "A dor na barriga ou a diarreia pioraram, como acontece nas crises do Crohn?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem piora da dor abdominal ou diarreia, o intestino está estável."
+      "resposta": "Não, o intestino está estável, sem dor nem diarreia a mais."
     },
     {
-      "texto": "Esteve em área rural com exposição a morcegos ou cavernas (fator de risco para histoplasmose)?",
+      "texto": "Esteve em lugar com morcego, caverna ou zona rural?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não teve exposição a morcegos, cavernas ou área rural endêmica."
+      "resposta": "Não, nunca estive em caverna nem na roça."
     },
     {
-      "texto": "Que medicação nova ela começou a usar, e há quanto tempo?",
+      "texto": "Que remédio novo a senhora começou e há quanto tempo?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Começou infliximabe (um medicamento biológico anti-TNF) há seis meses, para a doença de Crohn."
+      "resposta": "Comecei o infliximabe há 6 meses, é um remédio injetável pro Crohn que baixa a imunidade."
     },
     {
-      "texto": "Fizeram algum exame de rastreio de tuberculose antes de iniciar esse remédio?",
+      "texto": "Fizeram algum exame de tuberculose antes de começar esse remédio?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Ela não se lembra de ter feito nenhum exame específico para tuberculose antes de começar o biológico."
+      "resposta": "Não lembro de ter feito nenhum exame de tuberculose antes de começar."
     },
     {
-      "texto": "Já teve contato ou diagnóstico de tuberculose no passado, mesmo que não tratado?",
+      "texto": "Já teve tuberculose ou contato com alguém com tuberculose?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Teve um episódio suspeito de tuberculose há muitos anos, na juventude, mas não lembra se foi tratado direito."
+      "resposta": "Na juventude suspeitaram de tuberculose, mas não lembro se tratei direito."
     },
     {
-      "texto": "Notou emagrecimento e sudorese noturna junto com a tosse?",
+      "texto": "Tem emagrecido e suado de noite junto com a tosse?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, emagreceu uns 5 kg e tem suado bastante à noite."
+      "resposta": "Tenho, sim. Perdi uns 5 quilos e suo bastante à noite."
     }
   ],
   "exameFisico": [

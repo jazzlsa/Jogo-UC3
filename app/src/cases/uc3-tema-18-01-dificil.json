@@ -55,52 +55,52 @@
   },
   "anamnese": [
     {
-      "texto": "Já teve hipocalcemia neonatal ou é acompanhado por alguma cardiopatia congênita?",
+      "texto": "Ele já teve problema de cálcio baixo ou de coração desde o nascimento?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem hipocalcemia neonatal ou cardiopatia congênita conhecida."
+      "resposta": "Não, nunca falaram de cálcio baixo nem de problema no coração."
     },
     {
-      "texto": "Alguma vez um hemograma anterior mostrou contagem de neutrófilos muito baixa, isoladamente?",
+      "texto": "Algum exame de sangue dele já mostrou defesa muito baixa?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não há registro de neutropenia isolada em exames anteriores."
+      "resposta": "Não, nenhum exame mostrou isso."
     },
     {
-      "texto": "Desde quando ele vive tendo infecções?",
+      "texto": "Desde quando ele vive doente?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Desde as primeiras semanas de vida, quase sem intervalo saudável."
+      "resposta": "Desde as primeiras semanas de vida, quase sem um tempo bom no meio."
     },
     {
-      "texto": "Já teve alguma infecção grave ou incomum, como pneumonia atípica?",
+      "texto": "Ele já teve alguma infecção mais grave ou diferente?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Teve uma pneumonia grave há um mês, tratada com dificuldade no hospital."
+      "resposta": "Teve uma pneumonia grave há 1 mês, que no hospital foi difícil de tratar."
     },
     {
-      "texto": "A mãe teve HIV na gestação ou fez pré-natal completo com sorologias?",
+      "texto": "A senhora fez o pré-natal completo? Fez exame de HIV?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Pré-natal completo, todas as sorologias da mãe (incluindo HIV) negativas."
+      "resposta": "Fiz o pré-natal todo e todos os exames, inclusive HIV, deram negativo."
     },
     {
-      "texto": "Ele recebeu a vacina BCG ao nascer? Teve alguma reação diferente no local?",
+      "texto": "Ele tomou a vacina BCG? Houve algo diferente na pele onde tomou?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Recebeu BCG ao nascer e desenvolveu uma lesão local que não cicatriza direito, maior que o esperado."
+      "resposta": "Tomou ao nascer e no lugar da vacina ficou uma ferida maior do que deveria, que não cicatriza direito."
     },
     {
-      "texto": "Há histórico de óbito infantil precoce por infecção em outros bebês da família?",
+      "texto": "Algum bebê da família já morreu cedo por infecção?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Um tio materno morreu ainda bebê por infecção grave não esclarecida."
+      "resposta": "Um irmão da minha mãe morreu bebê por uma infecção grave que nunca se esclareceu."
     },
     {
-      "texto": "O parto foi prematuro ou teve alguma complicação obstétrica?",
+      "texto": "O parto foi antes da hora ou teve algum problema?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Parto a termo, sem complicações obstétricas."
+      "resposta": "Foi no tempo certo, sem complicação."
     }
   ],
   "exameFisico": [

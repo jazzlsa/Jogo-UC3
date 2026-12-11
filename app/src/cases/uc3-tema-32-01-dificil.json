@@ -55,40 +55,40 @@
   },
   "anamnese": [
     {
-      "texto": "Já teve abscessos de pele parecidos antes?",
+      "texto": "Já teve outros caroços assim, com pus?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, esse é o segundo esse ano, o primeiro foi há quatro meses."
+      "resposta": "Já. Esse é o segundo do ano, o primeiro foi há 4 meses."
     },
     {
-      "texto": "Usou algum antibiótico recentemente, principalmente da família dos macrolídeos?",
+      "texto": "Tomou algum antibiótico recentemente?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Usou um antibiótico macrolídeo há dois meses, para uma infecção respiratória."
+      "resposta": "Tomei um antibiótico há 2 meses, pra uma infecção no pulmão, que eu lembro que era da família da azitromicina."
     },
     {
-      "texto": "Frequenta ambientes coletivos como academia, vestiário ou time de esporte de contato?",
+      "texto": "Frequenta lugares onde muita gente usa o mesmo espaço, como academia ou vestiário?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Treina numa academia lotada quase todos os dias."
+      "resposta": "Treino numa academia lotada quase todo dia."
     },
     {
-      "texto": "Teve algum ferimento com farpa ou corpo estranho no local antes de aparecer o caroço?",
+      "texto": "Machucou o lugar com alguma farpa ou objeto antes de aparecer o caroço?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não notou nenhum ferimento ou farpa antes de aparecer a lesão."
+      "resposta": "Não, não vi nenhum machucado antes."
     },
     {
-      "texto": "Tem diabetes ou alguma condição que reduza a imunidade?",
+      "texto": "Tem diabetes ou algo que baixe a imunidade?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não tem diabetes nem nenhuma condição que reduza a imunidade."
+      "resposta": "Não, não tenho nada disso."
     },
     {
-      "texto": "Usou banheira de hidromassagem ou piscina aquecida compartilhada recentemente?",
+      "texto": "Usou hidromassagem ou piscina aquecida coletiva recentemente?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não usou banheira de hidromassagem nem piscina aquecida recentemente."
+      "resposta": "Não usei."
     }
   ],
   "exameFisico": [

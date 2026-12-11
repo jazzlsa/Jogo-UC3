@@ -55,40 +55,40 @@
   },
   "anamnese": [
     {
-      "texto": "Essa hematúria vem acompanhada de dor ao urinar ou febre?",
+      "texto": "O sangue no xixi vem com dor pra urinar ou febre?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não, urina sem dor e sem febre associada."
+      "resposta": "Não, o xixi sai sem dor e sem febre."
     },
     {
-      "texto": "Notou emagrecimento nos últimos meses?",
+      "texto": "Emagreceu nos últimos meses?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, emagreceu sem tentar nas últimas semanas."
+      "resposta": "Emagreci sem querer nas últimas semanas."
     },
     {
-      "texto": "É tabagista ou ex-tabagista?",
+      "texto": "O senhor fuma ou já fumou?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Fumou por mais de 30 anos, parou há cinco."
+      "resposta": "Fumei por mais de 30 anos e parei há 5."
     },
     {
-      "texto": "Notou algum inchaço ou veias mais salientes na bolsa escrotal?",
+      "texto": "Notou inchaço ou veias saltadas no saco?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, notou um inchaço do lado esquerdo da bolsa escrotal há poucas semanas, achou estranho porque nunca teve isso antes."
+      "resposta": "Notei sim, do lado esquerdo do saco, há poucas semanas. Estranhei porque nunca tive isso."
     },
     {
-      "texto": "Tem histórico familiar de doença renal genética conhecida?",
+      "texto": "Alguém da família tem doença genética no rim?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem histórico familiar de doença renal genética conhecida."
+      "resposta": "Não que eu saiba."
     },
     {
-      "texto": "Já teve cálculo renal ou infecção urinária de repetição?",
+      "texto": "Já teve pedra no rim ou infecção de urina de repetição?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Nunca teve cálculo renal ou infecções urinárias de repetição."
+      "resposta": "Nunca tive."
     }
   ],
   "exameFisico": [

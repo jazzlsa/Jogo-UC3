@@ -55,40 +55,40 @@
   },
   "anamnese": [
     {
-      "texto": "Teve exposição a água ou alimento de origem duvidosa durante a viagem?",
+      "texto": "Bebeu água ou comeu algo de procedência duvidosa na viagem?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Viajou para uma região com saneamento precário e consumiu água e comida de vendedores de rua."
+      "resposta": "Viajei pra um lugar com saneamento ruim e bebi água e comi comida de vendedor de rua."
     },
     {
-      "texto": "Como evoluiu a febre dia após dia?",
+      "texto": "Como foi a febre, dia após dia?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Foi subindo de forma escalonada, cada dia um pouco mais alta que o anterior."
+      "resposta": "Foi aumentando aos poucos, cada dia um pouco mais alta que o anterior."
     },
     {
-      "texto": "Notou icterícia (pele ou olhos amarelados)?",
+      "texto": "Ficou amarelo, na pele ou nos olhos?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem icterícia."
+      "resposta": "Não, a cor está normal."
     },
     {
-      "texto": "Teve dor atrás dos olhos e dor muscular intensa generalizada?",
+      "texto": "Sente dor atrás dos olhos e dor forte pelo corpo todo?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem dor retro-orbital importante, a dor muscular é leve."
+      "resposta": "Não sinto dor atrás dos olhos, e a dor no corpo é leve."
     },
     {
       "texto": "Teve contato com água de enchente ou urina de rato?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não teve contato com água de enchente ou exposição a roedores."
+      "resposta": "Não, não tive contato com enchente nem com rato."
     },
     {
-      "texto": "O hábito intestinal mudou, para constipação ou diarreia?",
+      "texto": "O intestino mudou, pra preso ou diarreia?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Ficou constipado nos primeiros dias, mas ontem teve algumas evacuações mais amolecidas."
+      "resposta": "Nos primeiros dias fiquei preso, e ontem saiu algumas vezes mais mole."
     }
   ],
   "exameFisico": [

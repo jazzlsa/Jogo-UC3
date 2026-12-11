@@ -55,40 +55,40 @@
   },
   "anamnese": [
     {
-      "texto": "A tosse é acompanhada de secreção purulenta ou amarelada?",
+      "texto": "O catarro é amarelado ou com pus?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, secreção amarelada e espessa há dois dias."
+      "resposta": "É, amarelo e grosso, faz 2 dias."
     },
     {
-      "texto": "A dor no peito piora ao tossir ou inspirar profundamente?",
+      "texto": "A dor no peito piora quando tosse ou respira fundo?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, dor em pontada no hemitórax direito que piora muito na inspiração profunda."
+      "resposta": "Piora muito. É uma pontada do lado direito, pior quando puxo o ar fundo."
     },
     {
-      "texto": "A dor irradia para o braço esquerdo ou para a mandíbula?",
+      "texto": "A dor vai pro braço esquerdo ou pro queixo?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não, fica restrita ao lado direito do peito."
+      "resposta": "Não, fica só do lado direito do peito."
     },
     {
-      "texto": "Houve viagens recentes de longa distância ou imobilização prolongada?",
+      "texto": "Viajou longe ou ficou muito tempo parado recentemente?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não, trabalha em escritório e não viajou recentemente."
+      "resposta": "Não, trabalho em escritório e não viajei."
     },
     {
-      "texto": "Teve calafrios intensos junto com o início da febre?",
+      "texto": "Teve calafrio forte quando começou a febre?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, teve um calafrio intenso antes da febre subir."
+      "resposta": "Tive, um calafrio forte antes de a febre subir."
     },
     {
-      "texto": "Tem histórico familiar de doenças pulmonares?",
+      "texto": "Na família tem alguém com problema no pulmão?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem histórico familiar relevante."
+      "resposta": "Não, ninguém."
     }
   ],
   "exameFisico": [

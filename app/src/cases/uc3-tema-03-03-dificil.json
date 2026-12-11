@@ -55,34 +55,34 @@
   },
   "anamnese": [
     {
-      "texto": "Teve perda de peso não intencional ou sudorese noturna intensa nos últimos meses?",
+      "texto": "Emagreceu sem querer ou tem suado muito de noite?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, perdeu cerca de 6 kg no último mês e acorda frequentemente com a roupa de cama molhada de suor."
+      "resposta": "Perdi uns 6 quilos esse mês e acordo muitas vezes com a roupa de cama molhada de suor."
     },
     {
-      "texto": "Os linfonodos ficam doloridos após o consumo de bebida alcoólica?",
+      "texto": "Os caroços doem depois que o senhor bebe álcool?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, relata desconforto vago na região cervical pouco tempo após ingerir cerveja ou vinho."
+      "resposta": "Doem. Dá um incômodo no pescoço pouco depois de tomar cerveja ou vinho."
     },
     {
-      "texto": "Teve contato recente com pessoas diagnosticadas com tuberculose?",
+      "texto": "Teve contato com alguém com tuberculose?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Nega qualquer contato com indivíduos tossecdores ou com diagnóstico conhecido de tuberculose."
+      "resposta": "Não, nunca fiquei perto de ninguém tossindo muito nem de quem tivesse tuberculose."
     },
     {
-      "texto": "Apresenta dores articulares, lesões cutâneas ou fotossensibilidade?",
+      "texto": "Tem dor nas juntas, manchas na pele ou piora com o sol?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Nega dores nas articulações ou alterações na pele."
+      "resposta": "Não, nem dor nas juntas nem mudança na pele."
     },
     {
-      "texto": "Realizou viagens recentes para áreas rurais ou com endemia de micoses sistêmicas?",
+      "texto": "Viajou recentemente pra zona rural ou lugar com doenças de fungos?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Nega viagens recentes, mora e trabalha em zona urbana."
+      "resposta": "Não viajei. Moro e trabalho na cidade."
     }
   ],
   "exameFisico": [
@@ -105,7 +105,11 @@
       "resposta": "Amígdalas sem hipertrofia ou exsudatos, mucosa oral sem alterações morfológicas."
     },
     {
-      "audio": {"src":"assets/ausculta-pulmao-normal.mp3","legenda":"Pulmão normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). Fraiwan et al., CC BY 4.0, Mendeley Data."}, "texto": "Ausculta pulmonar minuciosa",
+      "audio": {
+        "src": "assets/ausculta-pulmao-normal.mp3",
+        "legenda": "Pulmão normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). Fraiwan et al., CC BY 4.0, Mendeley Data."
+      },
+      "texto": "Ausculta pulmonar minuciosa",
       "custo": 3,
       "relevante": false,
       "resposta": "Murmúrio vesicular bem distribuído sem ruídos adventícios."

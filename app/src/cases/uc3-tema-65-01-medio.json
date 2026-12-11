@@ -55,46 +55,46 @@
   },
   "anamnese": [
     {
-      "texto": "Notou febre, dor óssea intensa ou emagrecimento importante que sugerisse algo mais sistêmico?",
+      "texto": "Teve febre, dor forte nos ossos ou emagreceu muito?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem febre ou emagrecimento importante, só a dor difusa nas pernas."
+      "resposta": "Não tive febre nem emagreci muito. Só uma dor nas pernas."
     },
     {
-      "texto": "Usa aspirina ou anti-inflamatório em doses altas regularmente?",
+      "texto": "Toma aspirina ou anti-inflamatório forte com frequência?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não usa aspirina ou anti-inflamatório regularmente."
+      "resposta": "Não, quase nunca tomo."
     },
     {
-      "texto": "Como tem sido a alimentação dele ultimamente?",
+      "texto": "Como o senhor tem se alimentado?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Mora sozinho e come muito pouca fruta ou verdura fresca, principalmente enlatados e comida processada."
+      "resposta": "Moro sozinho e como pouca fruta e verdura fresca, mais comida enlatada e industrializada."
     },
     {
-      "texto": "Usa algum anticoagulante de uso contínuo?",
+      "texto": "Toma remédio pra afinar o sangue?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não usa nenhum anticoagulante."
+      "resposta": "Não tomo nenhum."
     },
     {
-      "texto": "Tem dor óssea ou nas articulações associada?",
+      "texto": "Tem dor nos ossos ou nas juntas?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, tem dor difusa nas pernas, que atribuiu à idade."
+      "resposta": "Tenho dor nas pernas todo dia, que achei que fosse da idade."
     },
     {
-      "texto": "Há alguma suspeita de queda ou machucado que não bata com a história contada?",
+      "texto": "Teve alguma queda ou pancada que explique as manchas roxas?",
       "custo": 2,
       "relevante": false,
-      "resposta": "A história contada é consistente, sem sinais de inconsistência que sugerissem outra causa para os hematomas."
+      "resposta": "Não lembro de pancada. Eu mesmo vejo as manchas aparecerem sozinhas."
     },
     {
-      "texto": "Notou emagrecimento importante ou cansaço extremo?",
+      "texto": "Tem sentido cansaço muito forte?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem emagrecimento importante ou cansaço extremo além do esperado pela idade."
+      "resposta": "Não, só o cansaço normal da idade."
     }
   ],
   "exameFisico": [

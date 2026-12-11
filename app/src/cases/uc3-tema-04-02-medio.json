@@ -55,40 +55,40 @@
   },
   "anamnese": [
     {
-      "texto": "Essa dor é igual às anteriores ou diferente de alguma forma?",
+      "texto": "Essa dor é igual às de antes ou é diferente?",
       "custo": 2,
       "relevante": true,
-      "resposta": "É a mesma localização, mas dessa vez não melhorou sozinha e já dura mais de 12 horas."
+      "resposta": "É no mesmo lugar, mas dessa vez não melhorou sozinha e já faz mais de 12 horas."
     },
     {
-      "texto": "Teve náusea ou vômito?",
+      "texto": "Teve enjoo ou vômito?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, vomitou duas vezes durante a noite."
+      "resposta": "Tive, vomitei duas vezes durante a noite."
     },
     {
-      "texto": "Notou urina escura ou fezes claras?",
+      "texto": "O xixi ficou escuro ou as fezes ficaram claras?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não notou nenhuma mudança na urina ou nas fezes."
+      "resposta": "Não notei mudança nenhuma no xixi nem nas fezes."
     },
     {
-      "texto": "Já teve episódios parecidos antes, que passavam sozinhos?",
+      "texto": "Já teve dores assim antes que passavam sozinhas?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, vários episódios de dor após comida gordurosa nos últimos 2 anos, que sempre melhoravam em menos de uma hora."
+      "resposta": "Já, várias vezes nos últimos 2 anos, depois de comer gordura. Sempre passavam em menos de uma hora."
     },
     {
-      "texto": "Teve contato com alguém com hepatite ou fez alguma viagem recente?",
+      "texto": "Teve contato com alguém com hepatite ou viajou há pouco?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não, nenhum dos dois."
+      "resposta": "Não, nada disso."
     },
     {
-      "texto": "Tem histórico familiar de câncer de vesícula biliar?",
+      "texto": "Alguém da família teve câncer na vesícula?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não, sem histórico familiar relevante."
+      "resposta": "Não, ninguém."
     }
   ],
   "exameFisico": [

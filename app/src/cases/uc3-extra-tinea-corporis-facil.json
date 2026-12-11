@@ -55,40 +55,40 @@
   },
   "anamnese": [
     {
-      "texto": "Tem animais em casa, como cão ou gato, com falhas de pelo?",
+      "texto": "Tem cachorro ou gato em casa, com falha de pelo?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Tem uma gata em casa que está com falhas de pelo perto das orelhas, e o paciente dorme com ela."
+      "resposta": "Tenho uma gata em casa com umas falhas de pelo perto das orelhas, e eu durmo com ela."
     },
     {
-      "texto": "Faz academia, transpira muito ou usa roupas apertadas?",
+      "texto": "Faz academia, sua muito ou usa roupa apertada?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Frequenta academia quase todos os dias e usa bermuda justa."
+      "resposta": "Vou à academia quase todo dia e uso bermuda justa."
     },
     {
       "texto": "Já passou algum creme na mancha?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Passou um creme de corticoide que tinha em casa, e a coceira melhorou, mas a mancha cresceu."
+      "resposta": "Passei um creme de corticoide que tinha em casa. A coceira melhorou, mas a mancha cresceu."
     },
     {
-      "texto": "Há quanto tempo apareceu e se existem outras lesões?",
+      "texto": "Faz quanto tempo que apareceu? Tem outras manchas?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Apareceu há três semanas e é a única lesão."
+      "resposta": "Faz 3 semanas e é a única mancha."
     },
     {
       "texto": "Teve febre ou mal-estar?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem febre e sem mal-estar."
+      "resposta": "Não, nem febre nem mal-estar."
     },
     {
-      "texto": "Tem alergia a algum medicamento?",
+      "texto": "Tem alergia a algum remédio?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não tem alergia."
+      "resposta": "Não tenho."
     }
   ],
   "exameFisico": [

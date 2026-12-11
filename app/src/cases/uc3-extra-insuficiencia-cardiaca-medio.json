@@ -55,40 +55,40 @@
   },
   "anamnese": [
     {
-      "texto": "Acorda de madrugada com falta de ar ou precisa dormir sentado?",
+      "texto": "O senhor acorda de madrugada sem ar ou precisa dormir sentado?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Acorda uma ou duas vezes por noite sufocado e dorme com dois travesseiros há alguns meses."
+      "resposta": "Acordo uma ou duas vezes por noite sufocado e durmo com dois travesseiros faz uns meses."
     },
     {
-      "texto": "Tem alguma doença do coração ou da pressão no passado?",
+      "texto": "O senhor tem problema no coração ou pressão alta?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Hipertenso há 20 anos e teve um infarto há 6 anos. Toma losartana de vez em quando."
+      "resposta": "Tenho pressão alta há 20 anos e tive um infarto há 6. Tomo losartana só de vez em quando."
     },
     {
       "texto": "Como está o inchaço e o peso nas últimas semanas?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Os pés incham à tarde e melhoram de manhã. Ganhou uns 4 kg em um mês."
+      "resposta": "Os pés incham à tarde e melhoram de manhã. Engordei uns 4 quilos em um mês."
     },
     {
-      "texto": "Usa anti-inflamatórios ou come muito sal?",
+      "texto": "Toma anti-inflamatório ou come muito sal?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Toma ibuprofeno para dor no joelho quase todo dia e come comida bem salgada."
+      "resposta": "Tomo ibuprofeno quase todo dia pra dor no joelho e como comida bem salgada."
     },
     {
-      "texto": "A dor no peito piora ao respirar fundo?",
+      "texto": "A dor no peito piora quando respira fundo?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não tem dor no peito, só cansaço."
+      "resposta": "Não, não tenho dor no peito. É só o cansaço."
     },
     {
-      "texto": "A urina está espumosa ou escura?",
+      "texto": "O xixi está com espuma ou escuro?",
       "custo": 2,
       "relevante": false,
-      "resposta": "A urina está normal, sem espuma."
+      "resposta": "Não, está normal, sem espuma."
     }
   ],
   "exameFisico": [

@@ -58,37 +58,37 @@
       "texto": "Tem tosse, coriza ou rouquidão?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Não tem tosse, nem coriza, nem rouquidão."
+      "resposta": "Não, nada de tosse, de coriza nem de rouquidão."
     },
     {
-      "texto": "Como começou a febre e a dor de garganta?",
+      "texto": "Como começaram a febre e a dor de garganta?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Começou ontem com dor intensa para engolir e febre de 38,5 °C, com calafrios."
+      "resposta": "Começou ontem com uma dor forte pra engolir e febre de 38,5, com calafrio."
     },
     {
-      "texto": "Teve contato com alguém com dor de garganta ou amigdalite?",
+      "texto": "Ficou perto de alguém com dor de garganta ou amigdalite?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Um colega de turma teve amigdalite na semana passada."
+      "resposta": "Um colega da minha turma teve amigdalite semana passada."
     },
     {
       "texto": "Tem alergia a penicilina ou a outro antibiótico?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Nunca teve alergia a medicamentos."
+      "resposta": "Nunca tive alergia a remédio."
     },
     {
-      "texto": "Viajou ou comeu algo diferente nos últimos dias?",
+      "texto": "Viajou ou comeu alguma coisa diferente nos últimos dias?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não viajou e comeu como de costume."
+      "resposta": "Não, comi como sempre."
     },
     {
       "texto": "Sente dor no peito ou falta de ar?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não sente."
+      "resposta": "Não."
     }
   ],
   "exameFisico": [

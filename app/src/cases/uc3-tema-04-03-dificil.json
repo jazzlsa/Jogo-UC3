@@ -55,40 +55,40 @@
   },
   "anamnese": [
     {
-      "texto": "A dor piora ao respirar fundo ou ao se mexer na maca?",
+      "texto": "A dor piora quando o senhor respira fundo ou se mexe na maca?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, qualquer movimento ou respiração profunda piora bastante a dor."
+      "resposta": "Piora, sim. Qualquer movimento ou respirada funda faz a dor aumentar muito."
     },
     {
-      "texto": "Tem história de queimação no estômago ou uso frequente de anti-inflamatórios?",
+      "texto": "Tem azia ou queimação no estômago? Toma muito anti-inflamatório?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, tomo nimesulida quase todo dia para dor nas costas e tenho azia crônica."
+      "resposta": "Tomo nimesulida quase todo dia pra dor nas costas e tenho azia faz tempo."
     },
     {
-      "texto": "A dor irradia para as costas ou piora ao comer gordura?",
+      "texto": "A dor vai pras costas ou piora quando come gordura?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não, a dor é constante e dói a barriga inteira, piora com qualquer movimento."
+      "resposta": "Não, a dor é constante, a barriga toda dói e piora com qualquer movimento."
     },
     {
-      "texto": "Apresentou tosses, catarro ou dor no peito antes de a dor na barriga começar?",
+      "texto": "Teve tosse, catarro ou dor no peito antes da dor na barriga?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não, nada de tosse ou falta de ar antes disso começar."
+      "resposta": "Não, nada de tosse nem falta de ar antes disso."
     },
     {
-      "texto": "Teve vômitos com sangue ou fezes escuras recentemente?",
+      "texto": "Vomitou sangue ou teve fezes pretas recentemente?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Não notei sangue, mas tive episódios de fezes bem escuras, como borra de café, nas últimas semanas."
+      "resposta": "Sangue não vi, mas nas últimas semanas minhas fezes saíram bem escuras, parecendo borra de café."
     },
     {
-      "texto": "Notou febre alta nas últimas semanas?",
+      "texto": "Teve febre alta nas últimas semanas?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem febre nas últimas semanas antes desse episódio."
+      "resposta": "Não tive febre antes dessa dor."
     }
   ],
   "exameFisico": [
@@ -105,13 +105,21 @@
       "resposta": "Timpanismo na região da loja hepática, onde normalmente deveria haver macicez."
     },
     {
-      "audio": {"src":"assets/ausculta-pulmao-normal.mp3","legenda":"Pulmão normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). Fraiwan et al., CC BY 4.0, Mendeley Data."}, "texto": "Ausculta pulmonar",
+      "audio": {
+        "src": "assets/ausculta-pulmao-normal.mp3",
+        "legenda": "Pulmão normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). Fraiwan et al., CC BY 4.0, Mendeley Data."
+      },
+      "texto": "Ausculta pulmonar",
       "custo": 3,
       "relevante": false,
       "resposta": "Murmúrio vesicular presente e simétrico, sem ruídos adventícios."
     },
     {
-      "audio": {"src":"assets/ausculta-coracao-normal.mp3","legenda":"Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."}, "texto": "Ausculta cardíaca",
+      "audio": {
+        "src": "assets/ausculta-coracao-normal.mp3",
+        "legenda": "Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."
+      },
+      "texto": "Ausculta cardíaca",
       "custo": 3,
       "relevante": false,
       "resposta": "Bulhas rítmicas, normofonéticas em dois tempos, sem sopros."

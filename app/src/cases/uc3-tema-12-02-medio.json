@@ -55,34 +55,34 @@
   },
   "anamnese": [
     {
-      "texto": "Os sintomas começaram de repente ou foram piorando aos poucos?",
+      "texto": "Foi de repente ou foi piorando aos poucos?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Começou de forma súbita, em questão de minutos."
+      "resposta": "Foi de repente, em questão de minutos."
     },
     {
-      "texto": "Tem histórico de enxaqueca com aura?",
+      "texto": "Ela tem enxaqueca?",
       "custo": 2,
       "relevante": false,
       "resposta": "Nunca teve enxaqueca na vida."
     },
     {
-      "texto": "É hipertensa e como está o controle da pressão?",
+      "texto": "Ela tem pressão alta? Como toma o remédio?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Hipertensa há 20 anos, controle irregular da medicação."
+      "resposta": "Tem pressão alta há 20 anos, mas toma o remédio de forma irregular."
     },
     {
-      "texto": "Notou zumbido ou perda de audição associada?",
+      "texto": "Ela reclamou de zumbido ou de ouvir pior?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não notou zumbido nem perda auditiva."
+      "resposta": "Não, nada de zumbido nem de ouvir pior."
     },
     {
-      "texto": "Já usou alguma substância ou tomou algum remédio novo que pudesse causar tontura?",
+      "texto": "Ela tomou algum remédio novo ou alguma substância diferente?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não tomou nenhum remédio novo nem substância diferente."
+      "resposta": "Não, nada novo."
     }
   ],
   "exameFisico": [

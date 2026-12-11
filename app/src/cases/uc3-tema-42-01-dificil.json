@@ -55,52 +55,52 @@
   },
   "anamnese": [
     {
-      "texto": "Tem histórico pessoal ou familiar de mieloma múltiplo ou outro câncer hematológico?",
+      "texto": "Alguém da família ou o senhor já teve câncer no sangue?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem histórico pessoal ou familiar de mieloma ou câncer hematológico."
+      "resposta": "Não, nem eu nem ninguém da família."
     },
     {
-      "texto": "Consumiu leite ou queijo não pasteurizado, ou teve contato com gado (fator de risco para brucelose)?",
+      "texto": "Toma leite ou come queijo sem pasteurizar, ou mexe com gado?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não consome laticínios não pasteurizados nem teve contato com gado."
+      "resposta": "Não, e nunca mexi com gado."
     },
     {
-      "texto": "Notou sudorese noturna ou febre baixa persistente?",
+      "texto": "Tem suado muito de noite ou ficado com febre baixa?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, tem tido suores noturnos frequentes e febre baixa quase todo dia."
+      "resposta": "Tenho, sim. Suo muito à noite e tenho uma febrinha quase todo dia."
     },
     {
-      "texto": "Há quanto tempo vive com HIV, e como está o tratamento atual?",
+      "texto": "Há quanto tempo tem o vírus HIV e como está o tratamento?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Diagnosticado há mais de 20 anos, atualmente em terapia antirretroviral com carga viral indetectável, mas CD4 ainda moderadamente baixo."
+      "resposta": "Descobri há mais de 20 anos. Tomo os remédios direitinho, o vírus está indetectável, mas minha defesa (CD4) ainda está um pouco baixa."
     },
     {
-      "texto": "Já teve alguma infecção oportunista grave associada ao HIV no passado?",
+      "texto": "Já teve alguma infecção grave por causa do HIV?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Teve neurotoxoplasmose anos atrás, já tratada."
+      "resposta": "Já tive toxoplasmose no cérebro anos atrás, e tratei."
     },
     {
-      "texto": "Já fez teste de sensibilidade à tuberculina (PPD) antes? Qual foi o resultado?",
+      "texto": "Já fez teste de tuberculose na pele (PPD)? Qual foi o resultado?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Fez um PPD há cerca de dois anos, resultado de 0 mm (não reator)."
+      "resposta": "Fiz um PPD faz uns 2 anos e não deu reação nenhuma."
     },
     {
-      "texto": "Teve contato recente com alguém com tuberculose ou sintomas respiratórios prolongados?",
+      "texto": "Teve contato com alguém com tuberculose ou tosse que não passa?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Nega contato conhecido com pessoas com tuberculose ou sintomas respiratórios prolongados."
+      "resposta": "Não que eu saiba."
     },
     {
-      "texto": "Notou febre em casa nos últimos meses?",
+      "texto": "Mediu febre em casa nos últimos meses?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não percebeu febre em casa, embora hoje tenha sido medida febre no exame."
+      "resposta": "Em casa não medi, mas hoje no exame apareceu febre."
     }
   ],
   "exameFisico": [

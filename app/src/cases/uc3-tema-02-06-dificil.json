@@ -55,46 +55,46 @@
   },
   "anamnese": [
     {
-      "texto": "Teve trauma recente na coluna, tipo queda ou acidente?",
+      "texto": "Levou alguma pancada ou queda nas costas recentemente?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Nenhum trauma recente na coluna."
+      "resposta": "Não, nenhuma pancada nem queda."
     },
     {
-      "texto": "A dor piora especificamente ao tossir ou fazer força evacuatória?",
+      "texto": "A dor piora quando o senhor tosse ou faz força pra evacuar?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não notou piora específica ao tossir ou fazer força."
+      "resposta": "Não percebi piora com tosse nem com esforço."
     },
     {
-      "texto": "A dor lombar piora à noite e ao repouso, sem alívio com analgésicos?",
+      "texto": "A dor nas costas piora à noite, no repouso, e analgésico não resolve?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, a dor é contínua, acorda o paciente de noite e não melhora deitado."
+      "resposta": "É, sim. A dor não passa nunca, me acorda de noite e deitado não melhora."
     },
     {
-      "texto": "Histórico de procedimentos invasivos, infecções recentes ou diabetes?",
+      "texto": "Teve alguma infecção, fez procedimento recentemente ou tem diabetes?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, é diabético tipo 2 e realizou tratamento de canal dentário infectado há 3 semanas."
+      "resposta": "Tenho diabetes. E há umas 3 semanas tratei um dente com abscesso, fiz um tratamento de canal."
     },
     {
-      "texto": "Apresentou febre, calafrios ou sudorese noturna?",
+      "texto": "Teve febre, calafrio ou suor à noite?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, febre aferida de 38,5°C e calafrios diários nos últimos 3 dias."
+      "resposta": "Tive febre de 38,5 e calafrio todo dia nesses últimos 3 dias."
     },
     {
-      "texto": "Houve alteração na força muscular dos membros inferiores ou no controle esfincteriano?",
+      "texto": "Sentiu fraqueza nas pernas ou dificuldade pra segurar o xixi?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, refere pernas pesadas ao andar e dificuldade recente para urinar."
+      "resposta": "Sim, as pernas estão pesadas pra andar e ultimamente tá difícil de urinar."
     },
     {
-      "texto": "A dor piora com a flexão do tronco e alivia imediatamente ao sentar?",
+      "texto": "A dor piora quando se inclina pra frente e melhora logo ao sentar?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não, a dor é constante e não muda significativamente com a posição do tronco."
+      "resposta": "Não, a dor é igual o tempo todo, não muda com a posição."
     }
   ],
   "exameFisico": [

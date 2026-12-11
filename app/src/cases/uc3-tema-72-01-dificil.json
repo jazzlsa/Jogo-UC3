@@ -55,40 +55,40 @@
   },
   "anamnese": [
     {
-      "texto": "Como é o crescimento e o ganho de peso dele comparado a outras crianças da idade?",
+      "texto": "Como ele está crescendo e engordando comparado com outras crianças?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Está bem abaixo do peso esperado para a idade, os médicos já comentaram sobre isso."
+      "resposta": "Está bem abaixo do peso pra idade, os médicos já falaram."
     },
     {
-      "texto": "A diarreia melhora quando tiram glúten ou algum alimento específico da dieta?",
+      "texto": "A diarreia melhora quando tira glúten ou algum alimento?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Já tentaram tirar vários alimentos, inclusive glúten, sem nenhuma melhora."
+      "resposta": "Já tiramos vários alimentos, inclusive glúten, e não melhorou nada."
     },
     {
-      "texto": "Tem histórico familiar de tios maternos com quadro parecido?",
+      "texto": "Algum tio do lado da mãe teve algo parecido?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Um tio materno morreu ainda bebê com um quadro parecido de diarreia grave e diabetes."
+      "resposta": "Um irmão meu morreu bebê com diarreia grave e diabetes, parecido com ele."
     },
     {
-      "texto": "Já teve sangramento fácil ou manchas roxas na pele, além do eczema?",
+      "texto": "Ele sangra fácil ou tem manchas roxas, além do eczema?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem sangramento fácil ou manchas roxas, só o eczema mesmo."
+      "resposta": "Não, só o eczema mesmo."
     },
     {
-      "texto": "Teve alguma infecção grave incomum, como pneumonia por fungo?",
+      "texto": "Ele já teve alguma infecção grave diferente, como pneumonia por fungo?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não teve nenhuma infecção grave incomum até agora."
+      "resposta": "Até agora não."
     },
     {
-      "texto": "Notou queda de cabelo ou unhas quebradiças?",
+      "texto": "O cabelo dele cai ou as unhas quebram?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem queda de cabelo ou alteração ungueal."
+      "resposta": "Não, nada disso."
     }
   ],
   "exameFisico": [

@@ -55,46 +55,46 @@
   },
   "anamnese": [
     {
-      "texto": "Há quanto tempo notou sangue nas fezes e como é esse sangramento?",
+      "texto": "Há quanto tempo viu sangue nas fezes? Como é?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Há uns quatro meses, sangue vermelho vivo misturado às fezes, de forma intermitente."
+      "resposta": "Faz uns 4 meses. É sangue vermelho vivo, misturado nas fezes, que vai e volta."
     },
     {
-      "texto": "Notou tenesmo, aquela sensação de não esvaziar o intestino completamente?",
+      "texto": "Sente que não esvazia o intestino direito, mesmo depois de ir ao banheiro?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, sente que não esvazia completamente, mesmo depois de evacuar."
+      "resposta": "Sinto, sim. Mesmo depois de evacuar, parece que ainda falta sair."
     },
     {
-      "texto": "Quando foi a última colonoscopia e o que ela mostrou?",
+      "texto": "Quando foi o último exame do intestino e o que mostrou?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Fez uma colonoscopia há oito anos, removeram alguns pólipos, e o médico pediu repetição em três anos, que ele nunca fez."
+      "resposta": "Fiz uma colonoscopia há 8 anos, tiraram uns pólipos, e o médico pediu pra repetir em 3 anos, mas eu nunca fiz."
     },
     {
-      "texto": "Tem histórico familiar de câncer colorretal em parentes de primeiro grau antes dos 50 anos?",
+      "texto": "Alguém da família teve câncer de intestino, ainda jovem?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não, ninguém na família teve câncer de intestino em idade jovem."
+      "resposta": "Não, ninguém."
     },
     {
-      "texto": "Notou emagrecimento junto com esses sintomas?",
+      "texto": "Emagreceu sem querer?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, emagreceu uns quilos sem tentar."
+      "resposta": "Emagreci uns quilos sem fazer nada."
     },
     {
-      "texto": "Tem dor abdominal em cólica associada a diarreia e febre recorrentes?",
+      "texto": "Tem cólica forte com diarreia e febre que voltam?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não tem esse padrão de dor em cólica com febre."
+      "resposta": "Não, não é assim."
     },
     {
-      "texto": "Notou febre associada aos sintomas intestinais?",
+      "texto": "Teve febre junto?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem febre associada."
+      "resposta": "Não, sem febre."
     }
   ],
   "exameFisico": [

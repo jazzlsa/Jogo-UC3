@@ -55,36 +55,41 @@
   },
   "anamnese": [
     {
-      "texto": "A dor começou subitamente no flanco e irradia para a região inguinal?",
+      "texto": "A dor começou de repente nas costas e desce até a virilha?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, começou de forma súbita na região lombar esquerda e irradia para a fossa ilíaca e virilha esquerdas."
+      "resposta": "Foi de repente, sim. Começou na lombar esquerda e desce pela barriga até a virilha."
     },
     {
-      "texto": "Notou alteração na cor da urina ou sintomas miccionais?",
+      "texto": "A cor da urina mudou ou está sentindo alguma coisa ao urinar?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Refere disúria leve e urina levemente avermelhada desde o início da dor."
+      "resposta": "Tá ardendo um pouco quando faço xixi, e desde que a dor começou a urina tá meio avermelhada."
     },
     {
-      "texto": "Apresentou febre, calafrios ou urina com odor fétido?",
+      "texto": "Teve febre, calafrio ou a urina está com cheiro forte?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Não apresentou febre ou calafrios."
+      "resposta": "Não tive febre nem calafrio."
     },
     {
-      "texto": "A dor piora após refeições gordurosas?",
+      "texto": "A dor piora depois de comer coisa gordurosa?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não notou qualquer relação da dor com alimentação."
+      "resposta": "Não, a comida não muda nada na dor."
     },
     {
-      "texto": "História prévia de doença inflamatória intestinal ou cirurgias abdominais?",
+      "texto": "Já teve problema no intestino ou fez alguma cirurgia na barriga?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem histórico de doenças intestinais ou cirurgias prévias."
+      "resposta": "Nunca tive problema no intestino e nunca operei."
     },
-    { "texto": "Tem histórico familiar de câncer renal?", "custo": 2, "relevante": false, "resposta": "Não, sem histórico familiar de câncer renal." }
+    {
+      "texto": "Alguém da sua família já teve câncer no rim?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não, ninguém."
+    }
   ],
   "exameFisico": [
     {

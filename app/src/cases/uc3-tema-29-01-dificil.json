@@ -55,46 +55,46 @@
   },
   "anamnese": [
     {
-      "texto": "Já teve mononucleose confirmada antes, ou contato recente com alguém com essa doença?",
+      "texto": "Ele já teve mononucleose ou ficou perto de alguém com isso?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Nunca teve mononucleose e não teve contato conhecido com ninguém com essa doença."
+      "resposta": "Não, nunca teve nem teve contato com ninguém com essa doença."
     },
     {
-      "texto": "Tem dor de dente recente ou infecção dentária não tratada?",
+      "texto": "Ele teve dor de dente ou infecção no dente?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem dor de dente ou infecção dentária conhecida."
+      "resposta": "Não, nunca teve dor de dente nem infecção."
     },
     {
-      "texto": "A caderneta de vacinação dele está em dia?",
+      "texto": "A caderneta de vacinas dele está em dia?",
       "custo": 2,
       "relevante": true,
-      "resposta": "A família optou por não vacinar, a caderneta está incompleta desde bebê."
+      "resposta": "Não. A gente decidiu não vacinar e a caderneta está incompleta desde bebê."
     },
     {
-      "texto": "Como essa placa na garganta se comporta quando tentam removê-la ou tocá-la?",
+      "texto": "Como é essa placa na garganta? Sai se mexer nela?",
       "custo": 2,
       "relevante": true,
-      "resposta": "É bem aderida à mucosa, e sangrou um pouco quando ele tossiu forte, difícil de destacar."
+      "resposta": "Ela é bem grudada na garganta, difícil de tirar, e sangrou um pouco quando ele tossiu forte."
     },
     {
-      "texto": "Tem contato com outras crianças ou adultos com sintomas parecidos na comunidade?",
+      "texto": "Tem outras crianças ou adultos por perto com sintomas parecidos?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Um vizinho da mesma comunidade, também não vacinado, teve sintomas parecidos na semana passada."
+      "resposta": "Um vizinho nosso da comunidade, que também não é vacinado, teve sintomas parecidos semana passada."
     },
     {
-      "texto": "Notou palpitação, cansaço fora do normal ou desmaio?",
+      "texto": "Ele tem ficado muito cansado, com o coração disparado ou desmaiou?",
       "custo": 2,
       "relevante": true,
-      "resposta": "A mãe notou que ele ficou muito cansado e ofegante brincando hoje, algo incomum pra ele."
+      "resposta": "Hoje ele ficou muito cansado e sem fôlego brincando, o que não é normal pra ele."
     },
     {
-      "texto": "Já usou algum antibiótico recentemente?",
+      "texto": "Ele já tomou algum antibiótico?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não usou nenhum antibiótico ainda."
+      "resposta": "Ainda não tomou nenhum."
     }
   ],
   "exameFisico": [

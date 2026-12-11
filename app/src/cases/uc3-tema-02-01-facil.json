@@ -55,34 +55,34 @@
   },
   "anamnese": [
     {
-      "texto": "Tem azia ou queimação que piora ao deitar, sem relação clara com alimento gorduroso?",
+      "texto": "Tem azia ou queimação que piora quando se deita, sem ter a ver com o que comeu?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não tem azia ou queimação relacionada a deitar, a dor é bem específica após comida gordurosa."
+      "resposta": "Não, não tenho azia. A dor só vem depois que eu como coisa gordurosa."
     },
     {
-      "texto": "A dor é desencadeada ou piora após ingerir alimentos gordurosos?",
+      "texto": "A dor aparece ou piora depois de comer coisa gordurosa?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, a dor surge tipicamente de 30 a 60 minutos após refeições gordurosas (como frituras ou feijoada)."
+      "resposta": "Piora, sim. De meia hora a uma hora depois de comer frituras ou feijoada, começa a dor."
     },
     {
-      "texto": "Apresentou febre, calafrios ou amarelamento da pele e olhos (icterícia)?",
+      "texto": "Teve febre, calafrio, ou a pele e o olho ficaram amarelados?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Não, nega febre, calafrios ou alteração na cor da pele e dos olhos."
+      "resposta": "Não, nada de febre, nem calafrio, e a pele e o olho estão com a cor normal."
     },
     {
-      "texto": "A dor se irradia em faixa para o dorso acompanhada de vômitos incoercíveis?",
+      "texto": "A dor vai para as costas, como uma faixa, e vem com vômito que não para?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não, a dor fica localizada no lado direito e não teve vômitos."
+      "resposta": "Não, a dor fica só do lado direito e eu não vomitei."
     },
     {
-      "texto": "Notou alteração no hábito intestinal ou presença de sangue nas fezes?",
+      "texto": "Mudou alguma coisa no seu intestino ou viu sangue nas fezes?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não, hábito intestinal preservado e sem sangramentos."
+      "resposta": "Não, o intestino funciona normal e nunca vi sangue."
     }
   ],
   "exameFisico": [

@@ -55,52 +55,52 @@
   },
   "anamnese": [
     {
-      "texto": "Teve dor de garganta importante ou dificuldade pra engolir antes da fraqueza começar?",
+      "texto": "Ele teve dor de garganta forte ou dificuldade pra engolir antes da fraqueza?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem dor de garganta ou dificuldade pra engolir."
+      "resposta": "Não teve dor de garganta nem dificuldade pra engolir."
     },
     {
-      "texto": "Consumiu mel ou alimento enlatado caseiro recentemente?",
+      "texto": "Ele comeu mel ou conserva caseira recentemente?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não consumiu mel nem alimento enlatado caseiro."
+      "resposta": "Não, nada de mel nem conserva caseira."
     },
     {
-      "texto": "A caderneta de vacinação dele está completa, incluindo a vacina contra poliomielite?",
+      "texto": "A caderneta de vacina dele está completa, inclusive a da paralisia infantil?",
       "custo": 2,
       "relevante": true,
-      "resposta": "A caderneta está incompleta, faltam algumas doses, incluindo reforços recentes."
+      "resposta": "Não, está incompleta. Faltam algumas doses, inclusive reforços recentes."
     },
     {
-      "texto": "O que aconteceu na saúde dele nos dias antes da fraqueza na perna começar?",
+      "texto": "O que aconteceu com ele nos dias antes da perna ficar fraca?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Teve febre e diarreia por alguns dias, que melhoraram parcialmente antes da fraqueza aparecer."
+      "resposta": "Teve febre e diarreia por alguns dias, que melhoraram um pouco antes da fraqueza aparecer."
     },
     {
-      "texto": "A fraqueza afeta só uma perna ou os dois lados igualmente?",
+      "texto": "A fraqueza é só numa perna ou nas duas?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Só a perna direita está fraca, a esquerda está normal."
+      "resposta": "Só na perna direita. A esquerda está normal."
     },
     {
-      "texto": "Ele reclama de formigamento ou perda de sensibilidade na perna?",
+      "texto": "Ele reclama de formigamento ou dormência na perna?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Não reclama de formigamento ou perda de sensibilidade, só de fraqueza."
+      "resposta": "Não reclama de formigamento, é só a fraqueza."
     },
     {
-      "texto": "Tem acesso a água tratada e saneamento básico em casa?",
+      "texto": "Na casa de vocês tem água tratada e esgoto?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Mora numa área com saneamento básico precário, sem acesso regular a água tratada."
+      "resposta": "Moramos num lugar com saneamento ruim, e a água tratada não chega sempre."
     },
     {
-      "texto": "Notou febre alta persistente por mais de uma semana?",
+      "texto": "Ele teve febre alta por mais de uma semana?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Teve febre baixa por poucos dias, já resolvida antes da fraqueza começar."
+      "resposta": "Teve uma febrinha por poucos dias, que já tinha passado antes da fraqueza."
     }
   ],
   "exameFisico": [

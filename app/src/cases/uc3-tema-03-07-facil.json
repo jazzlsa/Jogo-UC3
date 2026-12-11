@@ -55,40 +55,40 @@
   },
   "anamnese": [
     {
-      "texto": "Já fez teste para HIV ou tem alguma condição que reduza a imunidade?",
+      "texto": "O senhor já fez teste de HIV ou tem alguma doença que baixe a defesa?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Descobriu o HIV há três anos e parou o tratamento há mais de um ano."
+      "resposta": "Descobri o HIV há 3 anos e parei o tratamento faz mais de 1 ano."
     },
     {
-      "texto": "Teve tuberculose antes ou convive com alguém que teve?",
+      "texto": "Já teve tuberculose ou mora com alguém que teve?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Morou com um tio que tratou tuberculose e abandonou o remédio no meio."
+      "resposta": "Morei com um tio que tratou tuberculose e largou o remédio no meio."
     },
     {
-      "texto": "Como começaram a febre e a falta de ar, e como evoluíram?",
+      "texto": "Como começaram a febre e a falta de ar? Como estão agora?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Febre diária há seis semanas, suor noturno, oito quilos a menos e falta de ar que vem piorando."
+      "resposta": "Tenho febre todo dia faz 6 semanas, suo à noite, perdi 8 quilos e a falta de ar vem piorando."
     },
     {
-      "texto": "Cria pássaros ou teve contato com mofo em casa?",
+      "texto": "O senhor cria pássaros ou tem mofo em casa?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não cria aves e a casa não tem mofo."
+      "resposta": "Não crio pássaro e minha casa não tem mofo."
     },
     {
-      "texto": "Tem dor no peito que piora quando faz esforço e melhora com repouso?",
+      "texto": "Tem dor no peito quando faz esforço, que melhora quando descansa?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não sente dor no peito."
+      "resposta": "Não, não sinto dor no peito."
     },
     {
-      "texto": "Trabalhou com jateamento de areia, mineração ou pedreira?",
+      "texto": "Já trabalhou com jateamento de areia, mina ou pedreira?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Nunca trabalhou com nada disso."
+      "resposta": "Nunca trabalhei com nada disso."
     }
   ],
   "exameFisico": [

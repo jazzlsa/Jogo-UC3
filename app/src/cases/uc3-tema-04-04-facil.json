@@ -55,40 +55,40 @@
   },
   "anamnese": [
     {
-      "texto": "A dor piora especificamente ao respirar fundo, como se fosse nas costelas?",
+      "texto": "A dor piora quando respira fundo, parecendo ser nas costelas?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não, a dor é mais abdominal difusa, não piora especificamente com a respiração."
+      "resposta": "Não, a dor é na barriga toda e não muda quando eu respiro."
     },
     {
-      "texto": "Teve perda de consciência ou trauma craniano?",
+      "texto": "Desmaiou ou bateu a cabeça?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não, lembra de todo o acidente e nega batida na cabeça."
+      "resposta": "Não, lembro de tudo do acidente e não bati a cabeça."
     },
     {
-      "texto": "Como foi o mecanismo exato do impacto na barriga?",
+      "texto": "Como foi a batida na barriga?",
       "custo": 2,
       "relevante": true,
-      "resposta": "O guidão da moto atingiu com força o quadrante superior esquerdo do abdome."
+      "resposta": "O guidão da moto bateu com força na parte de cima da barriga, do lado esquerdo."
     },
     {
-      "texto": "Tem histórico de cirurgias abdominais prévias?",
+      "texto": "Já fez cirurgia na barriga?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Nega qualquer cirurgia ou internação anterior."
+      "resposta": "Nunca operei nem fiquei internado."
     },
     {
-      "texto": "Sente dor referida no ombro esquerdo?",
+      "texto": "Sente dor no ombro esquerdo?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, relata uma dor incômoda no ombro esquerdo que surgiu logo após o acidente."
+      "resposta": "Sinto sim, um incômodo no ombro esquerdo que apareceu logo depois do acidente."
     },
     {
-      "texto": "Apresenta dor no peito ou falta de ar intensa?",
+      "texto": "Tem dor no peito ou muita falta de ar?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sente leve desconforto ao inspirar fundo devido à dor abdominal, sem dor torácica típica."
+      "resposta": "Dói um pouco pra respirar fundo por causa da dor na barriga, mas no peito mesmo não sinto nada."
     }
   ],
   "exameFisico": [
@@ -99,7 +99,17 @@
       "resposta": "Equimose e dor intensa à palpação no hipocôndrio esquerdo, com defesa abdominal voluntária."
     },
     {
-      "audio": [{"src":"assets/ausculta-coracao-normal.mp3","legenda":"Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."},{"src":"assets/ausculta-pulmao-normal.mp3","legenda":"Pulmão normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). Fraiwan et al., CC BY 4.0, Mendeley Data."}], "texto": "Ausculta cardíaca e pulmonar",
+      "audio": [
+        {
+          "src": "assets/ausculta-coracao-normal.mp3",
+          "legenda": "Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."
+        },
+        {
+          "src": "assets/ausculta-pulmao-normal.mp3",
+          "legenda": "Pulmão normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). Fraiwan et al., CC BY 4.0, Mendeley Data."
+        }
+      ],
+      "texto": "Ausculta cardíaca e pulmonar",
       "custo": 3,
       "relevante": false,
       "resposta": "Bulhas cardíacas rítmicas, normofonéticas em 2 tempos, sem sopros; murmúrio vesicular presente, sem ruídos adventícios."

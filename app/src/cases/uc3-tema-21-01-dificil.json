@@ -55,46 +55,46 @@
   },
   "anamnese": [
     {
-      "texto": "Como foi a resposta ao primeiro tratamento (comprimido) nos primeiros meses?",
+      "texto": "O primeiro remédio em comprimido funcionou?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Funcionou bem por cerca de 5 meses, depois perdeu efeito progressivamente."
+      "resposta": "Funcionou bem por uns 5 meses e depois foi perdendo o efeito aos poucos."
     },
     {
-      "texto": "Teve emagrecimento não intencional recente?",
+      "texto": "Emagreceu sem querer?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Perdeu uns 6 kg nos últimos dois meses, sem mudar dieta ou exercício."
+      "resposta": "Perdi uns 6 quilos nos últimos dois meses sem mudar a comida nem o exercício."
     },
     {
-      "texto": "Já teve algum episódio de mal-estar importante com hálito cetônico ou necessidade de internação por causa da glicose?",
+      "texto": "Já passou mal de um jeito forte, com hálito diferente, por causa do açúcar?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Teve um episódio de mal-estar forte com hálito diferente há três semanas, mas não procurou hospital."
+      "resposta": "Passei mal há 3 semanas, bem forte, com um hálito diferente, mas não fui ao hospital."
     },
     {
-      "texto": "Tem histórico familiar de diabetes tipo 2?",
+      "texto": "Alguém da família tem diabetes?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Pai e um irmão têm diabetes tipo 2, diagnosticados depois dos 50 anos."
+      "resposta": "Meu pai e um irmão têm diabetes, descobriram depois dos 50 anos."
     },
     {
-      "texto": "Tem ou já teve alguma outra doença autoimune, como tireoidite?",
+      "texto": "Tem ou já teve outra doença em que o corpo ataca ele mesmo, tipo tireoide?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Foi diagnosticado com tireoidite de Hashimoto há dois anos."
+      "resposta": "Descobri há 2 anos uma doença na tireoide chamada Hashimoto."
     },
     {
-      "texto": "Faz atividade física regular e como está a dieta atual?",
+      "texto": "Faz exercício e como está a alimentação?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Faz caminhadas ocasionais, dieta razoável, sem grandes excessos."
+      "resposta": "Caminho de vez em quando e como mais ou menos direito, sem exagero."
     },
     {
-      "texto": "Notou visão embaçada progressiva?",
+      "texto": "A visão ficou embaçada?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem alteração visual até o momento."
+      "resposta": "Não, enxergo normal."
     }
   ],
   "exameFisico": [

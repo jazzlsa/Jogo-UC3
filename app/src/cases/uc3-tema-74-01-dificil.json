@@ -55,40 +55,40 @@
   },
   "anamnese": [
     {
-      "texto": "Como foi a velocidade de crescimento dessa massa abdominal?",
+      "texto": "Como foi o crescimento da barriga?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Cresceu de forma perceptível em poucos meses, bem mais rápido do que ela esperava."
+      "resposta": "Cresceu de forma visível em poucos meses, muito mais rápido do que eu esperava."
     },
     {
-      "texto": "Tem histórico familiar de câncer de ovário ou de mama?",
+      "texto": "Alguém da família teve câncer de ovário ou de mama?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Uma tia materna teve câncer de ovário aos 60 anos."
+      "resposta": "Uma tia do lado da minha mãe teve câncer de ovário aos 60 anos."
     },
     {
-      "texto": "Tem dor pélvica cíclica relacionada à menstruação, mesmo já na menopausa?",
+      "texto": "Sente dor na parte de baixo da barriga todo mês, como cólica?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não tem dor cíclica, já está na menopausa há alguns anos."
+      "resposta": "Não, já estou na menopausa há alguns anos."
     },
     {
-      "texto": "Teve febre ou corrimento vaginal com odor forte?",
+      "texto": "Teve febre ou corrimento com cheiro forte?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem febre ou corrimento vaginal."
+      "resposta": "Não, nada disso."
     },
     {
-      "texto": "Notou emagrecimento junto com o aumento da barriga?",
+      "texto": "Emagreceu junto com o aumento da barriga?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, emagreceu apesar do abdome estar cada vez maior."
+      "resposta": "Emagreci, mesmo com a barriga cada vez maior."
     },
     {
-      "texto": "Notou sangramento vaginal fora do período menstrual, já que está na menopausa?",
+      "texto": "Teve sangramento vaginal depois da menopausa?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem sangramento vaginal."
+      "resposta": "Não, nenhum."
     }
   ],
   "exameFisico": [

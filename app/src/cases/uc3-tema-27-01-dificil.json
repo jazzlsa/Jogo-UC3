@@ -55,46 +55,46 @@
   },
   "anamnese": [
     {
-      "texto": "Há quanto tempo ela usa esse cateter e pra que serve?",
+      "texto": "Há quanto tempo a senhora usa esse cateter e pra que ele serve?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Cateter venoso central de longa permanência, usado há quatro meses para quimioterapia."
+      "resposta": "É um cateter no peito, que uso faz 4 meses pra fazer a quimioterapia."
     },
     {
-      "texto": "Como é o padrão dessa febre em relação aos antibióticos já usados?",
+      "texto": "O que acontece com a febre quando toma antibiótico?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Já fez dois cursos de antibiótico, melhora bem durante o tratamento e a febre volta poucas semanas depois de parar."
+      "resposta": "Já fiz dois ciclos de antibiótico. Enquanto tomo, melhora bem, mas poucas semanas depois que paro, a febre volta."
     },
     {
-      "texto": "As hemoculturas anteriores mostraram o mesmo organismo nas duas vezes?",
+      "texto": "Os exames de sangue pra procurar bactéria deram o mesmo resultado nas duas vezes?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, o mesmo tipo de bactéria cresceu nas duas hemoculturas anteriores."
+      "resposta": "Deram. Nas duas vezes cresceu o mesmo tipo de bactéria."
     },
     {
-      "texto": "Notou vermelhidão, dor ou secreção no local onde o cateter entra na pele?",
+      "texto": "Tem vermelhidão, dor ou secreção onde o cateter entra na pele?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Discreta vermelhidão ao redor da inserção do cateter, sem secreção purulenta visível."
+      "resposta": "Tem um pouquinho de vermelhidão em volta, mas sem pus."
     },
     {
-      "texto": "Teve sintomas urinários ou respiratórios que sugerissem outro foco de infecção?",
+      "texto": "Teve problema pra urinar ou tosse que mostrasse outro foco de infecção?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem sintomas urinários ou respiratórios."
+      "resposta": "Não, nada urinário nem respiratório."
     },
     {
-      "texto": "Está neutropênica no momento pela quimioterapia?",
+      "texto": "Neste momento as suas defesas estão baixas por causa da quimioterapia?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Contagem de neutrófilos atual dentro da normalidade."
+      "resposta": "Não, no último exame as defesas estavam normais."
     },
     {
-      "texto": "Teve febre alta persistente mesmo antes de colocar o cateter?",
+      "texto": "Teve febre alta antes de colocar o cateter?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não, a febre começou só depois de o cateter estar instalado."
+      "resposta": "Não, a febre só começou depois de colocarem o cateter."
     }
   ],
   "exameFisico": [

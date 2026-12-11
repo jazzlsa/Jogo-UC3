@@ -55,46 +55,46 @@
   },
   "anamnese": [
     {
-      "texto": "A diarreia melhora com o estresse controlado, e piora em períodos de ansiedade?",
+      "texto": "A diarreia melhora quando você está calma e piora quando está ansiosa?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não notou relação clara com estresse ou ansiedade."
+      "resposta": "Não percebi relação com estresse nem com ansiedade."
     },
     {
-      "texto": "Teve febre associada aos episódios de diarreia?",
+      "texto": "Teve febre junto com a diarreia?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem febre associada."
+      "resposta": "Não, sem febre."
     },
     {
-      "texto": "A diarreia piora especificamente depois de comer pão, massa ou outros alimentos com glúten?",
+      "texto": "A diarreia piora depois de comer pão, massa ou alimentos com glúten?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, percebe piora clara depois de refeições com pão ou massa."
+      "resposta": "Piora, sim. Depois de comer pão ou massa fica bem pior."
     },
     {
-      "texto": "Já tratou anemia com ferro oral sem melhora completa?",
+      "texto": "Já tomou ferro pra anemia sem melhorar direito?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, já fez reposição de ferro várias vezes sem resolver totalmente a anemia."
+      "resposta": "Já. Fiz reposição de ferro várias vezes, mas a anemia nunca resolveu de todo."
     },
     {
-      "texto": "Tem histórico familiar de doença celíaca ou outra doença autoimune?",
+      "texto": "Alguém da família tem doença celíaca ou outra doença em que o corpo se ataca?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Uma irmã tem tireoidite autoimune diagnosticada."
+      "resposta": "Uma irmã tem tireoidite, que é uma doença autoimune da tireoide."
     },
     {
-      "texto": "Viajou recentemente ou teve contato com água não tratada?",
+      "texto": "Viajou ou bebeu água sem tratamento?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não viajou e não teve contato com água não tratada."
+      "resposta": "Não, nenhuma das duas coisas."
     },
     {
-      "texto": "Notou intolerância a leite e derivados especificamente?",
+      "texto": "Leite e derivados fazem mal?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não notou relação específica com leite ou derivados."
+      "resposta": "Não percebi relação com leite."
     }
   ],
   "exameFisico": [

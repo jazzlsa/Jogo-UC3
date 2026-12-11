@@ -55,40 +55,40 @@
   },
   "anamnese": [
     {
-      "texto": "Teve dor de garganta, febre ou lesões de pele nas últimas semanas?",
+      "texto": "Ele teve dor de garganta, febre ou ferida na pele nas últimas semanas?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Há cerca de 2 semanas teve dor de garganta com febre por três dias. Não foi ao médico e não tomou antibiótico."
+      "resposta": "Há umas 2 semanas ele teve dor de garganta com febre por 3 dias. Não fomos ao médico e ele não tomou antibiótico."
     },
     {
-      "texto": "Como está a cor da urina e quanto ele tem urinado?",
+      "texto": "Como está o xixi dele e quanto ele tem feito?",
       "custo": 2,
       "relevante": true,
-      "resposta": "A urina está escura, cor de refrigerante de cola, em pouca quantidade, e ele não sente dor ao urinar."
+      "resposta": "O xixi está escuro, cor de refrigerante de cola, e em pouca quantidade. Ele não reclama de dor pra urinar."
     },
     {
-      "texto": "O inchaço começou onde e quando?",
+      "texto": "Onde o inchaço começou e quando?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Começou ontem pelas pálpebras, pior pela manhã, e hoje já aparece um pouco nos tornozelos."
+      "resposta": "Começou ontem nas pálpebras, pior de manhã, e hoje já aparece um pouco nos tornozelos."
     },
     {
-      "texto": "Já teve infecção urinária ou problema nos rins antes?",
+      "texto": "Ele já teve infecção de urina ou problema nos rins?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Nunca. Vacinas em dia e nenhuma doença crônica."
+      "resposta": "Nunca. As vacinas estão em dia e ele não tem doença nenhuma."
     },
     {
-      "texto": "Tem tosse, diarreia ou febre agora?",
+      "texto": "Ele tem tosse, diarreia ou febre agora?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem febre hoje, sem tosse e sem diarreia."
+      "resposta": "Hoje sem febre, sem tosse e sem diarreia."
     },
     {
-      "texto": "Tem dor de cabeça ou alteração da visão?",
+      "texto": "Ele tem dor de cabeça ou mudou a visão?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Dor de cabeça leve desde ontem. A visão está normal."
+      "resposta": "Está com uma dor de cabeça leve desde ontem. A visão está normal."
     }
   ],
   "exameFisico": [

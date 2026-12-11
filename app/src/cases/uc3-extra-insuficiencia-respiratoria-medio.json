@@ -55,40 +55,40 @@
   },
   "anamnese": [
     {
-      "texto": "Fuma ou já fumou? Tem diagnóstico de doença pulmonar?",
+      "texto": "Ele fuma ou já fumou? Tem doença no pulmão?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Fumou dois maços por dia por 45 anos e tem DPOC. Usa broncodilatador inalatório de vez em quando."
+      "resposta": "Fumou 2 maços por dia durante 45 anos e tem DPOC. Usa a bombinha de vez em quando."
     },
     {
-      "texto": "Como estava o catarro e a tosse nos últimos dias?",
+      "texto": "Como estavam a tosse e o catarro nos últimos dias?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Tosse aumentou há dois dias e o catarro mudou de claro para amarelo-esverdeado, em maior quantidade."
+      "resposta": "A tosse aumentou há 2 dias e o catarro, que era claro, ficou amarelo-esverdeado e mais abundante."
     },
     {
-      "texto": "Usa oxigênio em casa ou já foi internado por piora do pulmão?",
+      "texto": "Ele usa oxigênio em casa ou já ficou internado por causa do pulmão?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Usa oxigênio domiciliar à noite e teve duas internações no último ano por piora da falta de ar."
+      "resposta": "Usa oxigênio em casa à noite e foi internado duas vezes no último ano por piora da falta de ar."
     },
     {
-      "texto": "Teve dor no peito, perna inchada de um lado só ou viagem recente?",
+      "texto": "Ele teve dor no peito, uma perna mais inchada ou viajou?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem dor no peito, sem edema assimétrico e sem viagem recente."
+      "resposta": "Não, sem dor no peito, sem perna inchada de um lado só e sem viagem."
     },
     {
-      "texto": "Tem alguma doença do coração?",
+      "texto": "Ele tem problema no coração?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não tem problema no coração conhecido."
+      "resposta": "Não, que a gente saiba."
     },
     {
-      "texto": "Notou dor de cabeça pela manhã ou sono excessivo nos últimos dias?",
+      "texto": "Ele tem acordado com dor de cabeça ou dormido demais nos últimos dias?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Tem acordado com dor de cabeça e dorme bastante durante o dia desde a semana passada."
+      "resposta": "Tem acordado com dor de cabeça e dorme bastante de dia desde a semana passada."
     }
   ],
   "exameFisico": [

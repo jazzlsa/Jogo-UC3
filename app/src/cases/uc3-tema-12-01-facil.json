@@ -12,11 +12,36 @@
   },
   "queixa_principal": "“Doutor, tenho uma dor forte que começa nas costas e desce pela perna direita até o pé, como um choque, há umas três semanas.”",
   "sinais_vitais": [
-    { "l": "PA", "v": "128/82", "u": "mmHg", "flag": false },
-    { "l": "FC", "v": "76", "u": "bpm", "flag": false },
-    { "l": "Tax", "v": "36.4", "u": "°C", "flag": false },
-    { "l": "FR", "v": "16", "u": "irpm", "flag": false },
-    { "l": "SpO₂", "v": "98", "u": "%", "flag": false }
+    {
+      "l": "PA",
+      "v": "128/82",
+      "u": "mmHg",
+      "flag": false
+    },
+    {
+      "l": "FC",
+      "v": "76",
+      "u": "bpm",
+      "flag": false
+    },
+    {
+      "l": "Tax",
+      "v": "36.4",
+      "u": "°C",
+      "flag": false
+    },
+    {
+      "l": "FR",
+      "v": "16",
+      "u": "irpm",
+      "flag": false
+    },
+    {
+      "l": "SpO₂",
+      "v": "98",
+      "u": "%",
+      "flag": false
+    }
   ],
   "burns": {
     "abertura": "Homem de 45 anos, dor lombar que desce pela perna feito choque. Antes de pedir imagem, vamos ouvir onde exatamente esse choque anda.",
@@ -29,39 +54,144 @@
     ]
   },
   "anamnese": [
-    { "texto": "A dor piora especificamente ao ficar sentado por muito tempo, tipo dirigindo?", "custo": 2, "relevante": false, "resposta": "Não notou relação específica com ficar sentado por muito tempo." },
-    { "texto": "A dor irradia até onde exatamente na perna?", "custo": 2, "relevante": true, "resposta": "Desce pela parte posterior da coxa, perna e chega até o pé, no trajeto de um \"choque\"." },
-    { "texto": "Piora ao tossir, espirrar ou fazer força evacuatória?", "custo": 2, "relevante": true, "resposta": "Sim, piora bastante ao tossir ou fazer força." },
-    { "texto": "Teve febre ou emagrecimento não intencional recente?", "custo": 2, "relevante": false, "resposta": "Nega febre e não perdeu peso." },
-    { "texto": "Já teve episódios parecidos de dor lombar antes?", "custo": 2, "relevante": false, "resposta": "Já teve dor lombar simples antes, mas nunca descendo pra perna assim." },
-    { "texto": "Notou fraqueza pra levantar o pé ou andar na ponta dos pés?", "custo": 2, "relevante": true, "resposta": "Sim, sente o pé direito mais \"fraco\" pra levantar a ponta ao caminhar." }
+    {
+      "texto": "A dor piora quando fica sentado muito tempo, como dirigindo?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não percebi relação com ficar sentado."
+    },
+    {
+      "texto": "Até onde a dor desce na perna?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Desce por trás da coxa, pela perna e vai até o pé, como se fosse um choque."
+    },
+    {
+      "texto": "A dor piora quando tosse, espirra ou faz força pra ir ao banheiro?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Piora bastante, sim, quando tosse ou faz força."
+    },
+    {
+      "texto": "Teve febre ou emagreceu sem querer?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não tive febre e não emagreci."
+    },
+    {
+      "texto": "Já teve dor nas costas antes?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Já tive dor nas costas simples, mas nunca descendo pra perna assim."
+    },
+    {
+      "texto": "Sente o pé mais fraco pra levantar ou pra andar na ponta dos pés?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Sinto, sim. O pé direito está mais fraco pra levantar a ponta quando eu ando."
+    }
   ],
   "exameFisico": [
-    { "texto": "Teste de elevação da perna reta (Lasègue)", "custo": 3, "relevante": true, "resposta": "Positivo à direita, reproduz a dor irradiada antes dos 60 graus." },
-    { "texto": "Força de dorsiflexão do tornozelo direito", "custo": 3, "relevante": true, "resposta": "Força grau 4/5, discretamente reduzida em relação ao lado esquerdo." },
-    { "texto": "Reflexo patelar bilateral", "custo": 3, "relevante": false, "resposta": "Reflexos patelares presentes e simétricos." },
-    { "texto": "Palpação de pulsos periféricos dos membros inferiores", "custo": 3, "relevante": false, "resposta": "Pulsos pediosos e tibiais posteriores palpáveis e simétricos." },
-    { "texto": "Sensibilidade tátil no dorso do pé e primeiro pododáctilo", "custo": 3, "relevante": true, "resposta": "Hipoestesia leve no dorso do pé direito e no primeiro pododáctilo." }
+    {
+      "texto": "Teste de elevação da perna reta (Lasègue)",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Positivo à direita, reproduz a dor irradiada antes dos 60 graus."
+    },
+    {
+      "texto": "Força de dorsiflexão do tornozelo direito",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Força grau 4/5, discretamente reduzida em relação ao lado esquerdo."
+    },
+    {
+      "texto": "Reflexo patelar bilateral",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Reflexos patelares presentes e simétricos."
+    },
+    {
+      "texto": "Palpação de pulsos periféricos dos membros inferiores",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Pulsos pediosos e tibiais posteriores palpáveis e simétricos."
+    },
+    {
+      "texto": "Sensibilidade tátil no dorso do pé e primeiro pododáctilo",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Hipoestesia leve no dorso do pé direito e no primeiro pododáctilo."
+    }
   ],
   "hipoteses": [
-    { "texto": "Hérnia de disco lombar (L4-L5) com radiculopatia", "correta": true },
-    { "texto": "Lombalgia mecânica simples", "correta": false },
-    { "texto": "Estenose de canal lombar degenerativa", "correta": false },
-    { "texto": "Metástase óssea vertebral", "correta": false },
-    { "texto": "Claudicação vascular intermitente", "correta": false },
-    { "texto": "Síndrome do piriforme", "correta": false }
+    {
+      "texto": "Hérnia de disco lombar (L4-L5) com radiculopatia",
+      "correta": true
+    },
+    {
+      "texto": "Lombalgia mecânica simples",
+      "correta": false
+    },
+    {
+      "texto": "Estenose de canal lombar degenerativa",
+      "correta": false
+    },
+    {
+      "texto": "Metástase óssea vertebral",
+      "correta": false
+    },
+    {
+      "texto": "Claudicação vascular intermitente",
+      "correta": false
+    },
+    {
+      "texto": "Síndrome do piriforme",
+      "correta": false
+    }
   ],
   "exames": [
-    { "texto": "Radiografia simples de coluna lombossacra", "custo": 8, "relevante": false, "resposta": "Alinhamento vertebral preservado, sem fratura ou lesão óssea visível." },
-    { "texto": "Ressonância magnética de coluna lombossacra", "custo": 16, "relevante": true, "resposta": "Protrusão discal L4-L5 póstero-lateral direita, comprimindo a raiz L5 correspondente." },
-    { "texto": "Hemograma completo", "custo": 8, "relevante": false, "resposta": "Sem leucocitose ou anemia." },
-    { "texto": "Doppler arterial de membros inferiores", "custo": 12, "relevante": false, "resposta": "Fluxo arterial preservado, sem sinais de obstrução." }
+    {
+      "texto": "Radiografia simples de coluna lombossacra",
+      "custo": 8,
+      "relevante": false,
+      "resposta": "Alinhamento vertebral preservado, sem fratura ou lesão óssea visível."
+    },
+    {
+      "texto": "Ressonância magnética de coluna lombossacra",
+      "custo": 16,
+      "relevante": true,
+      "resposta": "Protrusão discal L4-L5 póstero-lateral direita, comprimindo a raiz L5 correspondente."
+    },
+    {
+      "texto": "Hemograma completo",
+      "custo": 8,
+      "relevante": false,
+      "resposta": "Sem leucocitose ou anemia."
+    },
+    {
+      "texto": "Doppler arterial de membros inferiores",
+      "custo": 12,
+      "relevante": false,
+      "resposta": "Fluxo arterial preservado, sem sinais de obstrução."
+    }
   ],
   "condutas": [
-    { "texto": "Analgesia e fisioterapia; operar só se falhar", "correta": true },
-    { "texto": "Discectomia cirúrgica de urgência, antes de qualquer tentativa de tratamento conservador", "correta": false },
-    { "texto": "Repouso absoluto prolongado no leito por várias semanas", "correta": false },
-    { "texto": "Encaminhar direto para infiltração epidural de urgência, sem tentativa de tratamento conservador padrão", "correta": false }
+    {
+      "texto": "Analgesia e fisioterapia; operar só se falhar",
+      "correta": true
+    },
+    {
+      "texto": "Discectomia cirúrgica de urgência, antes de qualquer tentativa de tratamento conservador",
+      "correta": false
+    },
+    {
+      "texto": "Repouso absoluto prolongado no leito por várias semanas",
+      "correta": false
+    },
+    {
+      "texto": "Encaminhar direto para infiltração epidural de urgência, sem tentativa de tratamento conservador padrão",
+      "correta": false
+    }
   ],
   "explicacao": "A dor com trajeto de choque da lombar até o pé, piorando com manobras que aumentam a pressão intratecal (tosse, esforço evacuatório), associada a Lasègue positivo, fraqueza de dorsiflexão e hipoestesia no dorso do pé, aponta pra compressão da raiz L5 por uma hérnia discal L4-L5. A radiografia simples mostra bem o osso, mas não visualiza disco intervertebral nem raiz nervosa comprimida; a ressonância magnética, ao explorar o sinal do próton de hidrogênio em diferentes tecidos moles, é o exame que realmente confirma o diagnóstico e localiza o nível exato da compressão."
 }

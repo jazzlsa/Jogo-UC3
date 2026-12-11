@@ -55,46 +55,46 @@
   },
   "anamnese": [
     {
-      "texto": "Teve perda de olfato e paladar junto com os sintomas atuais?",
+      "texto": "Perdeu o cheiro ou o gosto?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem perda de olfato ou paladar."
+      "resposta": "Não, o cheiro e o gosto estão normais."
     },
     {
-      "texto": "Tem histórico de refluxo ou alergia que pudesse explicar reação ao remédio?",
+      "texto": "Tem refluxo ou alergia a remédio?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem histórico de refluxo ou alergia medicamentosa conhecida."
+      "resposta": "Nunca teve alergia a remédio nem refluxo."
     },
     {
-      "texto": "Ele tomou o antiviral certinho, sem esquecer nenhuma dose?",
+      "texto": "Ele tomou o remédio de gripe direitinho, sem esquecer dose?",
       "custo": 2,
       "relevante": true,
       "resposta": "A família diz que ele tomou todas as doses no horário certo."
     },
     {
-      "texto": "Em algum momento ele chegou a melhorar antes de piorar de novo, ou só piorou direto?",
+      "texto": "Ele chegou a melhorar um pouco antes de piorar?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Nunca melhorou nem um pouco, foi uma piora contínua desde o início."
+      "resposta": "Não melhorou nem um pouco. Desde o começo foi só piorando."
     },
     {
-      "texto": "O escarro mudou de aspecto, ficou purulento ou esverdeado?",
+      "texto": "O catarro mudou de cor ou ficou verde?",
       "custo": 2,
       "relevante": true,
-      "resposta": "O escarro continua claro, sem mudança de aspecto."
+      "resposta": "O catarro continua claro, igual."
     },
     {
-      "texto": "Teve contato com outras pessoas doentes recentemente, além do contato inicial que causou a gripe?",
+      "texto": "Ele ficou perto de mais gente doente além do primeiro contato da gripe?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não teve nenhum contato novo além do inicial."
+      "resposta": "Não, nenhum contato novo."
     },
     {
-      "texto": "Já teve febre e falta de ar controladas em algum momento desde o início do quadro?",
+      "texto": "Em algum momento a febre e a falta de ar ficaram controladas?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não, os sintomas se mantiveram presentes o tempo todo."
+      "resposta": "Não, ficaram o tempo todo."
     }
   ],
   "exameFisico": [

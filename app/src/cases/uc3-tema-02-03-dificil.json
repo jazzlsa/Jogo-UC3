@@ -55,40 +55,40 @@
   },
   "anamnese": [
     {
-      "texto": "A dor é contínua e teve início súbito?",
+      "texto": "A dor começou de repente e não para?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, começou subitamente há 3 horas após o almoço, de intensidade 10/10, sem alívio com posições."
+      "resposta": "Foi de repente, há umas 3 horas, logo depois do almoço. É a pior dor da minha vida, nota 10, e nenhuma posição alivia."
     },
     {
-      "texto": "Possui histórico de arritmias ou cardiopatias?",
+      "texto": "O senhor tem algum problema no coração, tipo batimento irregular?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, tem Fibrilação Atrial, mas suspendeu o anticoagulante oral por conta própria há 3 semanas."
+      "resposta": "Tenho, o coração bate irregular (fibrilação). Eu tomava um remédio pra afinar o sangue, mas parei por conta própria faz umas 3 semanas."
     },
     {
-      "texto": "Apresentou evacuação com sangue?",
+      "texto": "Evacuou com sangue?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Teve um episódio de fezes amolecidas com laivos de sangue escuro (aspecto de geleia de amora) há 1 hora."
+      "resposta": "Fui ao banheiro há uma hora, as fezes saíram moles e com sangue escuro, parecendo geleia."
     },
     {
-      "texto": "Refere dor com irradiação para região inguinal ou bolsa escrotal?",
+      "texto": "A dor desce para a virilha ou para o saco?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não, a dor fica restrita à região mesogástrica e periumbilical."
+      "resposta": "Não, a dor fica no meio da barriga, em volta do umbigo."
     },
     {
-      "texto": "Já passou por cirurgias abdominais prévias?",
+      "texto": "Já fez alguma cirurgia na barriga?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não, nega qualquer procedimento cirúrgico prévio no abdome."
+      "resposta": "Nunca operei a barriga."
     },
     {
-      "texto": "Notou febre alta associada à dor?",
+      "texto": "Teve febre alta com a dor?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Apenas febre baixa, sem calafrios importantes."
+      "resposta": "Só uma febrinha, sem calafrio."
     }
   ],
   "exameFisico": [

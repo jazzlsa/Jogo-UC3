@@ -55,36 +55,41 @@
   },
   "anamnese": [
     {
-      "texto": "A dor é contínua e localizada na fossa ilíaca esquerda?",
+      "texto": "A dor é constante e fica na parte de baixo da barriga, do lado esquerdo?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, começou como um desconforto vago há 2 dias e se localizou fortemente na fossa ilíaca esquerda."
+      "resposta": "É constante, sim. Começou como um incômodo vago há 2 dias e foi se firmando na parte de baixo do lado esquerdo."
     },
     {
-      "texto": "Houve alteração no hábito intestinal recente ou dor acompanhada de febre?",
+      "texto": "O intestino mudou nos últimos dias? Teve febre?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, refere constipação nos últimos dias e febre medida em casa de 38,2°C."
+      "resposta": "Tô com o intestino preso há uns dias e medi febre em casa, deu 38,2."
     },
     {
-      "texto": "A dor é em cólica e se irradia para a região inguinal ou grande lábio esquerdo?",
+      "texto": "A dor vem em cólica e vai para a virilha ou para a parte íntima do lado esquerdo?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não, a dor é contínua, em peso e queimação local, sem irradiação para a virilha."
+      "resposta": "Não, a dor é contínua, tipo um peso e uma queimação ali mesmo, e não corre para a virilha."
     },
     {
-      "texto": "Apresenta ardor intenso ao urinar, urina turva ou sangue visível na urina?",
+      "texto": "Sente ardência forte ao urinar, a urina está turva ou com sangue?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não refere sintomas urinários como disúria ou hematúria."
+      "resposta": "Não, o xixi está normal, sem ardência e sem sangue."
     },
     {
-      "texto": "Já teve episódios prévios semelhantes de dor abdominal ou diagnóstico de divertículos?",
+      "texto": "Já teve dor parecida antes ou algum médico falou de bolsinhas no intestino?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Refere que há um ano teve dor similar mais leve e foi informada em consulta prévia sobre a presença de divertículos no cólon."
+      "resposta": "Há um ano tive uma dor parecida, só que mais fraca, e o médico falou que eu tenho bolsinhas no intestino grosso."
     },
-    { "texto": "Notou sangue vivo junto às fezes?", "custo": 2, "relevante": false, "resposta": "Não notou sangue nas fezes." }
+    {
+      "texto": "Viu sangue vermelho vivo junto com as fezes?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não vi sangue nas fezes."
+    }
   ],
   "exameFisico": [
     {

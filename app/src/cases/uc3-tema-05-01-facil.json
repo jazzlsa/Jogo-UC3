@@ -55,46 +55,46 @@
   },
   "anamnese": [
     {
-      "texto": "Tinha ingerido álcool antes do trauma?",
+      "texto": "Tinha bebido álcool antes da batida?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não tinha bebido nada, estava sóbrio durante o jogo."
+      "resposta": "Não, eu estava sóbrio durante o jogo."
     },
     {
-      "texto": "Chegou a perder a consciência no momento do trauma?",
+      "texto": "Chegou a desmaiar na hora da pancada?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Não, ficou consciente o tempo todo, só tonto por alguns segundos."
+      "resposta": "Não, fiquei acordado o tempo todo, só fiquei tonto por uns segundos."
     },
     {
-      "texto": "Teve algum episódio de vômito depois da pancada?",
+      "texto": "Vomitou depois da pancada?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Não, nenhum vômito."
+      "resposta": "Não, não vomitei."
     },
     {
-      "texto": "Usa algum anticoagulante ou antiagregante?",
+      "texto": "Toma remédio pra afinar o sangue ou aspirina?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Não usa nenhum medicamento regularmente."
+      "resposta": "Não tomo nenhum remédio."
     },
     {
-      "texto": "Teve convulsão após o trauma?",
+      "texto": "Teve convulsão depois da pancada?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Não, nenhum episódio convulsivo."
+      "resposta": "Não, nada de convulsão."
     },
     {
-      "texto": "Já teve enxaqueca ou dor de cabeça crônica antes desse episódio?",
+      "texto": "Já tinha dor de cabeça forte ou enxaqueca antes disso?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não, nunca teve problema de dor de cabeça."
+      "resposta": "Não, nunca tive problema de dor de cabeça."
     },
     {
-      "texto": "Notou zumbido ou perda auditiva após o trauma?",
+      "texto": "Ficou com zumbido ou escutando pior depois da pancada?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem zumbido ou perda auditiva."
+      "resposta": "Não, sem zumbido e escuto bem."
     }
   ],
   "exameFisico": [

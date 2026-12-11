@@ -55,34 +55,34 @@
   },
   "anamnese": [
     {
-      "texto": "Houve trauma direto no flanco direito?",
+      "texto": "Bateu direto no lado direito das costas?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, bati o lado direito das costas e o flanco diretamente contra o meio-fio na queda."
+      "resposta": "Bati, sim. Caí de moto e o lado direito das costas bateu direto no meio-fio."
     },
     {
-      "texto": "A urina está vermelha desde a primeira micção após o acidente?",
+      "texto": "O xixi saiu vermelho logo depois do acidente?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Não, a primeira urina foi normal, mas as últimas três saíram bem vermelhas e com alguns coágulos."
+      "resposta": "Não, o primeiro xixi saiu normal. Só que os últimos três vieram bem vermelhos, com uns coágulos."
     },
     {
-      "texto": "Apresenta dor em outros locais como tórax ou abdome anterior?",
+      "texto": "Sente dor em mais algum lugar, tipo peito ou barriga da frente?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não, a dor é muito localizada na região lombar direita e no flanco direito."
+      "resposta": "Não, a dor é bem naquele lugar, nas costas e na lateral do lado direito."
     },
     {
-      "texto": "Tem antecedente de pedras nos rins ou cirurgia urológica?",
+      "texto": "Já teve pedra nos rins ou fez alguma cirurgia nos rins ou na bexiga?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Nunca tive problemas nos rins ou cirurgias prévias."
+      "resposta": "Nunca tive problema nos rins nem fiz cirurgia."
     },
     {
-      "texto": "Houve perda de consciência no momento do acidente?",
+      "texto": "Desmaiou no acidente?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não, lembro de todo o acidente, estava de capacete e não bati a cabeça."
+      "resposta": "Não, lembro de tudo. Estava de capacete e não bati a cabeça."
     }
   ],
   "exameFisico": [

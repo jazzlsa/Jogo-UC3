@@ -55,34 +55,34 @@
   },
   "anamnese": [
     {
-      "texto": "Ele tem histórico de diabetes ou usa alguma medicação para baixar a glicose?",
+      "texto": "Ele tem diabetes ou toma remédio pra baixar o açúcar?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Não tem diabetes conhecido e não usa nenhuma medicação hipoglicemiante."
+      "resposta": "Não, que eu saiba ele não tem diabetes e não toma remédio nenhum pra isso."
     },
     {
-      "texto": "Já teve episódios parecidos antes, em situação de beber sem comer?",
+      "texto": "Ele já ficou assim antes quando bebia e não comia?",
       "custo": 2,
       "relevante": true,
-      "resposta": "O amigo lembra de já tê-lo visto confuso outras vezes depois de beber muito sem comer."
+      "resposta": "Já. Já vi ele confuso outras vezes depois de beber muito sem comer."
     },
     {
-      "texto": "Teve febre ou algum foco de infecção nos últimos dias?",
+      "texto": "Ele teve febre ou alguma infecção nos últimos dias?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem febre ou qualquer sinal de infecção nos últimos dias."
+      "resposta": "Não, sem febre e sem nada de infecção."
     },
     {
-      "texto": "Usa ou usou corticoide de forma prolongada e parou recentemente?",
+      "texto": "Ele toma corticoide faz tempo e parou há pouco?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Nunca usou corticoide de forma prolongada."
+      "resposta": "Não, nunca usou isso por muito tempo."
     },
     {
-      "texto": "Teve dor abdominal importante nesses dias?",
+      "texto": "Ele reclamou de dor forte na barriga?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem dor abdominal relevante."
+      "resposta": "Não, dor na barriga não."
     }
   ],
   "exameFisico": [

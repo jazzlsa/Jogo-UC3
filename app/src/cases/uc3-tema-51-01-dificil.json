@@ -55,46 +55,46 @@
   },
   "anamnese": [
     {
-      "texto": "Já teve infecções recorrentes por diferentes germes ao longo da vida, mesmo antes da síndrome nefrótica?",
+      "texto": "Ela já tinha muita infecção, mesmo antes de ter a doença do rim?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Só teve infecções mais frequentes depois do diagnóstico de síndrome nefrótica, não antes."
+      "resposta": "Só ficou com mais infecções depois que descobriram a doença do rim, antes não."
     },
     {
-      "texto": "Tem histórico de vômitos com sangue ou fezes muito escuras?",
+      "texto": "Ela vomitou sangue ou teve fezes bem escuras?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem vômitos com sangue ou fezes escuras."
+      "resposta": "Não, nem vômito com sangue nem fezes escuras."
     },
     {
-      "texto": "Há quanto tempo ela tem síndrome nefrótica, e como está o controle atual?",
+      "texto": "Faz quanto tempo que ela tem síndrome nefrótica e como está agora?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Diagnosticada há três anos, atualmente em fase de recidiva, com proteinúria importante nas últimas semanas."
+      "resposta": "Descobriram faz 3 anos. Ela está numa fase de crise, com o xixi cheio de proteína nas últimas semanas."
     },
     {
-      "texto": "Usa corticoide ou outro imunossupressor para a síndrome nefrótica?",
+      "texto": "Ela toma corticoide ou outro remédio que baixa a imunidade?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Usa corticoide em dose ajustada conforme a atividade da doença."
+      "resposta": "Toma corticoide, com a dose que o médico ajusta conforme a doença."
     },
     {
-      "texto": "Teve algum trauma abdominal ou cirurgia recente?",
+      "texto": "Ela caiu ou fez cirurgia recentemente?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Nenhum trauma ou cirurgia recente."
+      "resposta": "Não, não caiu nem operou."
     },
     {
-      "texto": "Teve vômitos ou diarreia junto com essa dor?",
+      "texto": "Teve vômito ou diarreia junto com a dor?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem vômitos ou diarreia associados."
+      "resposta": "Não, só a dor e a febre."
     },
     {
-      "texto": "A dor começou localizada em algum lugar específico ou já era difusa desde o início?",
+      "texto": "A dor começou num lugar só ou já foi na barriga toda?",
       "custo": 2,
       "relevante": true,
-      "resposta": "A dor já começou espalhada por toda a barriga, não localizada num ponto específico."
+      "resposta": "Já começou na barriga toda, não num ponto só."
     }
   ],
   "exameFisico": [

@@ -55,46 +55,46 @@
   },
   "anamnese": [
     {
-      "texto": "Tem diabetes ou alguma condição que reduza a imunidade?",
+      "texto": "A senhora tem diabetes ou alguma doença que baixe a imunidade?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não tem diabetes nem nenhuma condição que reduza a imunidade."
+      "resposta": "Não, não tenho nada disso."
     },
     {
-      "texto": "Notou vermelhidão que se espalha rapidamente pela pele ao redor, como numa erisipela?",
+      "texto": "A vermelhidão se espalha rápido pela pele em volta, como numa erisipela?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não, o eritema fica restrito bem próximo a cada nódulo, sem se espalhar rapidamente."
+      "resposta": "Não, a vermelhidão fica só pertinho de cada caroço e não se espalha."
     },
     {
-      "texto": "Notou aumento de linfonodo em outras regiões do corpo, além da axila?",
+      "texto": "Sentiu ínguas em outros lugares do corpo além da axila?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Não, só na axila do mesmo lado do braço afetado."
+      "resposta": "Não, só na axila do mesmo lado do braço."
     },
     {
-      "texto": "Como os novos caroços foram aparecendo em relação ao primeiro?",
+      "texto": "Como foram surgindo os outros caroços em relação ao primeiro?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Foram surgindo um a um, subindo pelo braço na direção do cotovelo e depois da axila."
+      "resposta": "Foram aparecendo um depois do outro, subindo pelo braço em direção ao cotovelo e depois à axila."
     },
     {
-      "texto": "Teve contato com aquário ou água salgada com peixe recentemente?",
+      "texto": "Teve contato com aquário ou peixe de água salgada?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não teve contato com aquário ou água salgada."
+      "resposta": "Não, nenhum."
     },
     {
-      "texto": "Esteve em área de mata com picada de mosquito palha recentemente?",
+      "texto": "Esteve em mata ou foi picada por algum inseto diferente?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não esteve em área de mata nem notou picada de inseto diferente."
+      "resposta": "Não, não fui a nenhuma mata e não vi picada diferente."
     },
     {
-      "texto": "Teve febre ou mal-estar geral importante?",
+      "texto": "Teve febre ou mal-estar forte?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem febre ou mal-estar geral importante, só as lesões na pele."
+      "resposta": "Não, só as feridas na pele."
     }
   ],
   "exameFisico": [

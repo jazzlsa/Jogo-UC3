@@ -55,40 +55,40 @@
   },
   "anamnese": [
     {
-      "texto": "A dor piora especificamente ao pressionar a parede do tórax?",
+      "texto": "A dor piora quando aperta o peito com a mão?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não, a palpação da parede torácica não reproduz a dor."
+      "resposta": "Não, apertando o peito a dor não muda."
     },
     {
-      "texto": "A dor no peito começou de forma súbita?",
+      "texto": "A dor no peito começou de repente?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, começou de repente há cerca de 2 horas enquanto ele estava sentado estudando."
+      "resposta": "Foi de repente, há umas 2 horas, enquanto eu estava sentado estudando."
     },
     {
-      "texto": "Teve febre, tosse ou secreção nos últimos dias?",
+      "texto": "Teve febre, tosse ou catarro nos últimos dias?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Não, nega febre, tosse ou qualquer quadro gripal recente."
+      "resposta": "Não, nem febre, nem tosse, nem gripe."
     },
     {
-      "texto": "Tem hábito de fumar ou usar dispositivo eletrônico para fumar (vape)?",
+      "texto": "Você fuma ou usa cigarro eletrônico?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, fuma cigarro socialmente e usa vape frequentemente nos finais de semana."
+      "resposta": "Fumo cigarro de vez em quando com os amigos e uso vape quase todo fim de semana."
     },
     {
-      "texto": "Refere dor abdominal ou azia associada?",
+      "texto": "Sente dor na barriga ou azia junto com isso?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não, sem qualquer queixa no aparelho digestórico."
+      "resposta": "Não, a barriga e o estômago estão bem."
     },
     {
-      "texto": "Tem história familiar de infarto precoce?",
+      "texto": "Alguém da família teve infarto cedo?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não, ninguém na família teve problema cardíaco em idade jovem."
+      "resposta": "Não, ninguém na família teve problema de coração novo."
     }
   ],
   "exameFisico": [

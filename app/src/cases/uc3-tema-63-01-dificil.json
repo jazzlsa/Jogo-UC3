@@ -55,46 +55,46 @@
   },
   "anamnese": [
     {
-      "texto": "Notou perda de peso rápida ou sudorese noturna importante?",
+      "texto": "Emagreceu rápido ou suou muito à noite?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem perda de peso rápida ou sudorese noturna importante."
+      "resposta": "Não, nem emagreci nem suei muito à noite."
     },
     {
-      "texto": "Ele tem diagnóstico de HIV, e qual é o CD4 e a carga viral mais recentes?",
+      "texto": "O senhor tem HIV? Qual foi o último CD4 e a carga do vírus?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Tem HIV diagnosticado há oito anos, CD4 atual muito baixo (32 células) e carga viral alta."
+      "resposta": "Tenho HIV há 8 anos. O último CD4 estava muito baixo, 32, e o vírus alto."
     },
     {
-      "texto": "Como está a adesão ao tratamento antirretroviral?",
+      "texto": "O senhor está tomando os remédios do HIV?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Abandonou o tratamento antirretroviral há mais de um ano."
+      "resposta": "Abandonei o tratamento faz mais de 1 ano."
     },
     {
-      "texto": "As lesões doem, coçam ou sangram fácil ao toque?",
+      "texto": "As manchas doem, coçam ou sangram fácil?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Não doem, não coçam, e não sangram fácil quando manipuladas com cuidado."
+      "resposta": "Não doem, não coçam e não sangram quando mexo com cuidado."
     },
     {
-      "texto": "Teve arranhão ou contato recente com gatos?",
+      "texto": "Foi arranhado por gato ou teve contato com gato?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Não teve contato recente com gatos ou arranhões."
+      "resposta": "Não tive contato com gato."
     },
     {
-      "texto": "Teve algum trauma na região onde as manchas apareceram?",
+      "texto": "Bateu ou machucou onde as manchas apareceram?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não houve nenhum trauma nessas áreas."
+      "resposta": "Não, nada de pancada nesses lugares."
     },
     {
-      "texto": "Notou tosse persistente ou falta de ar?",
+      "texto": "Tem tosse que não passa ou falta de ar?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem tosse ou falta de ar associada."
+      "resposta": "Não tenho."
     }
   ],
   "exameFisico": [

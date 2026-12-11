@@ -55,34 +55,34 @@
   },
   "anamnese": [
     {
-      "texto": "O que aconteceu exatamente antes da queda, teve tontura, palpitação ou perda de consciência?",
+      "texto": "O que aconteceu antes de cair? Teve tontura, coração disparando ou desmaio?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Não teve tontura nem apagão, foi puramente um tropeço no tapete."
+      "resposta": "Não tive tontura nem apagão. Foi só um tropeço no tapete."
     },
     {
-      "texto": "Notou perda de força ou dificuldade progressiva para se levantar de cadeiras nos últimos meses?",
+      "texto": "Percebeu que está com menos força pra levantar da cadeira nos últimos meses?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, há uns seis meses vem sentindo mais dificuldade pra se levantar da cadeira sem apoiar as mãos."
+      "resposta": "Percebi. Faz uns 6 meses que tá mais difícil levantar da cadeira sem me apoiar nas mãos."
     },
     {
-      "texto": "Já foi diagnosticada com osteoporose antes?",
+      "texto": "Já falaram que a senhora tem osteoporose, ossos fracos?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Fez uma densitometria óssea há dois anos que mostrou osteoporose, mas não seguiu tratamento direito."
+      "resposta": "Fiz um exame de ossos há 2 anos e deu osteoporose, mas não fiz o tratamento direito."
     },
     {
-      "texto": "Já apresentou episódios de fraqueza súbita de um lado do corpo?",
+      "texto": "Já teve fraqueza de repente de um lado do corpo?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Nunca teve fraqueza súbita de um lado do corpo."
+      "resposta": "Nunca tive."
     },
     {
-      "texto": "Notou febre ou sintomas de infecção urinária antes da queda?",
+      "texto": "Teve febre ou ardência pra urinar antes da queda?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem febre ou sintomas urinários antes da queda."
+      "resposta": "Não, nada de febre nem de problema pra urinar."
     }
   ],
   "exameFisico": [

@@ -55,40 +55,49 @@
   },
   "anamnese": [
     {
-      "texto": "Houve mudança na cor e no volume do catarro nos últimos dias?",
+      "texto": "O catarro mudou nos últimos dias?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, a secreção ficou amarelada, bem mais espessa e em maior quantidade há 3 dias."
+      "resposta": "Mudou, sim. Ficou amarelo, bem grosso e saindo muito mais do que o normal, faz uns 3 dias."
     },
     {
-      "texto": "Qual a carga tabágica e o histórico de doenças pulmonares?",
+      "texto": "O senhor fuma há quanto tempo e já teve algum problema nos pulmões?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Fuma 1 maço por dia há 40 anos (40 maços-ano). Tem diagnóstico de DPOC, mas usa a bombinha apenas esporadicamente."
+      "resposta": "Fumo um maço por dia há uns 40 anos. O médico já falou que eu tenho DPOC, mas só uso a bombinha de vez em quando."
     },
     {
-      "texto": "Teve febre aferida em casa ou calafrios?",
+      "texto": "Teve febre ou tremedeira?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, mediu 38.4°C ontem à noite e teve tremores com calafrios."
+      "resposta": "Tive. Ontem à noite medi 38,4 e fiquei tremendo de frio."
     },
     {
-      "texto": "A dor no peito piora ao engolir alimentos sólidos?",
+      "texto": "Sente dor no peito quando engole comida?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não, nega qualquer dor ou dificuldade para engolir."
+      "resposta": "Não, não sinto dor nem dificuldade pra engolir."
     },
     {
-      "texto": "Notou inchaço recente nas pernas ou dor nas articulações?",
+      "texto": "Notou as pernas inchadas ou dor nas juntas?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Nega edema de membros inferiores ou dores articulares recentes."
+      "resposta": "Não, as pernas estão normais e não tenho dor nas juntas."
     },
-    { "texto": "Notou perda de peso importante nos últimos meses?", "custo": 2, "relevante": false, "resposta": "Não notou perda de peso relevante." }
+    {
+      "texto": "Emagreceu sem querer nos últimos meses?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não, o peso tá o mesmo."
+    }
   ],
   "exameFisico": [
     {
-      "audio": {"src":"assets/ausculta-estertores.mp3","legenda":"Estertores (gravação de exemplo, não é deste paciente). James Heilman, MD, CC BY-SA 3.0, Wikimedia Commons."}, "texto": "Ausculta pulmonar detalhada",
+      "audio": {
+        "src": "assets/ausculta-estertores.mp3",
+        "legenda": "Estertores (gravação de exemplo, não é deste paciente). James Heilman, MD, CC BY-SA 3.0, Wikimedia Commons."
+      },
+      "texto": "Ausculta pulmonar detalhada",
       "custo": 3,
       "relevante": true,
       "resposta": "Murmúrio vesicular reduzido difusamente, com estertores crepitantes e sopro tubário em terço médio do hemitórax direito."

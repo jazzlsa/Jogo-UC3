@@ -55,40 +55,40 @@
   },
   "anamnese": [
     {
-      "texto": "Teve alguma picada de carrapato ou viagem recente para área rural?",
+      "texto": "Foi picada por carrapato ou viajou pra zona rural?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem picada de carrapato ou viagem recente para área rural."
+      "resposta": "Não fui picada por carrapato e não viajei pra roça."
     },
     {
-      "texto": "Usa algum anticoagulante ou tem doença que afete a coagulação?",
+      "texto": "Toma remédio pra afinar o sangue ou tem alguma doença do sangue?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não usa anticoagulante e não tem doença conhecida de coagulação."
+      "resposta": "Não tomo, e nunca me falaram que eu tinha problema no sangue."
     },
     {
-      "texto": "Já teve alguma cirurgia abdominal ou trauma importante no passado?",
+      "texto": "Já fez cirurgia na barriga ou sofreu algum acidente grave?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, esplenectomia há 2 anos, depois de um acidente de moto com lesão esplênica."
+      "resposta": "Já. Há 2 anos sofri um acidente de moto, machuquei o baço e tive que tirar ele."
     },
     {
-      "texto": "Está com alguma vacina em atraso, principalmente pneumocócica ou meningocócica?",
+      "texto": "Tomou alguma vacina depois da cirurgia?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Não lembra de ter tomado nenhum reforço depois da cirurgia."
+      "resposta": "Não lembro de ter tomado nenhuma vacina de reforço depois que operei."
     },
     {
-      "texto": "Tem histórico de doença autoimune ou uso de imunossupressor?",
+      "texto": "Tem alguma doença das defesas ou toma remédio que baixe a imunidade?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não, nunca teve nada disso."
+      "resposta": "Não, nunca tive nada disso."
     },
     {
-      "texto": "A febre veio acompanhada de alguma lesão de pele ou dor articular?",
+      "texto": "A febre veio com alguma mancha na pele ou dor nas juntas?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Notou umas manchas roxas estranhas aparecendo na perna nas últimas horas, mas sem dor em nenhuma articulação."
+      "resposta": "Apareceram umas manchas roxas esquisitas na minha perna nas últimas horas. Dor nas juntas não tenho."
     }
   ],
   "exameFisico": [

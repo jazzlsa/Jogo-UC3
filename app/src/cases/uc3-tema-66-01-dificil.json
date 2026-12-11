@@ -55,52 +55,52 @@
   },
   "anamnese": [
     {
-      "texto": "A equipe seguiu o protocolo padrão de anticoagulação durante a cirurgia de transplante?",
+      "texto": "Foi seguido o protocolo normal pra evitar coágulo durante a cirurgia?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sim, protocolo de anticoagulação seguido normalmente, sem intercorrência técnica registrada."
+      "resposta": "Sim, foi seguido normalmente e não houve problema na cirurgia."
     },
     {
-      "texto": "Ela já recebeu transfusões de sangue múltiplas vezes antes?",
+      "texto": "A paciente já recebeu muitas transfusões de sangue antes?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, recebeu várias transfusões ao longo de anos em diálise."
+      "resposta": "Sim, ao longo dos anos de diálise ela recebeu várias transfusões."
     },
     {
-      "texto": "Já teve gestações antes do transplante?",
+      "texto": "Ela já engravidou antes do transplante?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Teve três gestações antes de precisar de diálise."
+      "resposta": "Sim, teve 3 gestações antes de precisar de diálise."
     },
     {
-      "texto": "Já fez algum transplante anteriormente, mesmo que rejeitado?",
+      "texto": "Ela já fez algum transplante antes, mesmo que o corpo tenha rejeitado?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, teve um transplante renal rejeitado há oito anos."
+      "resposta": "Sim, fez um transplante há 8 anos, que foi rejeitado."
     },
     {
-      "texto": "O crossmatch pré-transplante tinha sido feito e informado como negativo?",
+      "texto": "O teste de compatibilidade antes do transplante deu negativo?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, o crossmatch prévio foi informado como negativo."
+      "resposta": "Deu negativo, sim."
     },
     {
-      "texto": "Quanto tempo exatamente entre a reperfusão do enxerto e o problema aparecer?",
+      "texto": "Quanto tempo depois de ligar o rim ao sangue o problema apareceu?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Foi quase imediato, em poucos minutos após a reperfusão."
+      "resposta": "Foi quase imediato, em poucos minutos."
     },
     {
-      "texto": "Fez uso recente de contraste radiológico?",
+      "texto": "Ela fez exame com contraste recentemente?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não fez uso recente de contraste."
+      "resposta": "Não, não fez."
     },
     {
-      "texto": "Tem histórico familiar de doença renal?",
+      "texto": "Alguém da família tem doença nos rins?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem histórico familiar de doença renal conhecida."
+      "resposta": "Não, ninguém."
     }
   ],
   "exameFisico": [

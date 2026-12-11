@@ -55,40 +55,40 @@
   },
   "anamnese": [
     {
-      "texto": "Já teve algum hemograma anterior mostrando neutropenia isolada, mesmo que temporária?",
+      "texto": "Ele já fez algum exame de sangue em que as defesas estivessem baixas?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não há registro de neutropenia em exames anteriores."
+      "resposta": "Não, nenhum exame mostrou isso."
     },
     {
-      "texto": "Com quantos dias de vida o cordão umbilical costuma cair normalmente?",
+      "texto": "Com quantos dias o umbigo do bebê costuma cair?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Normalmente entre 1 e 2 semanas, 3 semanas sem queda é um atraso notável."
+      "resposta": "O pediatra falou que cai de 1 a 2 semanas. Ele já tem 3 e não caiu."
     },
     {
-      "texto": "A mãe teve alguma intercorrência na gestação ou parto?",
+      "texto": "A gravidez e o parto tiveram algum problema?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não, gestação e parto sem intercorrências."
+      "resposta": "Não, foi tudo tranquilo na gravidez e no parto."
     },
     {
-      "texto": "Já teve alguma infecção de pele ou outra região antes dessa?",
+      "texto": "Ele já teve alguma infecção na pele ou em outro lugar antes disso?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Teve uma pequena infecção de pele há alguns dias que também não formou pus, só ficou vermelha e não cicatrizava bem."
+      "resposta": "Teve uma feridinha na pele há alguns dias que ficou vermelha, sem pus, e não cicatrizava direito."
     },
     {
-      "texto": "Há histórico familiar de morte precoce por infecção em outros bebês da família?",
+      "texto": "Algum bebê da família já morreu cedo por infecção?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, um tio materno morreu ainda bebê por uma infecção grave não esclarecida."
+      "resposta": "Morreu. Um irmão da minha mãe morreu bebê de uma infecção grave e nunca souberam bem o que foi."
     },
     {
-      "texto": "O bebê está mamando e ganhando peso normalmente?",
+      "texto": "Ele está mamando bem e ganhando peso?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sim, mamando bem e ganhando peso dentro do esperado."
+      "resposta": "Tá mamando bem e engordando direitinho."
     }
   ],
   "exameFisico": [

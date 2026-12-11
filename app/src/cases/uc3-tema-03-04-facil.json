@@ -55,40 +55,40 @@
   },
   "anamnese": [
     {
-      "texto": "Usou algum antibiótico recentemente, e a febre chegou a melhorar durante o uso?",
+      "texto": "Tomou algum antibiótico? A febre melhorou?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não usou antibiótico algum nesse período."
+      "resposta": "Não tomei antibiótico nenhum nesse tempo."
     },
     {
-      "texto": "Há quanto tempo a tosse e a febre vespertina estão presentes?",
+      "texto": "Há quanto tempo está com a tosse e a febre no fim da tarde?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Começaram há cerca de três semanas, acompanhadas de suor noturno e perda ponderal de cinco quilos."
+      "resposta": "Faz umas 3 semanas, junto com suor à noite e 5 quilos a menos."
     },
     {
-      "texto": "O escarro apresenta estrias de sangue?",
+      "texto": "No catarro tem sangue?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, relata catarro mucopurulento com estrias de sangue vivo há duas semanas."
+      "resposta": "Tem. O catarro vem grosso, meio amarelo, com risquinhos de sangue vermelho faz 2 semanas."
     },
     {
-      "texto": "Possui histórico de azia ou refluxo gastroesofágico?",
+      "texto": "Tem azia ou refluxo?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Nega azia, queimação ou sintomas digestivos."
+      "resposta": "Não, não tenho azia nem queimação."
     },
     {
-      "texto": "Teve exposição recente a poeira de sílica ou mineração?",
+      "texto": "Já trabalhou com poeira, em mina ou pedreira?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Nega trabalho em minas ou exposição ocupacional a poeira inorgânica."
+      "resposta": "Não, nunca trabalhei em mina nem com poeira."
     },
     {
-      "texto": "Existe histórico de contato com pessoas diagnosticadas com tosse crônica?",
+      "texto": "Teve contato com alguém com tosse que não passa?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, um colega de trabalho próximo foi afastado recentemente por tratamento respiratório prolongado."
+      "resposta": "Tive. Um colega perto de mim no trabalho foi afastado faz pouco tempo por causa de um tratamento respiratório demorado."
     }
   ],
   "exameFisico": [

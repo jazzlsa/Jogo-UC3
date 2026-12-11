@@ -55,40 +55,40 @@
   },
   "anamnese": [
     {
-      "texto": "Teve febre ou calafrios ainda durante o procedimento ou logo depois, na própria clínica?",
+      "texto": "Teve febre ou calafrio durante o exame ou logo depois, ainda na clínica?",
       "custo": 2,
       "relevante": true,
       "resposta": "Não, a febre só começou em casa, no dia seguinte."
     },
     {
-      "texto": "Tem dor abdominal localizada e intensa, como se algo tivesse perfurado?",
+      "texto": "Sente uma dor forte e bem localizada na barriga, como se algo tivesse furado?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Tem desconforto abdominal difuso, mas nada muito localizado ou muito intenso."
+      "resposta": "Sinto um incômodo na barriga toda, mas nada muito forte nem num lugar só."
     },
     {
-      "texto": "Usou algum antibiótico recentemente, antes desses sintomas começarem?",
+      "texto": "Tomou algum antibiótico nas últimas semanas?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Não usou nenhum antibiótico nas últimas semanas."
+      "resposta": "Não tomei nenhum."
     },
     {
-      "texto": "Tem diarreia associada?",
+      "texto": "Tem diarreia?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não tem diarreia, apenas o mal-estar geral com febre."
+      "resposta": "Não, só mal-estar e febre."
     },
     {
-      "texto": "Tem sintomas urinários como ardência ou aumento da frequência?",
+      "texto": "Está com ardência pra urinar ou indo muito ao banheiro?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem sintomas urinários."
+      "resposta": "Não, o xixi está normal."
     },
     {
-      "texto": "Notou tosse ou falta de ar associada?",
+      "texto": "Tem tosse ou falta de ar?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem tosse ou falta de ar associada."
+      "resposta": "Não, nada disso."
     }
   ],
   "exameFisico": [

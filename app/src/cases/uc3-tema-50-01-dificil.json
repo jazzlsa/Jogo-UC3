@@ -55,46 +55,46 @@
   },
   "anamnese": [
     {
-      "texto": "Teve exposição a picada de flebotomíneo (mosquito palha) em área endêmica de leishmaniose?",
+      "texto": "O senhor foi picado por mosquito-palha em lugar onde tem leishmaniose?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não teve exposição conhecida a flebotomíneo."
+      "resposta": "Não, que eu saiba nunca fui picado."
     },
     {
-      "texto": "Notou linfonodos aumentados em outras regiões, além dos do pescoço?",
+      "texto": "Tem ínguas em outros lugares, além do pescoço?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Só notou linfonodos aumentados no pescoço mesmo."
+      "resposta": "Só no pescoço mesmo."
     },
     {
-      "texto": "Qual é a ocupação dele, atual e ao longo da vida?",
+      "texto": "Em que o senhor trabalha, e em que trabalhou na vida?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Trabalha na lavoura desde jovem, mexendo direto com terra."
+      "resposta": "Trabalho na lavoura desde jovem, mexendo direto com a terra."
     },
     {
-      "texto": "Há quanto tempo essa ferida na boca e a tosse vêm evoluindo?",
+      "texto": "Há quanto tempo está com a ferida na boca e a tosse?",
       "custo": 2,
       "relevante": true,
-      "resposta": "A ferida na boca começou há uns seis meses, e a tosse com um pouco de escarro é ainda mais antiga, quase um ano."
+      "resposta": "A ferida na boca começou há uns 6 meses. A tosse com um pouco de catarro é mais antiga, quase 1 ano."
     },
     {
-      "texto": "Tem histórico de tabagismo importante?",
+      "texto": "O senhor fuma?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Nunca fumou."
+      "resposta": "Nunca fumei."
     },
     {
-      "texto": "Já teve alguma úlcera genital no passado?",
+      "texto": "Já teve alguma ferida nas partes íntimas?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Nunca teve nenhuma úlcera genital."
+      "resposta": "Nunca tive."
     },
     {
-      "texto": "Teve contato conhecido com alguém com tuberculose?",
+      "texto": "Teve contato com alguém com tuberculose?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Não teve contato conhecido com tuberculose."
+      "resposta": "Não, nunca soube de ninguém."
     }
   ],
   "exameFisico": [

@@ -55,46 +55,46 @@
   },
   "anamnese": [
     {
-      "texto": "Já teve dor pélvica cíclica mensal, mesmo sem nunca ter menstruado?",
+      "texto": "Ela sente dor na parte de baixo da barriga todo mês, mesmo sem menstruar?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Nunca teve dor pélvica cíclica."
+      "resposta": "Não, nunca teve dor assim."
     },
     {
-      "texto": "Tem acne importante ou pele muito oleosa (sinais de excesso de andrógeno circulante)?",
+      "texto": "Ela tem muita espinha ou pele muito oleosa?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Pele normal, sem acne ou oleosidade excessiva."
+      "resposta": "Não, a pele é normal."
     },
     {
-      "texto": "Como foi o desenvolvimento dos pelos pubianos e axilares, comparado com as mamas?",
+      "texto": "Os pelos dela nasceram como os seios?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Os pelos pubianos e axilares são bem escassos, quase ausentes, bem diferente do desenvolvimento das mamas."
+      "resposta": "Os pelos da virilha e das axilas são bem poucos, quase não têm, bem diferente dos seios."
     },
     {
-      "texto": "Já sentiu algum tipo de cólica menstrual, mesmo sem sangramento?",
+      "texto": "Ela já sentiu cólica, mesmo sem sangrar?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Nunca sentiu nada parecido com cólica menstrual."
+      "resposta": "Nunca sentiu nada parecido com cólica."
     },
     {
-      "texto": "Tem histórico familiar de parentes mulheres (tias, primas maternas) com quadro parecido?",
+      "texto": "Alguma tia ou prima do lado da mãe passou por isso?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Uma tia materna também nunca menstruou e teve investigação parecida quando jovem."
+      "resposta": "Uma tia do meu lado nunca menstruou e fez exames quando era jovem."
     },
     {
-      "texto": "Notou alguma massa ou volume na região da virilha?",
+      "texto": "Percebeu algum caroço ou volume na virilha?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, notaram um pequeno volume bilateral na região inguinal há um tempo, sem dor."
+      "resposta": "Tem um carocinho nos dois lados da virilha faz tempo, sem dor."
     },
     {
-      "texto": "Teve crescimento estatural e desenvolvimento geral normais para a idade?",
+      "texto": "Ela cresceu e se desenvolveu normal pra idade?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Crescimento e desenvolvimento geral considerados normais para a idade."
+      "resposta": "Cresceu e se desenvolveu normal, segundo os pediatras."
     }
   ],
   "exameFisico": [

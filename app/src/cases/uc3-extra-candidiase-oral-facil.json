@@ -55,40 +55,40 @@
   },
   "anamnese": [
     {
-      "texto": "Usa algum medicamento contínuo, como bombinha para asma?",
+      "texto": "O senhor toma algum remédio todo dia, como bombinha pra asma?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Tem asma e usa corticoide inalatório duas vezes ao dia, sem enxaguar a boca depois."
+      "resposta": "Tenho asma e uso uma bombinha de corticoide duas vezes por dia, sem enxaguar a boca depois."
     },
     {
-      "texto": "Usou antibiótico recentemente?",
+      "texto": "Tomou antibiótico recentemente?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Tomou amoxicilina há duas semanas para uma sinusite."
+      "resposta": "Tomei amoxicilina há 2 semanas, pra uma sinusite."
     },
     {
-      "texto": "Tem diabetes ou alguma doença que baixe a imunidade?",
+      "texto": "Tem diabetes ou alguma doença que baixe a defesa?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Não tem diabetes conhecido nem outra doença crônica além da asma."
+      "resposta": "Não, só a asma."
     },
     {
-      "texto": "Usa dentadura e como faz a higiene dela?",
+      "texto": "Usa dentadura? Como limpa?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Usa prótese total superior e dorme com ela, limpando só com água."
+      "resposta": "Uso dentadura em cima e durmo com ela. Limpo só com água."
     },
     {
-      "texto": "Teve febre, tosse ou perda de peso?",
+      "texto": "Teve febre, tosse ou emagreceu?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem febre, tosse ou perda de peso."
+      "resposta": "Não, nada disso."
     },
     {
-      "texto": "Tem dor ao engolir ou rouquidão?",
+      "texto": "Dói pra engolir ou ficou rouco?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não tem."
+      "resposta": "Não."
     }
   ],
   "exameFisico": [

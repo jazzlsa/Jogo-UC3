@@ -55,52 +55,52 @@
   },
   "anamnese": [
     {
-      "texto": "Já teve alguma reação transfusional grave?",
+      "texto": "Ela já precisou de transfusão de sangue e teve reação?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Nunca precisou de transfusão de sangue."
+      "resposta": "Nunca precisou de transfusão."
     },
     {
-      "texto": "Tem hipoparatireoidismo ou alguma cardiopatia congênita diagnosticada?",
+      "texto": "Ela nasceu com algum problema de coração ou de cálcio baixo?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem hipoparatireoidismo ou cardiopatia congênita conhecida."
+      "resposta": "Não, nada disso."
     },
     {
-      "texto": "Desde quando ela tem infecções respiratórias de repetição?",
+      "texto": "Desde quando ela tem infecção respiratória toda hora?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Desde os primeiros meses de vida, quase sem intervalo saudável."
+      "resposta": "Desde os primeiros meses de vida, quase sem tempo bom no meio."
     },
     {
-      "texto": "O que mostrou aquele exame de fezes feito durante a diarreia?",
+      "texto": "O que o exame de fezes mostrou na diarreia?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Identificou um parasita oportunista (Cryptosporidium), que normalmente causa quadro leve e autolimitado."
+      "resposta": "Disseram que tinha um parasita chamado Cryptosporidium, que normalmente dá um quadro leve e passa sozinho."
     },
     {
-      "texto": "Há histórico de consanguinidade entre os pais?",
+      "texto": "Os pais são parentes?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, os pais são primos de primeiro grau."
+      "resposta": "São, o pai e eu somos primos de primeiro grau."
     },
     {
-      "texto": "A mãe teve HIV confirmado ou não testado na gestação?",
+      "texto": "A senhora fez teste de HIV na gravidez?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Pré-natal completo, sorologia para HIV negativa."
+      "resposta": "Fiz o pré-natal completo e o exame de HIV deu negativo."
     },
     {
-      "texto": "Como está o desenvolvimento e o ganho de peso dela?",
+      "texto": "Como está o peso e o desenvolvimento dela?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Peso bem abaixo do esperado pra idade, com curva de crescimento estagnada."
+      "resposta": "O peso está bem abaixo do que deveria pra idade e ela parou de ganhar peso."
     },
     {
-      "texto": "Teve alguma reação diferente após a vacina BCG?",
+      "texto": "Teve alguma reação diferente depois da vacina BCG?",
       "custo": 2,
       "relevante": false,
-      "resposta": "A cicatriz da BCG evoluiu normalmente, sem reação exagerada."
+      "resposta": "Não, a cicatriz da vacina saiu normal, sem reação exagerada."
     }
   ],
   "exameFisico": [

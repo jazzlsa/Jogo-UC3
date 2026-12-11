@@ -55,40 +55,40 @@
   },
   "anamnese": [
     {
-      "texto": "Quanto e há quanto tempo bebe álcool?",
+      "texto": "Quanto o senhor bebe e há quanto tempo?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Bebe cerca de meio litro de cachaça por dia há mais de 25 anos."
+      "resposta": "Tomo uns meio litro de cachaça por dia há mais de 25 anos."
     },
     {
-      "texto": "Há quanto tempo a barriga está aumentando?",
+      "texto": "Faz quanto tempo que a barriga está crescendo?",
       "custo": 2,
       "relevante": true,
-      "resposta": "A barriga cresce há uns dois meses, junto com o inchaço nas pernas."
+      "resposta": "Faz uns 2 meses, junto com o inchaço nas pernas."
     },
     {
-      "texto": "Teve vômito com sangue ou fezes muito escuras?",
+      "texto": "Vomitou sangue ou teve fezes pretas?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Teve fezes escuras uma vez, há duas semanas. Não vomitou sangue."
+      "resposta": "Uma vez, há 2 semanas, as fezes saíram escuras. Sangue no vômito não vi."
     },
     {
-      "texto": "Anda confuso, sonolento de dia ou com o sono invertido?",
+      "texto": "Anda confuso, com sono de dia e acordado de noite?",
       "custo": 2,
       "relevante": true,
-      "resposta": "A família diz que anda esquecido e dorme durante o dia, mas fica acordado à noite."
+      "resposta": "A família diz que ando esquecido e que durmo de dia e fico acordado à noite."
     },
     {
-      "texto": "Sente dor ou ardência ao urinar?",
+      "texto": "Sente dor ou ardência pra urinar?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não tem sintomas urinários."
+      "resposta": "Não, o xixi está normal."
     },
     {
       "texto": "Teve tosse ou febre nos últimos dias?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem tosse e sem febre."
+      "resposta": "Não, nada disso."
     }
   ],
   "exameFisico": [

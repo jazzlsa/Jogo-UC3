@@ -55,40 +55,40 @@
   },
   "anamnese": [
     {
-      "texto": "Passou por cirurgia, viagem longa ou ficou acamada recentemente?",
+      "texto": "Fez cirurgia, viajou longe ou ficou de cama recentemente?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Operou o quadril há 12 dias e ficou muito tempo em repouso, andando pouco desde então."
+      "resposta": "Operei o quadril há 12 dias e fiquei muito tempo deitada, andando pouco desde então."
     },
     {
-      "texto": "A dor é no peito ou na perna e piora ao respirar?",
+      "texto": "A dor é no peito ou na perna e piora quando respira?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Dói do lado direito do peito ao inspirar fundo, e a perna esquerda está mais inchada e dolorida há 3 dias."
+      "resposta": "Dói do lado direito do peito quando puxo o ar fundo, e a perna esquerda está mais inchada e dolorida há 3 dias."
     },
     {
-      "texto": "Usa anticoncepcional ou reposição hormonal?",
+      "texto": "Toma anticoncepcional ou hormônio da menopausa?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Usa terapia de reposição hormonal por via oral desde a menopausa."
+      "resposta": "Tomo hormônio da menopausa, em comprimido, desde que parei de menstruar."
     },
     {
-      "texto": "Tem tosse com sangue?",
+      "texto": "Tossiu com sangue?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Teve um pouco de sangue no catarro hoje de manhã."
+      "resposta": "Hoje de manhã saiu um pouco de sangue no catarro."
     },
     {
       "texto": "Teve febre alta ou tosse com catarro por dias?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem febre e sem tosse produtiva antes disso."
+      "resposta": "Não, antes disso eu não estava com febre nem com tosse com catarro."
     },
     {
-      "texto": "Tem dor no peito que piora com esforço?",
+      "texto": "A dor no peito piora quando faz esforço?",
       "custo": 2,
       "relevante": false,
-      "resposta": "A dor não tem relação com esforço, e sim com a respiração."
+      "resposta": "Não, ela não muda com esforço, só piora quando respiro."
     }
   ],
   "exameFisico": [

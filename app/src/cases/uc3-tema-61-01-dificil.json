@@ -55,46 +55,46 @@
   },
   "anamnese": [
     {
-      "texto": "Houve alguma picada de mosquito Aedes ou sintomas de febre com manchas na pele durante a gestação?",
+      "texto": "A mãe foi picada por mosquito Aedes ou teve febre com manchas na gravidez?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não notou picada de mosquito específica nem manchas na pele durante a gestação."
+      "resposta": "Não lembro de picada específica nem de manchas na pele na gravidez."
     },
     {
-      "texto": "A mãe fez o pré-natal completo com todas as sorologias em dia?",
+      "texto": "A mãe fez o pré-natal completo, com todos os exames de sangue?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sim, pré-natal completo, todas as sorologias de rotina vieram normais na época."
+      "resposta": "Fiz o pré-natal completo e todos os exames de rotina deram normais."
     },
     {
-      "texto": "A mãe teve algum episódio de mal-estar tipo gripal ou \"mononucleose\" durante a gestação?",
+      "texto": "A mãe teve algum mal-estar de gripe ou mononucleose durante a gravidez?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Teve um episódio de mal-estar com febre baixa e cansaço no segundo trimestre, achou que fosse só uma virose comum."
+      "resposta": "No segundo trimestre tive um mal-estar com febrinha e cansaço, mas achei que era uma virose comum."
     },
     {
-      "texto": "Tem gato em casa ou consome carne mal cozida com frequência?",
+      "texto": "Tem gato em casa ou a mãe come carne malpassada?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não tem gato em casa e evita carne mal passada."
+      "resposta": "Não tenho gato e evito carne malpassada."
     },
     {
-      "texto": "A mãe teve exantema (manchas vermelhas pelo corpo) durante a gestação?",
+      "texto": "A mãe teve manchas vermelhas pelo corpo na gravidez?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não teve nenhum exantema durante a gestação."
+      "resposta": "Não tive nenhuma mancha vermelha."
     },
     {
-      "texto": "O VDRL da mãe no pré-natal foi negativo?",
+      "texto": "O exame de sífilis (VDRL) da mãe no pré-natal deu negativo?",
       "custo": 2,
       "relevante": false,
-      "resposta": "VDRL da mãe negativo em todas as consultas de pré-natal."
+      "resposta": "Deu negativo em todas as consultas."
     },
     {
-      "texto": "A mãe viajou para área endêmica de Zika durante a gestação?",
+      "texto": "A mãe viajou pra lugar com Zika na gravidez?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não viajou para nenhuma área endêmica de Zika."
+      "resposta": "Não viajei pra nenhum lugar assim."
     }
   ],
   "exameFisico": [

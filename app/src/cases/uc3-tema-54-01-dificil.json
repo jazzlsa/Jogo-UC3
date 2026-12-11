@@ -55,46 +55,46 @@
   },
   "anamnese": [
     {
-      "texto": "Já fez cirurgia bariátrica ou tem alguma doença que cause má absorção intestinal?",
+      "texto": "O senhor fez cirurgia no estômago pra emagrecer ou tem doença que atrapalhe a absorção da comida?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Nunca fez cirurgia bariátrica e não tem doença disabsortiva conhecida."
+      "resposta": "Nunca fiz essa cirurgia e nunca me falaram que tenho problema pra absorver comida."
     },
     {
-      "texto": "Tem histórico de artrite reumatoide ou outra doença inflamatória crônica de longa data?",
+      "texto": "O senhor tem artrite ou outra doença inflamatória de longa data?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não tem histórico de artrite reumatoide ou doença inflamatória crônica."
+      "resposta": "Não, nunca tive."
     },
     {
-      "texto": "Tem histórico familiar de neuropatia progressiva ou problemas cardíacos?",
+      "texto": "Alguém da família teve formigamento nos pés ou problema no coração?",
       "custo": 2,
       "relevante": true,
-      "resposta": "O pai teve um quadro parecido de formigamento nos pés e problema no coração antes de falecer."
+      "resposta": "Meu pai tinha formigamento nos pés parecido e problema no coração antes de falecer."
     },
     {
-      "texto": "Notou perda de peso não intencional junto com esses sintomas?",
+      "texto": "Emagreceu sem querer junto com isso?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, emagreceu uns quilos sem motivo aparente nos últimos meses."
+      "resposta": "Emagreci uns quilos nos últimos meses sem motivo."
     },
     {
-      "texto": "Tem diabetes diagnosticada?",
+      "texto": "O senhor tem diabetes?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Não tem diagnóstico de diabetes, glicemia sempre foi normal."
+      "resposta": "Não, nunca tive diabetes. Minha glicose sempre foi normal."
     },
     {
-      "texto": "Tem episódios de diarreia alternando com prisão de ventre, ou tontura ao levantar rápido?",
+      "texto": "Tem fases de diarreia alternando com intestino preso, ou fica tonto quando levanta rápido?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, tem episódios de diarreia alternando com constipação, e sente tontura ao levantar rápido."
+      "resposta": "Tenho, sim. O intestino alterna entre diarreia e prisão, e fico tonto quando levanto rápido."
     },
     {
-      "texto": "Já teve diagnóstico de alguma gamopatia monoclonal ou mieloma?",
+      "texto": "Já falaram que o senhor tem alguma doença das proteínas do sangue ou mieloma?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Nunca teve diagnóstico de gamopatia monoclonal ou mieloma."
+      "resposta": "Nunca falaram nada disso."
     }
   ],
   "exameFisico": [

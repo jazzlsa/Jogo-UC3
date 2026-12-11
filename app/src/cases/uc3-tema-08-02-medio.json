@@ -55,40 +55,40 @@
   },
   "anamnese": [
     {
-      "texto": "Que tipo de infecções ele já teve ao longo da vida?",
+      "texto": "Que tipo de infecção ele já teve desde que nasceu?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Abscessos de pele recorrentes, uma pneumonia grave há 8 meses e agora esse novo quadro pulmonar."
+      "resposta": "Ele vive com abscesso na pele, teve uma pneumonia grave faz 8 meses e agora esse problema no pulmão de novo."
     },
     {
-      "texto": "Algum desses abscessos foi causado por fungo?",
+      "texto": "Algum desses abscessos deu por causa de fungo?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, um deles foi identificado como causado por Aspergillus."
+      "resposta": "Deu, sim. Um deles o exame disse que era um fungo chamado Aspergillus."
     },
     {
-      "texto": "Tem histórico familiar de imunodeficiência ou infecções graves em outros parentes?",
+      "texto": "Alguém da família teve muitas infecções ou problema de defesa?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Um tio materno teve infecções de repetição na infância também."
+      "resposta": "Um tio meu, irmão da minha mãe, também vivia com infecção quando era criança."
     },
     {
-      "texto": "Está com o calendário vacinal em dia?",
+      "texto": "As vacinas dele estão em dia?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sim, vacinas em dia conforme o calendário."
+      "resposta": "Estão, tudo em dia."
     },
     {
-      "texto": "Tem diarreia crônica ou dificuldade de ganho de peso?",
+      "texto": "Ele tem diarreia que não passa ou dificuldade pra ganhar peso?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não, o crescimento tem sido adequado apesar das infecções."
+      "resposta": "Não, ele cresce bem apesar das infecções."
     },
     {
-      "texto": "Tem histórico de alergias alimentares?",
+      "texto": "Ele tem alergia a alguma comida?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem histórico de alergias alimentares."
+      "resposta": "Não, não tem alergia."
     }
   ],
   "exameFisico": [

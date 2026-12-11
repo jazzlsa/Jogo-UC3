@@ -55,46 +55,46 @@
   },
   "anamnese": [
     {
-      "texto": "Teve febre alta, emagrecimento ou sudorese noturna associados a esses episódios?",
+      "texto": "Teve febre alta, emagreceu ou suou muito de noite nesses episódios?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem febre alta, emagrecimento ou sudorese noturna, só os sintomas urinários mesmo."
+      "resposta": "Não, só os sintomas do xixi mesmo."
     },
     {
-      "texto": "Tem histórico familiar de câncer renal?",
+      "texto": "Alguém da família teve câncer no rim?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem histórico familiar de câncer renal."
+      "resposta": "Não, ninguém."
     },
     {
-      "texto": "Há quanto tempo tem infecções urinárias de repetição?",
+      "texto": "Faz quanto tempo que tem infecção de urina repetida?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Mais de um ano, com vários episódios tratados com antibiótico ao longo desse tempo."
+      "resposta": "Mais de 1 ano, e já tratei várias vezes com antibiótico."
     },
     {
-      "texto": "Notou algum episódio de sangue na urina junto com a dor nas costas?",
+      "texto": "Já saiu sangue no xixi junto com a dor nas costas?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, notou um pouco de sangue na urina desde que a dor nas costas começou."
+      "resposta": "Saiu um pouco de sangue no xixi desde que a dor nas costas começou."
     },
     {
-      "texto": "Já teve diagnóstico de cálculo renal antes, e sabe de que tipo era?",
+      "texto": "Já falaram que o senhor tinha pedra no rim?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Já foi informado que tinha \"uma pedrinha\" no rim há uns dois anos, mas nunca soube o tipo exato."
+      "resposta": "Há uns 2 anos falaram que eu tinha uma pedrinha no rim, mas nunca me disseram de que tipo."
     },
     {
-      "texto": "Tem hábito alimentar rico em alimentos com muito oxalato (espinafre, chocolate, castanhas)?",
+      "texto": "Come muito espinafre, chocolate ou castanhas?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não tem esse hábito alimentar em excesso."
+      "resposta": "Não, não costumo comer muito disso."
     },
     {
-      "texto": "Essa dor lombar atual é do tipo cólica, que vai e volta em ondas?",
+      "texto": "A dor nas costas agora é tipo cólica, que vai e volta?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, é uma dor em cólica, que piora e melhora em ondas."
+      "resposta": "É, sim. Piora e melhora em ondas."
     }
   ],
   "exameFisico": [

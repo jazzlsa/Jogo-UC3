@@ -55,46 +55,46 @@
   },
   "anamnese": [
     {
-      "texto": "Há quanto tempo os sintomas estão presentes de forma contínua, sem melhora completa entre eles?",
+      "texto": "Há quanto tempo isso está acontecendo, sem melhorar totalmente?",
       "custo": 2,
       "relevante": true,
-      "resposta": "A mãe conta que começou devagar há cerca de 8 meses e nunca melhorou completamente."
+      "resposta": "Começou devagar faz uns 8 meses e nunca melhorou de verdade."
     },
     {
-      "texto": "Uso de maconha, cocaína, anfetaminas ou outras substâncias?",
+      "texto": "Ele usa maconha, cocaína ou outra droga?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Nega uso de qualquer substância."
+      "resposta": "Ele diz que não usa nada."
     },
     {
-      "texto": "Já teve períodos de humor muito elevado, energia excessiva ou insônia sem se sentir cansado?",
+      "texto": "Ele já teve fases de muita energia, sem dormir e sem ficar cansado?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Nunca teve períodos assim, o humor sempre foi mais retraído, nunca eufórico."
+      "resposta": "Nunca teve. Ele sempre foi mais fechado, nunca animado demais."
     },
     {
-      "texto": "Tem histórico familiar de transtornos psiquiátricos?",
+      "texto": "Alguém da família teve problema psiquiátrico?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Um tio paterno teve um diagnóstico psiquiátrico parecido, mas nunca foi bem detalhado pela família."
+      "resposta": "Um tio do lado do pai teve algo parecido, mas a família nunca explicou direito."
     },
     {
-      "texto": "Pode descrever o conteúdo específico do que ele acredita estar acontecendo?",
+      "texto": "O que ele acha que está acontecendo?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Acredita que os vizinhos instalaram câmeras pra vigiá-lo e comentam sobre ele pelas paredes."
+      "resposta": "Ele acha que os vizinhos colocaram câmeras pra vigiar ele e que ficam falando dele pelas paredes."
     },
     {
-      "texto": "Ele fala sozinho ou parece responder a vozes que mais ninguém escuta?",
+      "texto": "Ele fala sozinho ou parece responder a vozes que ninguém escuta?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, às vezes é visto conversando sozinho no quarto, como se estivesse respondendo a alguém."
+      "resposta": "Às vezes a gente vê ele conversando sozinho no quarto, como se estivesse respondendo alguém."
     },
     {
-      "texto": "Tem histórico de trauma cranioencefálico recente?",
+      "texto": "Ele sofreu alguma pancada forte na cabeça?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem histórico de trauma cranioencefálico."
+      "resposta": "Não, nenhuma pancada na cabeça."
     }
   ],
   "exameFisico": [

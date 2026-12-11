@@ -55,34 +55,34 @@
   },
   "anamnese": [
     {
-      "texto": "Vocês usam aquecedor a gás, lareira ou algum motor funcionando dentro de casa ou em ambiente fechado?",
+      "texto": "Vocês usam aquecedor a gás, lareira ou algum motor ligado dentro de casa?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, ligaram um aquecedor a gás no quarto à noite, com a janela fechada por causa do frio."
+      "resposta": "Usamos. Ligamos um aquecedor a gás no quarto à noite, com a janela fechada por causa do frio."
     },
     {
-      "texto": "Os sintomas melhoram quando ela sai de casa ou vai pra um ambiente ventilado?",
+      "texto": "Melhora quando a senhora sai de casa ou fica num lugar com ar fresco?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, notou que os sintomas melhoraram um pouco assim que saiu de casa pra vir à consulta."
+      "resposta": "Melhorou um pouco assim que saí de casa pra vir aqui."
     },
     {
-      "texto": "Comeram algum alimento em comum recentemente que pudesse estar contaminado?",
+      "texto": "Vocês comeram alguma coisa igual nos últimos dias?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Comeram coisas diferentes nos últimos dias, sem alimento em comum suspeito."
+      "resposta": "Não, cada um comeu uma coisa nesses dias, nada em comum."
     },
     {
-      "texto": "Teve contato recente com alguém com sintomas respiratórios ou gastrointestinais?",
+      "texto": "Teve contato com alguém doente, com tosse ou diarreia?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não teve contato conhecido com ninguém doente."
+      "resposta": "Não, não vi ninguém doente."
     },
     {
-      "texto": "Essa dor de cabeça tem características de enxaqueca (latejante, de um lado só, com aura)?",
+      "texto": "A dor de cabeça é tipo enxaqueca, latejando de um lado só?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não, é uma dor mais difusa pela cabeça toda, sem aura."
+      "resposta": "Não, é uma dor na cabeça toda, sem pulsar e sem luzinhas na vista."
     }
   ],
   "exameFisico": [

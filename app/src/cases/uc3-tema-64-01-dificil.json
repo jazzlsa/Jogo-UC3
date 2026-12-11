@@ -55,46 +55,46 @@
   },
   "anamnese": [
     {
-      "texto": "Tem histórico de dor abdominal recorrente com fezes com sangue?",
+      "texto": "Já teve dor de barriga que volta ou fezes com sangue?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem dor abdominal recorrente ou sangue nas fezes."
+      "resposta": "Não, nada disso."
     },
     {
-      "texto": "Tem histórico de doença hepática crônica conhecida?",
+      "texto": "O senhor tem alguma doença no fígado?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem histórico de doença hepática crônica."
+      "resposta": "Não, nunca tive."
     },
     {
-      "texto": "Há quanto tempo está tossindo com sangue, e como isso evoluiu?",
+      "texto": "Há quanto tempo tosse com sangue e como foi evoluindo?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Começou há cinco dias, piorando progressivamente, com quantidade de sangue cada vez maior."
+      "resposta": "Começou faz 5 dias e foi piorando. A cada dia sai mais sangue."
     },
     {
-      "texto": "Notou diminuição na quantidade de urina ou inchaço no corpo?",
+      "texto": "Notou que está urinando menos ou com inchaço no corpo?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, a urina diminuiu bastante nos últimos dias, e notou inchaço leve nas pernas."
+      "resposta": "Estou urinando bem menos nos últimos dias e as pernas ficaram um pouco inchadas."
     },
     {
-      "texto": "É fumante?",
+      "texto": "O senhor fuma?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Fumante há 15 anos."
+      "resposta": "Fumo há 15 anos."
     },
     {
-      "texto": "Teve manchas vermelhas no rosto (em asa de borboleta) ou dor nas articulações?",
+      "texto": "Teve manchas vermelhas no rosto ou dor nas juntas?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem manchas no rosto ou dor articular."
+      "resposta": "Não, sem manchas no rosto e sem dor nas juntas."
     },
     {
-      "texto": "Tem sinusite crônica ou já teve alguma deformidade no nariz?",
+      "texto": "Tem sinusite crônica ou já teve o nariz deformado?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem sinusite crônica ou deformidade nasal."
+      "resposta": "Não, nunca tive sinusite crônica nem nada no nariz."
     }
   ],
   "exameFisico": [

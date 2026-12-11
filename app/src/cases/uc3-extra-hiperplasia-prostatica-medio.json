@@ -58,37 +58,37 @@
       "texto": "Como é o jato e quantas vezes levanta à noite?",
       "custo": 2,
       "relevante": true,
-      "resposta": "O jato é fraco e entrecortado, e acorda três vezes por noite para urinar."
+      "resposta": "O jato é fraco, sai quebrado, e acordo 3 vezes por noite pra urinar."
     },
     {
       "texto": "Sente que a bexiga esvazia por completo?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sente que sobra urina e volta ao banheiro logo depois."
+      "resposta": "Sinto que sobra xixi e volto ao banheiro logo depois."
     },
     {
-      "texto": "Teve sangue na urina, febre ou dor ao urinar?",
+      "texto": "Teve sangue no xixi, febre ou dor ao urinar?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sem sangue, sem febre e sem dor ao urinar."
+      "resposta": "Não, sem sangue, sem febre e sem dor."
     },
     {
-      "texto": "Usa remédios para alergia ou para o resfriado?",
+      "texto": "Toma remédio pra alergia ou pra resfriado?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Não usa descongestionantes nem anti-histamínicos."
+      "resposta": "Não, nenhum desses."
     },
     {
-      "texto": "Tem dor nas costas ou perda de peso?",
+      "texto": "Tem dor nas costas ou emagreceu?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem dor óssea e sem perda de peso."
+      "resposta": "Não, nem dor nos ossos nem perda de peso."
     },
     {
       "texto": "Tem tosse ou falta de ar?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não tem."
+      "resposta": "Não."
     }
   ],
   "exameFisico": [

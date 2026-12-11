@@ -55,40 +55,40 @@
   },
   "anamnese": [
     {
-      "texto": "Como começou a lesão no dedo?",
+      "texto": "Como começou a ferida no dedo?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Há duas semanas surgiu uma bolha pequena por um sapato apertado, que ele não percebeu, e depois escureceu."
+      "resposta": "Faz 2 semanas apareceu uma bolha pequena de um sapato apertado, que eu nem percebi, e depois escureceu."
     },
     {
       "texto": "Há quanto tempo tem diabetes e como é o controle?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Tem diabetes há 18 anos, com glicemias sempre acima de 200 mg/dL e uso irregular da insulina."
+      "resposta": "Tenho diabetes há 18 anos, sempre com o açúcar acima de 200, e tomo a insulina de forma irregular."
     },
     {
-      "texto": "Sente dor na lesão ou nas pernas ao caminhar?",
+      "texto": "Sente dor na ferida ou nas pernas quando anda?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Não sente dor na lesão, mas as panturrilhas doem depois de andar 100 metros e melhoram parando."
+      "resposta": "Na ferida eu não sinto dor, mas as panturrilhas doem depois de andar uns 100 metros e melhoram quando eu paro."
     },
     {
-      "texto": "Fuma?",
+      "texto": "O senhor fuma?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Fuma um maço e meio por dia há 40 anos."
+      "resposta": "Fumo um maço e meio por dia há 40 anos."
     },
     {
-      "texto": "Tem febre, calafrios ou prostração?",
+      "texto": "Teve febre, calafrio ou ficou muito fraco?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Teve febre ontem à noite e está mais fraco."
+      "resposta": "Tive febre ontem à noite e estou mais fraco."
     },
     {
       "texto": "Tem dor no peito ou falta de ar?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não tem."
+      "resposta": "Não."
     }
   ],
   "exameFisico": [

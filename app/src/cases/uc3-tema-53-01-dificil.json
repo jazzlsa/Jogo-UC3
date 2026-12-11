@@ -55,52 +55,52 @@
   },
   "anamnese": [
     {
-      "texto": "Tem tosse com escarro purulento abundante, tipo pneumonia bacteriana comum?",
+      "texto": "Ele tem tosse com muito catarro amarelo, como numa pneumonia comum?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Tem uma tosse leve, sem escarro purulento abundante."
+      "resposta": "Não, a tosse é leve e sem muito catarro."
     },
     {
-      "texto": "Notou sangramento espontâneo de gengiva ou nariz, ou palidez importante?",
+      "texto": "Ele tem sangramento no nariz ou na gengiva, ou está muito pálido?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem sangramentos espontâneos e sem palidez importante."
+      "resposta": "Não, sem sangramento e sem palidez forte."
     },
     {
-      "texto": "O que ele costuma fazer quando visita a zona rural, mexe com terra, plantação ou animais?",
+      "texto": "O que ele faz quando vai pra roça? Mexe com terra, plantação ou animais?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Ajuda o avô a cuidar da horta e mexe bastante com terra quando está lá."
+      "resposta": "Ele ajuda o avô na horta e mexe bastante com terra quando está lá."
     },
     {
-      "texto": "Ele já fez algum tratamento antes de chegar até aqui, e como respondeu?",
+      "texto": "Ele já fez algum tratamento antes de chegar aqui? Como foi?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Fez biópsia num outro hospital, foi iniciado tratamento de quimioterapia presumindo linfoma, mas ele piorou, com aumento da distensão abdominal e dor, precisando de UTI."
+      "resposta": "Em outro hospital fizeram uma biópsia e começaram quimioterapia, achando que era linfoma. Mas ele piorou, a barriga inchou mais, com dor, e foi pra UTI."
     },
     {
-      "texto": "Teve tosse ou sintomas respiratórios junto com a febre?",
+      "texto": "Ele tem tossido ou tido sintoma respiratório com a febre?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Não teve tosse ou sintomas respiratórios relevantes."
+      "resposta": "Não, quase sem tosse."
     },
     {
-      "texto": "Teve contato conhecido com alguém com tuberculose?",
+      "texto": "Ele teve contato com alguém com tuberculose?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Não teve contato conhecido com tuberculose."
+      "resposta": "Não que a gente saiba."
     },
     {
-      "texto": "Perdeu peso nesses dois meses?",
+      "texto": "Ele perdeu peso nesses dois meses?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, perda de peso perceptível nesse período."
+      "resposta": "Perdeu, deu pra ver que está mais magro."
     },
     {
-      "texto": "Teve picada de inseto ou contato com cães doentes na região rural?",
+      "texto": "Ele foi picado por inseto ou mexeu com cachorro doente no interior?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não notaram picada de inseto específica nem contato com cães doentes."
+      "resposta": "Não vimos picada específica nem contato com cachorro doente."
     }
   ],
   "exameFisico": [

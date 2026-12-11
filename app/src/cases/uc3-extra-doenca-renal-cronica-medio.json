@@ -55,40 +55,40 @@
   },
   "anamnese": [
     {
-      "texto": "Tem diabetes ou hipertensão há quanto tempo e como faz o tratamento?",
+      "texto": "Há quanto tempo o senhor tem diabetes e pressão alta? Como trata?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Diabético há 22 anos e hipertenso há 25. Usa insulina e anlodipino sem acompanhamento regular."
+      "resposta": "Tenho diabetes há 22 anos e pressão alta há 25. Uso insulina e anlodipino, mas sem acompanhar direito com médico."
     },
     {
-      "texto": "Como está a urina, o apetite e a coceira?",
+      "texto": "Como estão o xixi, o apetite e a coceira?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Urina muito pouco, sem apetite, com náuseas e coceira intensa que piora à noite."
+      "resposta": "Faço muito pouco xixi, estou sem fome, com enjoo e uma coceira forte, pior à noite."
     },
     {
-      "texto": "Já foi avisado de que a creatinina estava alta?",
+      "texto": "Já avisaram que o exame dos rins estava alterado?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Há dois anos disseram que a creatinina estava em 3, mas não voltou ao nefrologista."
+      "resposta": "Há 2 anos falaram que a creatinina estava em 3, mas nunca voltei no médico dos rins."
     },
     {
-      "texto": "Usa anti-inflamatórios ou fez exame com contraste recentemente?",
+      "texto": "Toma anti-inflamatório ou fez exame com contraste recentemente?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não usa anti-inflamatório e não fez exame com contraste."
+      "resposta": "Não tomo anti-inflamatório e não fiz exame com contraste."
     },
     {
-      "texto": "Teve diarreia, vômitos ou sangramento nos últimos dias?",
+      "texto": "Teve diarreia, vômito ou sangramento nos últimos dias?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem diarreia nem sangramento. Os vômitos são só os enjoos de manhã."
+      "resposta": "Não tive diarreia nem sangramento. Só o enjoo de manhã, que às vezes vira vômito."
     },
     {
-      "texto": "Percebeu inchaço ou falta de ar ao deitar?",
+      "texto": "Notou inchaço ou falta de ar quando deita?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Pés inchados e um pouco de falta de ar ao deitar."
+      "resposta": "Os pés estão inchados e sinto um pouco de falta de ar quando deito."
     }
   ],
   "exameFisico": [

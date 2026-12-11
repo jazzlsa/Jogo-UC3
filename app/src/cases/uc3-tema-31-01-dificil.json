@@ -55,46 +55,46 @@
   },
   "anamnese": [
     {
-      "texto": "Já teve infecções recorrentes por outros vírus comuns (herpes labial, resfriados frequentes)?",
+      "texto": "Ele costuma ter herpes na boca ou resfriado toda hora?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Nada fora do comum, infecções virais leves na frequência esperada."
+      "resposta": "Não, fica gripado e com virose leve só o normal."
     },
     {
-      "texto": "Teve exposição a viagens para área endêmica de HIV com comportamento de risco?",
+      "texto": "Ele já teve algum contato de risco pra HIV?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem exposição de risco para HIV."
+      "resposta": "Não, nunca teve risco."
     },
     {
-      "texto": "Quantos episódios de infecção meningocócica confirmada ele já teve?",
+      "texto": "Quantas vezes ele já teve meningite por esse germe confirmada?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Esse é o segundo episódio confirmado em dois anos."
+      "resposta": "Essa é a segunda vez em dois anos."
     },
     {
-      "texto": "Tem histórico familiar de infecção meningocócica recorrente?",
+      "texto": "Alguém da família já teve meningite por esse germe mais de uma vez?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Um primo também já teve dois episódios de infecção meningocócica na infância."
+      "resposta": "Um primo dele também teve 2 vezes quando era criança."
     },
     {
-      "texto": "Já teve episódios de inchaço no rosto ou lábios sem urticária, mesmo que rápidos?",
+      "texto": "Ele já teve inchaço no rosto ou nos lábios sem ser alergia, mesmo rápido?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Nunca teve nada parecido com inchaço facial."
+      "resposta": "Nunca teve nada assim."
     },
     {
-      "texto": "Já fez esplenectomia ou tem baço removido por algum motivo?",
+      "texto": "Ele tirou o baço alguma vez?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Nunca fez esplenectomia, o baço está intacto."
+      "resposta": "Nunca tirou, o baço dele é inteiro."
     },
     {
-      "texto": "Já tinha tomado vacina meningocócica antes do primeiro episódio?",
+      "texto": "Tinha tomado a vacina da meningite antes do primeiro episódio?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, estava com a vacinação de rotina em dia antes do primeiro episódio."
+      "resposta": "Tinha sim, as vacinas de rotina estavam todas em dia."
     }
   ],
   "exameFisico": [

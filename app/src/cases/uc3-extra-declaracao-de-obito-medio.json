@@ -55,40 +55,40 @@
   },
   "anamnese": [
     {
-      "texto": "Qual foi o motivo da internação e como foi a evolução?",
+      "texto": "Por que ele estava internado e como foi a evolução?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Internado há 11 dias com pneumonia grave por COVID-19. Evoluiu com insuficiência respiratória, foi intubado no sexto dia, com síndrome do desconforto respiratório agudo, e parou o coração hoje cedo."
+      "resposta": "Estava internado havia 11 dias com pneumonia grave por COVID. Piorou da respiração, foi intubado no 6º dia e o coração parou hoje cedo."
     },
     {
-      "texto": "Quais doenças prévias ele tinha?",
+      "texto": "Que doenças ele tinha antes?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Hipertensão arterial e diabetes tipo 2 há mais de 15 anos, em uso de medicação."
+      "resposta": "Pressão alta e diabetes há mais de 15 anos, tratados com remédio."
     },
     {
-      "texto": "Houve queda, trauma, suspeita de violência ou intoxicação?",
+      "texto": "Teve queda, pancada, suspeita de violência ou envenenamento?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Não. Estava internado desde a chegada, sem qualquer evento externo suspeito."
+      "resposta": "Não. Ele estava internado desde que chegou, sem nenhum acidente ou coisa suspeita."
     },
     {
-      "texto": "Havia médico assistente acompanhando o caso?",
+      "texto": "Algum médico acompanhava o caso dele?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, a equipe da enfermaria acompanhava diariamente, com evolução em prontuário."
+      "resposta": "Acompanhava, sim. A equipe da enfermaria o via todo dia e anotava no prontuário."
     },
     {
-      "texto": "Ele fumava ou usava álcool?",
+      "texto": "Ele fumava ou bebia?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Ex-fumante, parou há dez anos. Não bebia."
+      "resposta": "Era ex-fumante, parou há 10 anos. Não bebia."
     },
     {
-      "texto": "A família tem plano funerário?",
+      "texto": "A família já decidiu sobre o funeral?",
       "custo": 2,
       "relevante": false,
-      "resposta": "A família ainda não decidiu esse ponto."
+      "resposta": "Ainda não decidiram."
     }
   ],
   "exameFisico": [

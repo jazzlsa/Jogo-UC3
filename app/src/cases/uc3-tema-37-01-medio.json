@@ -55,40 +55,40 @@
   },
   "anamnese": [
     {
-      "texto": "Ele consegue andar e se movimentar normalmente, ou prefere ficar bem parado?",
+      "texto": "Ele consegue andar e se mexer normal ou prefere ficar bem parado?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Prefere ficar bem quieto, evita qualquer movimento porque piora a dor."
+      "resposta": "Prefere ficar quieto, porque qualquer movimento piora a dor."
     },
     {
-      "texto": "A febre ainda está presente ou já melhorou?",
+      "texto": "A febre ainda está presente ou já passou?",
       "custo": 2,
       "relevante": true,
-      "resposta": "A febre alta do início já passou, agora fica só um pouco quente, sem calafrio."
+      "resposta": "A febre alta do começo passou. Agora fica só um pouco quente, sem calafrio."
     },
     {
-      "texto": "Ele mesmo notou algum \"caroço\" ou massa na região?",
+      "texto": "Você percebeu algum caroço no local?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, sente uma massa firme e um pouco dolorida do lado direito da barriga."
+      "resposta": "Sinto um caroço duro e meio dolorido do lado direito da barriga."
     },
     {
-      "texto": "Teve perda de peso importante ou diarreia crônica nos últimos meses?",
+      "texto": "Emagreceu bastante ou teve diarreia por meses?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem perda de peso importante ou diarreia crônica prévia."
+      "resposta": "Não, não emagreci e nunca tive diarreia por muito tempo."
     },
     {
-      "texto": "Tem histórico familiar de câncer intestinal?",
+      "texto": "Alguém da família teve câncer de intestino?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem histórico familiar de câncer intestinal conhecido."
+      "resposta": "Não, que eu saiba ninguém."
     },
     {
-      "texto": "Tem histórico de doença inflamatória intestinal na família?",
+      "texto": "Alguém da família tem doença inflamatória do intestino, como Crohn?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não, sem histórico familiar de doença inflamatória intestinal."
+      "resposta": "Não, ninguém."
     }
   ],
   "exameFisico": [

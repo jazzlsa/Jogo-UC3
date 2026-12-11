@@ -12,11 +12,36 @@
   },
   "queixa_principal": "A esposa relata: “Doutor, ele está muito agitado, fica com muita saliva na boca, e quando a gente oferece água ele tem um espasmo horrível e recusa beber, parece que tem medo da água.”",
   "sinais_vitais": [
-    { "l": "PA", "v": "128/82", "u": "mmHg", "flag": false },
-    { "l": "FC", "v": "112", "u": "bpm", "flag": true },
-    { "l": "Tax", "v": "38.6", "u": "°C", "flag": true },
-    { "l": "FR", "v": "24", "u": "irpm", "flag": true },
-    { "l": "SpO₂", "v": "96", "u": "%", "flag": false }
+    {
+      "l": "PA",
+      "v": "128/82",
+      "u": "mmHg",
+      "flag": false
+    },
+    {
+      "l": "FC",
+      "v": "112",
+      "u": "bpm",
+      "flag": true
+    },
+    {
+      "l": "Tax",
+      "v": "38.6",
+      "u": "°C",
+      "flag": true
+    },
+    {
+      "l": "FR",
+      "v": "24",
+      "u": "irpm",
+      "flag": true
+    },
+    {
+      "l": "SpO₂",
+      "v": "96",
+      "u": "%",
+      "flag": false
+    }
   ],
   "burns": {
     "abertura": "Homem de 29 anos, agitação, hipersalivação e espasmo ao tentar beber água. Antes de pensar em abstinência ou convulsão, pergunta se ele teve contato com algum animal nas últimas semanas ou meses.",
@@ -29,40 +54,150 @@
     ]
   },
   "anamnese": [
-    { "texto": "Usou alguma droga psicoativa recentemente, como estimulantes ou alucinógenos?", "custo": 2, "relevante": false, "resposta": "Não usou nenhuma droga psicoativa recentemente." },
-    { "texto": "Teve febre alta com rigidez de nuca antes desses sintomas começarem?", "custo": 2, "relevante": false, "resposta": "Sem febre alta ou rigidez de nuca antes desse quadro." },
-    { "texto": "Ele teve alguma mordida, arranhão ou contato com morcego, cão ou gato nas últimas semanas ou meses?", "custo": 2, "relevante": true, "resposta": "Foi mordido por um cão de rua há cerca de dois meses, na perna, e não procurou atendimento médico na hora." },
-    { "texto": "Recebeu vacina ou soro antirrábico depois dessa mordida?", "custo": 2, "relevante": true, "resposta": "Não recebeu nenhuma vacina ou soro depois da mordida." },
-    { "texto": "Tem histórico de uso pesado de álcool com parada recente?", "custo": 2, "relevante": false, "resposta": "Não tem histórico de uso pesado de álcool." },
-    { "texto": "Teve algum trauma recente com ferimento sujo (fator de risco pra tétano)?", "custo": 2, "relevante": false, "resposta": "Sem ferimento recente além da mordida antiga já cicatrizada." },
-    { "texto": "Tem alucinações ou mudanças bruscas de comportamento?", "custo": 2, "relevante": true, "resposta": "Sim, tem períodos de agitação intensa alternando com momentos de maior calma, e relata ver coisas que não existem." }
+    {
+      "texto": "Ele usou alguma droga recentemente?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não, ele não usou nenhuma droga."
+    },
+    {
+      "texto": "Ele teve febre alta e pescoço duro antes disso?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não, antes disso ele não teve febre alta nem pescoço duro."
+    },
+    {
+      "texto": "Ele foi mordido ou arranhado por cachorro, gato ou morcego nas últimas semanas?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Foi mordido na perna por um cachorro de rua há uns 2 meses, e não procurou atendimento na hora."
+    },
+    {
+      "texto": "Ele tomou vacina ou soro depois da mordida?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Não tomou nenhuma vacina nem soro."
+    },
+    {
+      "texto": "Ele bebia muito e parou de repente?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não, ele não bebe muito."
+    },
+    {
+      "texto": "Ele teve algum ferimento sujo recente?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não, só aquela mordida antiga, que já cicatrizou."
+    },
+    {
+      "texto": "Ele tem alucinações ou muda de comportamento de repente?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Tem, sim. Fica muito agitado, depois mais calmo, e diz que vê coisas que não existem."
+    }
   ],
   "exameFisico": [
-    { "texto": "Observação da reação ao oferecer água ou sentir uma corrente de ar no rosto", "custo": 3, "relevante": true, "resposta": "Espasmo intenso da musculatura da garganta ao tentar beber água, e reação semelhante ao sentir vento no rosto (aerofobia)." },
-    { "texto": "Avaliação de salivação", "custo": 3, "relevante": true, "resposta": "Hipersalivação importante, dificuldade de deglutir a própria saliva." },
-    { "texto": "Avaliação de rigidez muscular e trismo (mandíbula travada)", "custo": 3, "relevante": true, "resposta": "Sem trismo ou rigidez muscular generalizada, diferente do que se esperaria em tétano." },
-    { "texto": "Avaliação de nível de consciência", "custo": 3, "relevante": false, "resposta": "Alterna entre períodos de agitação e de relativa lucidez." },
-    { "texto": "Avaliação de icterícia", "custo": 3, "relevante": false, "resposta": "Ausente." }
+    {
+      "texto": "Observação da reação ao oferecer água ou sentir uma corrente de ar no rosto",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Espasmo intenso da musculatura da garganta ao tentar beber água, e reação semelhante ao sentir vento no rosto (aerofobia)."
+    },
+    {
+      "texto": "Avaliação de salivação",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Hipersalivação importante, dificuldade de deglutir a própria saliva."
+    },
+    {
+      "texto": "Avaliação de rigidez muscular e trismo (mandíbula travada)",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Sem trismo ou rigidez muscular generalizada, diferente do que se esperaria em tétano."
+    },
+    {
+      "texto": "Avaliação de nível de consciência",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Alterna entre períodos de agitação e de relativa lucidez."
+    },
+    {
+      "texto": "Avaliação de icterícia",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Ausente."
+    }
   ],
   "hipoteses": [
-    { "texto": "Raiva", "correta": true },
-    { "texto": "Tétano", "correta": false },
-    { "texto": "Encefalite herpética", "correta": false },
-    { "texto": "Delirium tremens (abstinência alcoólica)", "correta": false },
-    { "texto": "Intoxicação por substância psicoativa", "correta": false },
-    { "texto": "Meningite bacteriana", "correta": false }
+    {
+      "texto": "Raiva",
+      "correta": true
+    },
+    {
+      "texto": "Tétano",
+      "correta": false
+    },
+    {
+      "texto": "Encefalite herpética",
+      "correta": false
+    },
+    {
+      "texto": "Delirium tremens (abstinência alcoólica)",
+      "correta": false
+    },
+    {
+      "texto": "Intoxicação por substância psicoativa",
+      "correta": false
+    },
+    {
+      "texto": "Meningite bacteriana",
+      "correta": false
+    }
   ],
   "exames": [
-    { "texto": "Pesquisa de corpúsculos de Negri/imunofluorescência direta em biópsia de pele da nuca (folículo piloso)", "custo": 16, "relevante": true, "resposta": "Positiva para antígeno do vírus da raiva." },
-    { "texto": "PCR para o vírus da raiva em saliva e líquor", "custo": 16, "relevante": true, "resposta": "Positivo para RNA do vírus da raiva." },
-    { "texto": "Sorologia para raiva (anticorpos)", "custo": 12, "relevante": true, "resposta": "Ainda não reagente nessa fase, já que a resposta imune humoral costuma ser tardia ou insuficiente na raiva." },
-    { "texto": "Tomografia de crânio", "custo": 14, "relevante": false, "resposta": "Sem alterações específicas." }
+    {
+      "texto": "Pesquisa de corpúsculos de Negri/imunofluorescência direta em biópsia de pele da nuca (folículo piloso)",
+      "custo": 16,
+      "relevante": true,
+      "resposta": "Positiva para antígeno do vírus da raiva."
+    },
+    {
+      "texto": "PCR para o vírus da raiva em saliva e líquor",
+      "custo": 16,
+      "relevante": true,
+      "resposta": "Positivo para RNA do vírus da raiva."
+    },
+    {
+      "texto": "Sorologia para raiva (anticorpos)",
+      "custo": 12,
+      "relevante": true,
+      "resposta": "Ainda não reagente nessa fase, já que a resposta imune humoral costuma ser tardia ou insuficiente na raiva."
+    },
+    {
+      "texto": "Tomografia de crânio",
+      "custo": 14,
+      "relevante": false,
+      "resposta": "Sem alterações específicas."
+    }
   ],
   "condutas": [
-    { "texto": "Suporte intensivo em isolamento, notificar e fazer profilaxia dos contatos", "correta": true },
-    { "texto": "Administrar soro antitetânico, desbridar o ferimento antigo e internar em ambiente silencioso", "correta": false },
-    { "texto": "Iniciar aciclovir venoso e internar em enfermaria comum, tratando como encefalite herpética", "correta": false },
-    { "texto": "Iniciar benzodiazepínico isolado, tratando como abstinência alcoólica", "correta": false }
+    {
+      "texto": "Suporte intensivo em isolamento, notificar e fazer profilaxia dos contatos",
+      "correta": true
+    },
+    {
+      "texto": "Administrar soro antitetânico, desbridar o ferimento antigo e internar em ambiente silencioso",
+      "correta": false
+    },
+    {
+      "texto": "Iniciar aciclovir venoso e internar em enfermaria comum, tratando como encefalite herpética",
+      "correta": false
+    },
+    {
+      "texto": "Iniciar benzodiazepínico isolado, tratando como abstinência alcoólica",
+      "correta": false
+    }
   ],
   "explicacao": "O vírus da raiva, após inoculado pela saliva de um animal mordedor, se replica localmente e depois viaja de forma retrógrada pelos nervos periféricos até o sistema nervoso central, um processo que pode levar semanas a meses, período de incubação silenciosa em que o hospedeiro permanece assintomático e a resposta imune humoral muitas vezes ainda não se desenvolveu, explicando por que a sorologia pode vir negativa mesmo com a doença já estabelecida. A hidrofobia (espasmo ao tentar engolir água) e a aerofobia são achados praticamente patognomônicos, e a ausência de trismo/rigidez generalizada ajuda a descartar tétano. A ausência de profilaxia pós-exposição adequada após a mordida (vacina e, se indicado, soro antirrábico) permitiu a progressão para a forma sintomática, que é quase universalmente fatal, tornando essencial o cuidado de suporte e, principalmente, a profilaxia imediata de qualquer outra pessoa com exposição de risco ao mesmo animal."
 }

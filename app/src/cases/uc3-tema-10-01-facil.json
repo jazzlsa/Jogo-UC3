@@ -55,46 +55,46 @@
   },
   "anamnese": [
     {
-      "texto": "Tem histórico de sangramento menstrual intenso ou dieta pobre em ferro?",
+      "texto": "Sua menstruação desce muito ou a sua alimentação é pobre em carne e feijão?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Ciclo menstrual normal e dieta variada, sem restrição de ferro."
+      "resposta": "Minha menstruação é normal e como de tudo, sem restrição."
     },
     {
-      "texto": "Há quanto tempo esses sintomas vêm aparecendo?",
+      "texto": "Há quanto tempo está assim?",
       "custo": 2,
       "relevante": true,
-      "resposta": "De forma bem gradual, ao longo dos últimos 6 meses."
+      "resposta": "Foi aparecendo aos poucos, nos últimos 6 meses."
     },
     {
-      "texto": "Notou queda de cabelo ou unhas quebradiças?",
+      "texto": "O cabelo está caindo ou as unhas quebrando?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, o cabelo está caindo mais que o normal e as unhas ficaram fracas."
+      "resposta": "Está, sim. O cabelo cai mais do que antes e as unhas ficaram fracas."
     },
     {
-      "texto": "Tem alteração no ciclo menstrual?",
+      "texto": "A menstruação mudou?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, os ciclos ficaram mais irregulares e o fluxo mais intenso."
+      "resposta": "Mudou. Está desregulada e o sangramento ficou mais forte."
     },
     {
-      "texto": "Tem histórico familiar de doença de tireoide?",
+      "texto": "Alguém da família tem problema de tireoide?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, a mãe tem hipotireoidismo e faz uso de medicação."
+      "resposta": "Minha mãe tem a tireoide fraca e toma remédio."
     },
     {
-      "texto": "Teve alguma infecção recente ou uso de contraste iodado?",
+      "texto": "Teve alguma infecção ou fez exame com contraste ultimamente?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não, nenhum dos dois."
+      "resposta": "Não, nenhuma das duas coisas."
     },
     {
-      "texto": "Teve contato com fezes de gato ou consumiu carne mal passada?",
+      "texto": "Teve contato com fezes de gato ou comeu carne malpassada?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não, sem esse tipo de exposição."
+      "resposta": "Não, nada disso."
     }
   ],
   "exameFisico": [

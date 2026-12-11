@@ -55,40 +55,40 @@
   },
   "anamnese": [
     {
-      "texto": "Como estava a força e a fala dele durante esse intervalo em que ficou bem, antes de piorar de novo?",
+      "texto": "Como estavam a fala e a força dele nesse período em que ficou bem?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Durante esse intervalo a força e a fala estavam completamente normais, só que agora ele está com dificuldade pra mexer o braço esquerdo."
+      "resposta": "Nesse tempo ele falava e se mexia normal. Só que agora tá com dificuldade pra mexer o braço esquerdo."
     },
     {
-      "texto": "Teve algum vômito nesse intervalo?",
+      "texto": "Ele vomitou nesse intervalo?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, vomitou uma vez pouco antes de ficar mais sonolento."
+      "resposta": "Vomitou uma vez, pouco antes de ficar mais sonolento."
     },
     {
-      "texto": "Estava usando capacete no momento do acidente?",
+      "texto": "Ele estava de capacete na hora do acidente?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sim, estava de capacete, que ficou visivelmente rachado."
+      "resposta": "Estava, e o capacete ficou rachado."
     },
     {
-      "texto": "Ele usa algum anticoagulante ou tem doença que altera a coagulação?",
+      "texto": "Ele toma remédio pra afinar o sangue ou tem algum problema de sangramento?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não, é jovem e sem nenhuma comorbidade conhecida."
+      "resposta": "Não, ele é jovem e nunca teve doença nenhuma."
     },
     {
-      "texto": "Teve alguma convulsão nesse período?",
+      "texto": "Ele teve convulsão?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Não, nenhuma crise convulsiva observada."
+      "resposta": "Não, não vi nenhuma convulsão."
     },
     {
-      "texto": "Notou febre associada ao quadro?",
+      "texto": "Ele teve febre?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem febre associada."
+      "resposta": "Não, nada de febre."
     }
   ],
   "exameFisico": [

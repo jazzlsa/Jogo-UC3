@@ -55,46 +55,46 @@
   },
   "anamnese": [
     {
-      "texto": "Notou alguma mudança na sudorese dele, tipo suar bem menos que antes, mesmo em dias quentes?",
+      "texto": "Ele tem suado menos do que antes, mesmo em dia quente?",
       "custo": 2,
       "relevante": true,
-      "resposta": "A mãe notou que ele sua bem menos que antes, mesmo em dias quentes."
+      "resposta": "Tem, sim. Ele sua bem menos do que antes, até em dia quente."
     },
     {
-      "texto": "A dieta ou a rotina de atividade física da família mudou nesse período?",
+      "texto": "A comida ou o jeito da família mudou nesse período?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não mudou nada, ele inclusive era uma criança ativa antes disso."
+      "resposta": "Não mudou nada. Ele inclusive era muito ativo antes disso."
     },
     {
-      "texto": "A dor de cabeça tem algum padrão, como piorar de manhã ou vir com vômito?",
+      "texto": "Como é a dor de cabeça? Piora de manhã ou vem com vômito?",
       "custo": 2,
       "relevante": true,
-      "resposta": "É quase diária, costuma ser pior ao acordar, às vezes acompanhada de vômito."
+      "resposta": "Quase todo dia, e é pior quando acorda. Às vezes vem com vômito."
     },
     {
-      "texto": "Notou aumento de sede e de quantidade de urina, inclusive à noite?",
+      "texto": "Ele tem bebido muita água e feito muito xixi, inclusive de noite?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, bebe muita água o dia todo e acorda mais de uma vez à noite pra urinar."
+      "resposta": "Tem, bebe água o dia inteiro e acorda mais de uma vez de noite pra fazer xixi."
     },
     {
-      "texto": "Já usou corticoide por tempo prolongado, mesmo tópico ou inalado?",
+      "texto": "Ele já usou remédio de corticoide por muito tempo, mesmo pomada ou bombinha?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Nunca usou corticoide de forma prolongada."
+      "resposta": "Nunca usou corticoide por muito tempo."
     },
     {
-      "texto": "Como está o crescimento em altura comparado aos colegas da mesma idade?",
+      "texto": "Ele está crescendo em altura como os colegas?",
       "custo": 2,
       "relevante": true,
-      "resposta": "A mãe percebeu que ele parou de crescer em altura nesse último ano, ficando mais baixo que os colegas."
+      "resposta": "Eu percebi que ele parou de crescer nesse último ano e ficou mais baixo que os colegas."
     },
     {
-      "texto": "Notou alteração no paladar ou olfato?",
+      "texto": "Ele mudou o jeito de sentir cheiro ou gosto das coisas?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem alteração de paladar ou olfato."
+      "resposta": "Não, o gosto e o cheiro estão normais."
     }
   ],
   "exameFisico": [

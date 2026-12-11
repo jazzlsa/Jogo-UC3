@@ -55,46 +55,46 @@
   },
   "anamnese": [
     {
-      "texto": "A bebê nasceu prematura ou teve alguma complicação respiratória ao nascer?",
+      "texto": "Ela nasceu antes da hora ou teve problema pra respirar quando nasceu?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Nasceu a termo, sem complicações respiratórias ao nascer."
+      "resposta": "Nasceu no tempo certo e respirou normal."
     },
     {
-      "texto": "Há histórico familiar de doença de pele bolhosa genética (epidermólise bolhosa)?",
+      "texto": "Alguém da família tem doença de pele com bolhas desde o nascimento?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem histórico familiar de doença de pele bolhosa genética."
+      "resposta": "Não, ninguém."
     },
     {
-      "texto": "A mãe teve alguma lesão genital ativa durante a gestação ou perto do parto?",
+      "texto": "A mãe teve alguma ferida nas partes íntimas na gravidez ou perto do parto?",
       "custo": 2,
       "relevante": true,
-      "resposta": "A mãe teve uma lesão genital ativa nos últimos dias antes do parto, mas não foi investigada na hora."
+      "resposta": "Tive uma ferida nas partes íntimas nos últimos dias antes do parto, mas ninguém investigou na hora."
     },
     {
-      "texto": "O parto foi vaginal ou cesárea eletiva?",
+      "texto": "O parto foi normal ou cesárea marcada?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Foi parto vaginal."
+      "resposta": "Foi parto normal."
     },
     {
-      "texto": "Desde quando exatamente apareceram as bolhinhas na pele?",
+      "texto": "Desde quando apareceram as bolhinhas na pele?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Apareceram há dois dias, foram aumentando em número."
+      "resposta": "Apareceram faz 2 dias e foram aumentando."
     },
     {
-      "texto": "A mãe teve varicela confirmada durante a gestação?",
+      "texto": "A mãe teve catapora na gravidez?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não teve varicela durante a gestação."
+      "resposta": "Não tive catapora na gravidez."
     },
     {
-      "texto": "A bebê está mamando e reagindo normalmente?",
+      "texto": "Ela está mamando e reagindo bem?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Está mamando pouco e reagindo menos que o esperado desde ontem."
+      "resposta": "Desde ontem está mamando pouco e reagindo menos."
     }
   ],
   "exameFisico": [

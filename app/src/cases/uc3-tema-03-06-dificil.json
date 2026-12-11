@@ -55,40 +55,40 @@
   },
   "anamnese": [
     {
-      "texto": "Qual era a sua profissão antes de se aposentar?",
+      "texto": "Em que o senhor trabalhava antes de se aposentar?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Trabalhei por trinta anos na indústria de fibrocimento, fabricando telhas e caixas d'água."
+      "resposta": "Trabalhei 30 anos numa fábrica de telha e caixa d'água de fibrocimento."
     },
     {
-      "texto": "Teve perda de peso recente?",
+      "texto": "Emagreceu sem querer?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, perdi cerca de oito quilos no último semestre sem fazer dieta."
+      "resposta": "Emagreci uns 8 quilos nesses seis meses sem fazer dieta."
     },
     {
-      "texto": "A dor piora logo após se alimentar?",
+      "texto": "A dor piora depois que o senhor come?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não, a dor é constante e piora quando respiro fundo, sem relação com comida."
+      "resposta": "Não, a dor é constante e piora quando eu respiro fundo. Comida não tem a ver."
     },
     {
-      "texto": "Teve contato recente com pessoas tossindo ou com tuberculose?",
+      "texto": "Teve contato com alguém tossindo muito ou com tuberculose?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não que eu saiba, ninguém na minha família ou ciclo próximo teve isso."
+      "resposta": "Que eu saiba não, ninguém perto de mim teve isso."
     },
     {
       "texto": "O senhor fuma ou já fumou?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Fumei um maço por dia durante vinte anos, mas parei há mais de dez anos."
+      "resposta": "Fumei um maço por dia durante 20 anos, mas parei há mais de 10."
     },
     {
-      "texto": "Tem histórico familiar de câncer de pulmão?",
+      "texto": "Alguém na família teve câncer de pulmão?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não, sem histórico familiar de câncer de pulmão."
+      "resposta": "Não, ninguém."
     }
   ],
   "exameFisico": [

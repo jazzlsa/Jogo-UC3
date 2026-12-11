@@ -55,46 +55,46 @@
   },
   "anamnese": [
     {
-      "texto": "Tem histórico de câncer ou fez quimioterapia recentemente?",
+      "texto": "Já teve câncer ou fez quimioterapia recentemente?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem histórico de câncer ou quimioterapia."
+      "resposta": "Nunca tive câncer nem fiz quimioterapia."
     },
     {
-      "texto": "Já teve alguma convulsão antes desse quadro?",
+      "texto": "Já teve convulsão?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Nunca teve nenhum episódio convulsivo."
+      "resposta": "Nunca tive convulsão."
     },
     {
-      "texto": "Qual é o CD4 mais recente dele e ele faz uso regular de TARV?",
+      "texto": "Qual foi o último CD4 e o senhor toma os remédios do HIV direito?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Último CD4 conhecido era 45 células, e ele admite ter abandonado o tratamento antirretroviral há uns oito meses."
+      "resposta": "O último CD4 que me falaram foi 45, e eu abandonei o tratamento do HIV faz uns 8 meses."
     },
     {
-      "texto": "Como essa dor de cabeça evoluiu, foi súbita ou aos poucos?",
+      "texto": "Como foi a dor de cabeça: de repente ou aos poucos?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Foi piorando bem devagar ao longo de três semanas, não foi um início súbito."
+      "resposta": "Foi piorando bem devagar durante 3 semanas, não começou de repente."
     },
     {
-      "texto": "Teve febre alta junto com essa dor de cabeça?",
+      "texto": "Teve febre alta junto com a dor de cabeça?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Só febre baixa, intermitente, nada muito chamativo."
+      "resposta": "Só uma febrinha que vai e volta."
     },
     {
-      "texto": "Teve contato com fezes de pombo ou ambiente com muito acúmulo de excremento de aves?",
+      "texto": "Teve contato com cocô de pombo ou lugar com muito excremento de ave?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Trabalha limpando um antigo galpão com bastante fezes de pombo acumuladas."
+      "resposta": "Trabalho limpando um galpão velho com muito cocô de pombo acumulado."
     },
     {
-      "texto": "Notou alteração visual ou zumbido?",
+      "texto": "Notou a visão embaçada ou zumbido?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Notou uma visão levemente embaçada às vezes, mas nada muito específico."
+      "resposta": "Às vezes a visão fica um pouco embaçada, mas nada demais."
     }
   ],
   "exameFisico": [

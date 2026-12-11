@@ -55,40 +55,40 @@
   },
   "anamnese": [
     {
-      "texto": "Tem alguma doença de base, como câncer, e faz algum tratamento?",
+      "texto": "O senhor tem alguma doença, como câncer, e faz tratamento?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Tem câncer de próstata diagnosticado há 3 anos, em hormonioterapia contínua com bloqueio androgênico."
+      "resposta": "Tenho câncer de próstata há 3 anos e faço um tratamento hormonal direto."
     },
     {
-      "texto": "Como é a dor (início, horário, o que alivia)?",
+      "texto": "Como é a dor? Quando começou e o que alivia?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Começou há dois meses, piora à noite e em repouso, e melhora pouco com dipirona e tramadol."
+      "resposta": "Começou há 2 meses, piora à noite e quando eu deito, e alivia pouco com dipirona e tramadol."
     },
     {
-      "texto": "Notou fraqueza nas pernas, formigamento ou perda de controle da urina ou das fezes?",
+      "texto": "Sente fraqueza nas pernas, formigamento ou perdeu o controle do xixi ou do cocô?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Não tem fraqueza, formigamento nem perda de controle da urina ou das fezes."
+      "resposta": "Não, sem fraqueza, sem formigamento e consigo segurar o xixi e o cocô normal."
     },
     {
-      "texto": "Perdeu peso ou teve febre nas últimas semanas?",
+      "texto": "Emagreceu ou teve febre nas últimas semanas?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Perdeu uns 4 kg em três meses e não teve febre."
+      "resposta": "Emagreci uns 4 quilos em 3 meses. Febre não tive."
     },
     {
-      "texto": "Teve queda ou trauma na coluna?",
+      "texto": "Caiu ou levou alguma pancada nas costas?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não houve queda nem trauma."
+      "resposta": "Não, nenhuma queda ou pancada."
     },
     {
-      "texto": "Tem dor ou ardência ao urinar?",
+      "texto": "Sente dor ou ardência pra urinar?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Jato urinário fraco, como sempre, sem ardência."
+      "resposta": "Não, o jato é fraco como sempre foi, mas sem ardência."
     }
   ],
   "exameFisico": [

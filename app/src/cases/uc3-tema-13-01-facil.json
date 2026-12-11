@@ -55,40 +55,40 @@
   },
   "anamnese": [
     {
-      "texto": "Tem sonda vesical ou cateter de longa permanência que pudesse ser fonte de infecção?",
+      "texto": "Ela usa sonda na bexiga ou algum cateter que fique muito tempo?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não tem sonda vesical nem cateter de longa permanência."
+      "resposta": "Não, ela não usa sonda nem cateter."
     },
     {
-      "texto": "Ela reclamou de algum sintoma respiratório, como tosse, nos últimos dias?",
+      "texto": "Ela reclamou de tosse ou de falta de ar nos últimos dias?",
       "custo": 2,
       "relevante": true,
-      "resposta": "A família não percebeu tosse, mas notou que ela está respirando um pouco mais rápido que o normal."
+      "resposta": "Ela não reclamou, mas eu notei que está respirando um pouco mais rápido que o normal."
     },
     {
-      "texto": "Teve tosse, catarro ou falta de ar nos últimos dias?",
+      "texto": "Teve tosse ou catarro nos últimos dias?",
       "custo": 2,
       "relevante": true,
-      "resposta": "A filha notou uma tosse discreta há dois dias, sem catarro visível, e achou que fosse só \"resfriado\"."
+      "resposta": "Teve uma tossezinha seca faz 2 dias, sem catarro que eu visse, e achei que era só um resfriado."
     },
     {
-      "texto": "Já tem diagnóstico de demência ou perda de memória progressiva conhecida?",
+      "texto": "Ela já tem diagnóstico de demência ou esquecimento que piora?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não tem diagnóstico de demência, sempre foi lúcida e independente."
+      "resposta": "Não, ela sempre foi lúcida e independente."
     },
     {
-      "texto": "Teve queda ou trauma na cabeça recentemente?",
+      "texto": "Ela caiu ou bateu a cabeça recentemente?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não houve queda nem trauma recente."
+      "resposta": "Não, não caiu nem bateu a cabeça."
     },
     {
-      "texto": "Uso de algum remédio novo ou alteração de dose recente?",
+      "texto": "Começou algum remédio novo ou mudou a dose?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Nenhum remédio novo, usa os mesmos há anos."
+      "resposta": "Não, são os mesmos remédios de sempre há anos."
     }
   ],
   "exameFisico": [

@@ -55,46 +55,46 @@
   },
   "anamnese": [
     {
-      "texto": "Teve lesões de pele com vesículas ou dor de garganta importante recentemente?",
+      "texto": "Teve bolhinhas na pele ou dor de garganta forte recentemente?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem lesões de pele com vesículas ou dor de garganta relevante."
+      "resposta": "Não, nem bolhinhas na pele nem dor de garganta."
     },
     {
-      "texto": "Está com o esquema de vacinação em dia, incluindo antipneumocócica e anti-Haemophilus?",
+      "texto": "Suas vacinas estão em dia?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Esquema vacinal em dia conforme o calendário do adulto."
+      "resposta": "Estão, tomo as vacinas do calendário do adulto."
     },
     {
-      "texto": "Ele usa algum remédio que reduz a imunidade, como corticoide crônico ou quimioterapia?",
+      "texto": "O senhor toma remédio que baixa a imunidade, como corticoide ou quimioterapia?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Faz quimioterapia há três meses por um linfoma."
+      "resposta": "Faço quimioterapia há 3 meses por causa de um linfoma."
     },
     {
-      "texto": "Comeu algum alimento como queijos não pasteurizados, patês ou frios nos últimos dias?",
+      "texto": "Comeu queijo de fazenda, patê ou frios nos últimos dias?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Comeu um queijo artesanal na semana passada, comprado direto de um produtor pequeno."
+      "resposta": "Comi um queijo artesanal na semana passada, que comprei direto de um produtor pequeno."
     },
     {
-      "texto": "Notou manchas roxas ou pontos vermelhos pela pele?",
+      "texto": "Apareceram manchas roxas ou pontinhos vermelhos na pele?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem nenhuma mancha ou petéquia na pele."
+      "resposta": "Não, nenhuma mancha na pele."
     },
     {
-      "texto": "Teve contato recente com alguém com meningite ou infecção respiratória grave?",
+      "texto": "Esteve perto de alguém com meningite ou infecção grave?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não teve contato conhecido com ninguém nessa situação."
+      "resposta": "Não, não tive contato com ninguém assim."
     },
     {
-      "texto": "O quadro começou de forma muito rápida (horas) ou foi mais arrastado (dias)?",
+      "texto": "Começou de repente, em poucas horas, ou foi aos poucos?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Foi mais arrastado, ao longo de dois dias, não de poucas horas."
+      "resposta": "Foi aos poucos, ao longo de 2 dias, não em poucas horas."
     }
   ],
   "exameFisico": [

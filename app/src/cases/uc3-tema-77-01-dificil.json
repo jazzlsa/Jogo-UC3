@@ -12,11 +12,36 @@
   },
   "queixa_principal": "“Doutor, minha barriga está inchando cada vez mais rápido, sinto dor no lado direito e fiquei amarelado. Trabalhei mais de 25 anos numa fábrica de plástico.”",
   "sinais_vitais": [
-    { "l": "PA", "v": "108/68", "u": "mmHg", "flag": true },
-    { "l": "FC", "v": "102", "u": "bpm", "flag": true },
-    { "l": "Tax", "v": "36.8", "u": "°C", "flag": false },
-    { "l": "FR", "v": "20", "u": "irpm", "flag": false },
-    { "l": "SpO₂", "v": "96", "u": "%", "flag": false }
+    {
+      "l": "PA",
+      "v": "108/68",
+      "u": "mmHg",
+      "flag": true
+    },
+    {
+      "l": "FC",
+      "v": "102",
+      "u": "bpm",
+      "flag": true
+    },
+    {
+      "l": "Tax",
+      "v": "36.8",
+      "u": "°C",
+      "flag": false
+    },
+    {
+      "l": "FR",
+      "v": "20",
+      "u": "irpm",
+      "flag": false
+    },
+    {
+      "l": "SpO₂",
+      "v": "96",
+      "u": "%",
+      "flag": false
+    }
   ],
   "burns": {
     "abertura": "Homem de 58 anos, ascite de instalação rápida, dor no hipocôndrio direito e icterícia, com 25 anos de trabalho numa fábrica de plástico. Antes de pensar só em cirrose alcoólica, pergunta bem com o que ele trabalhava naquela fábrica.",
@@ -29,40 +54,150 @@
     ]
   },
   "anamnese": [
-    { "texto": "Qual era exatamente a função dele na fábrica e com qual substância tinha contato direto?", "custo": 2, "relevante": true, "resposta": "Trabalhava na produção de PVC, com contato direto e prolongado com o monômero usado na fabricação do plástico." },
-    { "texto": "Consome bebida alcoólica regularmente e em que quantidade?", "custo": 2, "relevante": true, "resposta": "Bebe socialmente, quantidade pequena, sem padrão de uso abusivo." },
-    { "texto": "Já teve diagnóstico de hepatite B ou C?", "custo": 2, "relevante": true, "resposta": "Nunca foi diagnosticado com hepatite viral, nunca fez rastreio antes." },
-    { "texto": "Notou sangue ao evacuar ou fezes escurecidas?", "custo": 2, "relevante": false, "resposta": "Não notou sangramento nas fezes." },
-    { "texto": "Tem histórico familiar de câncer de fígado ou cirrose?", "custo": 2, "relevante": false, "resposta": "Sem histórico familiar de doença hepática." },
-    { "texto": "Notou emagrecimento junto com o inchaço da barriga?", "custo": 2, "relevante": true, "resposta": "Sim, emagreceu bastante nas últimas semanas." },
-    { "texto": "Usa esteroides anabolizantes ou outro medicamento hepatotóxico?", "custo": 2, "relevante": false, "resposta": "Não usa esteroides anabolizantes nem outros medicamentos hepatotóxicos." }
+    {
+      "texto": "Em que o senhor trabalhava na fábrica? Mexia direto com alguma substância?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Eu trabalhava na produção de PVC, mexendo direto e por muitos anos com o produto químico que se usa pra fazer o plástico."
+    },
+    {
+      "texto": "O senhor bebe? Quanto?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Bebo só socialmente, pouca coisa, sem exagero."
+    },
+    {
+      "texto": "Já teve hepatite B ou C?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Nunca me falaram que tive, e nunca fiz exame pra isso."
+    },
+    {
+      "texto": "Viu sangue ao evacuar ou fezes pretas?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não, nada de sangue nem fezes escuras."
+    },
+    {
+      "texto": "Alguém da família teve câncer no fígado ou cirrose?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não, ninguém."
+    },
+    {
+      "texto": "Emagreceu junto com a barriga inchando?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Emagreci bastante nas últimas semanas."
+    },
+    {
+      "texto": "Toma anabolizante ou algum remédio que faz mal ao fígado?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não, nunca tomei."
+    }
   ],
   "exameFisico": [
-    { "texto": "Avaliação de ascite (macicez móvel)", "custo": 3, "relevante": true, "resposta": "Ascite volumosa, de instalação recente e rápida." },
-    { "texto": "Palpação hepática", "custo": 3, "relevante": true, "resposta": "Hepatomegalia irregular, de superfície nodular." },
-    { "texto": "Avaliação de icterícia e estigmas de hepatopatia crônica (aranhas vasculares, eritema palmar)", "custo": 3, "relevante": true, "resposta": "Icterícia presente, mas sem estigmas clássicos de hepatopatia crônica de longa data, como se o fígado tivesse adoecido rápido demais pra desenvolvê-los." },
-    { "texto": "Avaliação de linfonodos supraclaviculares", "custo": 3, "relevante": false, "resposta": "Sem linfonodomegalias palpáveis." },
-    { "texto": "Avaliação de edema de membros inferiores", "custo": 3, "relevante": false, "resposta": "Ausente." }
+    {
+      "texto": "Avaliação de ascite (macicez móvel)",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Ascite volumosa, de instalação recente e rápida."
+    },
+    {
+      "texto": "Palpação hepática",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Hepatomegalia irregular, de superfície nodular."
+    },
+    {
+      "texto": "Avaliação de icterícia e estigmas de hepatopatia crônica (aranhas vasculares, eritema palmar)",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Icterícia presente, mas sem estigmas clássicos de hepatopatia crônica de longa data, como se o fígado tivesse adoecido rápido demais pra desenvolvê-los."
+    },
+    {
+      "texto": "Avaliação de linfonodos supraclaviculares",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Sem linfonodomegalias palpáveis."
+    },
+    {
+      "texto": "Avaliação de edema de membros inferiores",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Ausente."
+    }
   ],
   "hipoteses": [
-    { "texto": "Angiossarcoma hepático", "correta": true },
-    { "texto": "Carcinoma hepatocelular", "correta": false },
-    { "texto": "Colangiocarcinoma intra-hepático", "correta": false },
-    { "texto": "Metástase hepática de tumor primário oculto", "correta": false },
-    { "texto": "Cirrose hepática alcoólica descompensada", "correta": false },
-    { "texto": "Hepatocarcinoma fibrolamelar", "correta": false }
+    {
+      "texto": "Angiossarcoma hepático",
+      "correta": true
+    },
+    {
+      "texto": "Carcinoma hepatocelular",
+      "correta": false
+    },
+    {
+      "texto": "Colangiocarcinoma intra-hepático",
+      "correta": false
+    },
+    {
+      "texto": "Metástase hepática de tumor primário oculto",
+      "correta": false
+    },
+    {
+      "texto": "Cirrose hepática alcoólica descompensada",
+      "correta": false
+    },
+    {
+      "texto": "Hepatocarcinoma fibrolamelar",
+      "correta": false
+    }
   ],
   "exames": [
-    { "texto": "Sorologias para hepatite B e C", "custo": 10, "relevante": true, "resposta": "Ambas negativas." },
-    { "texto": "Dosagem de alfafetoproteína", "custo": 10, "relevante": true, "resposta": "Normal, achado que destoa do esperado para um carcinoma hepatocelular volumoso." },
-    { "texto": "Tomografia de abdome com contraste", "custo": 16, "relevante": true, "resposta": "Múltiplos nódulos hepáticos heterogêneos, alguns com áreas de sangramento espontâneo dentro da lesão." },
-    { "texto": "Biópsia hepática guiada por imagem", "custo": 18, "relevante": true, "resposta": "Proliferação de células malignas de aspecto endotelial revestindo espaços vasculares irregulares e dissecando o parênquima hepático." }
+    {
+      "texto": "Sorologias para hepatite B e C",
+      "custo": 10,
+      "relevante": true,
+      "resposta": "Ambas negativas."
+    },
+    {
+      "texto": "Dosagem de alfafetoproteína",
+      "custo": 10,
+      "relevante": true,
+      "resposta": "Normal, achado que destoa do esperado para um carcinoma hepatocelular volumoso."
+    },
+    {
+      "texto": "Tomografia de abdome com contraste",
+      "custo": 16,
+      "relevante": true,
+      "resposta": "Múltiplos nódulos hepáticos heterogêneos, alguns com áreas de sangramento espontâneo dentro da lesão."
+    },
+    {
+      "texto": "Biópsia hepática guiada por imagem",
+      "custo": 18,
+      "relevante": true,
+      "resposta": "Proliferação de células malignas de aspecto endotelial revestindo espaços vasculares irregulares e dissecando o parênquima hepático."
+    }
   ],
   "condutas": [
-    { "texto": "Avaliar ressecção com oncologia e cirurgia hepática", "correta": true },
-    { "texto": "Manejar como cirrose alcoólica descompensada, com diurético, abstinência e sem investigação oncológica", "correta": false },
-    { "texto": "Indicar transplante hepático assumindo carcinoma hepatocelular dentro dos critérios de Milão", "correta": false },
-    { "texto": "Apenas paracentese de alívio, sem investigar a causa da ascite", "correta": false }
+    {
+      "texto": "Avaliar ressecção com oncologia e cirurgia hepática",
+      "correta": true
+    },
+    {
+      "texto": "Manejar como cirrose alcoólica descompensada, com diurético, abstinência e sem investigação oncológica",
+      "correta": false
+    },
+    {
+      "texto": "Indicar transplante hepático assumindo carcinoma hepatocelular dentro dos critérios de Milão",
+      "correta": false
+    },
+    {
+      "texto": "Apenas paracentese de alívio, sem investigar a causa da ascite",
+      "correta": false
+    }
   ],
   "explicacao": "O monômero de cloreto de vinila, usado na fabricação de PVC, é um carcinógeno químico reconhecido que atua diretamente sobre o DNA de células endoteliais hepáticas, causando o angiossarcoma hepático, um tumor maligno raro derivado dos vasos sanguíneos do fígado, historicamente descrito em trabalhadores da indústria de plástico com exposição ocupacional prolongada, como Percival Pott já havia intuído ao ligar a fuligem ao câncer escrotal dos limpadores de chaminé, aqui com um agente químico industrial moderno. A ausência de hepatite viral, o consumo discreto de álcool, a alfafetoproteína normal (que tipicamente estaria elevada num carcinoma hepatocelular) e a instalação relativamente rápida do quadro, sem os estigmas típicos de hepatopatia crônica de longa data, apontam para essa etiologia incomum em vez das causas hepáticas mais frequentes. A biópsia confirmando proliferação de células de aspecto endotelial fecha o diagnóstico, que, dada a raridade e a agressividade do tumor, costuma ter prognóstico reservado mesmo com tratamento."
 }

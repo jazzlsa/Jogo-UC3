@@ -55,36 +55,41 @@
   },
   "anamnese": [
     {
-      "texto": "A lesão mudou de cor, tamanho ou borda recentemente?",
+      "texto": "A pinta mudou de cor, de tamanho ou de bordas?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, era um sinal pequeno e castanho claro que cresceu, ficou enegrecido e com bordas irregulares nos últimos seis meses."
+      "resposta": "Mudou. Era uma pintinha marrom claro, e nos últimos 6 meses cresceu, ficou preta e com as beiradas tortas."
     },
     {
-      "texto": "Tem histórico de exposição solar crônica sem proteção ou queimaduras solares na juventude?",
+      "texto": "Pegou muito sol na vida? Já se queimou?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, trabalhou anos ao ar livre no campo e teve várias queimaduras solares com bolhas quando jovem."
+      "resposta": "Trabalhei muitos anos na roça no sol, sem proteção, e de jovem me queimei várias vezes, até com bolha."
     },
     {
-      "texto": "Tem histórico familiar de câncer de pele?",
+      "texto": "Alguém da família teve câncer de pele?",
       "custo": 2,
       "relevante": true,
-      "resposta": "O pai teve uma lesão maligna retirada do rosto na velhice, mas não soube especificar o tipo preciso."
+      "resposta": "Meu pai tirou uma ferida ruim do rosto quando era velho, mas não sei dizer o que era."
     },
     {
-      "texto": "Apresenta lesões descamativas avermelhadas nos cotovelos e joelhos?",
+      "texto": "Tem manchas vermelhas e escamosas nos cotovelos e joelhos?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não, nega lesões nesses locais."
+      "resposta": "Não, nada nesses lugares."
     },
     {
-      "texto": "A lesão dói quando pressionada ou causa febre noturna?",
+      "texto": "A pinta dói quando aperta ou tem tido febre à noite?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não dói, apenas coça ocasionalmente e não teve febre."
+      "resposta": "Não dói, só coça de vez em quando, e não tive febre."
     },
-    { "texto": "Notou coceira ou queda de cabelo na região da lesão?", "custo": 2, "relevante": false, "resposta": "Sem coceira ou queda de cabelo associada." }
+    {
+      "texto": "Tem coceira ou caiu cabelo perto dessa pinta?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não, nada disso na região."
+    }
   ],
   "exameFisico": [
     {

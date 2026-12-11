@@ -55,34 +55,34 @@
   },
   "anamnese": [
     {
-      "texto": "Começou algum remédio novo ou suplemento recentemente?",
+      "texto": "Começou algum remédio ou suplemento novo?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não iniciou nenhum remédio ou suplemento novo."
+      "resposta": "Não comecei nenhum remédio nem suplemento."
     },
     {
-      "texto": "Quanto álcool costuma consumir por semana?",
+      "texto": "Quanto o senhor bebe por semana?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Cerca de 4 a 5 latas de cerveja nos finais de semana, há vários anos."
+      "resposta": "Umas 4 ou 5 latas de cerveja nos fins de semana, faz anos."
     },
     {
-      "texto": "Tem diabetes ou resistência à insulina diagnosticada?",
+      "texto": "O senhor tem diabetes ou açúcar alto no sangue?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Não tem diagnóstico, mas a glicemia de jejum do último exame veio no limite superior."
+      "resposta": "Nunca me falaram que tenho, mas no último exame o açúcar veio no limite."
     },
     {
-      "texto": "Já teve icterícia, urina escura ou coceira no corpo?",
+      "texto": "Já ficou amarelo, com a urina escura ou com coceira no corpo?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Não, nunca teve nenhum desses sintomas."
+      "resposta": "Não, nunca tive nada disso."
     },
     {
-      "texto": "Tem histórico familiar de doença hepática?",
+      "texto": "Alguém da família teve doença no fígado?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não tem histórico familiar conhecido de doença no fígado."
+      "resposta": "Que eu saiba, ninguém."
     }
   ],
   "exameFisico": [

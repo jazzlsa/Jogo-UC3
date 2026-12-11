@@ -58,28 +58,28 @@
       "texto": "Como começou a dor e há quanto tempo?",
       "custo": 2,
       "relevante": true,
-      "resposta": "A dor em queimação começou há quatro dias, antes das bolhas, e as lesões surgiram anteontem."
+      "resposta": "Começou há 4 dias com uma dor em queimação. As bolhas só apareceram anteontem."
     },
     {
-      "texto": "Já teve catapora na infância?",
+      "texto": "O senhor já teve catapora?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Teve catapora aos seis anos."
+      "resposta": "Tive aos 6 anos."
     },
     {
-      "texto": "Teve contato com alguém com catapora ou herpes?",
+      "texto": "Ficou perto de alguém com catapora ou herpes?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Um neto teve catapora há três semanas."
+      "resposta": "Um neto meu teve catapora há 3 semanas."
     },
     {
-      "texto": "Tem alguma doença ou usa medicamento que reduza a imunidade?",
+      "texto": "Tem alguma doença ou toma remédio que baixe a imunidade?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Tem hipertensão controlada e não usa corticoide nem quimioterapia."
+      "resposta": "Tenho pressão alta controlada, não tomo corticoide nem faço quimioterapia."
     },
     {
-      "texto": "A dor piora com esforço e melhora no repouso?",
+      "texto": "A dor piora quando faz esforço e melhora quando descansa?",
       "custo": 2,
       "relevante": false,
       "resposta": "Não, a dor é constante, em queimação, e não muda com esforço."
@@ -88,7 +88,7 @@
       "texto": "Teve febre alta ou tosse?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Teve febre baixa há dois dias, sem tosse."
+      "resposta": "Tive uma febrinha há 2 dias, sem tosse."
     }
   ],
   "exameFisico": [

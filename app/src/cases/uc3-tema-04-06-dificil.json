@@ -55,34 +55,34 @@
   },
   "anamnese": [
     {
-      "texto": "Tem histórico de constipação crônica?",
+      "texto": "O senhor sempre foi de intestino preso?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, sofre de intestino preso há muitos anos, às vezes fica uma semana sem evacuar e usa laxantes por conta própria."
+      "resposta": "Sempre. Tem muitos anos que sofro com intestino preso, às vezes passo uma semana sem ir ao banheiro e tomo laxante por conta própria."
     },
     {
-      "texto": "Perdeu peso ou teve sangramento nas fezes nos últimos meses?",
+      "texto": "Emagreceu ou viu sangue nas fezes nos últimos meses?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não, o peso está estável e nunca notou sangue vivo nas fezes."
+      "resposta": "Não, o peso tá igual e nunca vi sangue vermelho nas fezes."
     },
     {
-      "texto": "A dor na barriga é tipo cólica e tem piorado?",
+      "texto": "A dor é em cólica e está piorando?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, a dor vem em cólicas fortes que começaram junto com o estufamento."
+      "resposta": "É, vem em cólicas fortes que começaram junto com a barriga inchando."
     },
     {
-      "texto": "Já teve cirurgias abdominais prévias?",
+      "texto": "Já operou a barriga?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Nunca passou por nenhuma cirurgia na vida."
+      "resposta": "Nunca fiz cirurgia na vida."
     },
     {
-      "texto": "Notou febre associada à dor abdominal?",
+      "texto": "Teve febre junto com a dor?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem febre associada."
+      "resposta": "Não tive febre."
     }
   ],
   "exameFisico": [

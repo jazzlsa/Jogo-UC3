@@ -55,40 +55,40 @@
   },
   "anamnese": [
     {
-      "texto": "Tem alguma doença crônica e usa algum medicamento?",
+      "texto": "Ela tem alguma doença crônica e toma algum remédio?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Tem diabetes tipo 1 desde os 12 anos e usa insulina NPH e regular. Parou de aplicar há 3 dias porque acabou e não comprou mais."
+      "resposta": "Ela tem diabetes tipo 1 desde os 12 anos e usa insulina. Parou de aplicar faz 3 dias porque a insulina acabou e eu não comprei mais."
     },
     {
-      "texto": "Tem tido muita sede e urina em grande quantidade?",
+      "texto": "Ela tem bebido muita água e feito muito xixi?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, bebe água sem parar e urina muito há 3 dias."
+      "resposta": "Tem, bebe água sem parar e faz muito xixi há 3 dias."
     },
     {
-      "texto": "Teve vômitos ou dor na barriga?",
+      "texto": "Ela vomitou ou sentiu dor na barriga?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Vomitou várias vezes desde ontem e sente dor difusa na barriga."
+      "resposta": "Vomitou várias vezes desde ontem e se queixa de dor na barriga toda."
     },
     {
-      "texto": "Teve febre, tosse ou dor ao urinar recentemente?",
+      "texto": "Ela teve febre, tosse ou dor pra urinar recentemente?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Teve uma gripe na semana passada, sem febre hoje, e sem dor ao urinar."
+      "resposta": "Teve uma gripe na semana passada. Hoje sem febre e sem dor pra urinar."
     },
     {
-      "texto": "Sente dor no peito ou palpitações?",
+      "texto": "Ela sente dor no peito ou o coração disparado?",
       "custo": 2,
       "relevante": false,
       "resposta": "Não tem dor no peito, só o coração acelerado."
     },
     {
-      "texto": "Notou inchaço nas pernas ou no rosto?",
+      "texto": "Ela está com o rosto ou as pernas inchadas?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sem inchaço."
+      "resposta": "Não, sem inchaço."
     }
   ],
   "exameFisico": [

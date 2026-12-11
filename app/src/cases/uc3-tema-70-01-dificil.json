@@ -12,11 +12,36 @@
   },
   "queixa_principal": "A família relata: “Doutor, ela está com febre alta e pressão baixa há dois dias, começou uma infecção urinária feia, e agora apareceram manchas roxas pelo corpo e ela está sangrando pelo local do soro.”",
   "sinais_vitais": [
-    { "l": "PA", "v": "76/44", "u": "mmHg", "flag": true },
-    { "l": "FC", "v": "128", "u": "bpm", "flag": true },
-    { "l": "Tax", "v": "39.4", "u": "°C", "flag": true },
-    { "l": "FR", "v": "26", "u": "irpm", "flag": true },
-    { "l": "SpO₂", "v": "92", "u": "%", "flag": true }
+    {
+      "l": "PA",
+      "v": "76/44",
+      "u": "mmHg",
+      "flag": true
+    },
+    {
+      "l": "FC",
+      "v": "128",
+      "u": "bpm",
+      "flag": true
+    },
+    {
+      "l": "Tax",
+      "v": "39.4",
+      "u": "°C",
+      "flag": true
+    },
+    {
+      "l": "FR",
+      "v": "26",
+      "u": "irpm",
+      "flag": true
+    },
+    {
+      "l": "SpO₂",
+      "v": "92",
+      "u": "%",
+      "flag": true
+    }
   ],
   "burns": {
     "abertura": "Mulher de 58 anos, choque séptico por infecção urinária, agora sangrando e formando manchas roxas ao mesmo tempo. Sangramento e coágulo juntos não é coincidência nesse quadro.",
@@ -29,39 +54,148 @@
     ]
   },
   "anamnese": [
-    { "texto": "Há quanto tempo exatamente os sintomas urinários começaram antes da febre alta?", "custo": 2, "relevante": true, "resposta": "Começou com ardência ao urinar há quatro dias, e só dois dias depois é que veio a febre alta." },
-    { "texto": "Usou heparina ou outro anticoagulante recentemente?", "custo": 2, "relevante": false, "resposta": "Não usou heparina ou qualquer anticoagulante antes desse quadro." },
-    { "texto": "Tem histórico de doença hepática crônica conhecida?", "custo": 2, "relevante": false, "resposta": "Sem histórico de doença hepática crônica." },
-    { "texto": "Está sangrando em mais de um lugar ao mesmo tempo (gengiva, local de punção, urina)?", "custo": 2, "relevante": true, "resposta": "Sim, sangramento no local do soro e um pouco de sangue na urina também." },
-    { "texto": "Notou os dedos das mãos ou pés ficando arroxeados ou frios?", "custo": 2, "relevante": true, "resposta": "Sim, os dedos das mãos estão com aspecto arroxeado e mais frios que o normal." },
-    { "texto": "Notou icterícia junto com esses sintomas?", "custo": 2, "relevante": false, "resposta": "Sem icterícia associada." }
+    {
+      "texto": "Quanto tempo depois dos sintomas urinários veio a febre alta?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Começou com ardência pra urinar há 4 dias, e a febre alta veio 2 dias depois."
+    },
+    {
+      "texto": "Ela usou remédio pra afinar o sangue, como heparina?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não, não usou nada disso."
+    },
+    {
+      "texto": "Ela tem alguma doença no fígado?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não, nunca teve."
+    },
+    {
+      "texto": "Está sangrando em mais de um lugar ao mesmo tempo?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Está, sangra no lugar do soro e saiu um pouco de sangue na urina."
+    },
+    {
+      "texto": "Os dedos das mãos ou dos pés ficaram roxos ou frios?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Ficaram, os dedos das mãos estão arroxeados e mais frios que o normal."
+    },
+    {
+      "texto": "Ficou amarela na pele ou nos olhos?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não, a cor está normal."
+    }
   ],
   "exameFisico": [
-    { "texto": "Inspeção de pele em busca de petéquias e equimoses difusas", "custo": 3, "relevante": true, "resposta": "Petéquias e equimoses espalhadas pelo tronco e membros." },
-    { "texto": "Avaliação do local de punção venosa", "custo": 3, "relevante": true, "resposta": "Sangramento contínuo e discreto no local de inserção do cateter venoso." },
-    { "texto": "Avaliação de icterícia", "custo": 3, "relevante": false, "resposta": "Sem icterícia." },
-    { "texto": "Avaliação de perfusão periférica", "custo": 3, "relevante": true, "resposta": "Extremidades frias, cianose de leito ungueal, tempo de enchimento capilar prolongado." },
-    { "audio": {"src":"assets/ausculta-coracao-normal.mp3","legenda":"Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."}, "texto": "Ausculta cardíaca", "custo": 3, "relevante": false, "resposta": "Bulhas cardíacas rítmicas, normofonéticas em 2 tempos, sem sopros." }
+    {
+      "texto": "Inspeção de pele em busca de petéquias e equimoses difusas",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Petéquias e equimoses espalhadas pelo tronco e membros."
+    },
+    {
+      "texto": "Avaliação do local de punção venosa",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Sangramento contínuo e discreto no local de inserção do cateter venoso."
+    },
+    {
+      "texto": "Avaliação de icterícia",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Sem icterícia."
+    },
+    {
+      "texto": "Avaliação de perfusão periférica",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Extremidades frias, cianose de leito ungueal, tempo de enchimento capilar prolongado."
+    },
+    {
+      "audio": {
+        "src": "assets/ausculta-coracao-normal.mp3",
+        "legenda": "Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."
+      },
+      "texto": "Ausculta cardíaca",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Bulhas cardíacas rítmicas, normofonéticas em 2 tempos, sem sopros."
+    }
   ],
   "hipoteses": [
-    { "texto": "CIVD secundária a choque séptico", "correta": true },
-    { "texto": "Púrpura trombocitopênica trombótica (PTT)", "correta": false },
-    { "texto": "Trombocitopenia induzida por heparina (HIT)", "correta": false },
-    { "texto": "Deficiência isolada de vitamina K", "correta": false },
-    { "texto": "Insuficiência hepática aguda com coagulopatia por falha da síntese de fatores", "correta": false },
-    { "texto": "Púrpura de Henoch-Schönlein", "correta": false }
+    {
+      "texto": "CIVD secundária a choque séptico",
+      "correta": true
+    },
+    {
+      "texto": "Púrpura trombocitopênica trombótica (PTT)",
+      "correta": false
+    },
+    {
+      "texto": "Trombocitopenia induzida por heparina (HIT)",
+      "correta": false
+    },
+    {
+      "texto": "Deficiência isolada de vitamina K",
+      "correta": false
+    },
+    {
+      "texto": "Insuficiência hepática aguda com coagulopatia por falha da síntese de fatores",
+      "correta": false
+    },
+    {
+      "texto": "Púrpura de Henoch-Schönlein",
+      "correta": false
+    }
   ],
   "exames": [
-    { "texto": "Coagulograma (TP e TTPA)", "custo": 12, "relevante": true, "resposta": "TP e TTPA prolongados, diferente do padrão normal esperado na PTT." },
-    { "texto": "Contagem de plaquetas", "custo": 8, "relevante": true, "resposta": "Plaquetopenia importante (32.000/mm³)." },
-    { "texto": "Dosagem de fibrinogênio", "custo": 10, "relevante": true, "resposta": "Fibrinogênio baixo, consumido pela coagulação ativada." },
-    { "texto": "D-dímero", "custo": 10, "relevante": true, "resposta": "Muito elevado." }
+    {
+      "texto": "Coagulograma (TP e TTPA)",
+      "custo": 12,
+      "relevante": true,
+      "resposta": "TP e TTPA prolongados, diferente do padrão normal esperado na PTT."
+    },
+    {
+      "texto": "Contagem de plaquetas",
+      "custo": 8,
+      "relevante": true,
+      "resposta": "Plaquetopenia importante (32.000/mm³)."
+    },
+    {
+      "texto": "Dosagem de fibrinogênio",
+      "custo": 10,
+      "relevante": true,
+      "resposta": "Fibrinogênio baixo, consumido pela coagulação ativada."
+    },
+    {
+      "texto": "D-dímero",
+      "custo": 10,
+      "relevante": true,
+      "resposta": "Muito elevado."
+    }
   ],
   "condutas": [
-    { "texto": "Tratar o choque séptico e repor hemocomponentes conforme o sangramento", "correta": true },
-    { "texto": "Iniciar plasmaférese diária e evitar transfusão de plaquetas, tratando como PTT", "correta": false },
-    { "texto": "Repor apenas vitamina K", "correta": false },
-    { "texto": "Suspender qualquer anticoagulante em uso, tratando como trombocitopenia induzida por heparina", "correta": false }
+    {
+      "texto": "Tratar o choque séptico e repor hemocomponentes conforme o sangramento",
+      "correta": true
+    },
+    {
+      "texto": "Iniciar plasmaférese diária e evitar transfusão de plaquetas, tratando como PTT",
+      "correta": false
+    },
+    {
+      "texto": "Repor apenas vitamina K",
+      "correta": false
+    },
+    {
+      "texto": "Suspender qualquer anticoagulante em uso, tratando como trombocitopenia induzida por heparina",
+      "correta": false
+    }
   ],
   "explicacao": "No choque séptico, toxinas bacterianas e citocinas inflamatórias ativam maciçamente a cascata de coagulação em todo o corpo, formando microtrombos que obstruem a microcirculação (explicando a cianose e o frio nas extremidades) e, ao mesmo tempo, consumindo plaquetas, fibrinogênio e outros fatores de coagulação a ponto de causar sangramento simultâneo em múltiplos sítios (petéquias, sangramento em local de punção, hematúria), a definição de CIVD como distúrbio trombo-hemorrágico secundário. O TP e o TTPA prolongados, junto ao fibrinogênio baixo, diferenciam a CIVD da púrpura trombocitopênica trombótica, que também causa trombos pequenos e plaquetopenia, mas tipicamente com coagulograma normal (o consumo ali é mais localizado aos multímeros de fator de von Willebrand, não da cascata inteira). Tratar a causa de base (a sepse) é essencial, já que a CIVD é sempre secundária a outra condição grave, junto com suporte transfusional guiado pela gravidade do sangramento."
 }

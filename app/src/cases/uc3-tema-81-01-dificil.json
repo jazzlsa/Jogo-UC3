@@ -55,40 +55,40 @@
   },
   "anamnese": [
     {
-      "texto": "Quanto tempo se passou entre a cirurgia do melanoma e o aparecimento desses novos nódulos?",
+      "texto": "Quanto tempo depois da cirurgia da pinta apareceram esses caroços?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Cerca de quatro meses depois da cirurgia."
+      "resposta": "Uns 4 meses depois da cirurgia."
     },
     {
-      "texto": "Algum nódulo de pele já diminuiu ou desapareceu sozinho em algum momento, mesmo sem tratamento?",
+      "texto": "Algum caroço da pele sumiu sozinho em algum momento?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, notou que um nódulo pequeno próximo à cicatriz sumiu sozinho há uns dois meses, antes de aparecerem os outros."
+      "resposta": "Sumiu, sim. Um carocinho perto da cicatriz sumiu sozinho há uns 2 meses, antes dos outros aparecerem."
     },
     {
-      "texto": "Fez quimioterapia ou algum outro tratamento sistêmico depois da cirurgia?",
+      "texto": "Depois da cirurgia fez quimioterapia ou outro tratamento?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não, só fez a cirurgia, sem nenhum tratamento sistêmico depois."
+      "resposta": "Não, só fiz a cirurgia e mais nada."
     },
     {
-      "texto": "Tem histórico de exposição solar intensa ou queimaduras solares graves no passado?",
+      "texto": "O senhor pegou muito sol na vida?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Sim, trabalhou muitos anos exposto ao sol sem proteção, mas isso já era sabido desde o diagnóstico inicial."
+      "resposta": "Trabalhei muitos anos no sol sem proteção, mas isso já sabiam desde o começo."
     },
     {
-      "texto": "Notou emagrecimento ou fadiga importante nos últimos meses?",
+      "texto": "Emagreceu ou está mais cansado nos últimos meses?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim, emagreceu e está bem mais cansado que o normal."
+      "resposta": "Emagreci e estou bem mais cansado do que antes."
     },
     {
-      "texto": "Tem histórico familiar de melanoma?",
+      "texto": "Alguém da família teve melanoma?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não, sem histórico familiar de melanoma."
+      "resposta": "Não, ninguém."
     }
   ],
   "exameFisico": [
