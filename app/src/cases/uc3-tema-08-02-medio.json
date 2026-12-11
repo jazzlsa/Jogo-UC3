@@ -88,7 +88,7 @@
   ],
   "exameFisico": [
     {
-      "texto": "Ausculta pulmonar",
+      "audio": {"src":"assets/ausculta-estertores.mp3","legenda":"Estertores em pneumonia (gravação de exemplo, não é deste paciente). James Heilman, MD, CC BY-SA 3.0, Wikimedia Commons."}, "texto": "Ausculta pulmonar",
       "custo": 3,
       "relevante": true,
       "resposta": "Estertores crepitantes em base pulmonar direita, com diminuição do murmúrio vesicular local."

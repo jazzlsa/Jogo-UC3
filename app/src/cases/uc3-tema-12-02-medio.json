@@ -40,7 +40,7 @@
     { "texto": "Movimentação ocular extrínseca e presença de nistagmo", "custo": 3, "relevante": true, "resposta": "Diplopia ao olhar para um dos lados, com nistagmo de padrão vertical." },
     { "texto": "Otoscopia bilateral", "custo": 3, "relevante": false, "resposta": "Otoscopia normal bilateralmente, sem sinais de labirintite." },
     { "texto": "Força e sensibilidade nos quatro membros", "custo": 3, "relevante": true, "resposta": "Discreta incoordenação no membro superior de um dos lados; força preservada." },
-    { "texto": "Ausculta cardíaca em busca de arritmia", "custo": 3, "relevante": false, "resposta": "Ritmo cardíaco regular, sem sopros." }
+    { "audio": {"src":"assets/ausculta-coracao-normal.mp3","legenda":"Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."}, "texto": "Ausculta cardíaca em busca de arritmia", "custo": 3, "relevante": false, "resposta": "Ritmo cardíaco regular, sem sopros." }
   ],
   "hipoteses": [
     { "texto": "AVC isquêmico agudo de fossa posterior", "correta": true },

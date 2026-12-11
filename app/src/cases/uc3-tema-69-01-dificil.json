@@ -111,7 +111,7 @@
       "resposta": "Panturrilha direita mais inchada que a esquerda, dolorida à palpação."
     },
     {
-      "texto": "Ausculta pulmonar",
+      "audio": {"src":"assets/ausculta-pulmao-normal.mp3","legenda":"Pulmão normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). Fraiwan et al., CC BY 4.0, Mendeley Data."}, "texto": "Ausculta pulmonar",
       "custo": 3,
       "relevante": true,
       "resposta": "Ausculta pulmonar praticamente normal, sem estertores ou sibilos localizados, achado que não exclui o diagnóstico."
@@ -123,7 +123,7 @@
       "resposta": "Pulsos simétricos e presentes nos quatro membros."
     },
     {
-      "texto": "Ausculta cardíaca em busca de atrito pericárdico",
+      "audio": {"src":"assets/ausculta-coracao-normal.mp3","legenda":"Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."}, "texto": "Ausculta cardíaca em busca de atrito pericárdico",
       "custo": 3,
       "relevante": false,
       "resposta": "Sem atrito pericárdico à ausculta."

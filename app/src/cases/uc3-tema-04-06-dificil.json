@@ -88,7 +88,7 @@
       "resposta": "Abdome francamente distendido, assimétrico e com hipertimpanismo generalizado."
     },
     {
-      "texto": "Ausculta de ruídos hidroaéreos",
+      "audio": {"src":"assets/ausculta-intestino-obstrucao.mp3","legenda":"Ruídos metálicos de obstrução intestinal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). James Heilman, MD, CC BY-SA 3.0, Wikimedia Commons."}, "texto": "Ausculta de ruídos hidroaéreos",
       "custo": 3,
       "relevante": true,
       "resposta": "Ruídos aumentados, com timbre metálico frequente."
@@ -106,7 +106,7 @@
       "resposta": "Ausência de hérnias palpáveis, canais livres."
     },
     {
-      "texto": "Ausculta cardíaca",
+      "audio": {"src":"assets/ausculta-coracao-normal.mp3","legenda":"Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."}, "texto": "Ausculta cardíaca",
       "custo": 3,
       "relevante": false,
       "resposta": "Bulhas normofonéticas, sem sopros, ritmo regular."

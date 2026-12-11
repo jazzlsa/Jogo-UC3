@@ -39,7 +39,7 @@
   ],
   "exameFisico": [
     { "texto": "Avaliação de massa muscular e estado nutricional geral", "custo": 3, "relevante": true, "resposta": "Leve perda de massa muscular temporal, sem outros achados relevantes." },
-    { "texto": "Ausculta pulmonar (sinais de broncoaspiração)", "custo": 3, "relevante": false, "resposta": "Ausculta pulmonar limpa, sem ruídos adventícios." },
+    { "audio": {"src":"assets/ausculta-pulmao-normal.mp3","legenda":"Pulmão normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). Fraiwan et al., CC BY 4.0, Mendeley Data."}, "texto": "Ausculta pulmonar (sinais de broncoaspiração)", "custo": 3, "relevante": false, "resposta": "Ausculta pulmonar limpa, sem ruídos adventícios." },
     { "texto": "Palpação abdominal (massas, dor, visceromegalias)", "custo": 3, "relevante": false, "resposta": "Abdome flácido, indolor, sem massas ou visceromegalias." },
     { "texto": "Palpação de linfonodo supraclavicular esquerdo (sinal de Virchow)", "custo": 3, "relevante": true, "resposta": "Sem linfonodomegalia palpável na região." }
   ],

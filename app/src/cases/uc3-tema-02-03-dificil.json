@@ -94,7 +94,7 @@
       "resposta": "Abdome levemente distendido, flácido, sem descompressão dolorosa (Blumberg negativo). A dor referida pelo paciente é nitidamente desproporcional ao achado palpatório."
     },
     {
-      "texto": "Ausculta cardíaca",
+      "audio": {"src":"assets/ausculta-fibrilacao-atrial.mp3","legenda":"Fibrilação atrial (gravação de exemplo, não é deste paciente; trecho e volume ajustados). James Heilman, MD, CC BY-SA 3.0, Wikimedia Commons."}, "texto": "Ausculta cardíaca",
       "custo": 3,
       "relevante": true,
       "resposta": "Ritmo cardíaco completamente irregular em 2 tempos, sem sopros, compatível com Fibrilação Atrial."

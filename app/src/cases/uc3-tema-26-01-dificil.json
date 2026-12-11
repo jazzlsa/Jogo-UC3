@@ -43,7 +43,7 @@
     { "texto": "Avaliação de nervos cranianos e coordenação (sinais de rombencefalite)", "custo": 3, "relevante": true, "resposta": "Discreta paresia facial central e leve incoordenação, sugestivo de comprometimento de tronco encefálico." },
     { "texto": "Avaliação do nível de consciência e orientação", "custo": 3, "relevante": true, "resposta": "Confuso, desorientado em tempo, respondendo com frases desconexas." },
     {
-      "texto": "Ausculta cardíaca",
+      "audio": {"src":"assets/ausculta-coracao-normal.mp3","legenda":"Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."}, "texto": "Ausculta cardíaca",
       "custo": 3,
       "relevante": false,
       "resposta": "Bulhas normofonéticas, sem sopros."

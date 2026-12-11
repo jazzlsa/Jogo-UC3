@@ -117,7 +117,7 @@
       "resposta": "Exoftalmia bilateral discreta, compatível com oftalmopatia de Graves."
     },
     {
-      "texto": "Ausculta cardíaca",
+      "audio": {"src":"assets/ausculta-fibrilacao-atrial.mp3","legenda":"Fibrilação atrial (gravação de exemplo, não é deste paciente; trecho e volume ajustados). James Heilman, MD, CC BY-SA 3.0, Wikimedia Commons."}, "texto": "Ausculta cardíaca",
       "custo": 3,
       "relevante": true,
       "resposta": "Taquiarritmia, ritmo irregularmente irregular sugestivo de fibrilação atrial."

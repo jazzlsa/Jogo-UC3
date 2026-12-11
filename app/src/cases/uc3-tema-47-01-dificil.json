@@ -39,7 +39,7 @@
   ],
   "exameFisico": [
     { "texto": "Inspeção das lesões de pele nas pernas", "custo": 3, "relevante": true, "resposta": "Nódulos eritematosos dolorosos na região pré-tibial de ambas as pernas, compatíveis com eritema nodoso." },
-    { "texto": "Ausculta pulmonar", "custo": 3, "relevante": false, "resposta": "Ausculta pulmonar normal." },
+    { "audio": {"src":"assets/ausculta-pulmao-normal.mp3","legenda":"Pulmão normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). Fraiwan et al., CC BY 4.0, Mendeley Data."}, "texto": "Ausculta pulmonar", "custo": 3, "relevante": false, "resposta": "Ausculta pulmonar normal." },
     { "texto": "Avaliação de emagrecimento e estado geral", "custo": 3, "relevante": true, "resposta": "Bom estado geral, sem sinais de emagrecimento importante." },
     { "texto": "Palpação de linfonodos periféricos", "custo": 3, "relevante": false, "resposta": "Sem linfonodomegalia periférica palpável." }
   ],

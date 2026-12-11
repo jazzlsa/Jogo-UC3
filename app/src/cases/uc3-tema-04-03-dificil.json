@@ -105,13 +105,13 @@
       "resposta": "Timpanismo na região da loja hepática, onde normalmente deveria haver macicez."
     },
     {
-      "texto": "Ausculta pulmonar",
+      "audio": {"src":"assets/ausculta-pulmao-normal.mp3","legenda":"Pulmão normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). Fraiwan et al., CC BY 4.0, Mendeley Data."}, "texto": "Ausculta pulmonar",
       "custo": 3,
       "relevante": false,
       "resposta": "Murmúrio vesicular presente e simétrico, sem ruídos adventícios."
     },
     {
-      "texto": "Ausculta cardíaca",
+      "audio": {"src":"assets/ausculta-coracao-normal.mp3","legenda":"Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."}, "texto": "Ausculta cardíaca",
       "custo": 3,
       "relevante": false,
       "resposta": "Bulhas rítmicas, normofonéticas em dois tempos, sem sopros."

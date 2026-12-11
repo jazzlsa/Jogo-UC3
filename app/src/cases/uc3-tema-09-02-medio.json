@@ -107,8 +107,8 @@
     {
       "texto": "Ausculta pulmonar em busca de estertores",
       "audio": {
-        "src": "assets/ausculta-estertores.mp3",
-        "legenda": "Estertores em pneumonia (gravação de exemplo, não é deste paciente). James Heilman, MD, CC BY-SA 3.0, Wikimedia Commons."
+        "src": "assets/ausculta-estertores-finos.mp3",
+        "legenda": "Estertores finos em velcro, de um paciente com fibrose pulmonar (gravação de exemplo, não é deste paciente; trecho e volume ajustados). IPFeditor, CC BY-SA 3.0, Wikimedia Commons."
       },
       "custo": 3,
       "relevante": true,

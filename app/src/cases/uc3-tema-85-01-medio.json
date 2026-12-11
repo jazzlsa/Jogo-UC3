@@ -42,7 +42,7 @@
     { "texto": "Inspeção da lesão suspeita no rosto", "custo": 3, "relevante": true, "resposta": "Lesão nodular perolada com telangiectasias, de bordas bem definidas, em área fotoexposta." },
     { "texto": "Avaliação oftalmológica externa", "custo": 3, "relevante": true, "resposta": "Conjuntivas hiperemiadas e ressecadas, com fotofobia importante ao exame." },
     { "texto": "Avaliação de linfonodos cervicais", "custo": 3, "relevante": false, "resposta": "Sem linfonodomegalias cervicais." },
-    { "texto": "Ausculta cardíaca", "custo": 3, "relevante": false, "resposta": "Bulhas normofonéticas, sem sopros." }
+    { "audio": {"src":"assets/ausculta-coracao-normal.mp3","legenda":"Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."}, "texto": "Ausculta cardíaca", "custo": 3, "relevante": false, "resposta": "Bulhas normofonéticas, sem sopros." }
   ],
   "hipoteses": [
     { "texto": "Xeroderma pigmentoso", "correta": true },

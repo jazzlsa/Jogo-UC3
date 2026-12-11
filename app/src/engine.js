@@ -936,8 +936,7 @@ function imagemHTML(item) {
 
 // Gravação de ausculta ligada ao item: {src, legenda}.
 function audioHTML(item) {
-  const a = item.audio;
-  return a ? `<figure style="margin:8px 0 0"><audio controls preload="none" src="${a.src}" style="width:100%" onclick="event.stopPropagation()"></audio><figcaption style="font-size:11px">${a.legenda}</figcaption></figure>` : "";
+  return [].concat(item.audio || []).map(a => `<figure style="margin:8px 0 0"><audio controls preload="metadata" src="${a.src}" style="width:100%" onclick="event.stopPropagation()"></audio><figcaption style="font-size:11px">${a.legenda}</figcaption></figure>`).join("");
 }
 
 function revealFor(texto) {
@@ -1009,6 +1008,11 @@ function wireStage(stage) {
       if (stage === "anamnese" && typeof falar === "function") {
         calar();
         falar(src[i].resposta, caso.paciente.sexo);
+      }
+      // Ausculta com gravação: começa a tocar no mesmo clique (o botão "Mudo" também vale aqui).
+      if (stage === "exame" && src[i].audio && (typeof vozLigada !== "function" || vozLigada())) {
+        const som = [...document.querySelectorAll(".reveal audio")].find(x => x.getAttribute("src") === [].concat(src[i].audio)[0].src);
+        if (som) som.play().catch(() => {});
       }
     });
   });

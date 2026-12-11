@@ -41,7 +41,7 @@
     { "texto": "Avaliação do afeto (embotamento, incongruência entre fala e expressão)", "custo": 3, "relevante": true, "resposta": "Afeto embotado, pouca expressão facial mesmo ao relatar o conteúdo persecutório." },
     { "texto": "Avaliação do curso do pensamento (associações frouxas, fala desorganizada)", "custo": 3, "relevante": true, "resposta": "Discurso com associações frouxas em alguns momentos, mas ainda compreensível." },
     { "texto": "Exame neurológico focal (força, sensibilidade, coordenação)", "custo": 3, "relevante": false, "resposta": "Exame neurológico sem déficits focais." },
-    { "texto": "Ausculta cardiovascular geral", "custo": 3, "relevante": false, "resposta": "Ausculta cardíaca normal, sem sopros." },
+    { "audio": {"src":"assets/ausculta-coracao-normal.mp3","legenda":"Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."}, "texto": "Ausculta cardiovascular geral", "custo": 3, "relevante": false, "resposta": "Ausculta cardíaca normal, sem sopros." },
     { "texto": "Avaliação de orientação têmporo-espacial e nível de consciência", "custo": 3, "relevante": true, "resposta": "Orientado em tempo e espaço, consciência preservada, sem flutuação (contra causa orgânica aguda)." }
   ],
   "hipoteses": [

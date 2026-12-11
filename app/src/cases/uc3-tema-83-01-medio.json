@@ -39,7 +39,7 @@
   "exameFisico": [
     { "texto": "Avaliação de massa muscular e força (sarcopenia)", "custo": 3, "relevante": true, "resposta": "Perda evidente de massa muscular, compatível com o emagrecimento relatado." },
     { "texto": "Palpação abdominal e de linfonodos periféricos", "custo": 3, "relevante": true, "resposta": "Sem massas palpáveis e sem linfonodomegalias periféricas." },
-    { "texto": "Ausculta pulmonar", "custo": 3, "relevante": false, "resposta": "Murmúrio vesicular presente, sem ruídos adventícios." },
+    { "audio": {"src":"assets/ausculta-pulmao-normal.mp3","legenda":"Pulmão normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). Fraiwan et al., CC BY 4.0, Mendeley Data."}, "texto": "Ausculta pulmonar", "custo": 3, "relevante": false, "resposta": "Murmúrio vesicular presente, sem ruídos adventícios." },
     { "texto": "Avaliação de bócio ou nódulo tireoidiano palpável", "custo": 3, "relevante": false, "resposta": "Tireoide sem nódulos ou aumento de volume palpável." }
   ],
   "hipoteses": [

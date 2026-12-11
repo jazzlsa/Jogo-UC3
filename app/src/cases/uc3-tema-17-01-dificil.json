@@ -40,7 +40,7 @@
   "exameFisico": [
     { "texto": "Avaliação de tonsilas e linfonodos", "custo": 3, "relevante": true, "resposta": "Tonsilas e linfonodos presentes e de tamanho normal para a idade." },
     { "texto": "Pele em busca de eczema crônico", "custo": 3, "relevante": false, "resposta": "Pele sem eczema ou lesões cutâneas crônicas." },
-    { "texto": "Ausculta pulmonar detalhada", "custo": 3, "relevante": true, "resposta": "Estertores discretos em base direita, sugestivos de processo inflamatório crônico local." },
+    { "audio": {"src":"assets/ausculta-estertores.mp3","legenda":"Estertores em pneumonia (gravação de exemplo, não é deste paciente). James Heilman, MD, CC BY-SA 3.0, Wikimedia Commons."}, "texto": "Ausculta pulmonar detalhada", "custo": 3, "relevante": true, "resposta": "Estertores discretos em base direita, sugestivos de processo inflamatório crônico local." },
     { "texto": "Palpação abdominal", "custo": 3, "relevante": false, "resposta": "Abdome flácido, indolor, sem massas ou visceromegalias." }
   ],
   "hipoteses": [

@@ -40,7 +40,7 @@
     { "texto": "Palpação abdominal e do flanco esquerdo", "custo": 3, "relevante": true, "resposta": "Massa palpável em flanco esquerdo, indolor, de consistência firme." },
     { "texto": "Avaliação da bolsa escrotal (varicocele)", "custo": 3, "relevante": true, "resposta": "Varicocele à esquerda, de aparecimento recente, que não desaparece completamente ao deitar." },
     { "texto": "Avaliação de edema de membros inferiores", "custo": 3, "relevante": false, "resposta": "Ausente, sem edema de membros inferiores." },
-    { "texto": "Ausculta pulmonar", "custo": 3, "relevante": false, "resposta": "Murmúrio vesicular presente bilateralmente, sem ruídos adventícios." }
+    { "audio": {"src":"assets/ausculta-pulmao-normal.mp3","legenda":"Pulmão normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). Fraiwan et al., CC BY 4.0, Mendeley Data."}, "texto": "Ausculta pulmonar", "custo": 3, "relevante": false, "resposta": "Murmúrio vesicular presente bilateralmente, sem ruídos adventícios." }
   ],
   "hipoteses": [
     { "texto": "Carcinoma de células renais", "correta": true },

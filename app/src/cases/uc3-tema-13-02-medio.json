@@ -39,7 +39,7 @@
   "exameFisico": [
     { "texto": "Inspeção e mobilização passiva do membro inferior direito", "custo": 3, "relevante": true, "resposta": "Membro inferior direito encurtado e rodado externamente, dor intensa à mobilização." },
     { "texto": "Avaliação de força muscular proximal nos quatro membros", "custo": 3, "relevante": true, "resposta": "Força proximal reduzida globalmente, compatível com sarcopenia, sem assimetria focal." },
-    { "texto": "Ausculta cardíaca em busca de arritmia", "custo": 3, "relevante": false, "resposta": "Ritmo cardíaco regular, sem sopros ou irregularidades." },
+    { "audio": {"src":"assets/ausculta-coracao-normal.mp3","legenda":"Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."}, "texto": "Ausculta cardíaca em busca de arritmia", "custo": 3, "relevante": false, "resposta": "Ritmo cardíaco regular, sem sopros ou irregularidades." },
     { "texto": "Avaliação neurológica de pares cranianos e linguagem", "custo": 3, "relevante": false, "resposta": "Sem alteração de pares cranianos ou de linguagem." }
   ],
   "hipoteses": [

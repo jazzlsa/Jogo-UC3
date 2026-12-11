@@ -93,7 +93,7 @@
   ],
   "exameFisico": [
     {
-      "texto": "Ausculta pulmonar",
+      "audio": {"src":"assets/ausculta-estertores.mp3","legenda":"Estertores em pneumonia (gravação de exemplo, não é deste paciente). James Heilman, MD, CC BY-SA 3.0, Wikimedia Commons."}, "texto": "Ausculta pulmonar",
       "custo": 3,
       "relevante": true,
       "resposta": "Estertores crepitantes e sopro tubário no terço médio do hemitórax direito."
@@ -111,7 +111,7 @@
       "resposta": "Frêmito tátil-vocal aumentado no terço médio do hemitórax direito."
     },
     {
-      "texto": "Ausculta cardíaca",
+      "audio": {"src":"assets/ausculta-coracao-normal.mp3","legenda":"Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."}, "texto": "Ausculta cardíaca",
       "custo": 3,
       "relevante": false,
       "resposta": "Buldas normofonéticas em dois tempos, sem sopros ou atrito pericárdico."

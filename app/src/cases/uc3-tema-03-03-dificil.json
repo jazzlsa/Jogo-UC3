@@ -105,7 +105,7 @@
       "resposta": "Amígdalas sem hipertrofia ou exsudatos, mucosa oral sem alterações morfológicas."
     },
     {
-      "texto": "Ausculta pulmonar minuciosa",
+      "audio": {"src":"assets/ausculta-pulmao-normal.mp3","legenda":"Pulmão normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). Fraiwan et al., CC BY 4.0, Mendeley Data."}, "texto": "Ausculta pulmonar minuciosa",
       "custo": 3,
       "relevante": false,
       "resposta": "Murmúrio vesicular bem distribuído sem ruídos adventícios."

@@ -42,7 +42,7 @@
     { "texto": "Avaliação de estado nutricional e emagrecimento", "custo": 3, "relevante": true, "resposta": "Emagrecimento evidente, aspecto geral debilitado." },
     { "texto": "Dor à percussão da coluna lombar", "custo": 3, "relevante": true, "resposta": "Dor localizada à percussão sobre L2-L3." },
     { "texto": "Avaliação neurológica de força e sensibilidade nos membros inferiores", "custo": 3, "relevante": true, "resposta": "Sem déficit motor ou sensitivo focal apesar da dor irradiada." },
-    { "texto": "Ausculta pulmonar", "custo": 3, "relevante": false, "resposta": "Ausculta pulmonar sem alterações, apesar da suspeita de doença sistêmica." },
+    { "audio": {"src":"assets/ausculta-pulmao-normal.mp3","legenda":"Pulmão normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). Fraiwan et al., CC BY 4.0, Mendeley Data."}, "texto": "Ausculta pulmonar", "custo": 3, "relevante": false, "resposta": "Ausculta pulmonar sem alterações, apesar da suspeita de doença sistêmica." },
     { "texto": "Avaliação de icterícia", "custo": 3, "relevante": false, "resposta": "Ausente." }
   ],
   "hipoteses": [

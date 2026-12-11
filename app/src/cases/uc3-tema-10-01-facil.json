@@ -112,7 +112,7 @@
       "resposta": "Reflexo aquileu com fase de relaxamento lentificada, achado clássico de hipotireoidismo."
     },
     {
-      "texto": "Ausculta cardíaca",
+      "audio": {"src":"assets/ausculta-bradicardia.mp3","legenda":"Bradicardia (coração de atleta) (gravação de exemplo, não é deste paciente; trecho e volume ajustados). Athletearrhythmia, CC0, Wikimedia Commons."}, "texto": "Ausculta cardíaca",
       "custo": 3,
       "relevante": false,
       "resposta": "Bradicárdica, ritmo regular, sem sopros."

@@ -88,7 +88,7 @@
   ],
   "exameFisico": [
     {
-      "texto": "Ausculta pulmonar detalhada",
+      "audio": {"src":"assets/ausculta-estertores.mp3","legenda":"Estertores em pneumonia (gravação de exemplo, não é deste paciente). James Heilman, MD, CC BY-SA 3.0, Wikimedia Commons."}, "texto": "Ausculta pulmonar detalhada",
       "custo": 3,
       "relevante": true,
       "resposta": "Murmúrio vesicular reduzido difusamente, com estertores crepitantes e sopro tubário em terço médio do hemitórax direito."

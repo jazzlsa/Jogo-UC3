@@ -40,7 +40,7 @@
     { "texto": "Avaliação de sinais de irritação peritoneal (Blumberg, defesa muscular)", "custo": 3, "relevante": true, "resposta": "Abdome difusamente sensível à palpação, mas sem defesa muscular ou sinais claros de irritação peritoneal." },
     { "texto": "Avaliação de perfusão periférica e sinais de sepse", "custo": 3, "relevante": true, "resposta": "Extremidades quentes, tempo de enchimento capilar levemente aumentado, compatível com sepse inicial." },
     { "texto": "Punho-percussão lombar", "custo": 3, "relevante": false, "resposta": "Punho-percussão lombar negativa bilateralmente." },
-    { "texto": "Ausculta pulmonar", "custo": 3, "relevante": false, "resposta": "Ausculta pulmonar normal." }
+    { "audio": {"src":"assets/ausculta-pulmao-normal.mp3","legenda":"Pulmão normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). Fraiwan et al., CC BY 4.0, Mendeley Data."}, "texto": "Ausculta pulmonar", "custo": 3, "relevante": false, "resposta": "Ausculta pulmonar normal." }
   ],
   "hipoteses": [
     { "texto": "Bacteremia por Pseudomonas aeruginosa por falha na desinfecção do endoscópio", "correta": true },
