@@ -156,7 +156,13 @@
       "texto": "Cintilografia óssea",
       "custo": 10,
       "relevante": true,
-      "resposta": "Captação aumentada em L3 e em dois arcos costais, com padrão de metástases."
+      "resposta": "Captação aumentada em L3 e em dois arcos costais, com padrão de metástases.",
+      "imagem": [
+        {
+          "src": "assets/livre-cintilo-osso.jpg",
+          "legenda": "Cintilografia óssea de corpo inteiro. Imagem de exemplo, não é deste paciente. Drahreg01, CC BY-SA 3.0, Wikimedia Commons."
+        }
+      ]
     },
     {
       "texto": "Ressonância magnética da coluna lombar",

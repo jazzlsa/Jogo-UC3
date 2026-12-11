@@ -150,7 +150,13 @@
       "texto": "Ultrassonografia de abdome superior",
       "custo": 12,
       "relevante": true,
-      "resposta": "Parede vesicular espessada (>4mm), líquido perivesicular, cálculo impactado no infundíbulo e Murphy ultrassonográfico positivo."
+      "resposta": "Parede vesicular espessada (>4mm), líquido perivesicular, cálculo impactado no infundíbulo e Murphy ultrassonográfico positivo.",
+      "imagem": [
+        {
+          "src": "assets/livre-usg-colecistite.jpg",
+          "legenda": "Ultrassonografia de abdome superior (rótulos da imagem original removidos). Imagem de exemplo, não é deste paciente. Cerevisae, CC BY-SA 4.0, Wikimedia Commons."
+        }
+      ]
     },
     {
       "texto": "Hemograma completo",

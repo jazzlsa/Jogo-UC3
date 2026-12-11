@@ -156,7 +156,13 @@
       "texto": "TC de abdome e pelve SEM contraste",
       "custo": 16,
       "relevante": true,
-      "resposta": "Cálculo radiopaco de 5 mm localizado no terço médio do ureter esquerdo, associado a ureterohidronefrose a montante e densificação da gordura peri-ureteral."
+      "resposta": "Cálculo radiopaco de 5 mm localizado no terço médio do ureter esquerdo, associado a ureterohidronefrose a montante e densificação da gordura peri-ureteral.",
+      "imagem": [
+        {
+          "src": "assets/edisc-tc-calculo.jpg",
+          "legenda": "TC de abdome sem contraste, corte axial, janela de partes moles. Imagem de aula, e-Disciplinas USP (UC3 2025)."
+        }
+      ]
     },
     {
       "texto": "Hemograma completo",

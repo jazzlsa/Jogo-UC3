@@ -158,7 +158,13 @@
       "texto": "Ultrassonografia de abdome",
       "custo": 12,
       "relevante": true,
-      "resposta": "Fígado com ecotextura heterogênea e aumento de ecogenicidade difusa."
+      "resposta": "Fígado com ecotextura heterogênea e aumento de ecogenicidade difusa.",
+      "imagem": [
+        {
+          "src": "assets/livre-usg-esteatose.jpg",
+          "legenda": "Ultrassonografia de abdome (rótulos da imagem original removidos). Imagem de exemplo, não é deste paciente. Cerevisae, CC BY-SA 4.0, Wikimedia Commons."
+        }
+      ]
     },
     {
       "texto": "Sorologias para hepatites virais (B e C)",

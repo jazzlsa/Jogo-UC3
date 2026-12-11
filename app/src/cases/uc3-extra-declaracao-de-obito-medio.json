@@ -162,7 +162,13 @@
       "texto": "Tomografia de tórax da admissão",
       "custo": 6,
       "relevante": true,
-      "resposta": "Opacidades em vidro fosco bilaterais, com acometimento de cerca de 60% do parênquima pulmonar."
+      "resposta": "Opacidades em vidro fosco bilaterais, com acometimento de cerca de 60% do parênquima pulmonar.",
+      "imagem": [
+        {
+          "src": "assets/livre-covid-tc.jpg",
+          "legenda": "Tomografia de tórax, corte axial. Imagem de exemplo, não é deste paciente. Hellerhoff, CC BY-SA 3.0, Wikimedia Commons."
+        }
+      ]
     },
     {
       "texto": "Necropsia no Serviço de Verificação de Óbito",
