@@ -1,0 +1,199 @@
+{
+  "id": "uc3-extra-tinea-corporis-facil",
+  "tema": "Caso extra · Micologia: dermatófitos",
+  "materia_relacionada": "Este caso ilustra a dermatofitose da pele glabra (tinha do corpo), causada por dermatófitos, fungos filamentosos que se alimentam de queratina e por isso ficam restritos à camada córnea da pele, aos pelos e às unhas. No exame direto com KOH aparecem hifas hialinas septadas e ramificadas, e em cultura (ágar Sabouraud) formam colônias algodonosas. A lesão típica cresce em anel, com borda ativa e centro mais claro, porque o fungo avança para fora enquanto a parte central se resolve. Zoofílicos como Microsporum canis vêm de cães e gatos.",
+  "area": "Infectologia",
+  "prova": "Todas",
+  "dificuldade": "facil",
+  "pi_inicial": 100,
+  "paciente": {
+    "idade": 30,
+    "sexo": "M"
+  },
+  "queixa_principal": "“Doutor, tenho uma mancha vermelha e redonda na coxa que coça e está aumentando de tamanho.”",
+  "sinais_vitais": [
+    {
+      "l": "PA",
+      "v": "124/78",
+      "u": "mmHg",
+      "flag": false
+    },
+    {
+      "l": "FC",
+      "v": "72",
+      "u": "bpm",
+      "flag": false
+    },
+    {
+      "l": "Tax",
+      "v": "36.5",
+      "u": "°C",
+      "flag": false
+    },
+    {
+      "l": "FR",
+      "v": "16",
+      "u": "irpm",
+      "flag": false
+    },
+    {
+      "l": "SpO₂",
+      "v": "99",
+      "u": "%",
+      "flag": false
+    }
+  ],
+  "burns": {
+    "abertura": "Mancha redonda, vermelha e que coça, crescendo na coxa. O formato da borda conta metade da história. Descubra de onde ela pode ter vindo.",
+    "piBaixo": "Seus pontos estão acabando. Numa lesão de pele, olhar com atenção e raspar a borda rende mais do que pedir muitos exames.",
+    "fechamento": "Esse tipo de lesão cresce para fora e clareia no meio. Quem trata a mancha sem tratar a origem costuma vê-la voltar.",
+    "dicas": [
+      "Observe a borda: ela é diferente do centro, e essa diferença é uma pista clássica.",
+      "Pergunte sobre contato com animais e sobre o que já foi passado na pele.",
+      "O material raspado da borda, visto ao microscópio com uma substância que dissolve a pele, mostra o agente."
+    ]
+  },
+  "anamnese": [
+    {
+      "texto": "Tem animais em casa, como cão ou gato, com falhas de pelo?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Tem uma gata em casa que está com falhas de pelo perto das orelhas, e o paciente dorme com ela."
+    },
+    {
+      "texto": "Faz academia, transpira muito ou usa roupas apertadas?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Frequenta academia quase todos os dias e usa bermuda justa."
+    },
+    {
+      "texto": "Já passou algum creme na mancha?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Passou um creme de corticoide que tinha em casa, e a coceira melhorou, mas a mancha cresceu."
+    },
+    {
+      "texto": "Há quanto tempo apareceu e se existem outras lesões?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Apareceu há três semanas e é a única lesão."
+    },
+    {
+      "texto": "Teve febre ou mal-estar?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Sem febre e sem mal-estar."
+    },
+    {
+      "texto": "Tem alergia a algum medicamento?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não tem alergia."
+    }
+  ],
+  "exameFisico": [
+    {
+      "texto": "Inspeção da lesão (forma, borda e centro)",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Placa anular de 4 cm, com borda elevada, eritematosa e com pequenas vesículas, e centro mais claro e descamativo."
+    },
+    {
+      "texto": "Raspagem da borda da lesão",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Descamação fina ao raspar a borda."
+    },
+    {
+      "texto": "Pesquisa de sensibilidade térmica e dolorosa na lesão",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Sensibilidade preservada na lesão."
+    },
+    {
+      "texto": "Palpação de linfonodos inguinais",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Sem linfonodomegalias."
+    },
+    {
+      "texto": "Palpação abdominal",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Abdome flácido e indolor."
+    }
+  ],
+  "hipoteses": [
+    {
+      "texto": "Tinha do corpo (dermatofitose)",
+      "correta": true
+    },
+    {
+      "texto": "Pitiríase versicolor causada por Malassezia",
+      "correta": false
+    },
+    {
+      "texto": "Hanseníase tuberculoide com mancha hipocrômica",
+      "correta": false
+    },
+    {
+      "texto": "Eczema numular",
+      "correta": false
+    },
+    {
+      "texto": "Psoríase em placas",
+      "correta": false
+    }
+  ],
+  "exames": [
+    {
+      "texto": "Exame micológico direto com KOH 20% do raspado da borda",
+      "custo": 4,
+      "relevante": true,
+      "resposta": "Hifas hialinas, septadas e ramificadas."
+    },
+    {
+      "texto": "Cultura para fungos em ágar Sabouraud",
+      "custo": 8,
+      "relevante": true,
+      "resposta": "Colônias brancas e algodonosas, com macroconídios em formato de fuso."
+    },
+    {
+      "texto": "Exame com lâmpada de Wood",
+      "custo": 4,
+      "relevante": true,
+      "resposta": "Fluorescência verde-azulada na lesão."
+    },
+    {
+      "texto": "Biópsia de pele",
+      "custo": 12,
+      "relevante": false,
+      "resposta": "Hiperqueratose com paraqueratose e infiltrado inflamatório superficial."
+    },
+    {
+      "texto": "Glicemia de jejum",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Glicemia de 90 mg/dL."
+    }
+  ],
+  "condutas": [
+    {
+      "texto": "Terbinafina creme duas vezes ao dia por duas a quatro semanas, suspender o corticoide e tratar a gata",
+      "correta": true
+    },
+    {
+      "texto": "Betametasona creme potente, uma vez ao dia por quatro semanas contínuas, para reduzir a inflamação da lesão",
+      "correta": false
+    },
+    {
+      "texto": "Itraconazol oral em dose alta por seis meses, que é o esquema padrão para qualquer lesão de pele por fungo",
+      "correta": false
+    },
+    {
+      "texto": "Rifampicina com dapsona por seis meses, em esquema de poliquimioterapia, e notificação do caso",
+      "correta": false
+    }
+  ],
+  "explicacao": "A placa anular com borda ativa, elevada e vesiculosa e centro claro, que cresceu depois de um corticoide tópico e surgiu em quem convive com uma gata com falhas de pelo, é a lesão clássica da tinha do corpo. O exame direto com KOH mostrando hifas septadas e a cultura com colônias algodonosas e macroconídios fusiformes confirmam o dermatófito, e a sensibilidade preservada afasta hanseníase. O tratamento é antifúngico tópico com terbinafina, a suspensão do corticoide (que atenua a lesão sem tratá-la) e o tratamento do animal, fonte da reinfecção. Corticoide potente piora o quadro, antifúngico oral por meses é exagero para lesão única e poliquimioterapia é para hanseníase."
+}

@@ -1,0 +1,207 @@
+{
+  "id": "uc3-extra-herpes-zoster-facil",
+  "tema": "Caso extra · Virologia: herpesvírus",
+  "materia_relacionada": "Este caso ilustra o herpes-zóster, reativação do vírus varicela-zóster (VZV), um herpesvírus que fica latente nos gânglios sensitivos depois da varicela. Com a queda da imunidade celular do idoso, o vírus se reativa e percorre o nervo até a pele, produzindo vesículas agrupadas em um único dermátomo, que não cruza a linha média, precedidas por dor em queimação. O citodiagnóstico de Tzanck mostra células gigantes multinucleadas, mas o PCR do líquido vesicular é mais sensível e específico.",
+  "area": "Infectologia",
+  "prova": "Todas",
+  "dificuldade": "facil",
+  "pi_inicial": 100,
+  "paciente": {
+    "idade": 72,
+    "sexo": "M"
+  },
+  "queixa_principal": "“Doutor, estou com uma dor em queimação do lado direito do peito e apareceram bolhas na pele.”",
+  "sinais_vitais": [
+    {
+      "l": "PA",
+      "v": "138/84",
+      "u": "mmHg",
+      "flag": false
+    },
+    {
+      "l": "FC",
+      "v": "78",
+      "u": "bpm",
+      "flag": false
+    },
+    {
+      "l": "Tax",
+      "v": "37.2",
+      "u": "°C",
+      "flag": false
+    },
+    {
+      "l": "FR",
+      "v": "16",
+      "u": "irpm",
+      "flag": false
+    },
+    {
+      "l": "SpO₂",
+      "v": "97",
+      "u": "%",
+      "flag": false
+    }
+  ],
+  "burns": {
+    "abertura": "Dor em queimação num lado do tórax e, só depois, bolhas na pele. A dor veio antes da lesão, e isso é uma pista sobre onde o problema começa.",
+    "piBaixo": "Seus pontos estão acabando. A pele fala sozinha: o desenho da lesão e o lado em que ela aparece já dizem muito.",
+    "fechamento": "Um vírus que ficou quieto por décadas voltou depois que as defesas caíram. O tempo conta: o antiviral funciona melhor nos primeiros três dias.",
+    "dicas": [
+      "Observe a forma como as bolhas se distribuem no corpo, se em faixa ou espalhadas.",
+      "Pergunte se o paciente já teve alguma doença infecciosa comum na infância e que o vírus pode ter deixado guardado.",
+      "Em dor torácica no idoso, vale lembrar de excluir o coração, mas a pele já indica o caminho."
+    ]
+  },
+  "anamnese": [
+    {
+      "texto": "Como começou a dor e há quanto tempo?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "A dor em queimação começou há quatro dias, antes das bolhas, e as lesões surgiram anteontem."
+    },
+    {
+      "texto": "Já teve catapora na infância?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Teve catapora aos seis anos."
+    },
+    {
+      "texto": "Teve contato com alguém com catapora ou herpes?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Um neto teve catapora há três semanas."
+    },
+    {
+      "texto": "Tem alguma doença ou usa medicamento que reduza a imunidade?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Tem hipertensão controlada e não usa corticoide nem quimioterapia."
+    },
+    {
+      "texto": "A dor piora com esforço e melhora no repouso?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não, a dor é constante, em queimação, e não muda com esforço."
+    },
+    {
+      "texto": "Teve febre alta ou tosse?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Teve febre baixa há dois dias, sem tosse."
+    }
+  ],
+  "exameFisico": [
+    {
+      "texto": "Inspeção da pele da região dolorosa",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Vesículas agrupadas sobre base eritematosa, em faixa na região torácica direita, que não ultrapassa a linha média."
+    },
+    {
+      "texto": "Avaliação da sensibilidade na região afetada",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Hiperestesia e dor ao leve toque na área das lesões."
+    },
+    {
+      "texto": "Aferição de temperatura e linfonodos",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Temperatura de 37,2 °C e linfonodos axilares direitos de 1 cm, dolorosos."
+    },
+    {
+      "audio": {
+        "src": "assets/ausculta-coracao-normal.mp3",
+        "legenda": "Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."
+      },
+      "texto": "Ausculta cardíaca",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Bulhas cardíacas rítmicas, normofonéticas em 2 tempos, sem sopros."
+    },
+    {
+      "audio": {
+        "src": "assets/ausculta-pulmao-normal.mp3",
+        "legenda": "Pulmão normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). Fraiwan et al., CC BY 4.0, Mendeley Data."
+      },
+      "texto": "Ausculta pulmonar",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Murmúrio vesicular presente e simétrico, sem ruídos adventícios."
+    }
+  ],
+  "hipoteses": [
+    {
+      "texto": "Herpes-zóster torácico",
+      "correta": true
+    },
+    {
+      "texto": "Herpes simples recorrente",
+      "correta": false
+    },
+    {
+      "texto": "Dermatite de contato",
+      "correta": false
+    },
+    {
+      "texto": "Impetigo bolhoso",
+      "correta": false
+    },
+    {
+      "texto": "Infarto agudo do miocárdio com dor referida",
+      "correta": false
+    }
+  ],
+  "exames": [
+    {
+      "texto": "Citodiagnóstico de Tzanck (raspado da base da vesícula)",
+      "custo": 6,
+      "relevante": true,
+      "resposta": "Células gigantes multinucleadas com núcleos em vidro fosco."
+    },
+    {
+      "texto": "PCR do líquido vesicular para VZV",
+      "custo": 10,
+      "relevante": true,
+      "resposta": "DNA do vírus varicela-zóster detectado."
+    },
+    {
+      "texto": "Eletrocardiograma",
+      "custo": 6,
+      "relevante": false,
+      "resposta": "Ritmo sinusal, sem alterações do segmento ST."
+    },
+    {
+      "texto": "Hemograma completo",
+      "custo": 4,
+      "relevante": false,
+      "resposta": "Leucócitos de 8.600/mm³ com linfócitos de 32%."
+    },
+    {
+      "texto": "Cultura bacteriana do conteúdo das vesículas",
+      "custo": 6,
+      "relevante": false,
+      "resposta": "Sem crescimento bacteriano."
+    }
+  ],
+  "condutas": [
+    {
+      "texto": "Aciclovir ou valaciclovir oral por sete dias, com analgésico para a dor e cuidado local das lesões",
+      "correta": true
+    },
+    {
+      "texto": "Corticoide tópico potente e anti-histamínico oral, aguardando a regressão espontânea das lesões",
+      "correta": false
+    },
+    {
+      "texto": "Cefalexina oral por dez dias para tratar uma infecção bacteriana da pele, sem antiviral",
+      "correta": false
+    },
+    {
+      "texto": "Apenas observar, sem antiviral, pois a doença é autolimitada e o remédio só serve para imunossuprimidos",
+      "correta": false
+    }
+  ],
+  "explicacao": "A dor em queimação que precedeu as lesões e as vesículas agrupadas sobre base eritematosa em faixa torácica unilateral, que não cruza a linha média, são o quadro típico do herpes-zóster. O Tzanck com células gigantes multinucleadas e o PCR com DNA do vírus varicela-zóster confirmam a reativação, e o eletrocardiograma normal afasta a causa cardíaca da dor. Num paciente com mais de 50 anos e menos de 72 horas de lesão, o antiviral oral (aciclovir ou valaciclovir) reduz a duração e o risco de neuralgia pós-herpética, e a dor é tratada ao mesmo tempo. Corticoide tópico não age no vírus, antibiótico só serve para infecção bacteriana secundária e esperar sem antiviral perde a janela do tratamento."
+}

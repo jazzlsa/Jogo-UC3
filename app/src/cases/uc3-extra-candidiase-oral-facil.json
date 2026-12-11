@@ -1,0 +1,203 @@
+{
+  "id": "uc3-extra-candidiase-oral-facil",
+  "tema": "Caso extra · Micologia: leveduras",
+  "materia_relacionada": "Este caso ilustra a candidíase oral, causada por leveduras do gênero Candida (em geral Candida albicans), fungos comensais da boca que passam a causar doença quando a microbiota ou a defesa local se altera. No exame direto com KOH, a levedura aparece como blastoconídios e pseudo-hifas, e em cultura forma colônias cremosas no ágar Sabouraud, com teste do tubo germinativo positivo para C. albicans. Os fatores de risco clássicos são corticoide inalatório, antibiótico recente, diabetes, prótese dentária e imunossupressão.",
+  "area": "Infectologia",
+  "prova": "Todas",
+  "dificuldade": "facil",
+  "pi_inicial": 100,
+  "paciente": {
+    "idade": 66,
+    "sexo": "M"
+  },
+  "queixa_principal": "“Doutor, apareceram umas placas brancas na minha boca e arde quando eu como.”",
+  "sinais_vitais": [
+    {
+      "l": "PA",
+      "v": "132/80",
+      "u": "mmHg",
+      "flag": false
+    },
+    {
+      "l": "FC",
+      "v": "76",
+      "u": "bpm",
+      "flag": false
+    },
+    {
+      "l": "Tax",
+      "v": "36.6",
+      "u": "°C",
+      "flag": false
+    },
+    {
+      "l": "FR",
+      "v": "18",
+      "u": "irpm",
+      "flag": false
+    },
+    {
+      "l": "SpO₂",
+      "v": "96",
+      "u": "%",
+      "flag": false
+    }
+  ],
+  "burns": {
+    "abertura": "Placas brancas na boca que ardem ao comer. Antes de falar de fungo, pense em por que a defesa da boca mudou justamente agora.",
+    "piBaixo": "Seus pontos estão acabando. Aqui a história dos medicamentos e um exame simples da lesão valem mais do que exames caros.",
+    "fechamento": "Fungos que vivem na boca de todo mundo só viram doença quando algo abre espaço para eles. Descobrir o que abriu esse espaço é parte do tratamento.",
+    "dicas": [
+      "Pergunte sobre medicamentos de uso contínuo, incluindo os inalatórios, e sobre antibióticos recentes.",
+      "O comportamento das placas quando você tenta removê-las ajuda a separar essa lesão de outras manchas brancas da boca.",
+      "Um exame feito no próprio consultório, olhando o material ao microscópio, já dá a resposta."
+    ]
+  },
+  "anamnese": [
+    {
+      "texto": "Usa algum medicamento contínuo, como bombinha para asma?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Tem asma e usa corticoide inalatório duas vezes ao dia, sem enxaguar a boca depois."
+    },
+    {
+      "texto": "Usou antibiótico recentemente?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Tomou amoxicilina há duas semanas para uma sinusite."
+    },
+    {
+      "texto": "Tem diabetes ou alguma doença que baixe a imunidade?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Não tem diabetes conhecido nem outra doença crônica além da asma."
+    },
+    {
+      "texto": "Usa dentadura e como faz a higiene dela?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Usa prótese total superior e dorme com ela, limpando só com água."
+    },
+    {
+      "texto": "Teve febre, tosse ou perda de peso?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Sem febre, tosse ou perda de peso."
+    },
+    {
+      "texto": "Tem dor ao engolir ou rouquidão?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não tem."
+    }
+  ],
+  "exameFisico": [
+    {
+      "texto": "Oroscopia (língua, mucosa jugal e palato)",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Placas brancas cremosas na língua e na mucosa jugal, com mucosa avermelhada ao redor."
+    },
+    {
+      "texto": "Raspagem das placas com espátula",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "As placas se destacam à raspagem, deixando base eritematosa e sensível."
+    },
+    {
+      "texto": "Palpação de linfonodos cervicais",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Sem linfonodomegalias."
+    },
+    {
+      "audio": {
+        "src": "assets/ausculta-pulmao-normal.mp3",
+        "legenda": "Pulmão normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). Fraiwan et al., CC BY 4.0, Mendeley Data."
+      },
+      "texto": "Ausculta pulmonar",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Murmúrio vesicular presente e simétrico, sem ruídos adventícios."
+    },
+    {
+      "texto": "Palpação abdominal",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Abdome flácido e indolor, sem massas."
+    }
+  ],
+  "hipoteses": [
+    {
+      "texto": "Candidíase oral pseudomembranosa",
+      "correta": true
+    },
+    {
+      "texto": "Leucoplasia pilosa oral associada ao vírus Epstein-Barr",
+      "correta": false
+    },
+    {
+      "texto": "Líquen plano oral reticular (estrias de Wickham)",
+      "correta": false
+    },
+    {
+      "texto": "Língua geográfica",
+      "correta": false
+    },
+    {
+      "texto": "Estomatite herpética primária",
+      "correta": false
+    }
+  ],
+  "exames": [
+    {
+      "texto": "Exame micológico direto com KOH 10% do raspado",
+      "custo": 4,
+      "relevante": true,
+      "resposta": "Blastoconídios ovais e pseudo-hifas."
+    },
+    {
+      "texto": "Cultura em ágar Sabouraud",
+      "custo": 8,
+      "relevante": true,
+      "resposta": "Colônias brancas, cremosas e lisas de leveduras, com tubo germinativo positivo."
+    },
+    {
+      "texto": "Glicemia de jejum",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Glicemia de 98 mg/dL."
+    },
+    {
+      "texto": "Sorologia para HIV",
+      "custo": 8,
+      "relevante": false,
+      "resposta": "Não reagente."
+    },
+    {
+      "texto": "Biópsia da mucosa oral",
+      "custo": 12,
+      "relevante": false,
+      "resposta": "Epitélio com hiperplasia e infiltrado inflamatório leve, sem displasia."
+    }
+  ],
+  "condutas": [
+    {
+      "texto": "Nistatina em suspensão oral, enxaguar a boca após o corticoide inalatório e higienizar a prótese",
+      "correta": true
+    },
+    {
+      "texto": "Suspender o corticoide inalatório de vez e trocar por corticoide oral contínuo para controlar a asma",
+      "correta": false
+    },
+    {
+      "texto": "Internar para fluconazol venoso em dose alta por 14 dias, pois a infecção pode atingir os órgãos internos",
+      "correta": false
+    },
+    {
+      "texto": "Aciclovir oral por sete dias e retorno para reavaliação, pois as lesões são de origem viral",
+      "correta": false
+    }
+  ],
+  "explicacao": "As placas brancas cremosas que se destacam à raspagem e deixam base avermelhada, em um paciente que usa corticoide inalatório sem enxaguar a boca, tomou antibiótico há pouco e dorme com a prótese, definem a candidíase oral pseudomembranosa. O exame direto com KOH mostrando blastoconídios e pseudo-hifas e a cultura com colônias cremosas de leveduras e tubo germinativo positivo identificam Candida albicans. Em quadros localizados o antifúngico tópico (nistatina) basta, e o essencial é corrigir o que favoreceu o fungo: enxaguar a boca depois do inalador e higienizar a prótese. Suspender o inalatório descontrola a asma, tratamento venoso é exagero e aciclovir não atua em fungo."
+}

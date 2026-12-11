@@ -1,0 +1,207 @@
+{
+  "id": "uc3-extra-itu-escherichia-coli-facil",
+  "tema": "Caso extra · Bacteriologia: bacilos Gram-negativos",
+  "materia_relacionada": "Este caso ilustra a cistite aguda não complicada, cujo agente mais comum é a Escherichia coli, um bacilo Gram-negativo da microbiota intestinal que chega à bexiga pela uretra curta da mulher. Em meios seletivos como o ágar MacConkey, a E. coli forma colônias rosadas porque fermenta a lactose, e o teste do indol é positivo. A urocultura com 100.000 UFC/mL ou mais confirma, mas em cistite típica o tratamento empírico com fosfomicina ou nitrofurantoína, que se concentram na urina, já é suficiente.",
+  "area": "Infectologia",
+  "prova": "Todas",
+  "dificuldade": "facil",
+  "pi_inicial": 100,
+  "paciente": {
+    "idade": 28,
+    "sexo": "F"
+  },
+  "queixa_principal": "“Doutor, estou com ardência para urinar, vontade de urinar toda hora e a urina está com cheiro forte.”",
+  "sinais_vitais": [
+    {
+      "l": "PA",
+      "v": "112/70",
+      "u": "mmHg",
+      "flag": false
+    },
+    {
+      "l": "FC",
+      "v": "82",
+      "u": "bpm",
+      "flag": false
+    },
+    {
+      "l": "Tax",
+      "v": "36.9",
+      "u": "°C",
+      "flag": false
+    },
+    {
+      "l": "FR",
+      "v": "16",
+      "u": "irpm",
+      "flag": false
+    },
+    {
+      "l": "SpO₂",
+      "v": "99",
+      "u": "%",
+      "flag": false
+    }
+  ],
+  "burns": {
+    "abertura": "Ardência ao urinar e vontade de urinar o tempo todo numa mulher jovem. Antes de pensar no germe, pense em que altura do trato urinário o problema está.",
+    "piBaixo": "Seus pontos estão acabando. Em infecção urinária simples, a história e dois exames de urina bastam.",
+    "fechamento": "A bexiga e o rim pedem tratamentos diferentes. O que separa os dois é febre, dor lombar e o estado geral da paciente.",
+    "dicas": [
+      "Febre alta e dor nas costas indicariam que a infecção subiu. Veja se estão presentes.",
+      "Um exame simples da urina mostra sinais de inflamação e de bactérias na hora.",
+      "Antes de escolher o antibiótico, descarte a gestação, que muda as opções."
+    ]
+  },
+  "anamnese": [
+    {
+      "texto": "Sente ardência ao urinar e vai ao banheiro com muita frequência?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Arde ao urinar e vai ao banheiro a cada meia hora, urinando pouco de cada vez, desde ontem."
+    },
+    {
+      "texto": "Teve febre, calafrios ou dor nas costas?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Sem febre, sem calafrios e sem dor lombar."
+    },
+    {
+      "texto": "Já teve infecção urinária antes?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Teve um episódio há dois anos, tratado com antibiótico."
+    },
+    {
+      "texto": "Está grávida ou atrasou a menstruação?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Menstruou há duas semanas, sem atraso, e usa anticoncepcional."
+    },
+    {
+      "texto": "Tem corrimento vaginal ou coceira íntima?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Sem corrimento nem coceira."
+    },
+    {
+      "texto": "Tem tosse ou dor de garganta?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não tem."
+    }
+  ],
+  "exameFisico": [
+    {
+      "texto": "Punho-percussão lombar (sinal de Giordano)",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Sem dor à punho-percussão dos dois lados."
+    },
+    {
+      "texto": "Palpação do abdome inferior (região suprapúbica)",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Dor leve à palpação suprapúbica, sem massas."
+    },
+    {
+      "texto": "Aferição da temperatura e do estado geral",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Afebril, em bom estado geral."
+    },
+    {
+      "audio": {
+        "src": "assets/ausculta-pulmao-normal.mp3",
+        "legenda": "Pulmão normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). Fraiwan et al., CC BY 4.0, Mendeley Data."
+      },
+      "texto": "Ausculta pulmonar",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Murmúrio vesicular presente e simétrico, sem ruídos adventícios."
+    },
+    {
+      "audio": {
+        "src": "assets/ausculta-coracao-normal.mp3",
+        "legenda": "Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."
+      },
+      "texto": "Ausculta cardíaca",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Bulhas cardíacas rítmicas, normofonéticas em 2 tempos, sem sopros."
+    }
+  ],
+  "hipoteses": [
+    {
+      "texto": "Cistite aguda não complicada",
+      "correta": true
+    },
+    {
+      "texto": "Pielonefrite aguda",
+      "correta": false
+    },
+    {
+      "texto": "Uretrite por Chlamydia trachomatis",
+      "correta": false
+    },
+    {
+      "texto": "Vulvovaginite por Candida",
+      "correta": false
+    },
+    {
+      "texto": "Litíase ureteral com cólica renal",
+      "correta": false
+    }
+  ],
+  "exames": [
+    {
+      "texto": "Urina tipo 1 (EAS) com sedimento",
+      "custo": 4,
+      "relevante": true,
+      "resposta": "Leucócitos de 85 por campo, nitrito positivo, bactérias numerosas e hemácias de 8 por campo, sem cilindros."
+    },
+    {
+      "texto": "Urocultura com antibiograma",
+      "custo": 8,
+      "relevante": true,
+      "resposta": "Mais de 100.000 UFC/mL de bastonetes Gram-negativos que fermentam a lactose em ágar MacConkey. Indol positivo."
+    },
+    {
+      "texto": "Teste de gravidez (β-hCG)",
+      "custo": 4,
+      "relevante": true,
+      "resposta": "Negativo."
+    },
+    {
+      "texto": "Ultrassonografia de rins e vias urinárias",
+      "custo": 10,
+      "relevante": false,
+      "resposta": "Rins de tamanho e ecotextura normais, sem cálculos e sem hidronefrose."
+    },
+    {
+      "texto": "Hemograma completo",
+      "custo": 4,
+      "relevante": false,
+      "resposta": "Leucócitos de 8.900/mm³."
+    }
+  ],
+  "condutas": [
+    {
+      "texto": "Fosfomicina em dose única ou nitrofurantoína por cinco dias, com hidratação e retorno se não melhorar em 72 horas",
+      "correta": true
+    },
+    {
+      "texto": "Ciprofloxacino venoso por 14 dias, com internação para tratar a infecção que atingiu os rins",
+      "correta": false
+    },
+    {
+      "texto": "Aguardar o resultado da urocultura sem tratar, orientando apenas aumentar a ingestão de líquidos e suco de cranberry",
+      "correta": false
+    },
+    {
+      "texto": "Fluconazol oral em dose única para tratar a candidíase, que é a causa mais comum desses sintomas urinários",
+      "correta": false
+    }
+  ],
+  "explicacao": "Disúria, polaciúria e dor suprapúbica sem febre nem dor lombar mostram infecção limitada à bexiga, ou seja, cistite aguda não complicada. O exame de urina com leucócitos, nitrito positivo e bactérias, e a urocultura com mais de 100.000 UFC/mL de bastonetes Gram-negativos lactose positivos e indol positivo, identificam Escherichia coli, o agente de cerca de 80% dos casos. O tratamento empírico é curto e com drogas que se concentram na urina, como fosfomicina ou nitrofurantoína, depois de excluir gravidez. Internar e usar quinolona venosa é desproporcional, esperar a cultura sem tratar prolonga o sofrimento e antifúngico não tem indicação."
+}

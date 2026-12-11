@@ -1,0 +1,207 @@
+{
+  "id": "uc3-extra-impetigo-facil",
+  "tema": "Caso extra · Bacteriologia: Staphylococcus aureus",
+  "materia_relacionada": "Este caso ilustra o impetigo, infecção superficial da pele causada por Staphylococcus aureus ou Streptococcus pyogenes. O S. aureus é um coco Gram-positivo que se agrupa em cachos, é catalase positivo e coagulase positivo, o que o distingue dos estreptococos (catalase negativos). A lesão típica é a crosta cor de mel ao redor do nariz e da boca, e a transmissão é por contato direto, comum em creches e escolas. Como é superficial e limitada, costuma ser tratada com antibiótico tópico.",
+  "area": "Infectologia",
+  "prova": "Todas",
+  "dificuldade": "facil",
+  "pi_inicial": 100,
+  "paciente": {
+    "idade": 6,
+    "sexo": "M"
+  },
+  "queixa_principal": "A mãe diz: “Doutor, apareceram feridas com crostas cor de mel no rosto do meu filho, em volta do nariz e da boca, e estão se espalhando.”",
+  "sinais_vitais": [
+    {
+      "l": "PA",
+      "v": "98/60",
+      "u": "mmHg",
+      "flag": false
+    },
+    {
+      "l": "FC",
+      "v": "98",
+      "u": "bpm",
+      "flag": false
+    },
+    {
+      "l": "Tax",
+      "v": "36.8",
+      "u": "°C",
+      "flag": false
+    },
+    {
+      "l": "FR",
+      "v": "22",
+      "u": "irpm",
+      "flag": false
+    },
+    {
+      "l": "SpO₂",
+      "v": "99",
+      "u": "%",
+      "flag": false
+    }
+  ],
+  "burns": {
+    "abertura": "Feridas com crosta cor de mel ao redor da boca de uma criança, que se espalham. Pense em como isso passa de uma criança para outra.",
+    "piBaixo": "Seus pontos estão acabando. A lesão tem um aspecto muito característico, e o exame mais útil é olhar o material dela ao microscópio.",
+    "fechamento": "Duas bactérias diferentes causam o mesmo quadro, e um teste simples de laboratório as diferencia. Mas a lesão pequena se trata sem esperar o resultado.",
+    "dicas": [
+      "A cor e o aspecto da crosta ajudam a reconhecer o quadro à primeira vista.",
+      "Pergunte sobre outras crianças com lesões na escola ou em casa.",
+      "Corar o material da lesão com o método de Gram diz o formato e o agrupamento da bactéria."
+    ]
+  },
+  "anamnese": [
+    {
+      "texto": "Como começaram as lesões e há quanto tempo?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Começou há quatro dias com uma pequena ferida ao lado do nariz, que cresceu e se espalhou para o queixo."
+    },
+    {
+      "texto": "Alguém em casa ou na escola tem lesões parecidas?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Um colega da turma tem feridas parecidas, e o irmão de três anos começou com uma lesão perto da boca."
+    },
+    {
+      "texto": "Ele tem o hábito de coçar ou mexer no nariz?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Coça o nariz o tempo todo e teve uma coriza antes das lesões."
+    },
+    {
+      "texto": "Tem alergia a algum medicamento?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Não tem alergia conhecida."
+    },
+    {
+      "texto": "Teve vômito ou diarreia?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não teve."
+    },
+    {
+      "texto": "Teve urina escura ou inchaço no rosto?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "A urina está normal e não há inchaço."
+    }
+  ],
+  "exameFisico": [
+    {
+      "texto": "Inspeção das lesões de pele",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Crostas cor de mel ao redor do nariz e da boca, com halo eritematoso e algumas erosões úmidas."
+    },
+    {
+      "texto": "Palpação de linfonodos submandibulares",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Linfonodos submandibulares de 1 cm, móveis e pouco dolorosos."
+    },
+    {
+      "texto": "Aferição de temperatura e estado geral",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Afebril, ativo e em bom estado geral."
+    },
+    {
+      "audio": {
+        "src": "assets/ausculta-coracao-normal.mp3",
+        "legenda": "Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."
+      },
+      "texto": "Ausculta cardíaca",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Bulhas cardíacas rítmicas, normofonéticas em 2 tempos, sem sopros."
+    },
+    {
+      "audio": {
+        "src": "assets/ausculta-pulmao-normal.mp3",
+        "legenda": "Pulmão normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). Fraiwan et al., CC BY 4.0, Mendeley Data."
+      },
+      "texto": "Ausculta pulmonar",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Murmúrio vesicular presente e simétrico, sem ruídos adventícios."
+    }
+  ],
+  "hipoteses": [
+    {
+      "texto": "Impetigo crostoso",
+      "correta": true
+    },
+    {
+      "texto": "Herpes labial recorrente",
+      "correta": false
+    },
+    {
+      "texto": "Dermatite atópica",
+      "correta": false
+    },
+    {
+      "texto": "Escabiose com infecção secundária",
+      "correta": false
+    },
+    {
+      "texto": "Varicela",
+      "correta": false
+    }
+  ],
+  "exames": [
+    {
+      "texto": "Coloração de Gram do exsudato da lesão",
+      "custo": 4,
+      "relevante": true,
+      "resposta": "Cocos Gram-positivos agrupados em cachos, com numerosos neutrófilos."
+    },
+    {
+      "texto": "Cultura do exsudato da lesão",
+      "custo": 8,
+      "relevante": true,
+      "resposta": "Colônias douradas em ágar-sangue, de cocos Gram-positivos. Catalase positiva e coagulase positiva."
+    },
+    {
+      "texto": "ASLO",
+      "custo": 6,
+      "relevante": false,
+      "resposta": "Título de 150 UI/mL."
+    },
+    {
+      "texto": "Hemograma completo",
+      "custo": 4,
+      "relevante": false,
+      "resposta": "Leucócitos de 9.200/mm³."
+    },
+    {
+      "texto": "Urina tipo 1",
+      "custo": 4,
+      "relevante": false,
+      "resposta": "Sem alterações."
+    }
+  ],
+  "condutas": [
+    {
+      "texto": "Mupirocina tópica três vezes ao dia por cinco a sete dias, limpar as crostas, cortar as unhas e afastar da escola",
+      "correta": true
+    },
+    {
+      "texto": "Penicilina benzatina intramuscular em dose única, para erradicar o estreptococo, sem tratamento local da pele",
+      "correta": false
+    },
+    {
+      "texto": "Prednisolona oral por cinco dias, para reduzir a inflamação da pele e a coceira, associada a hidratante",
+      "correta": false
+    },
+    {
+      "texto": "Aciclovir oral por sete dias, para cobrir infecção por herpes simples, e manter a criança na escola",
+      "correta": false
+    }
+  ],
+  "explicacao": "As crostas cor de mel ao redor do nariz e da boca, em uma criança com coriza e contato com outro colega afetado, caracterizam o impetigo crostoso. O Gram mostrando cocos Gram-positivos em cachos e a cultura com colônias douradas, catalase e coagulase positivas identificam o Staphylococcus aureus, diferenciando-o do estreptococo, que seria catalase negativo e formaria cadeias. Em lesões pouco extensas, o antibiótico tópico (mupirocina) basta, com limpeza das crostas e afastamento da escola até 24 horas depois de iniciar o tratamento. Penicilina benzatina não cobre o estafilococo produtor de penicilinase, corticoide piora a infecção e aciclovir não atua em bactéria."
+}

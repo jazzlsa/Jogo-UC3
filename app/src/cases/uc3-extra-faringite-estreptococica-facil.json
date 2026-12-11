@@ -1,0 +1,207 @@
+{
+  "id": "uc3-extra-faringite-estreptococica-facil",
+  "tema": "Caso extra · Bacteriologia: cocos Gram-positivos",
+  "materia_relacionada": "Este caso ilustra a faringoamigdalite por Streptococcus pyogenes (estreptococo beta-hemolítico do grupo A), um coco Gram-positivo que cresce em cadeias, tem beta-hemólise completa em ágar-sangue e é catalase negativo, o que o separa dos estafilococos. O diagnóstico clínico usa os critérios de Centor (febre, exsudato amigdaliano, linfonodos cervicais dolorosos e ausência de tosse), e o teste rápido de antígeno confirma. O tratamento com penicilina visa prevenir a febre reumática, não a cura da dor, que passa sozinha.",
+  "area": "Infectologia",
+  "prova": "Todas",
+  "dificuldade": "facil",
+  "pi_inicial": 100,
+  "paciente": {
+    "idade": 19,
+    "sexo": "M"
+  },
+  "queixa_principal": "“Doutor, estou com muita dor de garganta, febre desde ontem e dor para engolir.”",
+  "sinais_vitais": [
+    {
+      "l": "PA",
+      "v": "118/74",
+      "u": "mmHg",
+      "flag": false
+    },
+    {
+      "l": "FC",
+      "v": "96",
+      "u": "bpm",
+      "flag": false
+    },
+    {
+      "l": "Tax",
+      "v": "38.6",
+      "u": "°C",
+      "flag": true
+    },
+    {
+      "l": "FR",
+      "v": "18",
+      "u": "irpm",
+      "flag": false
+    },
+    {
+      "l": "SpO₂",
+      "v": "98",
+      "u": "%",
+      "flag": false
+    }
+  ],
+  "burns": {
+    "abertura": "Dor de garganta com febre alta num jovem. A pergunta que decide o tratamento é quão provável é uma causa bacteriana, e a resposta está em poucos sinais clínicos.",
+    "piBaixo": "Seus pontos estão acabando. Num quadro simples como esse, o exame físico da garganta e um teste rápido resolvem quase tudo.",
+    "fechamento": "A maioria das dores de garganta é viral, e antibiótico só vale quando a bactéria é provável. Por isso os critérios clínicos pesam tanto quanto o exame.",
+    "dicas": [
+      "Tosse e coriza costumam falar a favor de vírus. A ausência delas muda a probabilidade.",
+      "Olhe a garganta e o pescoço: o aspecto das amígdalas e dos linfonodos tem peso grande na decisão.",
+      "Existe um teste rápido que identifica o antígeno da bactéria em minutos, na própria consulta."
+    ]
+  },
+  "anamnese": [
+    {
+      "texto": "Tem tosse, coriza ou rouquidão?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Não tem tosse, nem coriza, nem rouquidão."
+    },
+    {
+      "texto": "Como começou a febre e a dor de garganta?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Começou ontem com dor intensa para engolir e febre de 38,5 °C, com calafrios."
+    },
+    {
+      "texto": "Teve contato com alguém com dor de garganta ou amigdalite?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Um colega de turma teve amigdalite na semana passada."
+    },
+    {
+      "texto": "Tem alergia a penicilina ou a outro antibiótico?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Nunca teve alergia a medicamentos."
+    },
+    {
+      "texto": "Viajou ou comeu algo diferente nos últimos dias?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não viajou e comeu como de costume."
+    },
+    {
+      "texto": "Sente dor no peito ou falta de ar?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não sente."
+    }
+  ],
+  "exameFisico": [
+    {
+      "texto": "Oroscopia (amígdalas, palato e orofaringe)",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Amígdalas aumentadas e hiperemiadas, com exsudato esbranquiçado dos dois lados e petéquias no palato mole."
+    },
+    {
+      "texto": "Palpação de linfonodos cervicais",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Linfonodos cervicais anteriores aumentados (1,5 cm), móveis e dolorosos."
+    },
+    {
+      "texto": "Pesquisa de exantema na pele",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Sem exantema."
+    },
+    {
+      "audio": {
+        "src": "assets/ausculta-pulmao-normal.mp3",
+        "legenda": "Pulmão normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). Fraiwan et al., CC BY 4.0, Mendeley Data."
+      },
+      "texto": "Ausculta pulmonar",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Murmúrio vesicular presente e simétrico, sem ruídos adventícios."
+    },
+    {
+      "audio": {
+        "src": "assets/ausculta-coracao-normal.mp3",
+        "legenda": "Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."
+      },
+      "texto": "Ausculta cardíaca",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Bulhas cardíacas rítmicas, normofonéticas em 2 tempos, sem sopros."
+    }
+  ],
+  "hipoteses": [
+    {
+      "texto": "Amigdalite aguda por Streptococcus pyogenes",
+      "correta": true
+    },
+    {
+      "texto": "Faringite viral por adenovírus",
+      "correta": false
+    },
+    {
+      "texto": "Mononucleose infecciosa por vírus Epstein-Barr",
+      "correta": false
+    },
+    {
+      "texto": "Abscesso periamigdaliano (flegmão de amígdala)",
+      "correta": false
+    },
+    {
+      "texto": "Difteria faríngea",
+      "correta": false
+    }
+  ],
+  "exames": [
+    {
+      "texto": "Teste rápido de antígeno para Streptococcus do grupo A",
+      "custo": 4,
+      "relevante": true,
+      "resposta": "Positivo."
+    },
+    {
+      "texto": "Cultura de swab de orofaringe em ágar-sangue",
+      "custo": 8,
+      "relevante": true,
+      "resposta": "Colônias pequenas com halo de beta-hemólise completa. Gram: cocos Gram-positivos em cadeias. Catalase negativa."
+    },
+    {
+      "texto": "Hemograma completo",
+      "custo": 4,
+      "relevante": false,
+      "resposta": "Leucócitos de 14.200/mm³ com 78% de neutrófilos."
+    },
+    {
+      "texto": "Pesquisa de anticorpos heterófilos (Monospot)",
+      "custo": 6,
+      "relevante": false,
+      "resposta": "Negativa."
+    },
+    {
+      "texto": "Radiografia de seios da face",
+      "custo": 8,
+      "relevante": false,
+      "resposta": "Seios da face sem velamento."
+    }
+  ],
+  "condutas": [
+    {
+      "texto": "Penicilina benzatina intramuscular em dose única, com analgésico e antitérmico, e orientar retorno se houver piora",
+      "correta": true
+    },
+    {
+      "texto": "Amoxicilina com clavulanato por 14 dias, associada a corticoide em dose alta para reduzir o edema das amígdalas",
+      "correta": false
+    },
+    {
+      "texto": "Apenas sintomáticos (dipirona e gargarejos), sem antibiótico, pois a maioria das faringites é viral e se resolve sozinha",
+      "correta": false
+    },
+    {
+      "texto": "Ciprofloxacino oral por sete dias, para cobrir bactérias Gram-negativas, e liberar o paciente para as atividades",
+      "correta": false
+    }
+  ],
+  "explicacao": "Febre alta, exsudato amigdaliano, linfonodos cervicais anteriores dolorosos e ausência de tosse reúnem os quatro critérios de Centor, o que torna a etiologia estreptocócica muito provável. O teste rápido positivo e a cultura, com beta-hemólise e cocos Gram-positivos em cadeias catalase negativos, confirmam Streptococcus pyogenes. O tratamento é penicilina, que continua eficaz porque a bactéria nunca desenvolveu resistência, e seu objetivo principal é prevenir a febre reumática e complicações supurativas. Outros antibióticos de amplo espectro não acrescentam nada, corticoide em dose alta não tem indicação e deixar sem tratamento só vale quando o quadro é viral."
+}

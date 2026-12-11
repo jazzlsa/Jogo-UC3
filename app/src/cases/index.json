@@ -944,5 +944,60 @@
     "area": "Oncologia",
     "prova": "Todas",
     "arquivo": "uc3-extra-radioterapia-medio.json"
+  },
+  {
+    "id": "uc3-extra-faringite-estreptococica-facil",
+    "tema": "Caso extra · Bacteriologia: cocos Gram-positivos",
+    "dificuldade": "facil",
+    "area": "Infectologia",
+    "prova": "Todas",
+    "arquivo": "uc3-extra-faringite-estreptococica-facil.json",
+    "lugar": "icb"
+  },
+  {
+    "id": "uc3-extra-itu-escherichia-coli-facil",
+    "tema": "Caso extra · Bacteriologia: bacilos Gram-negativos",
+    "dificuldade": "facil",
+    "area": "Infectologia",
+    "prova": "Todas",
+    "arquivo": "uc3-extra-itu-escherichia-coli-facil.json",
+    "lugar": "icb"
+  },
+  {
+    "id": "uc3-extra-candidiase-oral-facil",
+    "tema": "Caso extra · Micologia: leveduras",
+    "dificuldade": "facil",
+    "area": "Infectologia",
+    "prova": "Todas",
+    "arquivo": "uc3-extra-candidiase-oral-facil.json",
+    "lugar": "icb"
+  },
+  {
+    "id": "uc3-extra-tinea-corporis-facil",
+    "tema": "Caso extra · Micologia: dermatófitos",
+    "dificuldade": "facil",
+    "area": "Infectologia",
+    "prova": "Todas",
+    "arquivo": "uc3-extra-tinea-corporis-facil.json",
+    "lugar": "icb"
+  },
+  {
+    "id": "uc3-extra-herpes-zoster-facil",
+    "tema": "Caso extra · Virologia: herpesvírus",
+    "dificuldade": "facil",
+    "area": "Infectologia",
+    "prova": "Todas",
+    "arquivo": "uc3-extra-herpes-zoster-facil.json",
+    "lugar": "icb"
+  },
+  {
+    "id": "uc3-extra-impetigo-facil",
+    "tema": "Caso extra · Bacteriologia: Staphylococcus aureus",
+    "dificuldade": "facil",
+    "area": "Infectologia",
+    "prova": "Todas",
+    "arquivo": "uc3-extra-impetigo-facil.json",
+    "pediatrico": true,
+    "lugar": "icb"
   }
 ]
