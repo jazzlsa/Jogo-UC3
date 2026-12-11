@@ -55,10 +55,10 @@
   },
   "anamnese": [
     {
-      "texto": "A dor piora quando respira fundo, parecendo ser nas costelas?",
+      "texto": "A dor é mais na barriga ou nas costelas?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não, a dor é na barriga toda e não muda quando eu respiro."
+      "resposta": "Dói mais na barriga toda. Quando respiro fundo piora um pouco, mas não parece ser nas costelas."
     },
     {
       "texto": "Desmaiou ou bateu a cabeça?",

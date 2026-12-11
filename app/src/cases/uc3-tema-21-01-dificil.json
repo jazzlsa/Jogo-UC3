@@ -55,10 +55,10 @@
   },
   "anamnese": [
     {
-      "texto": "O primeiro remédio em comprimido funcionou?",
+      "texto": "O senhor tomava esse remédio direitinho?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Funcionou bem por uns 5 meses e depois foi perdendo o efeito aos poucos."
+      "resposta": "Tomava, sim, todo dia. Funcionou bem por uns 5 meses e depois foi perdendo o efeito aos poucos."
     },
     {
       "texto": "Emagreceu sem querer?",

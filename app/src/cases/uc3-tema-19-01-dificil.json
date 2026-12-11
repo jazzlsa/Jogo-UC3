@@ -73,10 +73,10 @@
       "resposta": "Fumo uns 30 cigarros por dia há mais de 40 anos."
     },
     {
-      "texto": "A falta de ar começou de repente, com dor no peito, ou foi piorando aos poucos?",
+      "texto": "A falta de ar aparece quando o senhor está parado também?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Foi piorando aos poucos, durante uns 2 meses, sem dor no peito."
+      "resposta": "Parado eu fico bem. Ela vem quando faço esforço, subindo escada ou andando mais rápido."
     },
     {
       "texto": "Teve febre, catarro ou emagreceu bastante?",

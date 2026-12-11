@@ -67,10 +67,10 @@
       "resposta": "Nunca teve alergia a remédio nem refluxo."
     },
     {
-      "texto": "Ele tomou o remédio de gripe direitinho, sem esquecer dose?",
+      "texto": "O senhor tomou algum outro remédio ou chá junto com o remédio da gripe?",
       "custo": 2,
       "relevante": true,
-      "resposta": "A família diz que ele tomou todas as doses no horário certo."
+      "resposta": "Não, só tomei o remédio da gripe, mais nada junto."
     },
     {
       "texto": "Ele chegou a melhorar um pouco antes de piorar?",

@@ -55,10 +55,10 @@
   },
   "anamnese": [
     {
-      "texto": "A dor é constante e fica na parte de baixo da barriga, do lado esquerdo?",
+      "texto": "Como a dor foi começando? Foi de uma vez ou foi aumentando?",
       "custo": 2,
       "relevante": true,
-      "resposta": "É constante, sim. Começou como um incômodo vago há 2 dias e foi se firmando na parte de baixo do lado esquerdo."
+      "resposta": "Começou como um incômodo vago há 2 dias e foi ficando mais forte, até se firmar na parte de baixo do lado esquerdo."
     },
     {
       "texto": "O intestino mudou nos últimos dias? Teve febre?",

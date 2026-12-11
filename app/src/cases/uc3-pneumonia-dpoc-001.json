@@ -55,10 +55,10 @@
   },
   "anamnese": [
     {
-      "texto": "O catarro mudou nos últimos dias?",
+      "texto": "O catarro tem sangue ou cheiro ruim?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Mudou, sim. Ficou amarelo, bem grosso e saindo muito mais do que o normal, faz uns 3 dias."
+      "resposta": "Não, não tem sangue nem cheiro ruim. É só amarelo e grosso."
     },
     {
       "texto": "O senhor fuma há quanto tempo e já teve algum problema nos pulmões?",

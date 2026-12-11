@@ -61,10 +61,10 @@
       "resposta": "É, amarelo e grosso, faz 2 dias."
     },
     {
-      "texto": "A dor no peito piora quando tosse ou respira fundo?",
+      "texto": "A dor piora também quando o senhor tosse ou vira na cama?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Piora muito. É uma pontada do lado direito, pior quando puxo o ar fundo."
+      "resposta": "Piora, sim. Quando tusso é como uma facada, e pra virar na cama também dói."
     },
     {
       "texto": "A dor vai pro braço esquerdo ou pro queixo?",

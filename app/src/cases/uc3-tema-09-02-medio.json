@@ -55,10 +55,10 @@
   },
   "anamnese": [
     {
-      "texto": "Como é essa dor: aperto, pontada ou queimação?",
+      "texto": "A dor mudou desde que começou? Passou com alguma coisa?",
       "custo": 2,
       "relevante": true,
-      "resposta": "É um aperto forte, como se tivesse um peso em cima do peito, e vai pro braço esquerdo e pro queixo."
+      "resposta": "Não mudou nada. O remédio de pressão não adiantou, a dor continua forte, como um peso no peito, e agora também sinto no queixo."
     },
     {
       "texto": "O senhor tem pressão alta, diabetes, fuma ou tem colesterol alto?",

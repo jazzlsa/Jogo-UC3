@@ -73,10 +73,10 @@
       "resposta": "Abandonei o tratamento faz mais de 1 ano."
     },
     {
-      "texto": "As manchas doem, coçam ou sangram fácil?",
+      "texto": "As manchas sangram quando o senhor mexe ou esfrega?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Não doem, não coçam e não sangram quando mexo com cuidado."
+      "resposta": "Não sangram, mesmo quando mexo com cuidado."
     },
     {
       "texto": "Foi arranhado por gato ou teve contato com gato?",

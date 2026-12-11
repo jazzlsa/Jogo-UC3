@@ -55,10 +55,10 @@
   },
   "anamnese": [
     {
-      "texto": "Há quanto tempo a senhora usa esse cateter e pra que ele serve?",
+      "texto": "Quem cuida do curativo do cateter?",
       "custo": 2,
       "relevante": true,
-      "resposta": "É um cateter no peito, que uso faz 4 meses pra fazer a quimioterapia."
+      "resposta": "A enfermagem troca o curativo toda semana, no hospital."
     },
     {
       "texto": "O que acontece com a febre quando toma antibiótico?",

@@ -61,10 +61,10 @@
       "resposta": "Não, nenhuma pancada."
     },
     {
-      "texto": "Há quanto tempo percebeu o caroço e ele mudou de tamanho?",
+      "texto": "O caroço dói quando a senhora aperta?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Percebi faz uns 30 dias e ele só cresce. Não dói."
+      "resposta": "Não dói, nunca doeu. Eu só sinto que ele vai crescendo."
     },
     {
       "texto": "Alguém da família teve câncer de mama ou de ovário?",

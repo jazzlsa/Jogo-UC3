@@ -73,10 +73,10 @@
       "resposta": "Não, está incompleta. Faltam algumas doses, inclusive reforços recentes."
     },
     {
-      "texto": "O que aconteceu com ele nos dias antes da perna ficar fraca?",
+      "texto": "A diarreia dele melhorou por completo antes da perna ficar fraca?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Teve febre e diarreia por alguns dias, que melhoraram um pouco antes da fraqueza aparecer."
+      "resposta": "Melhorou só um pouco. Ainda estava meio mole quando a perna ficou fraca."
     },
     {
       "texto": "A fraqueza é só numa perna ou nas duas?",

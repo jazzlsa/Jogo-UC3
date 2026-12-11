@@ -67,10 +67,10 @@
       "resposta": "Não, nenhum exame mostrou isso."
     },
     {
-      "texto": "Que tipo de infecção ele já teve desde pequeno?",
+      "texto": "Algum desses abscessos precisou de cirurgia ou internação?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Teve vários abscessos fundos, na pele e nas ínguas, que o médico precisou abrir pra drenar, e uma pneumonia grave por fungo ano passado."
+      "resposta": "Precisaram abrir e drenar, na pele e nas ínguas, e ele ficou internado por causa da pneumonia."
     },
     {
       "texto": "Algum menino do lado da mãe teve infecção grave de repetição?",

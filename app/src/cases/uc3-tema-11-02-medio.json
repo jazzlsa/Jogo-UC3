@@ -55,10 +55,10 @@
   },
   "anamnese": [
     {
-      "texto": "Há quanto tempo tem azia e como ela mudou?",
+      "texto": "Há quanto tempo tem azia e quantas vezes por semana?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Tenho azia quase todo dia há mais de 10 anos. Nas últimas semanas comecei a sentir a comida sólida entalando no meio do caminho."
+      "resposta": "Tenho quase todo dia há mais de 10 anos, pior à noite."
     },
     {
       "texto": "Emagreceu sem querer?",

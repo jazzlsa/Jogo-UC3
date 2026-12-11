@@ -55,10 +55,10 @@
   },
   "anamnese": [
     {
-      "texto": "A dor começou de repente nas costas e desce até a virilha?",
+      "texto": "Alguma posição alivia a dor? O remédio que tomou ajudou?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Foi de repente, sim. Começou na lombar esquerda e desce pela barriga até a virilha."
+      "resposta": "Não acho posição nenhuma, fico andando de um lado pro outro. Tomei uma dipirona em casa e não adiantou nada."
     },
     {
       "texto": "A cor da urina mudou ou está sentindo alguma coisa ao urinar?",

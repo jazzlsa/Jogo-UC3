@@ -67,10 +67,10 @@
       "resposta": "Não, a pele dele é normal fora dos lugares onde teve feridas."
     },
     {
-      "texto": "Que tipo de pneumonia grave ele teve ano passado?",
+      "texto": "Os médicos descobriram qual germe causou essa pneumonia?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Foi uma pneumonia por um fungo, chamado Pneumocystis, e foi difícil de tratar na época."
+      "resposta": "Disseram que foi um fungo chamado Pneumocystis, e que foi difícil de tratar na época."
     },
     {
       "texto": "Algum menino do lado da mãe teve infecções parecidas?",

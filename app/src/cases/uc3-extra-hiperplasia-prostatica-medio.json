@@ -55,10 +55,10 @@
   },
   "anamnese": [
     {
-      "texto": "Como é o jato e quantas vezes levanta à noite?",
+      "texto": "O jato demora pra começar? Precisa fazer força?",
       "custo": 2,
       "relevante": true,
-      "resposta": "O jato é fraco, sai quebrado, e acordo 3 vezes por noite pra urinar."
+      "resposta": "Demora pra sair e preciso fazer força. O jato é fraco, sai quebrado e fica pingando no final."
     },
     {
       "texto": "Sente que a bexiga esvazia por completo?",

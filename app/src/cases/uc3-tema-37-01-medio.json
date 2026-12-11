@@ -67,10 +67,10 @@
       "resposta": "A febre alta do começo passou. Agora fica só um pouco quente, sem calafrio."
     },
     {
-      "texto": "Você percebeu algum caroço no local?",
+      "texto": "Esse caroço dói quando aperta? Ele muda de lugar?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sinto um caroço duro e meio dolorido do lado direito da barriga."
+      "resposta": "Dói um pouco quando aperto e não sai do lugar, é duro."
     },
     {
       "texto": "Emagreceu bastante ou teve diarreia por meses?",

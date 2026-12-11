@@ -67,10 +67,10 @@
       "resposta": "Não, sem febre."
     },
     {
-      "texto": "A diarreia piora depois de comer pão, massa ou alimentos com glúten?",
+      "texto": "Tem alguma comida que melhore a diarreia?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Piora, sim. Depois de comer pão ou massa fica bem pior."
+      "resposta": "Quando como só arroz, carne e salada, fico melhor."
     },
     {
       "texto": "Já tomou ferro pra anemia sem melhorar direito?",

@@ -67,10 +67,10 @@
       "resposta": "Não, ninguém."
     },
     {
-      "texto": "Faz quanto tempo que tem infecção de urina repetida?",
+      "texto": "Quantas vezes já tratou com antibiótico? Melhorava sempre?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Mais de 1 ano, e já tratei várias vezes com antibiótico."
+      "resposta": "Já tratei várias vezes, uma atrás da outra. Melhora uns dias e depois volta."
     },
     {
       "texto": "Já saiu sangue no xixi junto com a dor nas costas?",

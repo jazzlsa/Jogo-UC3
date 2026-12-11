@@ -55,10 +55,10 @@
   },
   "anamnese": [
     {
-      "texto": "O que traz essa dor e o que faz ela melhorar?",
+      "texto": "O que alivia essa dor?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Aparece quando subo escada ou ando rápido, e melhora quando paro e descanso."
+      "resposta": "Quando eu paro e descanso, passa em poucos minutos."
     },
     {
       "texto": "A dor vai pra algum lugar?",
@@ -67,10 +67,10 @@
       "resposta": "Às vezes ela sobe até o queixo e vai pro braço esquerdo."
     },
     {
-      "texto": "Sente enjoo ou suor frio na hora da dor?",
+      "texto": "Esse mal-estar vem junto com a dor ou antes dela?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sinto um enjoo leve e suor frio quando a dor é mais forte."
+      "resposta": "Vem junto com a dor, quando ela é mais forte, e passa quando eu descanso."
     },
     {
       "texto": "Já teve suspeita de infarto antes?",
