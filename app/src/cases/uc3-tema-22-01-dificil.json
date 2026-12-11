@@ -4,7 +4,7 @@
   "materia_relacionada": "Este caso aplica o conceito de explosão respiratória (burst oxidativo) discutido na aula: depois da fagocitose, o neutrófilo precisa gerar espécies reativas de oxigênio pra matar o micro-organismo engolido; sem essa etapa, bactérias e fungos que produzem catalase (capazes de neutralizar o pouco peróxido que sobra) sobrevivem dentro da própria célula de defesa, causando infecções profundas e formação de granulomas. Aula: Prof. Barbuto.",
   "area": "Imunologia",
   "prova": "P1",
-  "dificuldade": "medio",
+  "dificuldade": "dificil",
   "pi_inicial": 100,
   "paciente": {
     "idade": 6,
