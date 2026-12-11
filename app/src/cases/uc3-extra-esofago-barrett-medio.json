@@ -164,7 +164,13 @@
       "texto": "Anatomopatológico das biópsias do esôfago",
       "custo": 10,
       "relevante": true,
-      "resposta": "Epitélio colunar com células caliciformes no lugar do epitélio escamoso, sem displasia."
+      "resposta": "Epitélio colunar com células caliciformes no lugar do epitélio escamoso, sem displasia.",
+      "imagem": [
+        {
+          "src": "assets/livre-barrett-histologia.jpg",
+          "legenda": "Biópsia da junção esofagogástrica, H&E. Imagem de exemplo, não é deste paciente. Mikael Häggström, M.D., CC0, Wikimedia Commons."
+        }
+      ]
     },
     {
       "texto": "Pesquisa de Helicobacter pylori no estômago",

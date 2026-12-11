@@ -154,7 +154,13 @@
       "texto": "Angiotomografia de artérias pulmonares",
       "custo": 22,
       "relevante": true,
-      "resposta": "Falha de enchimento no ramo lobar inferior direito, de contorno central e cercada por contraste."
+      "resposta": "Falha de enchimento no ramo lobar inferior direito, de contorno central e cercada por contraste.",
+      "imagem": [
+        {
+          "src": "assets/livre-tc-embolia-pulmonar.jpg",
+          "legenda": "Angiotomografia de tórax, corte axial. Imagem de exemplo, não é deste paciente. James Heilman, MD, CC BY-SA 4.0, Wikimedia Commons."
+        }
+      ]
     },
     {
       "texto": "Ultrassonografia com Doppler de membros inferiores",

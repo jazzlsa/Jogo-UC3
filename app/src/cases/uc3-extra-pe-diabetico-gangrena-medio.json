@@ -96,7 +96,13 @@
       "texto": "Inspeção do pé e do dedo afetado",
       "custo": 3,
       "relevante": true,
-      "resposta": "Necrose escura do hálux direito, com bolhas, secreção purulenta de odor fétido e eritema que sobe até o dorso do pé."
+      "resposta": "Necrose escura do hálux direito, com bolhas, secreção purulenta de odor fétido e eritema que sobe até o dorso do pé.",
+      "imagem": [
+        {
+          "src": "assets/livre-pe-necrose.jpg",
+          "legenda": "Foto de um pé com dedos escurecidos, de outro paciente e outra apresentação. Imagem de exemplo, não é deste paciente. James Heilman, MD, CC BY-SA 3.0, Wikimedia Commons."
+        }
+      ]
     },
     {
       "texto": "Palpação dos pulsos tibial posterior e pedioso",

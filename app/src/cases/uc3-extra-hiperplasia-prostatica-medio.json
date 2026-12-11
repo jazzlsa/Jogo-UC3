@@ -203,5 +203,11 @@
       "correta": false
     }
   ],
-  "explicacao": "Jato fraco, noctúria e sensação de esvaziamento incompleto com próstata aumentada, lisa e fibroelástica ao toque indicam obstrução infravesical por hiperplasia prostática benigna, um crescimento dependente de di-hidrotestosterona que mantém o controle do crescimento. O PSA de 2,8 e a ausência de nódulos tornam o câncer pouco provável, a urina normal afasta infecção e a ultrassonografia mostra próstata de 62 g com resíduo de 180 mL, sem repercussão renal. O tratamento é clínico, com alfabloqueador para relaxar a musculatura e finasterida para reduzir o volume. Cirurgia radical é desproporcional, antibiótico sem infecção não ajuda e apenas observar deixa a obstrução crescer."
+  "explicacao": "Jato fraco, noctúria e sensação de esvaziamento incompleto com próstata aumentada, lisa e fibroelástica ao toque indicam obstrução infravesical por hiperplasia prostática benigna, um crescimento dependente de di-hidrotestosterona que mantém o controle do crescimento. O PSA de 2,8 e a ausência de nódulos tornam o câncer pouco provável, a urina normal afasta infecção e a ultrassonografia mostra próstata de 62 g com resíduo de 180 mL, sem repercussão renal. O tratamento é clínico, com alfabloqueador para relaxar a musculatura e finasterida para reduzir o volume. Cirurgia radical é desproporcional, antibiótico sem infecção não ajuda e apenas observar deixa a obstrução crescer.",
+  "correlacao": [
+    {
+      "src": "assets/livre-prostata-hiperplasia.jpg",
+      "legenda": "Próstata, H&E, pequeno aumento: glândulas aumentadas e dilatadas, algumas com calcificações, em meio a estroma fibromuscular abundante. Imagem de exemplo, não é deste paciente. Nephron, CC BY-SA 3.0, Wikimedia Commons."
+    }
+  ]
 }
