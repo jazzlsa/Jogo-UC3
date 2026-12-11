@@ -176,7 +176,13 @@
       "texto": "Biópsia duodenal",
       "custo": 16,
       "relevante": true,
-      "resposta": "Atrofia de vilosidades, hiperplasia de criptas e aumento de linfócitos intraepiteliais."
+      "resposta": "Atrofia de vilosidades, hiperplasia de criptas e aumento de linfócitos intraepiteliais.",
+      "imagem": [
+        {
+          "src": "assets/livre-biopsia-celiaca.jpg",
+          "legenda": "Biópsia duodenal, H&E. Imagem de exemplo, não é deste paciente. Ed Uthman from Houston, TX, USA, CC BY 2.0, Wikimedia Commons."
+        }
+      ]
     },
     {
       "texto": "Genotipagem HLA-DQ2/DQ8",

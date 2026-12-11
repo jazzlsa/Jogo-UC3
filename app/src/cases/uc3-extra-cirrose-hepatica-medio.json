@@ -160,7 +160,13 @@
       "texto": "Ultrassonografia de abdome",
       "custo": 8,
       "relevante": true,
-      "resposta": "Fígado com contornos nodulares e ecotextura heterogênea, esplenomegalia, veia porta de 14 mm e ascite livre."
+      "resposta": "Fígado com contornos nodulares e ecotextura heterogênea, esplenomegalia, veia porta de 14 mm e ascite livre.",
+      "imagem": [
+        {
+          "src": "assets/livre-usg-cirrose.jpg",
+          "legenda": "Ultrassonografia de abdome. Imagem de exemplo, não é deste paciente. Christaras A, CC BY 2.5, Wikimedia Commons."
+        }
+      ]
     },
     {
       "texto": "Paracentese diagnóstica com análise do líquido ascítico",

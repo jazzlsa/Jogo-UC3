@@ -158,7 +158,13 @@
       "texto": "Eletrocardiograma",
       "custo": 8,
       "relevante": true,
-      "resposta": "Critérios de sobrecarga ventricular esquerda (Sokolow-Lyon positivo)."
+      "resposta": "Critérios de sobrecarga ventricular esquerda (Sokolow-Lyon positivo).",
+      "imagem": [
+        {
+          "src": "assets/livre-ecg-hve.jpg",
+          "legenda": "Eletrocardiograma de 12 derivações. Imagem de exemplo, não é deste paciente. Andrewmeyerson, CC BY-SA 3.0, Wikimedia Commons."
+        }
+      ]
     },
     {
       "texto": "Ecocardiograma",

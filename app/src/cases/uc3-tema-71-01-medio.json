@@ -178,7 +178,13 @@
       "texto": "Cateterismo cardíaco com angiografia coronariana",
       "custo": 18,
       "relevante": true,
-      "resposta": "Lesão obstrutiva significativa em artéria coronária."
+      "resposta": "Lesão obstrutiva significativa em artéria coronária.",
+      "imagem": [
+        {
+          "src": "assets/livre-angio-coronaria.jpg",
+          "legenda": "Angiografia coronariana. Imagem de exemplo, não é deste paciente. Maria A Pantaleo, Anna Mandrioli, Maristella Saponara, Margh, CC BY 2.0, Wikimedia Commons."
+        }
+      ]
     }
   ],
   "condutas": [

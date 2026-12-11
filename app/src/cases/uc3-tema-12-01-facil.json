@@ -160,7 +160,13 @@
       "texto": "Ressonância magnética de coluna lombossacra",
       "custo": 16,
       "relevante": true,
-      "resposta": "Protrusão discal L4-L5 póstero-lateral direita, comprimindo a raiz L5 correspondente."
+      "resposta": "Protrusão discal L4-L5 póstero-lateral direita, comprimindo a raiz L5 correspondente.",
+      "imagem": [
+        {
+          "src": "assets/livre-rm-hernia-disco.jpg",
+          "legenda": "Ressonância magnética da coluna lombar, corte sagital. Imagem de exemplo, não é deste paciente. Miguel Tremblay, CC0, Wikimedia Commons."
+        }
+      ]
     },
     {
       "texto": "Hemograma completo",

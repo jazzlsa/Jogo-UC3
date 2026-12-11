@@ -150,7 +150,13 @@
       "texto": "Biópsia excisional da lesão com margens estreitas",
       "custo": 15,
       "relevante": true,
-      "resposta": "Histopatologia revela proliferação de melanócitos atípicos dispostos em ninhos e isolados na epiderme e derme papilar. Espessura de Breslow de 1,2 mm, sem ulceração."
+      "resposta": "Histopatologia revela proliferação de melanócitos atípicos dispostos em ninhos e isolados na epiderme e derme papilar. Espessura de Breslow de 1,2 mm, sem ulceração.",
+      "imagem": [
+        {
+          "src": "assets/livre-histo-melanoma.jpg",
+          "legenda": "Biópsia da lesão, H&E. Imagem de exemplo, não é deste paciente. Xavier-Júnior, José & Munhoz, Tania & Souza, Viniciu, CC BY 4.0, Wikimedia Commons."
+        }
+      ]
     },
     {
       "texto": "Imuno-histoquímica do tecido biopsiado",

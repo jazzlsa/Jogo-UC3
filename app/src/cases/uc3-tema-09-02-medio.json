@@ -154,7 +154,13 @@
       "texto": "Eletrocardiograma de 12 derivações",
       "custo": 10,
       "relevante": true,
-      "resposta": "Supradesnivelamento do segmento ST em parede anterior (V1-V4)."
+      "resposta": "Supradesnivelamento do segmento ST em parede anterior (V1-V4).",
+      "imagem": [
+        {
+          "src": "assets/livre-ecg-iam.jpg",
+          "legenda": "Eletrocardiograma de 12 derivações. Imagem de exemplo, não é deste paciente. Displaced, domínio público, Wikimedia Commons."
+        }
+      ]
     },
     {
       "texto": "Troponina de alta sensibilidade",

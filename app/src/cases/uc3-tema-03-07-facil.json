@@ -158,7 +158,13 @@
       "texto": "Radiografia ou tomografia de tórax",
       "custo": 10,
       "relevante": true,
-      "resposta": "Inúmeros micronódulos de 1 a 3 mm espalhados de forma difusa pelos dois pulmões."
+      "resposta": "Inúmeros micronódulos de 1 a 3 mm espalhados de forma difusa pelos dois pulmões.",
+      "imagem": [
+        {
+          "src": "assets/livre-tb-miliar.jpg",
+          "legenda": "Radiografia de tórax. Imagem de exemplo, não é deste paciente. Benjamín Herreros, Isabel Plaza, Rebeca García, Marta Chichó, CC BY 4.0, Wikimedia Commons."
+        }
+      ]
     },
     {
       "texto": "Biópsia pulmonar com exame histopatológico (H&E)",

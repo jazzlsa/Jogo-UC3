@@ -154,7 +154,13 @@
       "texto": "Ultrassonografia de abdome superior",
       "custo": 12,
       "relevante": true,
-      "resposta": "Cálculos móveis no interior da vesícula, parede vesicular fina, sem sinais de inflamação (Murphy ultrassonográfico negativo)."
+      "resposta": "Cálculos móveis no interior da vesícula, parede vesicular fina, sem sinais de inflamação (Murphy ultrassonográfico negativo).",
+      "imagem": [
+        {
+          "src": "assets/livre-usg-colelitiase.jpg",
+          "legenda": "Ultrassonografia de abdome. Imagem de exemplo, não é deste paciente. Nevit Dilmen, CC BY-SA 3.0, Wikimedia Commons."
+        }
+      ]
     },
     {
       "texto": "Hemograma completo",

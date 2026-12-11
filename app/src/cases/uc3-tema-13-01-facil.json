@@ -158,7 +158,13 @@
       "texto": "Radiografia de tórax",
       "custo": 8,
       "relevante": true,
-      "resposta": "Opacidade alveolar em base pulmonar direita."
+      "resposta": "Opacidade alveolar em base pulmonar direita.",
+      "imagem": [
+        {
+          "src": "assets/livre-pneumonia-base-dir.jpg",
+          "legenda": "Radiografia de tórax. Imagem de exemplo, não é deste paciente. James Heilman, MD, CC BY 3.0, Wikimedia Commons."
+        }
+      ]
     },
     {
       "texto": "Hemograma completo e PCR",

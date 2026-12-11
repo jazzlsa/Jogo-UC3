@@ -178,7 +178,13 @@
       "texto": "Eletrocardiograma",
       "custo": 10,
       "relevante": true,
-      "resposta": "Fibrilação atrial de alta resposta ventricular, sem sinais de isquemia aguda."
+      "resposta": "Fibrilação atrial de alta resposta ventricular, sem sinais de isquemia aguda.",
+      "imagem": [
+        {
+          "src": "assets/livre-ecg-fa.jpg",
+          "legenda": "Eletrocardiograma. Imagem de exemplo, não é deste paciente. Ciernik M, CC BY-SA 4.0, Wikimedia Commons."
+        }
+      ]
     }
   ],
   "condutas": [

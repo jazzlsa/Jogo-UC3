@@ -152,7 +152,13 @@
       "texto": "Radiografia de tórax (PA e Perfil)",
       "custo": 10,
       "relevante": true,
-      "resposta": "Infiltrado nodular com área cavitária no segmento apical do lobo superior direito."
+      "resposta": "Infiltrado nodular com área cavitária no segmento apical do lobo superior direito.",
+      "imagem": [
+        {
+          "src": "assets/livre-tb-cavitaria.jpg",
+          "legenda": "Radiografia de tórax. Imagem de exemplo, não é deste paciente. Autor desconhecido, domínio público, Wikimedia Commons."
+        }
+      ]
     },
     {
       "texto": "Exame histopatológico de biópsia pulmonar com H&E",

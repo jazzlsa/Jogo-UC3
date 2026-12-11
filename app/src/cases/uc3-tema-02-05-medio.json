@@ -150,7 +150,13 @@
       "texto": "Tomografia Computadorizada de abdome total e pelve com contraste EV",
       "custo": 18,
       "relevante": true,
-      "resposta": "Espessamento parietal focal do cólon sigmóide associado a múltiplos divertículos e densificação/borramento da gordura pericólica, sem pneumoperitônio livre ou coleções fluidas organizadas (Hinchey Ia)."
+      "resposta": "Espessamento parietal focal do cólon sigmóide associado a múltiplos divertículos e densificação/borramento da gordura pericólica, sem pneumoperitônio livre ou coleções fluidas organizadas (Hinchey Ia).",
+      "imagem": [
+        {
+          "src": "assets/livre-tc-diverticulite.jpg",
+          "legenda": "Tomografia de abdome e pelve, corte axial. Imagem de exemplo, não é deste paciente. Hellerhoff, CC BY-SA 3.0, Wikimedia Commons."
+        }
+      ]
     },
     {
       "texto": "Ultrassonografia de abdome e pelve",

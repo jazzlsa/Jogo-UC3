@@ -170,7 +170,13 @@
       "texto": "Colonoscopia com biópsia",
       "custo": 18,
       "relevante": true,
-      "resposta": "Lesão ulcerada e vegetante em cólon esquerdo, com áreas de pólipo adenomatoso residual na periferia da lesão."
+      "resposta": "Lesão ulcerada e vegetante em cólon esquerdo, com áreas de pólipo adenomatoso residual na periferia da lesão.",
+      "imagem": [
+        {
+          "src": "assets/livre-colono-neoplasia.jpg",
+          "legenda": "Colonoscopia. Imagem de exemplo, não é deste paciente. డా. గన్నవరపు నరసింహమూర్తి, CC0, Wikimedia Commons."
+        }
+      ]
     },
     {
       "texto": "Anatomopatológico da biópsia",

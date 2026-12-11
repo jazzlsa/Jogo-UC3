@@ -158,7 +158,13 @@
       "texto": "Radiografia de tórax (PA e Perfil)",
       "custo": 12,
       "relevante": true,
-      "resposta": "Opacidade homogênea no lobo médio direito com broncogramas aéreos e apagamento da silhueta do bordo cardíaco direito."
+      "resposta": "Opacidade homogênea no lobo médio direito com broncogramas aéreos e apagamento da silhueta do bordo cardíaco direito.",
+      "imagem": [
+        {
+          "src": "assets/livre-pneumonia-lobar.jpg",
+          "legenda": "Radiografia de tórax. Imagem de exemplo, não é deste paciente. Mikael Häggström, M.D., CC0, Wikimedia Commons."
+        }
+      ]
     },
     {
       "texto": "Hemograma completo",

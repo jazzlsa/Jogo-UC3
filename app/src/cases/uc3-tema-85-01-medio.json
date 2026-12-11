@@ -170,7 +170,13 @@
       "texto": "Biópsia da lesão nodular perolada do rosto",
       "custo": 14,
       "relevante": true,
-      "resposta": "Proliferação de células basaloides com paliçada periférica e fendas de retração."
+      "resposta": "Proliferação de células basaloides com paliçada periférica e fendas de retração.",
+      "imagem": [
+        {
+          "src": "assets/livre-histo-basocelular.jpg",
+          "legenda": "Biópsia da lesão, H&E. Imagem de exemplo, não é deste paciente. Mikael Häggström, M.D., CC0, Wikimedia Commons."
+        }
+      ]
     },
     {
       "texto": "Sequenciamento genético dos genes de reparo por excisão de nucleotídeos",
