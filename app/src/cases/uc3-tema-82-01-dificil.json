@@ -57,7 +57,7 @@
     { "texto": "Citologia urinária", "custo": 10, "relevante": true, "resposta": "Negativa para células malignas de origem urotelial, tornando um tumor da via urinária menos provável." }
   ],
   "condutas": [
-    { "texto": "Encaminhar para nefrectomia radical ou parcial com abordagem do trombo na veia renal, e terapia anti-angiogênica se houver metástase", "correta": true },
+    { "texto": "Nefrectomia com abordagem do trombo venoso", "correta": true },
     { "texto": "Quimioterapia citotóxica convencional como primeira linha, sem abordagem cirúrgica do rim", "correta": false },
     { "texto": "Indicar apenas antibioticoterapia, tratando como pielonefrite", "correta": false },
     { "texto": "Realizar apenas biópsia percutânea e manter conduta expectante, sem programar ressecção", "correta": false }

@@ -46,7 +46,7 @@
     { "texto": "Avaliação de icterícia", "custo": 3, "relevante": false, "resposta": "Ausente." }
   ],
   "hipoteses": [
-    { "texto": "Tuberculose disseminada com espondilodiscite (mal de Pott) em paciente com HIV", "correta": true },
+    { "texto": "Tuberculose disseminada com mal de Pott", "correta": true },
     { "texto": "Osteomielite vertebral piogênica por Staphylococcus aureus de disseminação hematogênica", "correta": false },
     { "texto": "Metástase vertebral", "correta": false },
     { "texto": "Mieloma múltiplo", "correta": false },

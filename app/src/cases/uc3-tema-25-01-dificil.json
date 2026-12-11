@@ -43,7 +43,7 @@
     { "texto": "Avaliação de sinais de choque séptico (perfusão, hipotensão importante)", "custo": 3, "relevante": false, "resposta": "Perfusão periférica preservada, sem sinais de choque." }
   ],
   "hipoteses": [
-    { "texto": "Hipoglicemia por jejum prolongado associado a etilismo agudo", "correta": true },
+    { "texto": "Hipoglicemia por jejum e etilismo", "correta": true },
     { "texto": "Insulinoma", "correta": false },
     { "texto": "Insuficiência adrenal aguda (crise addisoniana)", "correta": false },
     { "texto": "Sepse grave", "correta": false },

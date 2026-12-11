@@ -49,7 +49,7 @@
     }
   ],
   "hipoteses": [
-    { "texto": "Infecção urinária por E. coli produtora de ESBL adquirida por plasmídeo", "correta": true },
+    { "texto": "Infecção urinária por E. coli ESBL", "correta": true },
     { "texto": "Infecção urinária por E. coli sensível, apenas recidivante", "correta": false },
     { "texto": "Pielonefrite por mutação cromossômica espontânea de resistência", "correta": false },
     { "texto": "Infecção urinária fúngica (Candida)", "correta": false },
@@ -63,7 +63,7 @@
     { "texto": "Urina tipo I", "custo": 8, "relevante": false, "resposta": "Piúria e nitrito positivo, compatível com infecção urinária, sem informação adicional sobre o mecanismo de resistência." }
   ],
   "condutas": [
-    { "texto": "Antibiótico ativo contra ESBL pelo antibiograma e isolamento de contato", "correta": true },
+    { "texto": "Antibiótico anti-ESBL e isolamento de contato", "correta": true },
     { "texto": "Repetir a mesma cefalosporina em dose mais alta e por um período mais prolongado", "correta": false },
     { "texto": "Aguardar sem iniciar antibiótico, esperando resolução espontânea", "correta": false },
     { "texto": "Iniciar antifúngico empírico", "correta": false }

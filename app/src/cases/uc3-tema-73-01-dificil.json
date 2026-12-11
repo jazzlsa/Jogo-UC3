@@ -56,7 +56,7 @@
     { "texto": "Sorologia para HIV", "custo": 10, "relevante": true, "resposta": "Não reagente, tornando linfoma primário do sistema nervoso central associado a imunossupressão menos provável." }
   ],
   "condutas": [
-    { "texto": "Ressecção cirúrgica máxima com preservação funcional, seguida de acompanhamento oncológico guiado pelo perfil molecular", "correta": true },
+    { "texto": "Ressecção máxima e seguimento molecular", "correta": true },
     { "texto": "Radioterapia de crânio total empírica, dispensando a biópsia da lesão", "correta": false },
     { "texto": "Realizar drenagem cirúrgica, tratando como abscesso cerebral", "correta": false },
     { "texto": "Iniciar quimioterapia para linfoma sem confirmação histológica", "correta": false }

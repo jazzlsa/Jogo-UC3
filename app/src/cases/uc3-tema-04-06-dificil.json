@@ -88,7 +88,7 @@
       "resposta": "Abdome francamente distendido, assimétrico e com hipertimpanismo generalizado."
     },
     {
-      "audio": {"src":"assets/ausculta-intestino-obstrucao.mp3","legenda":"Ruídos metálicos de obstrução intestinal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). James Heilman, MD, CC BY-SA 3.0, Wikimedia Commons."}, "texto": "Ausculta de ruídos hidroaéreos",
+      "audio": {"src":"assets/ausculta-intestino-obstrucao.mp3","legenda":"Ruídos intestinais metálicos (gravação de exemplo, não é deste paciente; trecho e volume ajustados). James Heilman, MD, CC BY-SA 3.0, Wikimedia Commons."}, "texto": "Ausculta de ruídos hidroaéreos",
       "custo": 3,
       "relevante": true,
       "resposta": "Ruídos aumentados, com timbre metálico frequente."

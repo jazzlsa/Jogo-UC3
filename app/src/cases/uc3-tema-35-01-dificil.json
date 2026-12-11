@@ -62,7 +62,7 @@
     { "texto": "Sorologia para estreptococo (ASLO)", "custo": 8, "relevante": false, "resposta": "Negativa." }
   ],
   "condutas": [
-    { "texto": "Retirar o tampão, repor volume e usar droga vasoativa se preciso, e associar clindamicina a um agente anti-estafilocócico", "correta": true },
+    { "texto": "Retirar o tampão, suporte e clindamicina associada", "correta": true },
     { "texto": "Apenas suporte hemodinâmico, sem antibiótico", "correta": false },
     { "texto": "Iniciar aciclovir empírico", "correta": false },
     { "texto": "Iniciar corticoide em dose alta e anti-histamínico, tratando como reação medicamentosa", "correta": false }

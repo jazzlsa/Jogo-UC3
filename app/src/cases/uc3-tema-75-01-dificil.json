@@ -59,7 +59,7 @@
     { "texto": "Imuno-histoquímica para tireoglobulina", "custo": 14, "relevante": true, "resposta": "Marcação residual fraca e focal, compatível com origem tireoidiana apesar da perda quase total das características originais da célula folicular." }
   ],
   "condutas": [
-    { "texto": "Avaliar ressecção urgente, proteger a via aérea e discutir terapia paliativa", "correta": true },
+    { "texto": "Avaliar ressecção com urgência, proteger a via aérea e discutir radio e quimioterapia paliativas", "correta": true },
     { "texto": "Tireoidectomia eletiva seguida de iodo radioativo, como num carcinoma diferenciado de tireoide", "correta": false },
     { "texto": "Apenas observação clínica, tratando como bócio multinodular de longa data", "correta": false },
     { "texto": "Iniciar apenas reposição hormonal tireoidiana", "correta": false }

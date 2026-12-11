@@ -92,7 +92,7 @@
   ],
   "exameFisico": [
     {
-      "audio": {"src":"assets/ausculta-estertores.mp3","legenda":"Estertores em pneumonia (gravação de exemplo, não é deste paciente). James Heilman, MD, CC BY-SA 3.0, Wikimedia Commons."}, "texto": "Ausculta pulmonar minuciosa",
+      "audio": {"src":"assets/ausculta-estertores.mp3","legenda":"Estertores (gravação de exemplo, não é deste paciente). James Heilman, MD, CC BY-SA 3.0, Wikimedia Commons."}, "texto": "Ausculta pulmonar minuciosa",
       "custo": 3,
       "relevante": true,
       "resposta": "Estertores crepitantes localizados no ápice do pulmão direito."
@@ -180,7 +180,7 @@
       "correta": false
     },
     {
-      "texto": "Início imediato do esquema RIPE (Rifampicina, Isoniazida, Pirazinamida e Etambutol) e notificação compulsória",
+      "texto": "Iniciar RIPE e notificar o caso",
       "correta": true
     },
     {

@@ -57,7 +57,7 @@
     { "texto": "Hemograma completo e PCR", "custo": 8, "relevante": false, "resposta": "Sem leucocitose ou elevação de PCR." }
   ],
   "condutas": [
-    { "texto": "Afastar a família da fonte, dar oxigênio a 100% (avaliar câmara hiperbárica se grave) e só liberar o retorno após corrigir a ventilação", "correta": true },
+    { "texto": "Afastar da fonte, oxigênio a 100% e ventilar a casa", "correta": true },
     { "texto": "Tratar como gastroenterite viral, com antiemético, hidratação e alta para repouso na própria casa", "correta": false },
     { "texto": "Prescrever apenas analgésico, tratando como enxaqueca", "correta": false },
     { "texto": "Iniciar antibioticoterapia empírica para meningite", "correta": false }

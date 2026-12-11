@@ -43,7 +43,7 @@
     { "audio": {"src":"assets/ausculta-pulmao-normal.mp3","legenda":"Pulmão normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). Fraiwan et al., CC BY 4.0, Mendeley Data."}, "texto": "Ausculta pulmonar", "custo": 3, "relevante": false, "resposta": "Ausculta pulmonar normal." }
   ],
   "hipoteses": [
-    { "texto": "Bacteremia por Pseudomonas aeruginosa por falha na desinfecção do endoscópio", "correta": true },
+    { "texto": "Bacteremia por Pseudomonas do endoscópio", "correta": true },
     { "texto": "Diverticulite perfurada pós-procedimento", "correta": false },
     { "texto": "Colite por Clostridioides difficile", "correta": false },
     { "texto": "Apendicite aguda", "correta": false },
@@ -57,7 +57,7 @@
     { "texto": "Urina tipo I", "custo": 8, "relevante": false, "resposta": "Sem alterações relevantes." }
   ],
   "condutas": [
-    { "texto": "Antibiótico dirigido contra Pseudomonas conforme o antibiograma e notificar a CCIH para revisar o reprocessamento do endoscópio", "correta": true },
+    { "texto": "Tratar a Pseudomonas e acionar a CCIH pelo endoscópio", "correta": true },
     { "texto": "Tratar como diverticulite pós-procedimento, com esquema empírico e sem investigar a fonte", "correta": false },
     { "texto": "Iniciar vancomicina oral empírica para Clostridioides difficile sem confirmação", "correta": false },
     { "texto": "Indicar apendicectomia sem confirmar o diagnóstico", "correta": false }

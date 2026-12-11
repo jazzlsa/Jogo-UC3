@@ -39,12 +39,12 @@
   ],
   "exameFisico": [
     { "texto": "Avaliação de estado nutricional e emagrecimento", "custo": 3, "relevante": true, "resposta": "Emagrecimento evidente desde a última consulta." },
-    { "audio": {"src":"assets/ausculta-estertores.mp3","legenda":"Estertores em pneumonia (gravação de exemplo, não é deste paciente). James Heilman, MD, CC BY-SA 3.0, Wikimedia Commons."}, "texto": "Ausculta pulmonar detalhada", "custo": 3, "relevante": true, "resposta": "Estertores localizados em ápice pulmonar direito." },
+    { "audio": {"src":"assets/ausculta-estertores.mp3","legenda":"Estertores (gravação de exemplo, não é deste paciente). James Heilman, MD, CC BY-SA 3.0, Wikimedia Commons."}, "texto": "Ausculta pulmonar detalhada", "custo": 3, "relevante": true, "resposta": "Estertores localizados em ápice pulmonar direito." },
     { "texto": "Palpação de linfonodos periféricos", "custo": 3, "relevante": false, "resposta": "Sem linfonodomegalias palpáveis." },
     { "texto": "Avaliação de icterícia", "custo": 3, "relevante": false, "resposta": "Ausente." }
   ],
   "hipoteses": [
-    { "texto": "Reativação de tuberculose latente associada ao uso de terapia anti-TNF", "correta": true },
+    { "texto": "Reativação de tuberculose pelo anti-TNF", "correta": true },
     { "texto": "Histoplasmose disseminada associada ao uso de terapia anti-TNF", "correta": false },
     { "texto": "Sarcoidose", "correta": false },
     { "texto": "Linfoma", "correta": false },
@@ -58,7 +58,7 @@
     { "texto": "Antígeno urinário para Histoplasma", "custo": 12, "relevante": true, "resposta": "Negativo, tornando histoplasmose disseminada menos provável." }
   ],
   "condutas": [
-    { "texto": "Suspender o anti-TNF, iniciar o esquema antituberculose completo e reavaliar o retorno do biológico após tratamento adequado", "correta": true },
+    { "texto": "Suspender o anti-TNF e tratar a tuberculose", "correta": true },
     { "texto": "Manter a terapia anti-TNF sem tratar a tuberculose", "correta": false },
     { "texto": "Aumentar a dose do biológico, presumindo atividade da própria doença de Crohn", "correta": false },
     { "texto": "Apenas observação clínica, sem iniciar tratamento específico", "correta": false }

@@ -58,7 +58,7 @@
     { "texto": "Sorologia/antígeno NS1 para dengue", "custo": 10, "relevante": false, "resposta": "Negativo." }
   ],
   "condutas": [
-    { "texto": "Antibiótico dirigido, isolamento entérico e notificação", "correta": true },
+    { "texto": "Antibiótico dirigido pela sensibilidade, isolamento entérico e notificação compulsória", "correta": true },
     { "texto": "Hidratação e sintomáticos em casa, aguardando a resolução espontânea do quadro", "correta": false },
     { "texto": "Iniciar antimalárico empírico", "correta": false },
     { "texto": "Iniciar corticoide isolado, sem antibiótico", "correta": false }

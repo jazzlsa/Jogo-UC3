@@ -108,7 +108,7 @@
       "texto": "Ausculta pulmonar em busca de estertores",
       "audio": {
         "src": "assets/ausculta-estertores-finos.mp3",
-        "legenda": "Estertores finos em velcro, de um paciente com fibrose pulmonar (gravação de exemplo, não é deste paciente; trecho e volume ajustados). IPFeditor, CC BY-SA 3.0, Wikimedia Commons."
+        "legenda": "Estertores finos em velcro (gravação de exemplo, não é deste paciente; trecho e volume ajustados). IPFeditor, CC BY-SA 3.0, Wikimedia Commons."
       },
       "custo": 3,
       "relevante": true,
@@ -129,7 +129,7 @@
   ],
   "hipoteses": [
     {
-      "texto": "Infarto agudo do miocárdio com supradesnivelamento de ST",
+      "texto": "IAM com supradesnivelamento de ST",
       "correta": true
     },
     {
@@ -177,7 +177,7 @@
   ],
   "condutas": [
     {
-      "texto": "Terapia de reperfusão imediata (angioplastia primária) + dupla antiagregação e anticoagulação",
+      "texto": "Reperfusão imediata por angioplastia primária, com dupla antiagregação plaquetária e anticoagulação",
       "correta": true
     },
     {

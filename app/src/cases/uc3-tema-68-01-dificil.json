@@ -57,7 +57,7 @@
     { "texto": "Biópsia cerebral", "custo": 18, "relevante": false, "resposta": "Não realizada; o diagnóstico já ficou estabelecido pela combinação clínica, eletroencefalográfica e sorológica liquórica." }
   ],
   "condutas": [
-    { "texto": "Suporte, anticonvulsivante, tentar imunomodulação e reforçar vacinação", "correta": true },
+    { "texto": "Suporte e anticonvulsivante, tentar imunomodulação antiviral e reforçar a vacinação na comunidade", "correta": true },
     { "texto": "Iniciar aciclovir isolado, tratando como encefalite herpética", "correta": false },
     { "texto": "Pulsoterapia com corticoide e imunossupressão prolongada, tratando como encefalite autoimune", "correta": false },
     { "texto": "Iniciar quimioterapia, tratando como tumor cerebral", "correta": false }

@@ -38,7 +38,7 @@
     { "texto": "Tem sinusite crônica ou já teve alguma deformidade no nariz?", "custo": 2, "relevante": false, "resposta": "Sem sinusite crônica ou deformidade nasal." }
   ],
   "exameFisico": [
-    { "audio": {"src":"assets/ausculta-estertores-finos.mp3","legenda":"Estertores finos em velcro, de um paciente com fibrose pulmonar (gravação de exemplo, não é deste paciente; trecho e volume ajustados). IPFeditor, CC BY-SA 3.0, Wikimedia Commons."}, "texto": "Ausculta pulmonar", "custo": 3, "relevante": true, "resposta": "Estertores finos difusos em ambos os hemitórax, compatíveis com hemorragia alveolar." },
+    { "audio": {"src":"assets/ausculta-estertores-finos.mp3","legenda":"Estertores finos em velcro (gravação de exemplo, não é deste paciente; trecho e volume ajustados). IPFeditor, CC BY-SA 3.0, Wikimedia Commons."}, "texto": "Ausculta pulmonar", "custo": 3, "relevante": true, "resposta": "Estertores finos difusos em ambos os hemitórax, compatíveis com hemorragia alveolar." },
     { "texto": "Avaliação de edema e pressão arterial", "custo": 3, "relevante": true, "resposta": "Edema de membros inferiores e pressão arterial elevada." },
     { "texto": "Inspeção de pele e face em busca de rash malar", "custo": 3, "relevante": false, "resposta": "Sem rash malar ou outras lesões cutâneas." },
     { "texto": "Inspeção do septo nasal", "custo": 3, "relevante": false, "resposta": "Septo nasal íntegro, sem perfuração ou deformidade." }

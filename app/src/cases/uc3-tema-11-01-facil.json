@@ -38,13 +38,13 @@
   ],
   "exameFisico": [
     { "texto": "Ausculta cardíaca: presença de quarta bulha (B4)?", "custo": 3, "relevante": true, "resposta": "B4 audível, sugestivo de ventrículo pouco complacente." },
-    { "audio": {"src":"assets/ausculta-estertores-finos.mp3","legenda":"Estertores finos em velcro, de um paciente com fibrose pulmonar (gravação de exemplo, não é deste paciente; trecho e volume ajustados). IPFeditor, CC BY-SA 3.0, Wikimedia Commons."}, "texto": "Ausculta pulmonar: estertores em bases?", "custo": 3, "relevante": true, "resposta": "Estertores finos em ambas as bases pulmonares." },
+    { "audio": {"src":"assets/ausculta-estertores-finos.mp3","legenda":"Estertores finos em velcro (gravação de exemplo, não é deste paciente; trecho e volume ajustados). IPFeditor, CC BY-SA 3.0, Wikimedia Commons."}, "texto": "Ausculta pulmonar: estertores em bases?", "custo": 3, "relevante": true, "resposta": "Estertores finos em ambas as bases pulmonares." },
     { "texto": "Sopro sistólico em foco aórtico irradiando pra carótidas?", "custo": 3, "relevante": false, "resposta": "Ausculta sem sopros." },
     { "texto": "Palpação de tireoide (bócio, nódulos)?", "custo": 3, "relevante": false, "resposta": "Tireoide normal à palpação." },
     { "texto": "Ictus cordis desviado e hiperdinâmico?", "custo": 3, "relevante": true, "resposta": "Ictus impulsivo, sem desvio lateral importante." }
   ],
   "hipoteses": [
-    { "texto": "Cardiopatia hipertensiva com hipertrofia ventricular esquerda", "correta": true },
+    { "texto": "Cardiopatia hipertensiva com HVE", "correta": true },
     { "texto": "DPOC descompensado", "correta": false },
     { "texto": "Anemia grave", "correta": false },
     { "texto": "Estenose aórtica avançada", "correta": false },

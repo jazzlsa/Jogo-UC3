@@ -56,7 +56,7 @@
     { "texto": "Coprocultura convencional para Salmonella/Shigella", "custo": 10, "relevante": false, "resposta": "Negativa." }
   ],
   "condutas": [
-    { "texto": "Suspender o causador, vancomicina oral ou fidaxomicina e precaução de contato", "correta": true },
+    { "texto": "Suspender o antibiótico causador, tratar com vancomicina oral ou fidaxomicina e isolar por contato", "correta": true },
     { "texto": "Iniciar loperamida para reduzir a diarreia, sem tratar a causa", "correta": false },
     { "texto": "Trocar o antibiótico atual por outro de espectro mais amplo e manter higiene com álcool em gel", "correta": false },
     { "texto": "Apenas hidratação venosa, sem tratamento específico da infecção", "correta": false }

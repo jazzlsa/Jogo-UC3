@@ -64,7 +64,7 @@
     { "texto": "Glicemia capilar", "custo": 4, "relevante": true, "resposta": "Glicemia normal, sem cetose, afastando cetoacidose diabética." }
   ],
   "condutas": [
-    { "texto": "Reduzir a oferta calórica, repor fósforo, potássio e magnésio e monitorar", "correta": true },
+    { "texto": "Reduzir a oferta calórica, repor fósforo, potássio e magnésio e monitorar eletrólitos de perto", "correta": true },
     { "texto": "Continuar progredindo a oferta calórica rapidamente para acelerar a recuperação do peso", "correta": false },
     { "texto": "Iniciar diurético para tratar suposta sobrecarga de volume", "correta": false },
     { "texto": "Aplicar insulina em bolus, tratando como hiperglicemia", "correta": false }

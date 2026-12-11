@@ -93,7 +93,7 @@
   ],
   "exameFisico": [
     {
-      "audio": {"src":"assets/ausculta-estertores.mp3","legenda":"Estertores em pneumonia (gravação de exemplo, não é deste paciente). James Heilman, MD, CC BY-SA 3.0, Wikimedia Commons."}, "texto": "Ausculta pulmonar",
+      "audio": {"src":"assets/ausculta-estertores.mp3","legenda":"Estertores (gravação de exemplo, não é deste paciente). James Heilman, MD, CC BY-SA 3.0, Wikimedia Commons."}, "texto": "Ausculta pulmonar",
       "custo": 3,
       "relevante": true,
       "resposta": "Estertores crepitantes e sopro tubário no terço médio do hemitórax direito."
@@ -177,7 +177,7 @@
       "correta": false
     },
     {
-      "texto": "Iniciar antibioticoterapia empírica para pneumonia comunitária, com sintomáticos, hidratação e reavaliação clínica em 48 a 72 horas",
+      "texto": "Antibiótico para pneumonia comunitária e sintomáticos",
       "correta": true
     },
     {

@@ -59,7 +59,7 @@
     { "texto": "Teste genético para deleção 15q11-q13 (síndrome de Prader-Willi)", "custo": 14, "relevante": false, "resposta": "Negativo." }
   ],
   "condutas": [
-    { "texto": "Reabilitação multidisciplinar e aconselhamento genético", "correta": true },
+    { "texto": "Reabilitação multidisciplinar com apoio escolar e aconselhamento genético à família", "correta": true },
     { "texto": "Iniciar reposição hormonal isolada", "correta": false },
     { "texto": "Iniciar terapia comportamental e dispensar a investigação genética da família", "correta": false },
     { "texto": "Indicar correção cirúrgica das características faciais", "correta": false }

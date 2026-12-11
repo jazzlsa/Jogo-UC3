@@ -88,7 +88,7 @@
   ],
   "exameFisico": [
     {
-      "audio": {"src":"assets/ausculta-estertores.mp3","legenda":"Estertores em pneumonia (gravação de exemplo, não é deste paciente). James Heilman, MD, CC BY-SA 3.0, Wikimedia Commons."}, "texto": "Ausculta pulmonar",
+      "audio": {"src":"assets/ausculta-estertores.mp3","legenda":"Estertores (gravação de exemplo, não é deste paciente). James Heilman, MD, CC BY-SA 3.0, Wikimedia Commons."}, "texto": "Ausculta pulmonar",
       "custo": 3,
       "relevante": true,
       "resposta": "Estertores crepitantes em base pulmonar direita, com diminuição do murmúrio vesicular local."
@@ -168,7 +168,7 @@
   ],
   "condutas": [
     {
-      "texto": "Antimicrobiano dirigido ao agente isolado, profilaxia antibacteriana e antifúngica contínua e avaliação para transplante de medula",
+      "texto": "Antimicrobiano dirigido, profilaxia contínua e avaliar transplante",
       "correta": true
     },
     {

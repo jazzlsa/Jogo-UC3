@@ -612,7 +612,7 @@ function renderHome() {
       <img class="home-burns" src="assets/burns.png" alt="Burns, o professor-guia">
       <div class="actions home-actions">
         <button class="btn primary" data-ir-jogar>Jogar</button>
-        <button class="btn ghost" data-ir-mapa>🗺️ Mapa (protótipo)</button>
+        <button class="btn ghost" data-ir-mapa>🗺️ Mapa</button>
         <button class="btn ghost" data-toggle-como-jogar>${state.mostrarComoJogar ? "Fechar" : "Como jogar"}</button>
         <button class="btn ghost" data-ir-ranking>🏆 Ranking</button>
         <button class="btn ghost" data-ir-pesquisa>🔬 Pesquisa${codigoPesquisa() ? ` · ${codigoPesquisa()}` : ""}</button>
@@ -708,9 +708,27 @@ function wirePesquisa() {
 }
 
 /* ---------------- Ranking ---------------- */
+function jornadaHTML() {
+  const c = lerCampanha();
+  const h = c.historico;
+  const melhor = h.length ? Math.max(...h.map(r => r.media)) : 0;
+  const geral = h.length ? h.reduce((t, r) => t + r.media, 0) / h.length : 0;
+  return `
+    <p class="stage-kicker">Sua jornada no mapa</p>
+    <h1 class="stage-title">${c.atual.length ? `Fase ${c.fase}` : "Jogo zerado 🏆"}</h1>
+    <p class="stage-hint">${c.vencidos.length} de ${casesIndex.length} casos vencidos.${h.length ? ` Sua média geral: ${geral.toFixed(1)}. Melhor fase: ${melhor.toFixed(1)}.` : " Nenhuma fase concluída ainda."}</p>
+    ${h.length ? `<ol class="ranking-list">${h.slice().reverse().slice(0, 20).map((r, i, l) => {
+      const antes = l[i + 1];
+      const dif = antes ? r.media - antes.media : 0;
+      return `<li class="ranking-item"><span class="ranking-pos">Fase ${r.fase}</span><span class="ranking-pontos ${r.passou ? "" : "reprovado"}">${r.media.toFixed(1)}</span><span class="ranking-meta">${dif > 0 ? "▲ " + dif.toFixed(1) : dif < 0 ? "▼ " + (-dif).toFixed(1) : "="} · ${new Date(r.data).toLocaleDateString("pt-BR")}</span></li>`;
+    }).join("")}</ol>` : ""}
+    ${c.atual.length ? "" : `<div class="actions"><button class="btn primary" data-recomecar>Recomeçar o mapa</button></div>`}`;
+}
+
 function renderRanking() {
   const ranking = carregarRanking();
   return `
+    ${jornadaHTML()}
     <p class="stage-kicker">Seus desafios</p>
     <h1 class="stage-title">Ranking</h1>
     <p class="stage-hint">Cada desafio sorteia ${DESAFIO_TAMANHO} casos aleatórios e vira uma nota final, igual boletim. Precisa de ${NOTA_MINIMA_APROVACAO} pra passar.</p>
@@ -729,6 +747,8 @@ function renderRanking() {
 }
 
 function wireRanking() {
+  const recomecar = document.querySelector("[data-recomecar]");
+  if (recomecar) recomecar.addEventListener("click", () => { recomecarCampanha(); render(); });
   const voltar = document.querySelector("[data-voltar-home]");
   if (voltar) voltar.addEventListener("click", voltarHome);
 }
@@ -1123,6 +1143,7 @@ function renderResultado() {
     feitos[state.arquivo] = { acertou: diagCerto && !!condutaCerta, nota: +notaDoTotal(total).toFixed(1), tentativas: tentativa };
     gravarJSONLocal(FEITOS_KEY, feitos);
     state.registrado = true;
+    if (veioDoMapa && !state.modoAvaliacao) state.avisoFase = registrarNotaFase(state.arquivo, +notaDoTotal(total).toFixed(1));
     registrarPesquisa({
       tipo: "caso",
       tentativa,
@@ -1131,7 +1152,7 @@ function renderResultado() {
       area: caso.area,
       prova: caso.prova,
       dificuldade: caso.dificuldade,
-      modo: state.modoAvaliacao || "livre",
+      modo: state.modoAvaliacao || (veioDoMapa ? "mapa" : "livre"),
       duracaoSeg: Math.round((Date.now() - state.inicio) / 1000),
       anamnese: resumoEtapa(caso.anamnese, state.anamnesePicked),
       exameFisico: resumoEtapa(caso.exameFisico, state.examePicked),
@@ -1164,6 +1185,7 @@ function renderResultado() {
       <tr><td>Eficiência (achados relevantes investigados, sem desperdício)</td><td>+${pts.efic}</td></tr>
       <tr class="total"><td>Nota do caso</td><td>${notaDoTotal(total).toFixed(1)} / 10</td></tr>
     </table>
+    ${state.avisoFase ? `<div class="materia-panel"><p class="materia-panel-title">🗺️ Mapa</p><p>${state.avisoFase}</p></div>` : ""}
     <button class="hint-btn" data-toggle-revisao>${state.mostrarRevisao ? "Esconder revisão detalhada" : "📋 Ver revisão detalhada do caso"}</button>
     ${state.mostrarRevisao ? revisaoDetalhadaHTML(diagCorretoIdx, diagCerto, condutaCerta) : ""}
     ${state.modoAvaliacao ? avaliacaoResultActionsHTML() : `

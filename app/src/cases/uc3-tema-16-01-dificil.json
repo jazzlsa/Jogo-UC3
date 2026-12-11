@@ -59,7 +59,7 @@
     { "texto": "Cariótipo e teste genético para síndrome de Prader-Willi", "custo": 12, "relevante": false, "resposta": "Resultado normal, sem a deleção característica." }
   ],
   "condutas": [
-    { "texto": "Ressecção neurocirúrgica e reposição hormonal com a endocrinologia", "correta": true },
+    { "texto": "Ressecção neurocirúrgica da lesão, com reposição hormonal e seguimento conjunto pela endocrinologia", "correta": true },
     { "texto": "Orientar apenas dieta hipocalórica e aumento de atividade física", "correta": false },
     { "texto": "Iniciar reposição de hormônio de crescimento e reavaliar a curva em um ano, antes de investigar a causa", "correta": false },
     { "texto": "Iniciar corticoide em dose alta de forma empírica", "correta": false }

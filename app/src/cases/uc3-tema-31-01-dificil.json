@@ -64,7 +64,7 @@
     { "texto": "Esfregaço de sangue periférico (corpos de Howell-Jolly)", "custo": 8, "relevante": true, "resposta": "Ausentes, compatível com função esplênica preservada." }
   ],
   "condutas": [
-    { "texto": "Antibiótico dirigido, reforçar vacinas contra Neisseria e orientar alarmes", "correta": true },
+    { "texto": "Antibiótico, vacinas antimeningocócicas e alarmes", "correta": true },
     { "texto": "Indicar esplenectomia profilática para reduzir o risco de novos episódios invasivos", "correta": false },
     { "texto": "Repor imunoglobulina intravenosa isoladamente", "correta": false },
     { "texto": "Iniciar C1-inibidor purificado ou icatibanto", "correta": false }

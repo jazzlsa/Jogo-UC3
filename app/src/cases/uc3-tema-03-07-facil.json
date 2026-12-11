@@ -96,7 +96,7 @@
       "texto": "Ausculta pulmonar",
       "audio": {
         "src": "assets/ausculta-estertores-finos.mp3",
-        "legenda": "Estertores finos em velcro, de um paciente com fibrose pulmonar (gravação de exemplo, não é deste paciente; trecho e volume ajustados). IPFeditor, CC BY-SA 3.0, Wikimedia Commons."
+        "legenda": "Estertores finos em velcro (gravação de exemplo, não é deste paciente; trecho e volume ajustados). IPFeditor, CC BY-SA 3.0, Wikimedia Commons."
       },
       "custo": 3,
       "relevante": true,
@@ -168,11 +168,11 @@
       "imagem": [
         {
           "src": "assets/livre-tb1.jpg",
-          "legenda": "Tuberculose miliar no pulmão: áreas róseas de necrose com inflamação ao redor. Imagem de exemplo, não é deste paciente. Yale Rosen, CC BY-SA 2.0, Wikimedia Commons."
+          "legenda": "Pulmão, H&E: áreas róseas de necrose com inflamação ao redor. Imagem de exemplo, não é deste paciente. Yale Rosen, CC BY-SA 2.0, Wikimedia Commons."
         },
         {
           "src": "assets/livre-tb2.jpg",
-          "legenda": "Outro campo da mesma doença. Imagem de exemplo, não é deste paciente. Yale Rosen, CC BY-SA 2.0, Wikimedia Commons."
+          "legenda": "Outro campo do mesmo tipo de lesão. Imagem de exemplo, não é deste paciente. Yale Rosen, CC BY-SA 2.0, Wikimedia Commons."
         }
       ]
     },

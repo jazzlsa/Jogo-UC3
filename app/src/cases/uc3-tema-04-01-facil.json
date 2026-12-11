@@ -125,7 +125,7 @@
   ],
   "hipoteses": [
     {
-      "texto": "Colelitíase sintomática (cólica biliar)",
+      "texto": "Colelitíase sintomática",
       "correta": true
     },
     {
@@ -177,7 +177,7 @@
   ],
   "condutas": [
     {
-      "texto": "Orientação dietética + encaminhamento eletivo para colecistectomia videolaparoscópica",
+      "texto": "Dieta e colecistectomia eletiva",
       "correta": true
     },
     {

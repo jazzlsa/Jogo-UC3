@@ -59,7 +59,7 @@
     { "texto": "Genotipagem HLA-DQ2/DQ8", "custo": 14, "relevante": true, "resposta": "Presença do haplótipo HLA-DQ2, compatível com predisposição genética à doença celíaca." }
   ],
   "condutas": [
-    { "texto": "Dieta sem glúten permanente e seguimento nutricional", "correta": true },
+    { "texto": "Dieta sem glúten rigorosa e permanente, com seguimento nutricional", "correta": true },
     { "texto": "Antiparasitário empírico e dieta leve, tratando como giardíase", "correta": false },
     { "texto": "Iniciar corticoide isolado, sem retirar o glúten da dieta", "correta": false },
     { "texto": "Suplementar apenas lactase, tratando como intolerância à lactose", "correta": false }

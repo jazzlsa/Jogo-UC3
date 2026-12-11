@@ -132,7 +132,7 @@
   ],
   "hipoteses": [
     {
-      "texto": "Traumatismo cranioencefálico leve (concussão), baixo risco de lesão intracraniana",
+      "texto": "Concussão (TCE leve)",
       "correta": true
     },
     {
@@ -184,7 +184,7 @@
   ],
   "condutas": [
     {
-      "texto": "Alta orientando sinais de alarme e retorno se piorar",
+      "texto": "Alta com orientação dos sinais de alarme e retorno imediato se piorar",
       "correta": true
     },
     {

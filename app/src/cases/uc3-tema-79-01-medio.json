@@ -59,7 +59,7 @@
     { "texto": "Antígeno carcinoembrionário (CEA)", "custo": 12, "relevante": true, "resposta": "Elevado, útil como marcador de acompanhamento." }
   ],
   "condutas": [
-    { "texto": "Colectomia oncológica, estadiar, avaliar adjuvância e manter vigilância", "correta": true },
+    { "texto": "Colectomia oncológica com estadiamento, avaliar quimioterapia adjuvante e manter colonoscopias de vigilância", "correta": true },
     { "texto": "Tratar apenas como doença hemorroidária, com pomadas e dieta rica em fibras", "correta": false },
     { "texto": "Antibiótico para diverticulite, dieta com fibras e retorno clínico em seis meses, sem nova endoscopia", "correta": false },
     { "texto": "Repetir apenas a colonoscopia em três anos, sem tratar a lesão atual", "correta": false }

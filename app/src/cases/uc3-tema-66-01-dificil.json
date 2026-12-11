@@ -45,7 +45,7 @@
     { "texto": "Palpação da região do enxerto (dor, tensão)", "custo": 3, "relevante": false, "resposta": "Discreta tensão local, sem sinais de sangramento ativo evidente." }
   ],
   "hipoteses": [
-    { "texto": "Rejeição hiperaguda de transplante renal (mediada por anticorpo pré-formado)", "correta": true },
+    { "texto": "Rejeição hiperaguda do enxerto renal", "correta": true },
     { "texto": "Rejeição aguda celular", "correta": false },
     { "texto": "Trombose vascular do enxerto (causa cirúrgica/técnica)", "correta": false },
     { "texto": "Necrose tubular aguda pós-transplante", "correta": false },

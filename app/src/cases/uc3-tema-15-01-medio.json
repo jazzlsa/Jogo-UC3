@@ -59,7 +59,7 @@
     { "texto": "Hemograma completo", "custo": 8, "relevante": false, "resposta": "Sem alterações relevantes." }
   ],
   "condutas": [
-    { "texto": "Antipsicótico e acompanhamento psicossocial com a família", "correta": true },
+    { "texto": "Iniciar antipsicótico e acompanhamento psicossocial contínuo, envolvendo a família no plano de cuidado", "correta": true },
     { "texto": "Prescrever apenas benzodiazepínico, sem antipsicótico", "correta": false },
     { "texto": "Internação compulsória imediata em hospital psiquiátrico, sem tentativa prévia de manejo ambulatorial", "correta": false },
     { "texto": "Orientar a família a aguardar remissão espontânea sem tratamento", "correta": false }

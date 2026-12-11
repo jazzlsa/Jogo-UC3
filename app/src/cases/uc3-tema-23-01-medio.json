@@ -71,7 +71,7 @@
     { "texto": "Ecocardiograma", "custo": 14, "relevante": true, "resposta": "Função cardíaca normal, sem sinais de disfunção." }
   ],
   "condutas": [
-    { "texto": "Investigar a causa (com biópsia, se preciso), dieta sem sal e diurético cauteloso", "correta": true },
+    { "texto": "Investigar a causa de base (com biópsia renal, se preciso), restringir o sal e usar diurético com cautela", "correta": true },
     { "texto": "Tratar como insuficiência cardíaca descompensada, com furosemida em dose alta e restrição hídrica rigorosa", "correta": false },
     { "texto": "Realizar paracentese de alívio sem investigar a causa do edema", "correta": false },
     { "texto": "Prescrever apenas diurético, sem investigar proteinúria", "correta": false }

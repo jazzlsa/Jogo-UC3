@@ -45,7 +45,7 @@
     { "texto": "Palpação abdominal", "custo": 3, "relevante": false, "resposta": "Abdome normal, sem massas ou dor à palpação." }
   ],
   "hipoteses": [
-    { "texto": "Síndrome coronariana aguda por ruptura de placa aterosclerótica", "correta": true },
+    { "texto": "Síndrome coronariana aguda", "correta": true },
     { "texto": "Angina vasoespástica (Prinzmetal) com supradesnivelamento transitório do segmento ST", "correta": false },
     { "texto": "Embolia coronariana", "correta": false },
     { "texto": "Dissecção aguda de aorta", "correta": false },
@@ -59,7 +59,7 @@
     { "texto": "Ecocardiograma", "custo": 14, "relevante": true, "resposta": "Sem derrame pericárdico significativo e sem sinais de dissecção aórtica; discreta hipocinesia segmentar." }
   ],
   "condutas": [
-    { "texto": "Dupla antiagregação e anticoagulação, encaminhar para revascularização e controlar fatores de risco com estatina potente e cessação do tabagismo", "correta": true },
+    { "texto": "Antitrombóticos, revascularização e estatina", "correta": true },
     { "texto": "Anti-inflamatório em dose alta e colchicina, com reavaliação ambulatorial em uma semana", "correta": false },
     { "texto": "Realizar pericardiocentese", "correta": false },
     { "texto": "Indicar apenas repouso, sem qualquer intervenção", "correta": false }

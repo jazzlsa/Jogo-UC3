@@ -60,7 +60,7 @@
     { "texto": "Biópsia de pele", "custo": 14, "relevante": false, "resposta": "Não foi necessária, já que o exame micológico direto já confirmou o diagnóstico de forma menos invasiva." }
   ],
   "condutas": [
-    { "texto": "Antifúngico tópico (oral se extenso) e avisar que a cor demora a voltar", "correta": true },
+    { "texto": "Antifúngico tópico; a cor demora a voltar", "correta": true },
     { "texto": "Corticoide tópico de média potência por quatro semanas, com reavaliação das manchas depois", "correta": false },
     { "texto": "Iniciar poliquimioterapia para hanseníase", "correta": false },
     { "texto": "Orientar apenas fotoproteção, sem tratar a causa fúngica", "correta": false }

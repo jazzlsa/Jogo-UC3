@@ -43,7 +43,7 @@
     { "texto": "Avaliação neurológica de pares cranianos e linguagem", "custo": 3, "relevante": false, "resposta": "Sem alteração de pares cranianos ou de linguagem." }
   ],
   "hipoteses": [
-    { "texto": "Fratura de fêmur proximal por queda em paciente com sarcopenia e osteoporose", "correta": true },
+    { "texto": "Fratura de fêmur proximal por fragilidade", "correta": true },
     { "texto": "Síncope cardiogênica como causa da queda", "correta": false },
     { "texto": "Acidente vascular cerebral causando a queda", "correta": false },
     { "texto": "Osteoporose isolada sem fratura associada", "correta": false },

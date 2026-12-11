@@ -44,7 +44,7 @@
     { "audio": {"src":"assets/ausculta-coracao-normal.mp3","legenda":"Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."}, "texto": "Ausculta cardíaca", "custo": 3, "relevante": false, "resposta": "Bulhas normofonéticas, sem sopros." }
   ],
   "hipoteses": [
-    { "texto": "Peritonite bacteriana espontânea por pneumococo", "correta": true },
+    { "texto": "Peritonite bacteriana espontânea", "correta": true },
     { "texto": "Apendicite aguda", "correta": false },
     { "texto": "Peritonite bacteriana secundária por perfuração intestinal", "correta": false },
     { "texto": "Imunodeficiência primária (imunodeficiência comum variável)", "correta": false },
@@ -58,7 +58,7 @@
     { "texto": "Complemento sérico (C3/C4)", "custo": 10, "relevante": true, "resposta": "Níveis reduzidos, também perdidos pela urina junto com a albumina." }
   ],
   "condutas": [
-    { "texto": "Iniciar cefalosporina de terceira geração para cobrir pneumococo, sem indicação cirúrgica, e otimizar o tratamento da síndrome nefrótica", "correta": true },
+    { "texto": "Cefalosporina de 3ª geração, sem cirurgia", "correta": true },
     { "texto": "Indicar laparotomia exploradora de urgência para procurar o foco de perfuração", "correta": false },
     { "texto": "Apenas hidratação venosa, sem antibiótico", "correta": false },
     { "texto": "Realizar apendicectomia empírica", "correta": false }

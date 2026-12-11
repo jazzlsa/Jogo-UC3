@@ -38,7 +38,7 @@
     { "texto": "Já teve febre e falta de ar controladas em algum momento desde o início do quadro?", "custo": 2, "relevante": false, "resposta": "Não, os sintomas se mantiveram presentes o tempo todo." }
   ],
   "exameFisico": [
-    { "audio": {"src":"assets/ausculta-estertores.mp3","legenda":"Estertores em pneumonia (gravação de exemplo, não é deste paciente). James Heilman, MD, CC BY-SA 3.0, Wikimedia Commons."}, "texto": "Ausculta pulmonar comparativa detalhada", "custo": 3, "relevante": true, "resposta": "Estertores difusos bilaterais, sem uma área de consolidação localizada nova." },
+    { "audio": {"src":"assets/ausculta-estertores.mp3","legenda":"Estertores (gravação de exemplo, não é deste paciente). James Heilman, MD, CC BY-SA 3.0, Wikimedia Commons."}, "texto": "Ausculta pulmonar comparativa detalhada", "custo": 3, "relevante": true, "resposta": "Estertores difusos bilaterais, sem uma área de consolidação localizada nova." },
     { "texto": "Avaliação do padrão de febre (contínua ou em dois picos)", "custo": 3, "relevante": true, "resposta": "Febre contínua desde o início, sem um padrão de melhora seguida de novo pico." },
     { "texto": "Avaliação de perfusão e sinais de sepse", "custo": 3, "relevante": false, "resposta": "Perfusão periférica preservada, sem sinais de choque." },
     { "texto": "Avaliação de icterícia", "custo": 3, "relevante": false, "resposta": "Ausente." }

@@ -57,7 +57,7 @@
     { "texto": "Tomografia de tórax e abdome", "custo": 14, "relevante": false, "resposta": "Sem linfonodomegalias ou massas; sem indicação de estadiamento neste momento." }
   ],
   "condutas": [
-    { "texto": "IBP contínuo em dose plena e vigilância endoscópica periódica", "correta": true },
+    { "texto": "IBP em dose plena de uso contínuo e vigilância endoscópica periódica", "correta": true },
     { "texto": "Encaminhar diretamente para esofagectomia com reconstrução do trânsito, pelo risco de malignização", "correta": false },
     { "texto": "Dilatação esofágica com balão sem tratar o refluxo de base", "correta": false },
     { "texto": "Apenas antiácido em dose baixa quando sintomático, sem uso contínuo de IBP nem vigilância endoscópica", "correta": false }

@@ -44,7 +44,7 @@
     { "audio": {"src":"assets/ausculta-pulmao-normal.mp3","legenda":"Pulmão normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). Fraiwan et al., CC BY 4.0, Mendeley Data."}, "texto": "Ausculta pulmonar", "custo": 3, "relevante": false, "resposta": "Ausculta pulmonar normal." }
   ],
   "hipoteses": [
-    { "texto": "Infecção de corrente sanguínea associada a cateter venoso central", "correta": true },
+    { "texto": "Infecção de corrente sanguínea por cateter", "correta": true },
     { "texto": "Bacteremia transitória sem foco definido", "correta": false },
     { "texto": "Endocardite infecciosa", "correta": false },
     { "texto": "Infecção do trato urinário associada a sonda", "correta": false },

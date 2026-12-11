@@ -51,7 +51,7 @@
     }
   ],
   "hipoteses": [
-    { "texto": "Imunodeficiência combinada grave (SCID) por defeito de recombinação V(D)J", "correta": true },
+    { "texto": "SCID por defeito de recombinação V(D)J", "correta": true },
     { "texto": "Infecção por HIV de transmissão perinatal", "correta": false },
     { "texto": "Agamaglobulinemia ligada ao X (doença de Bruton)", "correta": false },
     { "texto": "Síndrome de DiGeorge (aplasia tímica isolada)", "correta": false },
@@ -66,7 +66,7 @@
     { "texto": "Cariótipo com FISH para deleção 22q11", "custo": 12, "relevante": false, "resposta": "Sem a deleção 22q11, resultado não contribui além do já visto na imunofenotipagem." }
   ],
   "condutas": [
-    { "texto": "Isolamento, vetar vacinas vivas e transplante de medula com urgência", "correta": true },
+    { "texto": "Isolamento, sem vacinas vivas e transplante urgente", "correta": true },
     { "texto": "Repor imunoglobulina intravenosa mensalmente e seguir em ambulatório, sem indicar transplante", "correta": false },
     { "texto": "Iniciar terapia antirretroviral empírica", "correta": false },
     { "texto": "Encaminhar para timectomia", "correta": false }

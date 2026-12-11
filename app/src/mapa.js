@@ -38,12 +38,16 @@ const PREDIOS = [
   { zona: "pinheiros", porta: "F", x: 5, y: 6, w: 7, h: 3, dx: 8 },
   { zona: "pinheiros", porta: "H", x: 4, y: 2, w: 4, h: 3, dx: 6 },
   { zona: "pinheiros", porta: "C", x: 11, y: 2, w: 3, h: 3, dx: 12 },
+  { zona: "pinheiros", porta: "Q", x: 1, y: 2, w: 3, h: 3, dx: 2 },   // IPq
+  { zona: "pinheiros", porta: "E", x: 8, y: 2, w: 3, h: 3, dx: 9 },   // ICESP
+  { zona: "pinheiros", porta: "R", x: 1, y: 6, w: 3, h: 3, dx: 2 },   // ICr
+  { zona: "pinheiros", porta: "T", x: 13, y: 6, w: 3, h: 3, dx: 14 }, // IOT
 ];
 const RIO = { butanta: [14, 15], pinheiros: [] }; // o rio fica na saída da Cidade Universitária; Clínicas é bem depois
-const PONTO = { butanta: { x: 9, y: 9 }, pinheiros: { x: 3, y: 9 } }; // parada do 701U-10
+const PONTO = { butanta: { x: 9, y: 9 }, pinheiros: { x: 1, y: 9 } }; // parada do 701U-10
 
 // Quadrados da rua cobertos pelo ônibus parado em cada ponto: [x0, x1, y0, y1].
-const ONIBUS_PARADO = { butanta: [9, 11, 10, 10], pinheiros: [3, 5, 10, 10] };
+const ONIBUS_PARADO = { butanta: [9, 11, 10, 10], pinheiros: [1, 3, 10, 10] };
 
 function noOnibus(x, y) {
   const faixa = ONIBUS_PARADO[lugar];
@@ -65,35 +69,49 @@ const LUGARES = {
   butanta: { nome: "Cidade Universitária", mapa: montarRegiao("butanta"), zona: true },
   pinheiros: { nome: "Clínicas · Av. Dr. Arnaldo", mapa: montarRegiao("pinheiros"), zona: true },
   icb: {
-    nome: "ICB · Cidade Universitária", porta: "I", mapa: LABORATORIO, tipo: "bancada",
+    nome: "ICB · Cidade Universitária", sigla: "ICB", porta: "I", mapa: LABORATORIO, tipo: "bancada",
     areas: ["Infectologia", "Imunologia"],
-    inicial: ["uc3-tema-13-01-facil.json", "uc3-tema-44-01-medio.json", "uc3-tema-43-01-dificil.json"],
     fala: "No ICB você aprende quem são os bichos e como o corpo briga com eles. Escolha uma bancada.",
   },
   fmusp: {
-    nome: "FMUSP · Faculdade de Medicina", porta: "F", mapa: AULA, tipo: "bancada",
-    areas: ["Patologia geral", "Oncologia"],
-    // Começa pelos três casos de patologia do Tema 03 (um por dificuldade).
-    inicial: ["uc3-tema-03-07-facil.json", "uc3-tema-03-02-medio.json", "uc3-tema-03-03-dificil.json"],
+    nome: "FMUSP · Faculdade de Medicina", sigla: "FMUSP", porta: "F", mapa: AULA, tipo: "bancada",
+    areas: ["Patologia geral"],
     fala: "Aula de patologia. A lâmina não mente, mas só responde a quem sabe o que perguntar.",
   },
   hc: {
-    nome: "Hospital das Clínicas", porta: "H", mapa: ENFERMARIA, tipo: "leito",
+    nome: "Instituto Central · HC", sigla: "HC", porta: "H", mapa: ENFERMARIA, tipo: "leito",
     areas: null, // todas as áreas que não têm lugar próprio
-    inicial: ["uc3-tema-05-04-facil.json", "uc3-tema-05-02-medio.json", "uc3-tema-38-01-dificil.json"],
     fala: "Pronto-socorro do HC. A cor da ficha diz o tamanho da encrenca.",
   },
   hu: {
-    nome: "HU · Hospital Universitário", porta: "U", mapa: ENFERMARIA, tipo: "leito",
+    nome: "HU · Hospital Universitário", sigla: "HU", porta: "U", mapa: ENFERMARIA, tipo: "leito",
     areas: ["Gastroenterologia", "Cirurgia geral", "Ginecologia/Obstetrícia"],
-    inicial: ["uc3-tema-02-01-facil.json", "uc3-tema-37-01-medio.json", "uc3-tema-04-03-dificil.json"],
     fala: "Enfermaria do HU. Escute o paciente antes de pedir a primeira tomografia.",
   },
   incor: {
-    nome: "InCor", porta: "C", mapa: ENFERMARIA, tipo: "leito",
+    nome: "InCor", sigla: "InCor", porta: "C", mapa: ENFERMARIA, tipo: "leito",
     areas: ["Cardiologia", "Pneumologia"],
-    inicial: ["uc3-tema-02-04-facil.json", "uc3-tema-09-02-medio.json", "uc3-tema-69-01-dificil.json"],
     fala: "Coração e pulmão. Aqui o tempo costuma ser curto.",
+  },
+  icesp: {
+    nome: "ICESP · Instituto do Câncer", sigla: "ICESP", porta: "E", mapa: ENFERMARIA, tipo: "leito",
+    areas: ["Oncologia"],
+    fala: "Instituto do Câncer. Diagnóstico de tumor se fecha com tecido, não com palpite.",
+  },
+  iot: {
+    nome: "IOT · Instituto de Ortopedia e Traumatologia", sigla: "IOT", porta: "T", mapa: ENFERMARIA, tipo: "leito",
+    areas: ["Ortopedia"],
+    fala: "Ortopedia. Examine o osso, mas não esqueça o paciente em volta dele.",
+  },
+  ipq: {
+    nome: "IPq · Instituto de Psiquiatria", sigla: "IPq", porta: "Q", mapa: ENFERMARIA, tipo: "leito",
+    areas: ["Psiquiatria"],
+    fala: "Psiquiatria. Aqui a anamnese é o exame mais importante.",
+  },
+  icr: {
+    nome: "ICr · Instituto da Criança", sigla: "ICr", porta: "R", mapa: ENFERMARIA, tipo: "leito",
+    areas: [], // recebe os pacientes pediátricos, de qualquer área
+    fala: "Instituto da Criança. Criança não é adulto pequeno.",
   },
 };
 const TILE = 40;
@@ -104,8 +122,9 @@ const COR_GRAVIDADE = { facil: "#2e9e5b", medio: "#d99a1e", dificil: "#c8453b" }
 const NOME_NIVEL = { facil: "fácil", medio: "médio", dificil: "difícil" };
 
 let veioDoMapa = false;
-let lugar = "butanta";
-let jogador = { x: 4, y: 8 };
+// O jogo começa na porta da Faculdade de Medicina.
+let lugar = "pinheiros";
+let jogador = { x: 8, y: 9 };
 let viagem = null; // animação do ônibus em andamento
 let caminho = [];
 let passoTimer = null;
@@ -125,7 +144,7 @@ function posicaoDe(letra) {
 }
 
 function livre(x, y) {
-  return ".IFHCUSO".includes(mapaAtual()[y]?.[x] || "#");
+  return ".IFHCUQERTSO".includes(mapaAtual()[y]?.[x] || "#");
 }
 
 function vizinho(a, b) {
@@ -156,52 +175,91 @@ function conferirPorta() {
   return true;
 }
 
-function casosDoLugar(id) {
-  const proprias = Object.values(LUGARES).flatMap(l => l.areas || []);
-  const { areas } = LUGARES[id];
-  return casesIndex.filter(c => areas ? areas.includes(c.area) : !proprias.includes(c.area));
+/* ---------------- Fases ----------------
+   Cada fase sorteia 3 casos (fácil, médio, difícil), espalhados pelo mapa.
+   Com média >= NOTA_MINIMA_APROVACAO eles saem do sorteio e vem a próxima fase;
+   abaixo disso, a fase é sorteada de novo. Zera quem vence todos os casos.
+   Vale só a primeira conclusão de cada caso na fase (rejogar não melhora). */
+const CAMPANHA_KEY = "uc3-campanha";
+
+function localDoCaso(c) {
+  if (c.pediatrico) return "icr";
+  return Object.keys(LUGARES).find(k => (LUGARES[k].areas || []).includes(c.area)) || "hc";
 }
 
-const PROVAS = ["P1", "P2", "P3", "P4"];
-const CASOS_POR_PROVA = 5; // acertos pra passar pra prova seguinte
+function sortearFase(vencidos) {
+  const restantes = casesIndex.filter(c => !vencidos.includes(c.arquivo));
+  const escolhidos = [];
+  NIVEIS.forEach(nivel => {
+    const doNivel = restantes.filter(c => c.dificuldade === nivel && !escolhidos.includes(c));
+    if (doNivel.length) escolhidos.push(embaralhar(doNivel)[0]);
+  });
+  // Acabaram os casos de um nível: completa com os que sobraram.
+  const sobra = embaralhar(restantes.filter(c => !escolhidos.includes(c)));
+  return escolhidos.concat(sobra.slice(0, 3 - escolhidos.length)).map(c => c.arquivo);
+}
 
-function carreira() {
-  const certos = Object.values(lerJSONLocal(FEITOS_KEY, {})).filter(f => f.acertou).length;
-  const i = Math.floor(certos / CASOS_POR_PROVA);
-  return i < PROVAS.length ? { prova: PROVAS[i], feitos: certos % CASOS_POR_PROVA } : { prova: null, feitos: certos };
+function lerCampanha() {
+  const c = lerJSONLocal(CAMPANHA_KEY, null) || { numero: 1, fase: 1, atual: [], notas: {}, vencidos: [], historico: [] };
+  // Caso que saiu do índice numa atualização não pode travar a fase.
+  c.atual = c.atual.filter(a => casesIndex.some(x => x.arquivo === a));
+  if (!c.atual.length && casesIndex.length) {
+    c.atual = sortearFase(c.vencidos);
+    c.notas = {};
+    gravarJSONLocal(CAMPANHA_KEY, c);
+  }
+  return c;
+}
+
+/* Chamado pelo engine.js ao concluir um caso aberto pelo mapa. Devolve o texto
+   que a tela de resultado mostra, ou "" se o caso não é desta fase. */
+function registrarNotaFase(arquivo, nota) {
+  const c = lerCampanha();
+  if (!c.atual.includes(arquivo) || arquivo in c.notas) return "";
+  c.notas[arquivo] = nota;
+  const feitos = c.atual.filter(a => a in c.notas).length;
+  if (feitos < c.atual.length) {
+    gravarJSONLocal(CAMPANHA_KEY, c);
+    return `Fase ${c.fase}: ${feitos} de ${c.atual.length} casos atendidos. Volte ao mapa para o próximo.`;
+  }
+  const media = c.atual.reduce((t, a) => t + c.notas[a], 0) / c.atual.length;
+  const passou = media >= NOTA_MINIMA_APROVACAO;
+  c.historico.push({ numero: c.numero, fase: c.fase, media: +media.toFixed(1), passou, data: Date.now() });
+  const fase = c.fase;
+  if (passou) { c.vencidos.push(...c.atual); c.fase++; }
+  c.atual = sortearFase(c.vencidos);
+  c.notas = {};
+  gravarJSONLocal(CAMPANHA_KEY, c);
+  if (!passou) return `Fase ${fase}: média ${media.toFixed(1)}. Precisa de ${NOTA_MINIMA_APROVACAO} para avançar. Sorteamos novos casos.`;
+  return c.atual.length ? `Fase ${fase} concluída com média ${media.toFixed(1)}! A fase ${c.fase} já está no mapa.`
+                        : `Você zerou o jogo! Média da última fase: ${media.toFixed(1)}.`;
+}
+
+function recomecarCampanha() {
+  const c = lerCampanha();
+  gravarJSONLocal(CAMPANHA_KEY, { numero: c.numero + 1, fase: 1, atual: [], notas: {}, vencidos: [], historico: c.historico });
+}
+
+function casosPendentes() {
+  const c = lerCampanha();
+  return c.atual.filter(a => !(a in c.notas)).map(a => casesIndex.find(x => x.arquivo === a));
 }
 
 function tituloCarreira() {
-  const c = carreira();
-  return c.prova ? `1º ano · rumo à ${c.prova} (${c.feitos}/${CASOS_POR_PROVA})` : "1º ano concluído · 2º ano em breve";
+  const c = lerCampanha();
+  if (!c.atual.length) return "jogo zerado 🏆";
+  return `Fase ${c.fase} · ${Object.keys(c.notas).length}/${c.atual.length} atendidos`;
 }
 
-/* Um caso de cada dificuldade por lugar. Quem já foi resolvido dá lugar a um
-   caso ainda não feito; a fila fica salva pra não mudar a cada visita. */
+function avisoFase() {
+  const nomes = [...new Set(casosPendentes().map(x => LUGARES[localDoCaso(x)].sigla))];
+  return nomes.length ? `Casos desta fase em: ${nomes.join(", ")}.` : "Todos os casos vencidos. Recomece pela tela de Ranking.";
+}
+
 async function carregarLeitos() {
   const id = lugar;
   if (LUGARES[id].zona) return;
-  const feitos = lerJSONLocal(FEITOS_KEY, {});
-  const filas = lerJSONLocal(FILA_KEY, {});
-  const salva = LUGARES[id].inicial || filas[id] || [];
-  // Prefere os casos da prova em que o aluno está; sem nenhum no lugar, vale qualquer um.
-  const { prova } = carreira();
-  const todos = casosDoLugar(id);
-  const daProva = todos.filter(c => !prova || c.prova === prova || c.prova === "Todas");
-  const disponiveis = nivel => {
-    const lista = daProva.filter(c => c.dificuldade === nivel);
-    return lista.length ? lista : todos.filter(c => c.dificuldade === nivel);
-  };
-  const fila = NIVEIS.map((nivel, i) => {
-    const atual = casesIndex.find(c => c.arquivo === salva[i]);
-    // Os casos fixos do protótipo continuam no lugar mesmo depois de feitos.
-    if (atual && (LUGARES[id].inicial || !feitos[atual.arquivo])) return atual;
-    const doNivel = disponiveis(nivel);
-    const novos = doNivel.filter(c => !feitos[c.arquivo]);
-    return embaralhar(novos.length ? novos : doNivel)[0];
-  }).filter(Boolean);
-  filas[id] = fila.map(c => c.arquivo);
-  gravarJSONLocal(FILA_KEY, filas);
+  const fila = casosPendentes().filter(c => localDoCaso(c) === id);
   const carregados = await Promise.all(fila.map(async c => {
     const caso = await (await fetch(`cases/${c.arquivo}`)).json();
     return { arquivo: c.arquivo, dificuldade: c.dificuldade, queixa: caso.queixa_principal, sexo: caso.paciente.sexo };
@@ -222,6 +280,7 @@ function renderMapa() {
       </div>
       <div class="scene">
         <div class="actions menu-topo"><button class="btn ghost" data-voltar-home>← Sair do mapa</button> <button class="btn ghost" data-voz>${vozLigada() ? "🔊 Voz ligada" : "🔇 Voz desligada"}</button></div>
+        <p class="stage-hint"><strong>${avisoFase()}</strong></p>
         <p class="stage-hint">${LUGARES[lugar].zona ? "Ande com as setas ou WASD, ou toque no mapa. Entre pela porta, ou vá até o ponto pra pegar o 701U-10." : "Chegue ao lado de um caso pra atender. Pra sair, use a porta."}</p>
         <canvas data-mapa width="${m[0].length * TILE * NITIDEZ}" height="${m.length * TILE * NITIDEZ}" style="width:100%;height:auto;border-radius:8px;touch-action:manipulation;cursor:pointer"></canvas>
         ${LUGARES[lugar].zona ? `<div class="actions"><button class="btn primary" data-onibus>🚌 Pegar o 701U-10 para ${lugar === "butanta" ? "as Clínicas" : "a Cidade Universitária"}</button></div>` : ""}
@@ -404,8 +463,16 @@ function desenharMapa() {
 
   if (fora) {
     PREDIOS.filter(p => p.zona === lugar).forEach(p => desenharFachada(g, p.porta, p.x * TILE, p.y * TILE, p.w * TILE, p.h * TILE, (p.dx - p.x + .5) * TILE));
-    const arvores = lugar === "butanta" ? [[1, 2], [5, 1], [6, 4], [1, 7], [2, 9], [10, 8], [12, 7], [12, 1], [9, 1], [13, 3]] : [[1, 2], [1, 6], [2, 8], [3, 3], [9, 2], [9, 3], [15, 4], [14, 7], [13, 7], [15, 1]];
+    const arvores = lugar === "butanta" ? [[1, 2], [5, 1], [6, 4], [1, 7], [2, 9], [10, 8], [12, 7], [12, 1], [9, 1], [13, 3]] : [[15, 1], [15, 3], [14, 4], [4, 6], [4, 8], [12, 7], [12, 8]];
     arvores.forEach(([x, y]) => arvore(g, (x + .5) * TILE, (y + .5) * TILE));
+    const pendentes = casosPendentes();
+    PREDIOS.filter(p => p.zona === lugar).forEach(p => {
+      const n = pendentes.filter(c => LUGARES[localDoCaso(c)].porta === p.porta).length;
+      if (!n) return;
+      const bx = (p.x + p.w) * TILE - 8, by = p.y * TILE + 6;
+      bola(g, "#fff", bx, by, 13); bola(g, "#c8453b", bx, by, 11);
+      g.fillStyle = "#fff"; g.font = "bold 14px sans-serif"; g.textAlign = "center"; g.fillText(n, bx, by + 5);
+    });
     desenharPonto(g);
     texto(LUGARES[lugar].nome.toUpperCase(), 8.5, .7, "#fff");
     // Nome do rio em pé, pra caber dentro da água.
@@ -663,6 +730,17 @@ function desenharFachada(g, qual, x, y, w, h, px) {
     bloco(px - 30, h - 42, 60, 9, "#b9654a");
     porta(false);
     placa("HU · USP", w * .3, 14, "#fff", "#8f3f2a");
+  } else if ("EQRT".includes(qual)) { // institutos do HC
+    const [nome, parede, faixa] = {
+      E: ["ICESP", "#e7ecef", "#c8453b"], Q: ["IPq", "#efe6cf", "#6b5b95"],
+      R: ["ICr", "#fbf1d8", "#e08a2e"], T: ["IOT", "#dfe6dc", "#2f7d6f"],
+    }[qual];
+    bloco(0, 8, w, h - 8, parede);
+    bloco(0, 2, w, 8, faixa);
+    grade(10, 38, 4, 2, (w - 20) / 4, 22, 17, 13);
+    bloco(px - 26, h - 42, 52, 8, faixa);
+    porta(false);
+    placa(nome, w / 2, 26, "#fff", faixa);
   } else { // ICB: concreto modernista, janelas em fita e marquise verde
     bloco(0, 8, w, h - 8, "#c9ccc6");
     bloco(-3, 4, w + 6, 8, "#9ea39c");
@@ -676,7 +754,7 @@ function desenharFachada(g, qual, x, y, w, h, px) {
   }
 }
 
-const PISOS = { icb: ["#e4f0e6", "#d7e8da"], fmusp: ["#e9d3ad", "#e1c89e"], hc: ["#eef5f8", "#e0edf3"], incor: ["#f7e9e6", "#f1ddd9"], hu: ["#f1f1e6", "#e6e8d8"] };
+const PISOS = { icb: ["#e4f0e6", "#d7e8da"], fmusp: ["#e9d3ad", "#e1c89e"], hc: ["#eef5f8", "#e0edf3"], incor: ["#f7e9e6", "#f1ddd9"], hu: ["#f1f1e6", "#e6e8d8"], icesp: ["#f4eef0", "#eae1e4"], iot: ["#edf3ea", "#e0eadc"], ipq: ["#f0edf7", "#e5e0f0"], icr: ["#fdf4e0", "#f8ebce"] };
 
 function pintar(g, cor, x, y, w, h) {
   g.fillStyle = cor; g.fillRect(x, y, w, h);
@@ -707,7 +785,7 @@ function enfeitarCidade(g) {
     caixa(g, 11.8 * T, 8.9 * T, 90, 24, 5, "#1f5fbf");
     g.fillStyle = "#fff"; g.font = "bold 12px sans-serif"; g.textAlign = "center"; g.fillText("CLÍNICAS →", 11.8 * T + 45, 8.9 * T + 16);
   } else {
-    calcada(3, 5, 13, 5); calcada(3, 5, 3, 9); calcada(3, 9, 13, 9); calcada(13, 5, 13, 9);
+    calcada(2, 5, 13, 5); calcada(4, 5, 4, 9); calcada(2, 9, 13, 9); calcada(13, 5, 13, 9);
     // Av. Dr. Arnaldo passando na porta da Medicina.
     avenida();
   }
@@ -718,7 +796,7 @@ function enfeitarCidade(g) {
     const x = (RIO[lugar][0] + (i % 2 ? 1.1 : .3)) * T;
     g.beginPath(); g.arc(x, y * T, 6, 0, Math.PI); g.arc(x + 12, y * T, 6, Math.PI, 0, true); g.stroke();
   });
-  const flores = lugar === "butanta" ? [[1.5, 4.4], [4.5, 8.3], [11, 9.2], [12.5, 8.5], [4.4, 1.5]] : [[1.5, 4.4], [10, 4.3], [15.3, 8.4], [14.4, 2.5], [4.4, 7.6]];
+  const flores = lugar === "butanta" ? [[1.5, 4.4], [4.5, 8.3], [11, 9.2], [12.5, 8.5], [4.4, 1.5]] : [[4.4, 7.3], [12.4, 6.4], [15.4, 4.6], [14.4, 2.5], [1.5, 5.3]];
   flores.forEach(([x, y], i) => {
     const cor = ["#e8708a", "#f2c14e", "#ffffff"][i % 3];
     [[0, 0], [9, 5], [-7, 7]].forEach(([dx, dy]) => { bola(g, cor, x * T + dx, y * T + dy, 3.5); bola(g, "#8a5a3b", x * T + dx, y * T + dy, 1.2); });
@@ -948,7 +1026,7 @@ function enfeitarSala(g) {
       pintar(g, "rgba(0,0,0,.05)", x * T + T - 1, y * T, 1, T);
     }
   }));
-  const parede = { icb: "#cfe0d5", fmusp: "#efe3c8", hc: "#d5e5ee", hu: "#e4e9d6", incor: "#efd9d6" }[lugar];
+  const parede = { icb: "#cfe0d5", fmusp: "#efe3c8", hc: "#d5e5ee", hu: "#e4e9d6", incor: "#efd9d6" }[lugar] || PISOS[lugar][1];
   pintar(g, degrade(g, 0, 0, 0, 2 * T, ["#fbfbf6", parede]), T, 0, 13 * T, 2 * T);
   pintar(g, "#8a6a52", T, 2 * T - 6, 13 * T, 6); // rodapé
   pintar(g, degrade(g, 0, 2 * T, 0, 2 * T + 14, ["rgba(0,0,0,.2)", "rgba(0,0,0,0)"]), T, 2 * T, 13 * T, 14);
@@ -993,7 +1071,7 @@ function enfeitarSala(g) {
       pintar(g, "#d3453f", 4.8 * T + 15, 34, 8, 26); pintar(g, "#d3453f", 4.8 * T + 6, 43, 26, 8);
       caixa(g, 6.4 * T, 30, 1.8 * T, 34, 4, "#1f6fb2");
       g.fillStyle = "#fff"; g.font = "bold 20px sans-serif"; g.textAlign = "center";
-      g.fillText(lugar === "hu" ? "HU" : "HC", 7.3 * T, 54);
+      g.fillText(LUGARES[lugar].sigla, 7.3 * T, 54);
     }
   }
 

@@ -59,7 +59,7 @@
     { "texto": "Biópsia de pele da lesão perifolicular", "custo": 12, "relevante": true, "resposta": "Extravasamento de hemácias ao redor dos folículos pilosos, sem sinais de vasculite verdadeira." }
   ],
   "condutas": [
-    { "texto": "Repor vitamina C, melhorar a alimentação e acompanhar", "correta": true },
+    { "texto": "Repor vitamina C e melhorar a dieta", "correta": true },
     { "texto": "Transfundir plaquetas", "correta": false },
     { "texto": "Repor vitamina K", "correta": false },
     { "texto": "Iniciar prednisona em dose alta, tratando como vasculite", "correta": false }

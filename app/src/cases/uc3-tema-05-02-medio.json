@@ -117,7 +117,7 @@
       "resposta": "Discreta hemiparesia à esquerda, contralateral à pupila alterada."
     },
     {
-      "audio": {"src":"assets/ausculta-bradicardia.mp3","legenda":"Bradicardia (coração de atleta) (gravação de exemplo, não é deste paciente; trecho e volume ajustados). Athletearrhythmia, CC0, Wikimedia Commons."}, "texto": "Ausculta cardíaca",
+      "audio": {"src":"assets/ausculta-bradicardia.mp3","legenda":"Bradicardia (gravação de exemplo, não é deste paciente; trecho e volume ajustados). Athletearrhythmia, CC0, Wikimedia Commons."}, "texto": "Ausculta cardíaca",
       "custo": 3,
       "relevante": false,
       "resposta": "Bradicárdico, ritmo regular, sem sopros."
@@ -160,7 +160,7 @@
       "imagem": [
         {
           "src": "assets/livre-epidural.jpg",
-          "legenda": "Hematoma epidural biconvexo. Neste exemplo é à esquerda; no paciente, à direita. Imagem de exemplo, não é deste paciente. James Heilman, MD, CC BY-SA 4.0, Wikimedia Commons."
+          "legenda": "Coleção hiperdensa biconvexa. Neste exemplo é à esquerda; no paciente, à direita. Imagem de exemplo, não é deste paciente. James Heilman, MD, CC BY-SA 4.0, Wikimedia Commons."
         }
       ]
     },
@@ -185,7 +185,7 @@
   ],
   "condutas": [
     {
-      "texto": "Craniotomia de urgência para drenagem do hematoma e hemostasia do vaso lesado, com cuidados neurointensivos em seguida",
+      "texto": "Craniotomia de urgência para drenar o hematoma",
       "correta": true
     },
     {

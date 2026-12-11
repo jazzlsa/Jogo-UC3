@@ -131,7 +131,7 @@
   ],
   "hipoteses": [
     {
-      "texto": "Embolia pulmonar aguda secundária a trombose venosa profunda",
+      "texto": "Embolia pulmonar aguda",
       "correta": true
     },
     {
@@ -189,7 +189,7 @@
   ],
   "condutas": [
     {
-      "texto": "Iniciar anticoagulação plena imediatamente, monitorizar a função do ventrículo direito e considerar trombólise se houver instabilidade",
+      "texto": "Anticoagulação plena; trombólise se instável",
       "correta": true
     },
     {

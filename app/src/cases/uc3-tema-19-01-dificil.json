@@ -64,7 +64,7 @@
     { "texto": "Espirometria", "custo": 10, "relevante": true, "resposta": "Padrão obstrutivo com VEF1/CVF reduzido, compatível com DPOC de base." }
   ],
   "condutas": [
-    { "texto": "Acompanhamento pneumológico e bulhectomia eletiva se muito sintomática", "correta": true },
+    { "texto": "Seguimento e bulhectomia eletiva se preciso", "correta": true },
     { "texto": "Drenagem torácica em selo d'água de urgência, tratando a imagem como um pneumotórax volumoso", "correta": false },
     { "texto": "Toracocentese diagnóstica", "correta": false },
     { "texto": "Iniciar tratamento antituberculose empírico", "correta": false }
