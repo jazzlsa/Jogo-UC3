@@ -396,7 +396,7 @@ function hudHTML(stage) {
     <div class="hud-left">
       ${stage !== "resultado" ? `<button class="btn ghost hud-exit" data-menu title="Sair e voltar ao menu">← Menu</button>` : ""}
       ${stage === "resultado" ? "" : `<div class="pi-meter" title="Pontos de Investigação: orçamento que cada pergunta, manobra ou exame consome. Não é a nota do caso.">
-        <span class="pi-name">PI</span>
+        <span class="pi-name">Pontos de investigação</span>
         <div class="pi-track"><div class="pi-fill ${low ? "low" : ""}" style="width:${pct}%"></div></div>
         <span class="pi-text ${low ? "low" : ""}">${state.pi}/${state.caso.pi_inicial}</span>
       </div>`}
@@ -411,7 +411,7 @@ function hudHTML(stage) {
 function burnsFor(stage) {
   const burns = state.caso.burns;
   if (stage === "intro") return { who: "abertura", texto: burns.abertura };
-  if (stage === "exames" && (state.pi / state.caso.pi_inicial) * 10 <= 3) return { who: "PI baixo", texto: burns.piBaixo };
+  if (stage === "exames" && (state.pi / state.caso.pi_inicial) * 10 <= 3) return { who: "Poucos pontos", texto: burns.piBaixo };
   if (stage === "resultado") {
     const diagCorretoIdx = state.caso.hipoteses.findIndex(h => h.correta);
     const diagCerto = state.diagnostico === diagCorretoIdx;
@@ -735,8 +735,8 @@ function comoJogarHTML() {
       <p class="intro-panel-title">Como jogar</p>
       <p>Você é o médico(a). Cada caso simula um paciente chegando com uma queixa, e você percorre <strong>6 etapas</strong> até fechar o diagnóstico e a conduta: anamnese → exame físico → hipóteses diagnósticas → exames complementares → diagnóstico final → conduta. Dá pra voltar etapas anteriores a qualquer momento pra reler o que já descobriu, mas o que foi revelado continua pago e as hipóteses travam quando você avança pros exames.</p>
 
-      <p class="intro-panel-subtitle">A barra "PI" durante o caso não é a nota</p>
-      <p>Enquanto você joga, a barra "PI" no topo mostra os <strong>PI (Pontos de Investigação)</strong>, um orçamento que varia por caso, não cobre tudo o que dá pra pedir e só desce: cada pergunta, manobra de exame ou exame complementar que você marca consome um custo fixo daquele item, relevante ou não. Esse número é só um medidor de tensão durante o caso — ele <strong>não vira nota</strong> em nenhum momento. A nota de verdade só é calculada do zero na tela de resultado, no final do caso.</p>
+      <p class="intro-panel-subtitle">A barra de pontos de investigação não é a nota</p>
+      <p>Enquanto você joga, a barra no topo mostra os <strong>pontos de investigação</strong>, um orçamento que varia por caso, não cobre tudo o que dá pra pedir e só desce: cada pergunta, manobra de exame ou exame complementar que você marca consome um custo fixo daquele item, relevante ou não. Esse número é só um medidor de tensão durante o caso — ele <strong>não vira nota</strong> em nenhum momento. A nota de verdade só é calculada do zero na tela de resultado, no final do caso.</p>
 
       <p class="intro-panel-subtitle">Como a nota final do caso é calculada (0 a 10)</p>
       <p>No resultado, a nota soma 5 partes independentes, sem nenhuma trava entre elas — nenhum componente é obrigatório pra ganhar os outros:</p>
@@ -748,7 +748,7 @@ function comoJogarHTML() {
         <tr><td>Eficiência da investigação</td><td>até +${PONTOS_EFICIENCIA_MAXIMO}</td></tr>
         <tr class="total"><td>Total possível</td><td>${PONTOS_HIPOTESE_LISTADA + PONTOS_HIPOTESE_PRIMEIRO_LUGAR + PONTOS_DIAGNOSTICO_CERTO + PONTOS_CONDUTA_CERTA + PONTOS_EFICIENCIA_MAXIMO} pts = nota 10</td></tr>
       </table>
-      <p>A <strong>eficiência</strong> é a única parte ligada ao que você marcou nas etapas de investigação, e não depende de quanto PI sobrou: ela mede a proporção de achados <strong>relevantes</strong> do caso que você realmente foi atrás, descontando um pouco pra cada item <strong>irrelevante</strong> (distrator) que você também marcou. Dá pra ter eficiência alta gastando pouco PI (só nos itens certos) ou eficiência baixa gastando muito PI (clicando em tudo, certo e errado).</p>
+      <p>A <strong>eficiência</strong> é a única parte ligada ao que você marcou nas etapas de investigação, e não depende de quantos pontos de investigação sobraram: ela mede a proporção de achados <strong>relevantes</strong> do caso que você realmente foi atrás, descontando um pouco pra cada item <strong>irrelevante</strong> (distrator) que você também marcou. Dá pra ter eficiência alta gastando poucos pontos de investigação (só nos itens certos) ou eficiência baixa gastando muitos pontos de investigação (clicando em tudo, certo e errado).</p>
       <p>Como nenhuma parte trava as outras, dá pra passar de formas diferentes: acertando diagnóstico e conduta mesmo com uma investigação mediana, ou investigando muito bem e listando a hipótese certa mesmo errando o diagnóstico final. Cada parte soma ponto por si só.</p>
 
       <p>O professor <strong>Burns</strong> comenta em alguns momentos do caso, e você pode clicar em <strong>"Pedir dica ao Burns"</strong> quando estiver travado. As dicas nunca entregam o diagnóstico, só apontam a direção do raciocínio.</p>
@@ -807,7 +807,7 @@ function renderListaAgrupada(tab) {
   return `
     <p class="stage-kicker">Escolha um caso</p>
     <h1 class="stage-title">Casos clínicos disponíveis</h1>
-    <p class="stage-hint">Cada caso é independente, com seu próprio orçamento de investigação (PI).</p>
+    <p class="stage-hint">Cada caso é independente, com seu próprio orçamento de pontos de investigação.</p>
     ${nErrados > 0 ? `<div class="actions"><button class="btn ghost" data-so-errados>${soErrados ? "Ver todos os casos" : `Refazer os que errei (${nErrados})`}</button></div>` : ""}
     ${chaves.map(k => `
       <p class="group-title">${k}</p>
@@ -881,7 +881,7 @@ function renderStage(stage) {
     case "anamnese": return `
       <p class="stage-kicker">Etapa 02 · Anamnese dirigida</p>
       <h1 class="stage-title">O que você pergunta?</h1>
-      <p class="stage-hint">Cada pergunta custa PI, relevante ou não, e não dá pra desfazer. O orçamento não cobre tudo.</p>
+      <p class="stage-hint">Cada pergunta custa pontos de investigação, relevante ou não, e não dá pra desfazer. O orçamento não cobre tudo.</p>
       <ul class="opts">${caso.anamnese.map((q, i) => optRow(i, q.texto, q.custo, state.anamnesePicked.includes(i))).join("")}</ul>
       <div class="actions">${voltarBtn}<button class="btn primary" data-next>Ir pro exame físico</button></div>`;
 
@@ -895,14 +895,14 @@ function renderStage(stage) {
     case "hipoteses": return `
       <p class="stage-kicker">Etapa 04 · Hipóteses diagnósticas</p>
       <h1 class="stage-title">Até 3 suspeitas, em ordem</h1>
-      <p class="stage-hint">${state.hipotesesTravadas ? "Hipóteses já registradas: dá pra reler, mas não mudar." : "Não custa PI, mas a ordem em que você escolhe define o placar. A primeira é sua principal suspeita. Ao avançar, a lista fica travada."}</p>
+      <p class="stage-hint">${state.hipotesesTravadas ? "Hipóteses já registradas: dá pra reler, mas não mudar." : "Não custa pontos de investigação, mas a ordem em que você escolhe define o placar. A primeira é sua principal suspeita. Ao avançar, a lista fica travada."}</p>
       <ul class="opts">${caso.hipoteses.map((h, i) => rankRow(i, h.texto)).join("")}</ul>
       <div class="actions">${voltarBtn}<button class="btn primary" data-next ${state.hipotesesPicked.length === 0 ? "disabled" : ""}>Pedir exames complementares</button></div>`;
 
     case "exames": return `
       <p class="stage-kicker">Etapa 05 · Exames complementares</p>
       <h1 class="stage-title">O que você solicita?</h1>
-      <p class="stage-hint">Custo mais alto: pedir o exame errado gasta PI e não ajuda em nada.</p>
+      <p class="stage-hint">Custo mais alto: pedir o exame errado gasta pontos de investigação e não ajuda em nada.</p>
       <ul class="opts">${caso.exames.map((q, i) => optRow(i, q.texto, q.custo, state.examesPicked.includes(i))).join("")}</ul>
       <div class="actions">${voltarBtn}<button class="btn primary" data-next>Fechar diagnóstico</button></div>`;
 
@@ -926,7 +926,7 @@ function renderStage(stage) {
 
 function optRow(i, texto, custo, picked) {
   const semPI = !picked && custo > state.pi;
-  return `<li><button class="opt-btn ${picked ? "picked" : ""}" data-opt="${i}" ${semPI ? 'disabled title="PI insuficiente"' : ""}><span>${texto}</span><span class="cost">-${custo}</span></button>${picked ? `<div class="reveal">${revealFor(texto)}</div>` : ""}</li>`;
+  return `<li><button class="opt-btn ${picked ? "picked" : ""}" data-opt="${i}" ${semPI ? 'disabled title="Pontos de investigação insuficientes"' : ""}><span>${texto}</span><span class="cost">-${custo}</span></button>${picked ? `<div class="reveal">${revealFor(texto)}</div>` : ""}</li>`;
 }
 
 // Item de caso pode trazer uma figura (lâmina, radiografia): {src, legenda}.
@@ -1000,7 +1000,7 @@ function wireStage(stage) {
       const listName = stage === "anamnese" ? "anamnesePicked" : stage === "exame" ? "examePicked" : "examesPicked";
       const src = stage === "anamnese" ? caso.anamnese : stage === "exame" ? caso.exameFisico : caso.exames;
       const already = state[listName].includes(i);
-      // Revelou, está pago: desmarcar devolveria o PI depois de já ter lido a resposta.
+      // Revelou, está pago: desmarcar devolveria os pontos de investigação depois de já ter lido a resposta.
       if (already || state.pi < src[i].custo) return;
       state[listName].push(i);
       gastarPI(src[i].custo);
@@ -1174,7 +1174,7 @@ function secaoRevisaoHTML(titulo, itens, escolhidos) {
         const marca = escolhido ? (it.relevante ? "✓" : "!") : (it.relevante ? "○" : "–");
         const detalhe = escolhido
           ? it.resposta
-          : (it.relevante ? `Você não pediu isso, era relevante: ${it.resposta}` : "Distrator: bom não ter gastado PI aqui.");
+          : (it.relevante ? `Você não pediu isso, era relevante: ${it.resposta}` : "Distrator: bom não ter gastado pontos de investigação aqui.");
         return `<li class="revisao-item ${cls}"><span class="revisao-marca">${marca}</span><span class="revisao-corpo"><span class="revisao-texto">${it.texto}</span><span class="revisao-resposta">${detalhe}${imagemHTML(it)}</span></span></li>`;
       }).join("")}</ul>
     </div>`;
