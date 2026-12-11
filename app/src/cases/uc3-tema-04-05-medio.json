@@ -93,7 +93,11 @@
   ],
   "exameFisico": [
     {
-      "audio": {"src":"assets/ausculta-estertores.mp3","legenda":"Estertores (gravação de exemplo, não é deste paciente). James Heilman, MD, CC BY-SA 3.0, Wikimedia Commons."}, "texto": "Ausculta pulmonar",
+      "audio": {
+        "src": "assets/ausculta-estertores.mp3",
+        "legenda": "Estertores (gravação de exemplo, não é deste paciente). James Heilman, MD, CC BY-SA 3.0, Wikimedia Commons."
+      },
+      "texto": "Ausculta pulmonar",
       "custo": 3,
       "relevante": true,
       "resposta": "Estertores crepitantes e sopro tubário no terço médio do hemitórax direito."
@@ -111,7 +115,11 @@
       "resposta": "Frêmito tátil-vocal aumentado no terço médio do hemitórax direito."
     },
     {
-      "audio": {"src":"assets/ausculta-coracao-normal.mp3","legenda":"Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."}, "texto": "Ausculta cardíaca",
+      "audio": {
+        "src": "assets/ausculta-coracao-normal.mp3",
+        "legenda": "Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."
+      },
+      "texto": "Ausculta cardíaca",
       "custo": 3,
       "relevante": false,
       "resposta": "Buldas normofonéticas em dois tempos, sem sopros ou atrito pericárdico."
@@ -192,8 +200,8 @@
   "explicacao": "O quadro clínico de febre, tosse produtiva e dor pleurítica sugere infecção respiratória baixa. Na radiografia de tórax, a substituição do ar alveolar por exsudato inflamatório aumenta a densidade radiológica do parênquima (opacidade/consolidação com broncogramas aéreos). Como o lobo médio direito é anatomicamente contíguo ao bordo cardíaco direito, a presença de densidade de partes moles em ambos apaga a interface entre eles, caracterizando o clássico sinal da silhueta. Isso confirma o diagnóstico de pneumonia lobar aguda em lobo médio direito.",
   "correlacao": [
     {
-      "src": "assets/livre-pneumonia.jpg",
-      "legenda": "Pneumonia ao microscópio: alvéolos cheios de células inflamatórias. Imagem de exemplo, não é deste paciente. Departamento de Patologia, Calicut Medical College, CC BY-SA 4.0, Wikimedia Commons."
+      "src": "assets/edisc-pneumonia-lobar.jpg",
+      "legenda": "Pneumonia ao microscópio: alvéolos cheios de células inflamatórias. Imagem de exemplo, não é deste paciente. Imagem de aula, e-Disciplinas USP (UC3 2025)."
     }
   ]
 }

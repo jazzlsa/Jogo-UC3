@@ -117,7 +117,11 @@
       "resposta": "Abdome plano, flácido, indolor à palpação, sem visceromegalias."
     },
     {
-      "audio": {"src":"assets/ausculta-coracao-normal.mp3","legenda":"Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."}, "texto": "Ausculta cardíaca",
+      "audio": {
+        "src": "assets/ausculta-coracao-normal.mp3",
+        "legenda": "Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."
+      },
+      "texto": "Ausculta cardíaca",
       "custo": 3,
       "relevante": false,
       "resposta": "Bulhas rítmicas e normofonéticas em 2 tempos, sem sopros ou estritos."
@@ -196,8 +200,8 @@
   "explicacao": "O pneumotórax espontâneo primário ocorre tipicamente em adultos jovens, altos e magros, devido à rotura de pequenas bolhas subpleurais (blebs). A tríade clássica do exame físico (hipertimpanismo, murmúrio vesicular abolido e FTV abolido) sugere fortemente a presença de ar na cavidade pleural. Como enfatizado nos conceitos de Radiologia, o médico deve priorizar o método diagnóstico mais simples, seguro e de menor custo que seja resolutivo: a Radiografia Simples de Tórax (RX de tórax PA e perfil) confirma a lâmina de ar pleural e o colapso pulmonar com alta acurácia, evitando exames de maior custo e alta dose de radiação ionizante como a Tomografia Computadorizada no primeiro atendimento.",
   "correlacao": [
     {
-      "src": "assets/livre-pneumotorax.jpg",
-      "legenda": "Pneumotórax na tomografia (seta). Neste exemplo é à esquerda; no paciente, à direita. Imagem de exemplo, não é deste paciente. Clinical Cases, CC BY-SA 2.5, Wikimedia Commons."
+      "src": "assets/edisc-tc-pneumotorax.jpg",
+      "legenda": "TC de tórax, janela pulmonar, corte axial: ar na cavidade pleural à direita. Imagem de aula, e-Disciplinas USP (UC3 2025)."
     }
   ]
 }

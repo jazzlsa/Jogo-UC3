@@ -58,7 +58,8 @@
       "texto": "Usou algum antibiótico recentemente, e a febre chegou a melhorar durante o uso?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não usou antibiótico algum nesse período." },
+      "resposta": "Não usou antibiótico algum nesse período."
+    },
     {
       "texto": "Há quanto tempo a tosse e a febre vespertina estão presentes?",
       "custo": 2,
@@ -92,7 +93,11 @@
   ],
   "exameFisico": [
     {
-      "audio": {"src":"assets/ausculta-estertores.mp3","legenda":"Estertores (gravação de exemplo, não é deste paciente). James Heilman, MD, CC BY-SA 3.0, Wikimedia Commons."}, "texto": "Ausculta pulmonar minuciosa",
+      "audio": {
+        "src": "assets/ausculta-estertores.mp3",
+        "legenda": "Estertores (gravação de exemplo, não é deste paciente). James Heilman, MD, CC BY-SA 3.0, Wikimedia Commons."
+      },
+      "texto": "Ausculta pulmonar minuciosa",
       "custo": 3,
       "relevante": true,
       "resposta": "Estertores crepitantes localizados no ápice do pulmão direito."
@@ -153,7 +158,17 @@
       "texto": "Exame histopatológico de biópsia pulmonar com H&E",
       "custo": 14,
       "relevante": true,
-      "resposta": "Inflamação granulomatosa crônica com necrose de caseificação central e células gigantes do tipo Langhans."
+      "resposta": "Inflamação granulomatosa crônica com necrose de caseificação central e células gigantes do tipo Langhans.",
+      "imagem": [
+        {
+          "src": "assets/edisc-tb-panoramica.jpg",
+          "legenda": "Pulmão, H&E, pequeno aumento: múltiplos nódulos de contorno arredondado. Imagem de exemplo, não é deste paciente. Imagem de aula, e-Disciplinas USP (UC3 2025)."
+        },
+        {
+          "src": "assets/edisc-tb-granulomas.jpg",
+          "legenda": "Pulmão, H&E, médio aumento. Imagem de exemplo, não é deste paciente. Imagem de aula, e-Disciplinas USP (UC3 2025)."
+        }
+      ]
     },
     {
       "texto": "Coloração histoquímica especial de Ziehl-Neelsen no corte histológico",

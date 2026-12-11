@@ -111,7 +111,11 @@
       "resposta": "Febril baixo, mas em bom estado geral, sem toxemia importante."
     },
     {
-      "audio": {"src":"assets/ausculta-coracao-normal.mp3","legenda":"Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."}, "texto": "Ausculta cardíaca",
+      "audio": {
+        "src": "assets/ausculta-coracao-normal.mp3",
+        "legenda": "Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."
+      },
+      "texto": "Ausculta cardíaca",
       "custo": 3,
       "relevante": false,
       "resposta": "Bulhas normofonéticas, sem sopros."
@@ -184,8 +188,8 @@
   "explicacao": "A evolução mais arrastada (seis dias, não as 24-48 horas típicas de apendicite aguda não complicada), a febre que já diminuiu espontaneamente e a massa bem delimitada e palpável, sem sinais de irritação peritoneal difusa, indicam que o corpo conteve o processo inflamatório apendicular formando uma massa com omento e alças adjacentes ao redor do apêndice inflamado (plastrão), em vez de o processo evoluir para peritonite generalizada. A tomografia confirma o achado, mostrando uma massa delimitada e sem coleção purulenta livre organizada, o que a distingue de um abscesso apendicular franco. Operar de urgência nesse cenário aumenta o risco de lesão de estruturas adjacentes já aderidas à massa inflamatória, por isso o tratamento conservador com antibiótico e cirurgia eletiva posterior é a conduta recomendada, ao contrário do manejo padrão da apendicite aguda não complicada, que é cirúrgico imediato.",
   "correlacao": [
     {
-      "src": "assets/livre-apendicite.jpg",
-      "legenda": "Apendicite aguda ao microscópio: é assim que o quadro começa, antes do plastrão. Imagem de exemplo, não é deste paciente. Departamento de Patologia, Calicut Medical College, CC BY-SA 4.0, Wikimedia Commons."
+      "src": "assets/edisc-apendicite.jpg",
+      "legenda": "Apendicite aguda ao microscópio: é assim que o quadro começa, antes do plastrão. Imagem de exemplo, não é deste paciente. Imagem de aula, e-Disciplinas USP (UC3 2025)."
     }
   ]
 }

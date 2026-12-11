@@ -111,7 +111,11 @@
       "resposta": "Panturrilha direita mais inchada que a esquerda, dolorida à palpação."
     },
     {
-      "audio": {"src":"assets/ausculta-pulmao-normal.mp3","legenda":"Pulmão normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). Fraiwan et al., CC BY 4.0, Mendeley Data."}, "texto": "Ausculta pulmonar",
+      "audio": {
+        "src": "assets/ausculta-pulmao-normal.mp3",
+        "legenda": "Pulmão normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). Fraiwan et al., CC BY 4.0, Mendeley Data."
+      },
+      "texto": "Ausculta pulmonar",
       "custo": 3,
       "relevante": true,
       "resposta": "Ausculta pulmonar praticamente normal, sem estertores ou sibilos localizados, achado que não exclui o diagnóstico."
@@ -123,7 +127,11 @@
       "resposta": "Pulsos simétricos e presentes nos quatro membros."
     },
     {
-      "audio": {"src":"assets/ausculta-coracao-normal.mp3","legenda":"Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."}, "texto": "Ausculta cardíaca em busca de atrito pericárdico",
+      "audio": {
+        "src": "assets/ausculta-coracao-normal.mp3",
+        "legenda": "Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."
+      },
+      "texto": "Ausculta cardíaca em busca de atrito pericárdico",
       "custo": 3,
       "relevante": false,
       "resposta": "Sem atrito pericárdico à ausculta."
@@ -205,5 +213,11 @@
       "correta": false
     }
   ],
-  "explicacao": "A imobilização prolongada (voo longo) e o uso de anticoncepcional hormonal são fatores de risco clássicos para trombose venosa profunda, que aqui se manifesta como edema e dor unilateral na perna direita. Um fragmento desse trombo se desprendeu (embolizou), viajou pela veia cava até o átrio e ventrículo direitos, e se alojou num ramo da artéria pulmonar, causando infarto do território pulmonar correspondente, explicando a dispneia súbita, a dor pleurítica e a hemoptise. A ausculta pulmonar frequentemente normal é um achado importante: sua normalidade não exclui embolia pulmonar. O D-dímero elevado, a falha de enchimento na angiotomografia e a hipoxemia com alcalose respiratória na gasometria confirmam o diagnóstico, e a anticoagulação imediata é essencial para impedir a progressão do trombo e novos episódios embólicos."
+  "explicacao": "A imobilização prolongada (voo longo) e o uso de anticoncepcional hormonal são fatores de risco clássicos para trombose venosa profunda, que aqui se manifesta como edema e dor unilateral na perna direita. Um fragmento desse trombo se desprendeu (embolizou), viajou pela veia cava até o átrio e ventrículo direitos, e se alojou num ramo da artéria pulmonar, causando infarto do território pulmonar correspondente, explicando a dispneia súbita, a dor pleurítica e a hemoptise. A ausculta pulmonar frequentemente normal é um achado importante: sua normalidade não exclui embolia pulmonar. O D-dímero elevado, a falha de enchimento na angiotomografia e a hipoxemia com alcalose respiratória na gasometria confirmam o diagnóstico, e a anticoagulação imediata é essencial para impedir a progressão do trombo e novos episódios embólicos.",
+  "correlacao": [
+    {
+      "src": "assets/edisc-trombo.jpg",
+      "legenda": "Trombo em organização, H&E, pequeno aumento. Imagem de exemplo, não é deste paciente. Imagem de aula, e-Disciplinas USP (UC3 2025)."
+    }
+  ]
 }

@@ -167,12 +167,12 @@
       "resposta": "Múltiplos granulomas no parênquima pulmonar, com histiócitos epitelioides, linfócitos e células gigantes multinucleadas.",
       "imagem": [
         {
-          "src": "assets/livre-tb1.jpg",
-          "legenda": "Pulmão, H&E: áreas róseas de necrose com inflamação ao redor. Imagem de exemplo, não é deste paciente. Yale Rosen, CC BY-SA 2.0, Wikimedia Commons."
+          "src": "assets/edisc-tb-granulomas.jpg",
+          "legenda": "Pulmão, H&E, médio aumento: áreas de inflamação com células grandes multinucleadas. Imagem de exemplo, não é deste paciente. Imagem de aula, e-Disciplinas USP (UC3 2025)."
         },
         {
-          "src": "assets/livre-tb2.jpg",
-          "legenda": "Outro campo do mesmo tipo de lesão. Imagem de exemplo, não é deste paciente. Yale Rosen, CC BY-SA 2.0, Wikimedia Commons."
+          "src": "assets/edisc-tb-gigantes.jpg",
+          "legenda": "Pulmão, H&E, grande aumento: outro campo do mesmo tipo de lesão. Imagem de exemplo, não é deste paciente. Imagem de aula, e-Disciplinas USP (UC3 2025)."
         }
       ]
     },
