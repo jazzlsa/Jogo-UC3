@@ -1,0 +1,223 @@
+{
+  "id": "uc3-tema-03-07-facil",
+  "tema": "Tema 03 · Ferramentas do Diagnóstico Patológico",
+  "materia_relacionada": "Este caso mostra como a patologia liga etiologia (Mycobacterium tuberculosis) e patogênese (disseminação pelo sangue e resposta imune celular com granulomas). A coloração de rotina (H&E) revela o padrão de lesão; a histoquímica especial (Ziehl-Neelsen) identifica o agente no próprio tecido.",
+  "area": "Patologia geral",
+  "prova": "Todas",
+  "dificuldade": "facil",
+  "pi_inicial": 100,
+  "paciente": {
+    "idade": 34,
+    "sexo": "M"
+  },
+  "queixa_principal": "“Doutor, tem mais de um mês que estou com febre todo dia, suando à noite, sem forças. Emagreci muito e agora canso até para tomar banho.”",
+  "sinais_vitais": [
+    {
+      "l": "PA",
+      "v": "104/68",
+      "u": "mmHg",
+      "flag": false
+    },
+    {
+      "l": "FC",
+      "v": "112",
+      "u": "bpm",
+      "flag": true
+    },
+    {
+      "l": "Tax",
+      "v": "38.4",
+      "u": "°C",
+      "flag": true
+    },
+    {
+      "l": "FR",
+      "v": "26",
+      "u": "irpm",
+      "flag": true
+    },
+    {
+      "l": "SpO₂",
+      "v": "91",
+      "u": "%",
+      "flag": true
+    }
+  ],
+  "burns": {
+    "abertura": "Febre arrastada, emagrecimento e falta de ar. Descubra quem é o hospedeiro antes de caçar o culpado, e depois pergunte ao tecido.",
+    "piBaixo": "A cota está acabando. Peça o que realmente muda o diagnóstico.",
+    "fechamento": "Muito bem. Os granulomas contaram o padrão, e a coloração especial mostrou quem estava lá dentro.",
+    "dicas": [
+      "Pense no que a história de vida do paciente diz sobre a capacidade de defesa dele.",
+      "Lesões muito pequenas e espalhadas pelos dois pulmões sugerem que o agente chegou por qual via?",
+      "Que tipo de inflamação reúne macrófagos modificados e células gigantes, e que coloração mostra bactérias que resistem à descoloração por álcool e ácido?"
+    ]
+  },
+  "anamnese": [
+    {
+      "texto": "Já fez teste para HIV ou tem alguma condição que reduza a imunidade?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Descobriu o HIV há três anos e parou o tratamento há mais de um ano."
+    },
+    {
+      "texto": "Teve tuberculose antes ou convive com alguém que teve?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Morou com um tio que tratou tuberculose e abandonou o remédio no meio."
+    },
+    {
+      "texto": "Como começaram a febre e a falta de ar, e como evoluíram?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Febre diária há seis semanas, suor noturno, oito quilos a menos e falta de ar que vem piorando."
+    },
+    {
+      "texto": "Cria pássaros ou teve contato com mofo em casa?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não cria aves e a casa não tem mofo."
+    },
+    {
+      "texto": "Tem dor no peito que piora quando faz esforço e melhora com repouso?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não sente dor no peito."
+    },
+    {
+      "texto": "Trabalhou com jateamento de areia, mineração ou pedreira?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Nunca trabalhou com nada disso."
+    }
+  ],
+  "exameFisico": [
+    {
+      "texto": "Ausculta pulmonar",
+      "audio": {
+        "src": "assets/ausculta-estertores.mp3",
+        "legenda": "Estertores em pneumonia (gravação de exemplo, não é deste paciente). James Heilman, MD, CC BY-SA 3.0, Wikimedia Commons."
+      },
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Estertores finos difusos nos dois pulmões."
+    },
+    {
+      "texto": "Palpação do abdome",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Fígado e baço aumentados."
+    },
+    {
+      "texto": "Palpação de linfonodos",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Linfonodos cervicais e axilares aumentados, indolores."
+    },
+    {
+      "texto": "Palpação de pulsos e pesquisa de edema em pernas",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Pulsos cheios e simétricos, sem edema."
+    },
+    {
+      "texto": "Teste de força e reflexos nos membros",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Força e reflexos normais."
+    }
+  ],
+  "hipoteses": [
+    {
+      "texto": "Tuberculose miliar",
+      "correta": true
+    },
+    {
+      "texto": "Pneumocistose",
+      "correta": false
+    },
+    {
+      "texto": "Histoplasmose disseminada",
+      "correta": false
+    },
+    {
+      "texto": "Sarcoidose",
+      "correta": false
+    },
+    {
+      "texto": "Carcinomatose pulmonar",
+      "correta": false
+    },
+    {
+      "texto": "Pneumonia bacteriana comunitária",
+      "correta": false
+    }
+  ],
+  "exames": [
+    {
+      "texto": "Radiografia ou tomografia de tórax",
+      "custo": 10,
+      "relevante": true,
+      "resposta": "Inúmeros micronódulos de 1 a 3 mm espalhados de forma difusa pelos dois pulmões."
+    },
+    {
+      "texto": "Biópsia pulmonar com exame histopatológico (H&E)",
+      "custo": 14,
+      "relevante": true,
+      "resposta": "Múltiplos granulomas no parênquima pulmonar, com histiócitos epitelioides, linfócitos e células gigantes multinucleadas.",
+      "imagem": [
+        {
+          "src": "assets/livre-tb1.jpg",
+          "legenda": "Tuberculose miliar no pulmão: áreas róseas de necrose com inflamação ao redor. Imagem de exemplo, não é deste paciente. Yale Rosen, CC BY-SA 2.0, Wikimedia Commons."
+        },
+        {
+          "src": "assets/livre-tb2.jpg",
+          "legenda": "Outro campo da mesma doença. Imagem de exemplo, não é deste paciente. Yale Rosen, CC BY-SA 2.0, Wikimedia Commons."
+        }
+      ]
+    },
+    {
+      "texto": "Coloração de Ziehl-Neelsen no corte histológico",
+      "custo": 12,
+      "relevante": true,
+      "resposta": "Bacilos álcool-ácido resistentes corados em vermelho dentro das lesões."
+    },
+    {
+      "texto": "Dosagem de enzima conversora de angiotensina (ECA)",
+      "custo": 8,
+      "relevante": false,
+      "resposta": "Dentro da faixa de referência."
+    },
+    {
+      "texto": "Ecocardiograma",
+      "custo": 10,
+      "relevante": false,
+      "resposta": "Função cardíaca preservada, sem vegetações."
+    },
+    {
+      "texto": "Marcadores tumorais séricos",
+      "custo": 8,
+      "relevante": false,
+      "resposta": "Sem alterações significativas."
+    }
+  ],
+  "condutas": [
+    {
+      "texto": "Iniciar o esquema RIPE, notificar o caso e retomar a terapia antirretroviral no momento adequado, com seguimento próximo",
+      "correta": true
+    },
+    {
+      "texto": "Iniciar corticoide em dose alta para tratar a inflamação granulomatosa e reavaliar com nova tomografia de tórax em três meses",
+      "correta": false
+    },
+    {
+      "texto": "Iniciar sulfametoxazol-trimetoprima em dose alta por três semanas e só depois investigar outros agentes se a febre persistir",
+      "correta": false
+    },
+    {
+      "texto": "Iniciar isoniazida isolada por nove meses e retomar a terapia antirretroviral no mesmo dia, com retorno ambulatorial em um mês",
+      "correta": false
+    }
+  ],
+  "explicacao": "Na tuberculose miliar, o bacilo chega à corrente sanguínea e semeia vários órgãos, formando inúmeros focos pequenos, do tamanho de grãos de painço. É mais comum quando a imunidade celular está comprometida, como no HIV sem tratamento. No tecido, a resposta aparece como granulomas com histiócitos epitelioides, linfócitos e células gigantes; o Ziehl-Neelsen mostra o bacilo álcool-ácido resistente. Em imunossuprimidos graves os granulomas podem ser malformados e ter muitos bacilos."
+}

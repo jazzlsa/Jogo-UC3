@@ -178,15 +178,15 @@
       "correta": true
     },
     {
-      "texto": "Analgesia maciça com opióide e conduta conservadora com jejum e reavaliação em 24 horas",
+      "texto": "Jejum, hidratação venosa, analgesia com opioide e antibiótico de amplo espectro, com reavaliação clínica e laboratorial em 24 horas",
       "correta": false
     },
     {
-      "texto": "Laparoendoscopia diagnóstica eletiva após normalização da gasometria",
+      "texto": "Sonda nasogástrica, reposição volêmica e correção da acidose, programando videolaparoscopia diagnóstica após normalizar a gasometria",
       "correta": false
     },
     {
-      "texto": "Iniciar apenas anticoagulação plena, sem avaliação cirúrgica ou de radiologia intervencionista",
+      "texto": "Anticoagulação plena com heparina e internação em enfermaria, solicitando avaliação cirúrgica apenas se surgirem sinais de peritonite ou instabilidade hemodinâmica",
       "correta": false
     }
   ],

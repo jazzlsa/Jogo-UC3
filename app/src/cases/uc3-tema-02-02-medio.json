@@ -166,15 +166,15 @@
       "correta": true
     },
     {
-      "texto": "Laparotomia exploradora de urgência",
+      "texto": "Internação para ureterolitotripsia de urgência com passagem de cateter duplo J, antes de qualquer tentativa de eliminação espontânea com tratamento clínico",
       "correta": false
     },
     {
-      "texto": "Antibioticoterapia venosa de largo espectro e internação hospitalar",
+      "texto": "Antibioticoterapia venosa de largo espectro, internação hospitalar e hidratação vigorosa até a eliminação do cálculo",
       "correta": false
     },
     {
-      "texto": "Alta com orientações de hidratação sem medicação sintomática",
+      "texto": "Alta com hidratação oral abundante e retorno somente se houver febre, sem analgesia programada nem exame de controle",
       "correta": false
     }
   ],

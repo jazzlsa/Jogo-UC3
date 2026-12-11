@@ -144,7 +144,13 @@
       "texto": "Biópsia excisional de linfonodo cervical com exame anatomopatológico e imuno-histoquímica",
       "custo": 15,
       "relevante": true,
-      "resposta": "Histologia mostra proliferação nodular delimitada por bandas fibrosas de colágeno e infiltrado inflamatório misto. Presença de células binucleadas volumosas com nucléolos eosinofílicos proeminentes. Imuno-histoquímica: CD30 positivo, CD15 positivo, CD45 negativo e CD20 negativo."
+      "resposta": "Histologia mostra proliferação nodular delimitada por bandas fibrosas de colágeno e infiltrado inflamatório misto. Presença de células binucleadas volumosas com nucléolos eosinofílicos proeminentes. Imuno-histoquímica: CD30 positivo, CD15 positivo, CD45 negativo e CD20 negativo.",
+      "imagem": [
+        {
+          "src": "assets/livre-hodgkin.jpg",
+          "legenda": "Célula de Reed-Sternberg ao lado de um linfócito normal. Imagem de exemplo, não é deste paciente. National Cancer Institute, domínio público, Wikimedia Commons."
+        }
+      ]
     },
     {
       "texto": "Sorologia para vírus Epstein-Barr, HIV e Hepatites",
@@ -173,7 +179,7 @@
   ],
   "condutas": [
     {
-      "texto": "Início empírico de esquema tuberculostático RIF (Rifampicina, Isoniazida, Pirazinamida e Etambutol)",
+      "texto": "Início empírico de tuberculostático com rifampicina, isoniazida, pirazinamida e etambutol, reavaliando o linfonodo em dois meses",
       "correta": false
     },
     {
@@ -181,11 +187,11 @@
       "correta": true
     },
     {
-      "texto": "Monoterapia com anticorpo monoclonal anti-CD20 (Rituximabe)",
+      "texto": "Monoterapia com anticorpo anti-CD20 (rituximabe), com avaliação de resposta por exames de imagem após o quarto ciclo",
       "correta": false
     },
     {
-      "texto": "Corticoterapia em alta dose para tratamento de imunodiagnóstico prévio de sarcoidose",
+      "texto": "Corticoterapia sistêmica em dose alta com desmame gradual, tratando o quadro como sarcoidose e reavaliando em três meses",
       "correta": false
     }
   ],

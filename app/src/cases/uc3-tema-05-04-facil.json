@@ -58,7 +58,8 @@
       "texto": "Notou inchaço, vermelhidão ou dor direto no testículo?",
       "custo": 2,
       "relevante": false,
-      "resposta": "Não notou nenhuma alteração direto no testículo, a dor é mais nas costas e virilha." },
+      "resposta": "Não notou nenhuma alteração direto no testículo, a dor é mais nas costas e virilha."
+    },
     {
       "texto": "A dor começou de forma súbita?",
       "custo": 2,
@@ -153,7 +154,13 @@
       "texto": "TC de abdome e pelve sem contraste",
       "custo": 14,
       "relevante": true,
-      "resposta": "Presença de imagem nodular calcificada (cerca de 400 Unidades Hounsfield) medindo 5 mm no ureter distal direito, determinando discreta ureterohidronefrose a montante."
+      "resposta": "Presença de imagem nodular calcificada (cerca de 400 Unidades Hounsfield) medindo 5 mm no ureter distal direito, determinando discreta ureterohidronefrose a montante.",
+      "imagem": [
+        {
+          "src": "assets/livre-ureter.jpg",
+          "legenda": "Cálculo no ureter direito (seta), em tomografia coronal com contraste. Imagem de exemplo, não é deste paciente. MBq, domínio público, Wikimedia Commons."
+        }
+      ]
     },
     {
       "texto": "TC de abdome e pelve com contraste endovenoso",

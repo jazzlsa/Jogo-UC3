@@ -40,3 +40,7 @@ Thumbs.db
 # --- Códigos de participante (planilha-chave nunca vai pro repo) ---
 codigos-*.csv
 codigos-*.sql
+
+# Lâminas das aulas: só locais até haver autorização para publicar
+app/src/assets/lamina-*
+app/src/assets/aula-*

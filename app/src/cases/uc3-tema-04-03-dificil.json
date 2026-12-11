@@ -84,7 +84,12 @@
       "relevante": true,
       "resposta": "Não notei sangue, mas tive episódios de fezes bem escuras, como borra de café, nas últimas semanas."
     },
-    { "texto": "Notou febre alta nas últimas semanas?", "custo": 2, "relevante": false, "resposta": "Sem febre nas últimas semanas antes desse episódio." }
+    {
+      "texto": "Notou febre alta nas últimas semanas?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Sem febre nas últimas semanas antes desse episódio."
+    }
   ],
   "exameFisico": [
     {
@@ -145,7 +150,13 @@
       "texto": "Radiografia de tórax em ortostatismo (em pé)",
       "custo": 10,
       "relevante": true,
-      "resposta": "Presença de uma fina linha de gás (crescente gasoso) logo abaixo da cúpula diafragmática direita, separando o fígado do diafragma."
+      "resposta": "Presença de uma fina linha de gás (crescente gasoso) logo abaixo da cúpula diafragmática direita, separando o fígado do diafragma.",
+      "imagem": [
+        {
+          "src": "assets/livre-pneumoperitonio.jpg",
+          "legenda": "Ar livre sob o diafragma. Imagem de exemplo, não é deste paciente. Bill Rhodes, CC BY 2.0, Wikimedia Commons."
+        }
+      ]
     },
     {
       "texto": "Radiografia de abdome em decúbito lateral esquerdo com raios horizontais (Laurell)",

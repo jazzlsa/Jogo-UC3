@@ -1,0 +1,1060 @@
+/* ---------------- Plantão: mapa 2D (protótipo) ----------------
+   Outra porta de entrada pros mesmos casos: o jogador anda entre os lugares
+   onde o estudante de Medicina da USP tem aula (ICB, FMUSP, HC, InCor) e
+   resolve os casos de cada um.
+   Usa funções e estado de engine.js (state, casesIndex, selecionarCaso...). */
+
+// Chão: . = (ponte). Parede/prédio: #. Rio: ~. Móvel: m. Portas: I F H C U
+// (entram no lugar) e S (sai pra cidade). B = Burns. 1 2 3 = onde estão os casos.
+// Uma sala por tipo de lugar: parede do fundo alta, casos na linha 3, móveis
+// abaixo e o corredor do meio sempre livre.
+function sala(fileira1, fileira2) {
+  return [
+    "###############",
+    "###############",
+    "#.............#",
+    "#..1...2...3..#",
+    "#.............#",
+    fileira1,
+    "#.B...........#",
+    fileira2,
+    "#.............#",
+    "#.............#",
+    "#######S#######",
+    "###############",
+  ];
+}
+const AULA = sala("#...mmm.mmm...#", "#...mmm.mmm...#");
+const LABORATORIO = sala("#..mmmm.mmmm..#", "#..mmmm.mmmm..#");
+const ENFERMARIA = sala("#...m.m.m.m...#", "#.........mmm.#");
+
+// Duas regiões ligadas só pelo ônibus. Prédios: retângulo em quadrados
+// (x, y, w, h) e coluna da porta, que fica na última linha do retângulo.
+const PREDIOS = [
+  // Cidade Universitária: a rua no meio, HU de um lado e ICB do outro.
+  { zona: "butanta", porta: "U", x: 2, y: 3, w: 4, h: 3, dx: 3 },
+  { zona: "butanta", porta: "I", x: 8, y: 3, w: 4, h: 3, dx: 10 },
+  // Clínicas: o ônibus passa na porta da Medicina; HC e InCor ficam atrás.
+  { zona: "pinheiros", porta: "F", x: 5, y: 6, w: 7, h: 3, dx: 8 },
+  { zona: "pinheiros", porta: "H", x: 4, y: 2, w: 4, h: 3, dx: 6 },
+  { zona: "pinheiros", porta: "C", x: 11, y: 2, w: 3, h: 3, dx: 12 },
+];
+const RIO = { butanta: [14, 15], pinheiros: [] }; // o rio fica na saída da Cidade Universitária; Clínicas é bem depois
+const PONTO = { butanta: { x: 9, y: 9 }, pinheiros: { x: 3, y: 9 } }; // parada do 701U-10
+
+// Quadrados da rua cobertos pelo ônibus parado em cada ponto: [x0, x1, y0, y1].
+const ONIBUS_PARADO = { butanta: [9, 11, 10, 10], pinheiros: [3, 5, 10, 10] };
+
+function noOnibus(x, y) {
+  const faixa = ONIBUS_PARADO[lugar];
+  return !!faixa && x >= faixa[0] && x <= faixa[1] && y >= faixa[2] && y <= faixa[3];
+}
+
+function montarRegiao(zona) {
+  const g = Array.from({ length: 12 }, (_, y) => Array.from({ length: 17 }, (_, x) =>
+    x === 0 || x === 16 || y === 0 || y === 11 ? "#" : RIO[zona].includes(x) && y !== 10 ? "~" : "."));
+  PREDIOS.filter(p => p.zona === zona).forEach(p => {
+    for (let y = p.y; y < p.y + p.h; y++) for (let x = p.x; x < p.x + p.w; x++) g[y][x] = "#";
+    g[p.y + p.h - 1][p.dx] = p.porta;
+  });
+  g[PONTO[zona].y][PONTO[zona].x] = "O";
+  return g.map(l => l.join(""));
+}
+
+const LUGARES = {
+  butanta: { nome: "Cidade Universitária", mapa: montarRegiao("butanta"), zona: true },
+  pinheiros: { nome: "Clínicas · Av. Dr. Arnaldo", mapa: montarRegiao("pinheiros"), zona: true },
+  icb: {
+    nome: "ICB · Cidade Universitária", porta: "I", mapa: LABORATORIO, tipo: "bancada",
+    areas: ["Infectologia", "Imunologia"],
+    inicial: ["uc3-tema-13-01-facil.json", "uc3-tema-44-01-medio.json", "uc3-tema-43-01-dificil.json"],
+    fala: "No ICB você aprende quem são os bichos e como o corpo briga com eles. Escolha uma bancada.",
+  },
+  fmusp: {
+    nome: "FMUSP · Faculdade de Medicina", porta: "F", mapa: AULA, tipo: "bancada",
+    areas: ["Patologia geral", "Oncologia"],
+    // Começa pelos três casos de patologia do Tema 03 (um por dificuldade).
+    inicial: ["uc3-tema-03-07-facil.json", "uc3-tema-03-02-medio.json", "uc3-tema-03-03-dificil.json"],
+    fala: "Aula de patologia. A lâmina não mente, mas só responde a quem sabe o que perguntar.",
+  },
+  hc: {
+    nome: "Hospital das Clínicas", porta: "H", mapa: ENFERMARIA, tipo: "leito",
+    areas: null, // todas as áreas que não têm lugar próprio
+    inicial: ["uc3-tema-05-04-facil.json", "uc3-tema-05-02-medio.json", "uc3-tema-38-01-dificil.json"],
+    fala: "Pronto-socorro do HC. A cor da ficha diz o tamanho da encrenca.",
+  },
+  hu: {
+    nome: "HU · Hospital Universitário", porta: "U", mapa: ENFERMARIA, tipo: "leito",
+    areas: ["Gastroenterologia", "Cirurgia geral", "Ginecologia/Obstetrícia"],
+    inicial: ["uc3-tema-02-01-facil.json", "uc3-tema-37-01-medio.json", "uc3-tema-04-03-dificil.json"],
+    fala: "Enfermaria do HU. Escute o paciente antes de pedir a primeira tomografia.",
+  },
+  incor: {
+    nome: "InCor", porta: "C", mapa: ENFERMARIA, tipo: "leito",
+    areas: ["Cardiologia", "Pneumologia"],
+    inicial: ["uc3-tema-02-04-facil.json", "uc3-tema-09-02-medio.json", "uc3-tema-69-01-dificil.json"],
+    fala: "Coração e pulmão. Aqui o tempo costuma ser curto.",
+  },
+};
+const TILE = 40;
+const NITIDEZ = 2;
+const FILA_KEY = "uc3-plantao-filas-3";
+const NIVEIS = ["facil", "medio", "dificil"];
+const COR_GRAVIDADE = { facil: "#2e9e5b", medio: "#d99a1e", dificil: "#c8453b" };
+const NOME_NIVEL = { facil: "fácil", medio: "médio", dificil: "difícil" };
+
+let veioDoMapa = false;
+let lugar = "butanta";
+let jogador = { x: 4, y: 8 };
+let viagem = null; // animação do ônibus em andamento
+let caminho = [];
+let passoTimer = null;
+let leitos = []; // casos do lugar atual, na ordem 1, 2, 3
+const burnsImg = new Image();
+burnsImg.src = "assets/burns.png";
+burnsImg.onload = () => desenharMapa();
+
+function mapaAtual() {
+  return LUGARES[lugar].mapa;
+}
+
+function posicaoDe(letra) {
+  const m = mapaAtual();
+  const y = m.findIndex(l => l.includes(letra));
+  return { x: y < 0 ? -9 : m[y].indexOf(letra), y };
+}
+
+function livre(x, y) {
+  return ".IFHCUSO".includes(mapaAtual()[y]?.[x] || "#");
+}
+
+function vizinho(a, b) {
+  return Math.abs(a.x - b.x) + Math.abs(a.y - b.y) === 1;
+}
+
+/* Pisar numa porta troca de lugar: entra no prédio, ou sai e reaparece na
+   frente da porta por onde entrou. */
+function conferirPorta() {
+  const c = mapaAtual()[jogador.y][jogador.x];
+  if (c === "S") {
+    const porta = LUGARES[lugar].porta;
+    lugar = PREDIOS.find(p => p.porta === porta).zona;
+    const p = posicaoDe(porta);
+    jogador = { x: p.x, y: p.y + 1 };
+  } else if (c === "O" || noOnibus(jogador.x, jogador.y)) {
+    pegarOnibus();
+    return true;
+  } else {
+    const destino = Object.keys(LUGARES).find(k => LUGARES[k].porta === c);
+    if (!destino) return false;
+    lugar = destino;
+    jogador = { x: 7, y: 9 };
+  }
+  caminho = [];
+  leitos = [];
+  render();
+  return true;
+}
+
+function casosDoLugar(id) {
+  const proprias = Object.values(LUGARES).flatMap(l => l.areas || []);
+  const { areas } = LUGARES[id];
+  return casesIndex.filter(c => areas ? areas.includes(c.area) : !proprias.includes(c.area));
+}
+
+const PROVAS = ["P1", "P2", "P3", "P4"];
+const CASOS_POR_PROVA = 5; // acertos pra passar pra prova seguinte
+
+function carreira() {
+  const certos = Object.values(lerJSONLocal(FEITOS_KEY, {})).filter(f => f.acertou).length;
+  const i = Math.floor(certos / CASOS_POR_PROVA);
+  return i < PROVAS.length ? { prova: PROVAS[i], feitos: certos % CASOS_POR_PROVA } : { prova: null, feitos: certos };
+}
+
+function tituloCarreira() {
+  const c = carreira();
+  return c.prova ? `1º ano · rumo à ${c.prova} (${c.feitos}/${CASOS_POR_PROVA})` : "1º ano concluído · 2º ano em breve";
+}
+
+/* Um caso de cada dificuldade por lugar. Quem já foi resolvido dá lugar a um
+   caso ainda não feito; a fila fica salva pra não mudar a cada visita. */
+async function carregarLeitos() {
+  const id = lugar;
+  if (LUGARES[id].zona) return;
+  const feitos = lerJSONLocal(FEITOS_KEY, {});
+  const filas = lerJSONLocal(FILA_KEY, {});
+  const salva = LUGARES[id].inicial || filas[id] || [];
+  // Prefere os casos da prova em que o aluno está; sem nenhum no lugar, vale qualquer um.
+  const { prova } = carreira();
+  const todos = casosDoLugar(id);
+  const daProva = todos.filter(c => !prova || c.prova === prova || c.prova === "Todas");
+  const disponiveis = nivel => {
+    const lista = daProva.filter(c => c.dificuldade === nivel);
+    return lista.length ? lista : todos.filter(c => c.dificuldade === nivel);
+  };
+  const fila = NIVEIS.map((nivel, i) => {
+    const atual = casesIndex.find(c => c.arquivo === salva[i]);
+    // Os casos fixos do protótipo continuam no lugar mesmo depois de feitos.
+    if (atual && (LUGARES[id].inicial || !feitos[atual.arquivo])) return atual;
+    const doNivel = disponiveis(nivel);
+    const novos = doNivel.filter(c => !feitos[c.arquivo]);
+    return embaralhar(novos.length ? novos : doNivel)[0];
+  }).filter(Boolean);
+  filas[id] = fila.map(c => c.arquivo);
+  gravarJSONLocal(FILA_KEY, filas);
+  const carregados = await Promise.all(fila.map(async c => {
+    const caso = await (await fetch(`cases/${c.arquivo}`)).json();
+    return { arquivo: c.arquivo, dificuldade: c.dificuldade, queixa: caso.queixa_principal, sexo: caso.paciente.sexo };
+  }));
+  if (lugar !== id) return; // saiu do lugar enquanto carregava
+  leitos = carregados;
+  desenharMapa();
+  atualizarPainel();
+}
+
+function renderMapa() {
+  const m = mapaAtual();
+  return `
+    <div class="game-window">
+      <div class="window-bar">
+        <span class="window-dots"><i></i><i></i><i></i></span>
+        <span class="window-title">🗺️ ${LUGARES[lugar].nome} · ${tituloCarreira()}</span>
+      </div>
+      <div class="scene">
+        <div class="actions menu-topo"><button class="btn ghost" data-voltar-home>← Sair do mapa</button> <button class="btn ghost" data-voz>${vozLigada() ? "🔊 Voz ligada" : "🔇 Voz desligada"}</button></div>
+        <p class="stage-hint">${LUGARES[lugar].zona ? "Ande com as setas ou WASD, ou toque no mapa. Entre pela porta, ou vá até o ponto pra pegar o 701U-10." : "Chegue ao lado de um caso pra atender. Pra sair, use a porta."}</p>
+        <canvas data-mapa width="${m[0].length * TILE * NITIDEZ}" height="${m.length * TILE * NITIDEZ}" style="width:100%;height:auto;border-radius:8px;touch-action:manipulation;cursor:pointer"></canvas>
+        ${LUGARES[lugar].zona ? `<div class="actions"><button class="btn primary" data-onibus>🚌 Pegar o 701U-10 para ${lugar === "butanta" ? "as Clínicas" : "a Cidade Universitária"}</button></div>` : ""}
+        <div data-painel aria-live="polite" style="position:fixed;left:8px;right:8px;margin:0 auto;max-width:520px;max-height:55vh;overflow:auto;z-index:20;border-radius:12px;box-shadow:0 8px 30px rgba(0,0,0,.3);background:var(--surface,#fff)" hidden></div>
+      </div>
+    </div>`;
+}
+
+function wireMapa() {
+  veioDoMapa = true;
+  caminho = [];
+  document.querySelector("[data-voltar-home]").addEventListener("click", () => { calar(); voltarHome(); });
+  const voz = document.querySelector("[data-voz]");
+  voz.addEventListener("click", () => {
+    gravarJSONLocal(VOZ_KEY, !vozLigada());
+    calar();
+    voz.textContent = vozLigada() ? "🔊 Voz ligada" : "🔇 Voz desligada";
+  });
+  document.querySelector("[data-mapa]").addEventListener("click", e => {
+    const r = e.target.getBoundingClientRect();
+    const x = Math.floor((e.clientX - r.left) / r.width * mapaAtual()[0].length);
+    const y = Math.floor((e.clientY - r.top) / r.height * mapaAtual().length);
+    if (viagem) return;
+    const predio = LUGARES[lugar].zona && PREDIOS.find(p => p.zona === lugar && x >= p.x && x < p.x + p.w && y >= p.y && y < p.y + p.h);
+    const alvo = predio ? { x: predio.dx, y: predio.y + predio.h - 1 } : { x, y };
+    const p = PONTO[lugar];
+    const noPonto = p && ((x === p.x && y >= p.y - 1) || noOnibus(x, y));
+    if (noPonto) andarAte(p.x, p.y);
+    else andarAte(alvo.x, alvo.y);
+  });
+  const embarcar = document.querySelector("[data-onibus]");
+  if (embarcar) embarcar.addEventListener("click", () => { if (viagem) pularViagem(); else pegarOnibus(); });
+  desenharMapa();
+  atualizarPainel();
+  carregarLeitos().catch(e => console.error("Falha ao carregar os leitos", e));
+}
+
+/* Busca em largura até o ponto tocado; se ele não for chão (paciente, Burns),
+   para no primeiro quadrado vizinho. */
+function andarAte(x, y) {
+  const alvo = { x, y };
+  const chegou = p => livre(x, y) ? p.x === x && p.y === y : vizinho(p, alvo);
+  const vistos = new Set([`${jogador.x},${jogador.y}`]);
+  const filaBusca = [{ ...jogador, rota: [] }];
+  while (filaBusca.length) {
+    const p = filaBusca.shift();
+    if (chegou(p)) { caminho = p.rota; seguirCaminho(); return; }
+    for (const [dx, dy] of [[1, 0], [-1, 0], [0, 1], [0, -1]]) {
+      const n = { x: p.x + dx, y: p.y + dy };
+      const k = `${n.x},${n.y}`;
+      if (!livre(n.x, n.y) || vistos.has(k)) continue;
+      // Só passa pelo ponto ou pelo ônibus quem tocou neles: atravessar a rua não embarca.
+      const embarque = mapaAtual()[n.y][n.x] === "O" || noOnibus(n.x, n.y);
+      if (embarque && mapaAtual()[y]?.[x] !== "O") continue;
+      vistos.add(k);
+      filaBusca.push({ ...n, rota: [...p.rota, n] });
+    }
+  }
+}
+
+function seguirCaminho() {
+  clearInterval(passoTimer);
+  passoTimer = setInterval(() => {
+    if (state.screen !== "mapa" || !caminho.length) { clearInterval(passoTimer); return; }
+    jogador = caminho.shift();
+    if (conferirPorta()) { clearInterval(passoTimer); return; }
+    desenharMapa();
+    atualizarPainel();
+  }, 90);
+}
+
+function pacienteAoLado() {
+  return leitos.findIndex((_, i) => vizinho(jogador, posicaoDe(String(i + 1))));
+}
+
+function atualizarPainel() {
+  const painel = document.querySelector("[data-painel]");
+  if (!painel) return;
+  const i = pacienteAoLado();
+  let chave = "vazio", html = "";
+  if (i >= 0) {
+    const p = leitos[i];
+    chave = p.arquivo;
+    html = `
+      <div class="intro-panel">
+        <p class="intro-panel-title">${LUGARES[lugar].tipo === "leito" ? "Leito" : "Paciente"} ${i + 1} · caso ${NOME_NIVEL[p.dificuldade]}</p>
+        <p>${p.queixa}</p>
+        <div class="actions"><button class="btn primary" data-atender>Atender (Enter)</button></div>
+      </div>`;
+  } else if (vizinho(jogador, posicaoDe("B"))) {
+    chave = "burns";
+    html = burnsPopHTML({ who: LUGARES[lugar].nome, texto: LUGARES[lugar].fala }, false);
+  }
+  if (painel.dataset.chave === chave) return;
+  painel.dataset.chave = chave;
+  painel.innerHTML = html;
+  painel.hidden = !html;
+  // Do lado oposto ao do jogador, pra não cobrir quem está falando.
+  const emCima = jogador.y >= 6;
+  painel.style.top = emCima ? "8px" : "auto";
+  painel.style.bottom = emCima ? "auto" : "8px";
+  calar();
+  if (i >= 0) falar(leitos[i].queixa, leitos[i].sexo);
+  else if (chave === "burns") falar(LUGARES[lugar].fala, "M");
+  const atender = painel.querySelector("[data-atender]");
+  if (atender) atender.addEventListener("click", () => atenderLeito(i));
+}
+
+function atenderLeito(i) {
+  calar();
+  selecionarCaso(leitos[i].arquivo, null);
+}
+
+/* Voz do próprio navegador (sem arquivo de áudio nem serviço externo). */
+const VOZ_KEY = "uc3-plantao-voz";
+
+function vozLigada() {
+  return lerJSONLocal(VOZ_KEY, true);
+}
+
+function calar() {
+  if (window.speechSynthesis) speechSynthesis.cancel();
+}
+
+// Nomes das vozes pt-BR do Edge e do Windows, por sexo.
+const VOZES_DO_SEXO = { F: /francisca|thalita|maria|leila|google/i, M: /antonio|ant[oô]nio|daniel/i };
+
+/* Prefere as vozes neurais ("Natural", disponíveis no Edge). Sem voz do sexo
+   certo no aparelho, muda o tom pra diferenciar. */
+function escolherVoz(sexo) {
+  const todas = speechSynthesis.getVoices().filter(v => v.lang.replace("_", "-") === "pt-BR");
+  const nota = v => (VOZES_DO_SEXO[sexo].test(v.name) ? 2 : 0) + (/natural/i.test(v.name) ? 4 : 0) + (/google/i.test(v.name) ? 1 : 0);
+  return todas.sort((x, y) => nota(y) - nota(x))[0];
+}
+
+function falar(texto, sexo, tom) {
+  if (!window.speechSynthesis || !vozLigada()) return;
+  const fala = new SpeechSynthesisUtterance(texto.replace(/[“”"]/g, ""));
+  fala.lang = "pt-BR";
+  const voz = escolherVoz(sexo);
+  if (voz) fala.voice = voz;
+  if (!voz || !VOZES_DO_SEXO[sexo].test(voz.name)) fala.pitch = sexo === "M" ? .8 : 1.15;
+  if (tom) fala.pitch = tom; // o Burns fala mais grave que os pacientes
+  speechSynthesis.speak(fala);
+}
+
+function desenharMapa() {
+  const canvas = document.querySelector("[data-mapa]");
+  if (!canvas) return;
+  const g = canvas.getContext("2d");
+  g.setTransform(NITIDEZ, 0, 0, NITIDEZ, 0, 0);
+  const ret = (x, y, w, h, cor) => { g.fillStyle = cor; g.fillRect(x, y, w, h); };
+  const circulo = (x, y, r, cor) => { g.fillStyle = cor; g.beginPath(); g.arc(x, y, r, 0, Math.PI * 2); g.fill(); };
+  const texto = (t, x, y, cor) => { g.fillStyle = cor || "#2f4a45"; g.font = "bold 14px sans-serif"; g.textAlign = "center"; g.fillText(t, x * TILE, y * TILE); };
+  const fora = !!LUGARES[lugar].zona;
+
+  mapaAtual().forEach((linha, y) => [...linha].forEach((c, x) => {
+    const par = (x + y) % 2;
+    let cor = par ? "#eef3f1" : "#e6edea";
+    if (fora) cor = par ? "#cfe8bd" : "#c7e2b4";
+    if (c === "#") cor = fora ? "#7fb27a" : "#5f7d77";
+    if (fora && PREDIOS.some(p => x >= p.x && x < p.x + p.w && y >= p.y && y < p.y + p.h)) cor = par ? "#cfe8bd" : "#c7e2b4";
+    if (c === "~") cor = "#8cc3d9";
+    ret(x * TILE, y * TILE, TILE, TILE, cor);
+    if (fora && c !== "~" && c !== "#") {
+      g.strokeStyle = "rgba(74,140,80,.45)"; g.lineWidth = 1.2;
+      [[7 + (x * 13 + y * 7) % 20, 12 + (x * 5 + y * 11) % 18], [24 + (x * 7 + y * 3) % 12, 28 + (x + y * 9) % 8]].forEach(([dx, dy]) => {
+        const bx = x * TILE + dx, by = y * TILE + dy;
+        g.beginPath(); g.moveTo(bx - 3, by - 4); g.lineTo(bx, by); g.lineTo(bx + 1, by - 5); g.moveTo(bx, by); g.lineTo(bx + 4, by - 3); g.stroke();
+      });
+    }
+    if (c === "~") ret(x * TILE, y * TILE, TILE, TILE, degrade(g, x * TILE, 0, x * TILE + TILE, 0, x === RIO[lugar]?.[0] ? ["#6fb0cf", "#98d0e6"] : ["#98d0e6", "#6fb0cf"]));
+    if (fora && (x === 0 || x === 16 || y === 0 || y === 11)) { // mata em volta da cidade
+      bola(g, "#5f9c63", x * TILE + 12, y * TILE + 24, 15); bola(g, "#6cab6d", x * TILE + 28, y * TILE + 16, 15); bola(g, "#8cc586", x * TILE + 25, y * TILE + 12, 6);
+    }
+    if (!fora && c === "S") { ret(x * TILE + 6, y * TILE + 4, TILE - 12, TILE - 4, "#a9825a"); circulo(x * TILE + TILE - 13, y * TILE + 22, 3, "#f1d9a0"); }
+  }));
+
+  if (fora) enfeitarCidade(g); else enfeitarSala(g);
+
+  if (fora) {
+    PREDIOS.filter(p => p.zona === lugar).forEach(p => desenharFachada(g, p.porta, p.x * TILE, p.y * TILE, p.w * TILE, p.h * TILE, (p.dx - p.x + .5) * TILE));
+    const arvores = lugar === "butanta" ? [[1, 2], [5, 1], [6, 4], [1, 7], [2, 9], [10, 8], [12, 7], [12, 1], [9, 1], [13, 3]] : [[1, 2], [1, 6], [2, 8], [3, 3], [9, 2], [9, 3], [15, 4], [14, 7], [13, 7], [15, 1]];
+    arvores.forEach(([x, y]) => arvore(g, (x + .5) * TILE, (y + .5) * TILE));
+    desenharPonto(g);
+    texto(LUGARES[lugar].nome.toUpperCase(), 8.5, .7, "#fff");
+    // Nome do rio em pé, pra caber dentro da água.
+    if (RIO[lugar].length) {
+    g.save();
+    g.translate((RIO[lugar][0] + 1) * TILE, 6 * TILE);
+    g.rotate(-Math.PI / 2);
+    g.fillStyle = "#14506a"; g.font = "bold 14px sans-serif"; g.textAlign = "center";
+    g.fillText("RIO PINHEIROS", 0, 5);
+    g.restore();
+    }
+  } else {
+    placaSala(g, LUGARES[lugar].nome.toUpperCase());
+    texto("saída", 7.5, 11.6, "#fff");
+    const b = posicaoDe("B");
+    if (burnsImg.complete && burnsImg.naturalWidth) {
+      const w = TILE * 1.4 * burnsImg.naturalWidth / burnsImg.naturalHeight;
+      g.drawImage(burnsImg, b.x * TILE + (TILE - w) / 2, (b.y + 1) * TILE - TILE * 1.4, w, TILE * 1.4);
+    } else circulo((b.x + .5) * TILE, (b.y + .5) * TILE, 14, "#4a5a57");
+  }
+
+  leitos.forEach((p, i) => {
+    const { x, y } = posicaoDe(String(i + 1));
+    const px = x * TILE, py = y * TILE;
+    desenharPaciente(g, px, py, i, LUGARES[lugar].tipo === "leito");
+    // Ficha de gravidade.
+    bola(g, "#fff", px + TILE - 3, py + 2, 9);
+    bola(g, COR_GRAVIDADE[p.dificuldade], px + TILE - 3, py + 2, 7);
+    pintar(g, "#fff", px + TILE - 4, py - 2, 2.5, 6); pintar(g, "#fff", px + TILE - 4, py + 5, 2.5, 2.5);
+  });
+
+  desenharJogador(g, jogador.x * TILE + TILE / 2, jogador.y * TILE);
+}
+
+function degrade(g, x1, y1, x2, y2, cores) {
+  const d = g.createLinearGradient(x1, y1, x2, y2);
+  cores.forEach((c, i) => d.addColorStop(i / (cores.length - 1), c));
+  return d;
+}
+
+function sombra(g, x, y, raio) {
+  g.fillStyle = "rgba(0,0,0,.18)"; g.beginPath(); g.ellipse(x, y, raio, raio * .28, 0, 0, Math.PI * 2); g.fill();
+}
+
+function caixa(g, x, y, w, h, r, cor) {
+  g.beginPath(); g.roundRect(x, y, w, h, r);
+  g.fillStyle = cor; g.fill();
+  g.strokeStyle = "rgba(40,50,50,.55)"; g.lineWidth = 1.2; g.stroke();
+}
+
+/* Pixel art: cada letra é um "pixel" da cor indicada em CORES; ponto é vazio. */
+const CORES = {
+  k: "#2a2320", h: "#4a2f22", s: "#c98e68", t: "#a97050", w: "#ffffff", c: "#cfd8dd",
+  g: "#1f8a70", e: "#5b6b73", p: "#3d4f6b", o: "#26262e",
+};
+const ESTUDANTE = [
+  "...kkkkkk...",
+  "..khhhhhhk..",
+  ".khhhhhhhhk.",
+  ".khhsssshhk.",
+  ".khsssssshk.",
+  ".kskssskssk.",
+  ".kssssssssk.",
+  "..ksstsssk..",
+  "..kkesgekk..",
+  ".kwwegGewwk.",
+  "kwwwegGewwwk",
+  "kwcwwegwwcwk",
+  "kscwwwewwcsk",
+  ".kcwwwwwwck.",
+  "..kwwccwwk..",
+  "..kppkkppk..",
+  "..kppk.kpk..",
+  "..kook.kok..",
+].map(l => l.replace(/G/g, "g"));
+const CABECA = [
+  ".hhhhh..",
+  "hhhhhhh.",
+  "hssssshh",
+  "skssksh.",
+  "sssssss.",
+  ".sstss..",
+];
+
+// Pacientes: sentados esperando (salas) ou deitados (enfermarias).
+const SENTADO = [
+  "...hhhhhh...",
+  "..hhhhhhhh..",
+  ".hhhhhhhhhh.",
+  ".hhsssssshh.",
+  ".hsssssssh..",
+  "..skssssks..",
+  "..sssssssss.",
+  "...sstttss..",
+  "....ssss....",
+  "..rrrrrrrr..",
+  ".rrrrrrrrrr.",
+  "srrrrrrrrrrs",
+  "ssrrrrrrrrss",
+  "..ssrrrrss..",
+  "..pppppppp..",
+  "..ppp..ppp..",
+  "..pp....pp..",
+  "..oo....oo..",
+];
+const DEITADO = [
+  "..hhhhhh..",
+  ".hhhhhhhh.",
+  ".hsssssshh",
+  ".ssssssssh",
+  ".skssssks.",
+  ".ssssssss.",
+  "..sstts...",
+  "...ssss...",
+];
+const PESSOAS = [
+  { h: "#3a2418", r: "#d96c5f", s: "#d9a27e" },
+  { h: "#b9bcc0", r: "#6c86c4", s: "#c98e68" },
+  { h: "#1f1b1a", r: "#e0a83c", s: "#8d5a3c" },
+];
+const MICROSCOPIO = [
+  "....kk....",
+  "....cc....",
+  "....ee....",
+  "....eeee..",
+  "....ee.ee.",
+  "....cc..ee",
+  "...kkkk.ee",
+  "........ee",
+  ".cccccc.ee",
+  "....ee.ee.",
+  "..eeeeeee.",
+  ".kkkkkkkkk",
+];
+
+function desenharPaciente(g, px, py, i, deitado) {
+  const cores = PESSOAS[i % PESSOAS.length];
+  if (deitado) {
+    sombra(g, px + 20, py + 39, 20);
+    caixa(g, px + 1, py - 6, TILE - 2, 11, 3, "#8fa3ad");
+    caixa(g, px + 3, py, TILE - 6, TILE, 4, "#fff");
+    caixa(g, px + 7, py + 2, TILE - 14, 12, 4, "#e3ebf0");
+    sprite(g, DEITADO, px + 10, py + 3, 2, cores);
+    caixa(g, px + 4, py + 19, TILE - 8, TILE - 20, 4, "#7fb7d4");
+    pintar(g, "#fff", px + 5, py + 21, TILE - 10, 4);
+    pintar(g, cores.s, px + 7, py + 26, 4, 9); pintar(g, cores.s, px + TILE - 11, py + 26, 4, 9);
+  } else {
+    sombra(g, px + 20, py + 39, 16);
+    caixa(g, px + 5, py + 14, 30, 18, 4, "#7c9aa6"); // encosto da cadeira
+    caixa(g, px + 7, py + 29, 26, 6, 2, "#5f7d89");
+    sprite(g, SENTADO, px + 8, py + 2, 2, cores);
+    pintar(g, "#3d4f55", px + 8, py + 35, 3, 4); pintar(g, "#3d4f55", px + 29, py + 35, 3, 4);
+  }
+}
+
+function sprite(g, linhas, x, y, p, trocas) {
+  linhas.forEach((linha, j) => [...linha].forEach((c, i) => {
+    if (c === ".") return;
+    pintar(g, (trocas && trocas[c]) || CORES[c], x + i * p, y + j * p, p, p);
+  }));
+}
+
+function desenharJogador(g, x, y) {
+  sombra(g, x, y + 38, 14);
+  sprite(g, ESTUDANTE, x - 12, y + 2, 2);
+}
+
+function placaSala(g, nome) {
+  g.font = "bold 13px sans-serif"; g.textAlign = "center";
+  const w = g.measureText(nome).width + 20;
+  caixa(g, 7.5 * TILE - w / 2, 3, w, 18, 4, "#24433d");
+  g.fillStyle = "#fff"; g.fillText(nome, 7.5 * TILE, 16);
+}
+
+/* Fachadas em estilo de desenho, inspiradas nos prédios reais. Cada uma ocupa
+   a caixa (x, y, w, h); a porta fica no centro px, na base. */
+function arvore(g, x, y) {
+  sombra(g, x, y + 18, 15);
+  pintar(g, "#7d5034", x - 3, y + 3, 7, 15);
+  [["#3f8550", 0, -2, 16], ["#4f9a5b", -9, 3, 10], ["#4f9a5b", 10, 2, 10], ["#62b06d", -3, -6, 11], ["#8fd090", -6, -10, 4]]
+    .forEach(([cor, dx, dy, r]) => bola(g, cor, x + dx, y + dy, r));
+}
+
+function desenharFachada(g, qual, x, y, w, h, px) {
+  const bloco = (bx, by, bw, bh, cor, borda) => {
+    g.fillStyle = cor; g.fillRect(x + bx, y + by, bw, bh);
+    g.fillStyle = degrade(g, 0, y + by, 0, y + by + bh, ["rgba(255,255,255,.22)", "rgba(255,255,255,0)", "rgba(60,40,20,.16)"]);
+    g.fillRect(x + bx, y + by, bw, bh);
+    g.strokeStyle = borda || "rgba(60,50,40,.55)"; g.lineWidth = 1.5; g.strokeRect(x + bx, y + by, bw, bh);
+  };
+  const janela = (bx, by, bw, bh, arco) => {
+    g.fillStyle = degrade(g, x + bx, y + by, x + bx + bw, y + by + bh, ["#a9d3e6", "#5d86a0", "#3f6680"]); g.beginPath();
+    if (arco) { g.arc(x + bx + bw / 2, y + by + bw / 2, bw / 2, Math.PI, 0); g.lineTo(x + bx + bw, y + by + bh); g.lineTo(x + bx, y + by + bh); }
+    else g.rect(x + bx, y + by, bw, bh);
+    g.fill();
+    g.strokeStyle = "#fff"; g.lineWidth = 1.2; g.stroke();
+  };
+  const grade = (bx, by, cols, lins, dx, dy, jw, jh, arco) => {
+    for (let i = 0; i < cols; i++) for (let j = 0; j < lins; j++) janela(bx + i * dx, by + j * dy, jw, jh, arco);
+  };
+  const placa = (t, cx, cy, cor, fundo) => {
+    g.font = "bold 12px sans-serif"; g.textAlign = "center";
+    const lw = g.measureText(t).width + 10;
+    g.fillStyle = fundo; g.fillRect(x + cx - lw / 2, y + cy - 11, lw, 15);
+    g.fillStyle = cor; g.fillText(t, x + cx, y + cy);
+  };
+  const porta = arco => {
+    const pw = 26, ph = 32;
+    g.fillStyle = "#7a4f33"; g.beginPath();
+    if (arco) { g.arc(x + px, y + h - ph + pw / 2, pw / 2, Math.PI, 0); g.lineTo(x + px + pw / 2, y + h); g.lineTo(x + px - pw / 2, y + h); }
+    else g.rect(x + px - pw / 2, y + h - ph, pw, ph);
+    g.fill();
+    g.fillStyle = "#f1d9a0"; g.fillRect(x + px + 5, y + h - 14, 3, 3);
+  };
+
+  if (qual === "F") { // casa branco-creme, torre central, escadaria e busto
+    const creme = "#f3ead2";
+    bloco(4, h * .3, w - 8, h * .7, creme);
+    bloco(w * .34, 2, w * .32, h - 2, "#f7f0dc");
+    bloco(w * .32, 0, w * .36, 7, "#e2d3ac");
+    bloco(0, h * .3 - 7, w * .34, 8, "#b96a47");
+    bloco(w * .66, h * .3 - 7, w * .34, 8, "#b96a47");
+    g.fillStyle = "#c9b77f"; g.beginPath(); g.arc(x + w / 2, y + h * .17, 9, 0, Math.PI * 2); g.fill();
+    grade(14, h * .4, 3, 2, w * .095, h * .27, 11, 18, true);
+    grade(w * .7, h * .4, 3, 2, w * .095, h * .27, 11, 18, true);
+    grade(w * .38, h * .3, 3, 1, w * .09, 0, 11, 20, true);
+    porta(true);
+    g.fillStyle = "#cbbf9f"; g.fillRect(x + px - 24, y + h - 5, 48, 5);
+    g.fillStyle = "#9a6b52"; g.fillRect(x + w * .24, y + h - 20, 12, 20);
+    g.fillStyle = "#4d6b5c"; g.beginPath(); g.arc(x + w * .24 + 6, y + h - 26, 7, 0, Math.PI * 2); g.fill();
+    placa("MEDICINA USP", w / 2, h * .62, "#fff", "#2f7d4f");
+  } else if (qual === "H") { // blocos beges ao fundo e o pórtico branco do Instituto Central
+    bloco(10, 4, w - 20, h - 4, "#d9cdb2");
+    bloco(w * .32, -8, w * .36, 14, "#cabd9f");
+    grade(18, 13, 7, 3, (w - 36) / 7, 17, 10, 11);
+    bloco(0, h - 52, w, 17, "#fbfbf8");
+    bloco(6, h - 35, 9, 35, "#fbfbf8");
+    bloco(w - 15, h - 35, 9, 35, "#fbfbf8");
+    porta(false);
+    placa("INSTITUTO CENTRAL", w * .42, h - 39, "#1d3f66", "#fbfbf8");
+    placa("HC", w - 18, h - 39, "#fff", "#1f6fb2");
+  } else if (qual === "C") { // concreto bege, faixas de vidro e volume arredondado
+    bloco(0, 8, w, h - 8, "#d8c6a4");
+    [18, 38, 58].forEach(t => bloco(6, t, w - 12, 9, "#5d86a0"));
+    bloco(w * .06, 0, 30, h - 40, "#c9b38c");
+    g.fillStyle = "#c9b38c"; g.beginPath(); g.arc(x + w * .06 + 15, y + 1, 15, Math.PI, 0); g.fill();
+    bloco(0, h - 40, w, 14, "#c2ac85");
+    porta(false);
+    placa("InCor", w * .72, h - 29, "#fff", "#8f2f2a");
+    g.fillStyle = "#d3453f"; g.font = "16px sans-serif"; g.textAlign = "center"; g.fillText("♥", x + w * .88, y + h - 8);
+  } else if (qual === "U") { // HU: bloco horizontal claro com faixas cor de tijolo
+    bloco(0, 10, w, h - 10, "#e9e4d6");
+    bloco(w * .62, 0, w * .26, 12, "#b9654a");
+    [18, 46].forEach(t => { bloco(0, t - 6, w, 6, "#b9654a"); grade(10, t + 4, 7, 1, (w - 20) / 7, 0, 13, 14); });
+    bloco(px - 30, h - 42, 60, 9, "#b9654a");
+    porta(false);
+    placa("HU · USP", w * .3, 14, "#fff", "#8f3f2a");
+  } else { // ICB: concreto modernista, janelas em fita e marquise verde
+    bloco(0, 8, w, h - 8, "#c9ccc6");
+    bloco(-3, 4, w + 6, 8, "#9ea39c");
+    [20, 46, 72].filter(t => t + 14 < h - 12).forEach(t => {
+      bloco(6, t, w - 12, 14, "#5d86a0");
+      for (let i = 1; i < 10; i++) { g.fillStyle = "#c9ccc6"; g.fillRect(x + 6 + i * (w - 12) / 10, y + t, 3, 14); }
+    });
+    bloco(px - 34, h - 44, 68, 9, "#2f7d4f");
+    porta(false);
+    placa("ICB · USP", w / 2, 17, "#1d4b3a", "#f4f5f2");
+  }
+}
+
+const PISOS = { icb: ["#e4f0e6", "#d7e8da"], fmusp: ["#e9d3ad", "#e1c89e"], hc: ["#eef5f8", "#e0edf3"], incor: ["#f7e9e6", "#f1ddd9"], hu: ["#f1f1e6", "#e6e8d8"] };
+
+function pintar(g, cor, x, y, w, h) {
+  g.fillStyle = cor; g.fillRect(x, y, w, h);
+}
+
+function bola(g, cor, x, y, r) {
+  g.fillStyle = cor; g.beginPath(); g.arc(x, y, r, 0, Math.PI * 2); g.fill();
+}
+
+function enfeitarCidade(g) {
+  const T = TILE;
+  const calcada = (x1, y1, x2, y2) => pintar(g, "#e6dcc3", x1 * T + 6, y1 * T + 6, (x2 - x1 + 1) * T - 12, (y2 - y1 + 1) * T - 12);
+  const avenida = () => {
+    pintar(g, "#6f7478", T, 10 * T, 15 * T, T);
+    for (let x = 1; x < 16; x++) pintar(g, "#f2e7a8", x * T + 8, 10.5 * T - 2, 22, 4);
+  };
+  if (lugar === "butanta") {
+    calcada(3, 6, 10, 6); calcada(8, 6, 8, 9);
+    avenida();
+    pintar(g, "#6f7478", 7 * T, T, T, 9 * T);
+    for (let y = 1; y < 10; y++) pintar(g, "#f2e7a8", 7.5 * T - 2, y * T + 8, 4, 22);
+    for (let i = 0; i < 5; i++) pintar(g, "#fff", 7 * T + 4 + i * 7, 6 * T + 4, 4, T - 8);
+    // Ponte sobre o Rio Pinheiros.
+    [10 * T - 5, 11 * T - 1].forEach(py => {
+      pintar(g, "#c9ced2", 14 * T - 6, py, 2 * T + 12, 6);
+      for (let i = 0; i < 6; i++) pintar(g, "#8d959c", 14 * T + i * 15, py - 3, 3, 9);
+    });
+    caixa(g, 11.8 * T, 8.9 * T, 90, 24, 5, "#1f5fbf");
+    g.fillStyle = "#fff"; g.font = "bold 12px sans-serif"; g.textAlign = "center"; g.fillText("CLÍNICAS →", 11.8 * T + 45, 8.9 * T + 16);
+  } else {
+    calcada(3, 5, 13, 5); calcada(3, 5, 3, 9); calcada(3, 9, 13, 9); calcada(13, 5, 13, 9);
+    // Av. Dr. Arnaldo passando na porta da Medicina.
+    avenida();
+  }
+  // Ondas no rio.
+  g.strokeStyle = "rgba(255,255,255,.7)"; g.lineWidth = 2;
+  [1.6, 3.2, 4.4, 8.2, 9.3].forEach((y, i) => {
+    if (!RIO[lugar].length) return;
+    const x = (RIO[lugar][0] + (i % 2 ? 1.1 : .3)) * T;
+    g.beginPath(); g.arc(x, y * T, 6, 0, Math.PI); g.arc(x + 12, y * T, 6, Math.PI, 0, true); g.stroke();
+  });
+  const flores = lugar === "butanta" ? [[1.5, 4.4], [4.5, 8.3], [11, 9.2], [12.5, 8.5], [4.4, 1.5]] : [[1.5, 4.4], [10, 4.3], [15.3, 8.4], [14.4, 2.5], [4.4, 7.6]];
+  flores.forEach(([x, y], i) => {
+    const cor = ["#e8708a", "#f2c14e", "#ffffff"][i % 3];
+    [[0, 0], [9, 5], [-7, 7]].forEach(([dx, dy]) => { bola(g, cor, x * T + dx, y * T + dy, 3.5); bola(g, "#8a5a3b", x * T + dx, y * T + dy, 1.2); });
+  });
+  PREDIOS.filter(p => p.zona === lugar).forEach(p => pintar(g, "rgba(0,0,0,.14)", p.x * T + 6, (p.y + p.h) * T, p.w * T - 4, 6));
+}
+
+/* Ônibus azul 701U-10, desenhado a partir do canto superior esquerdo. */
+function desenharOnibus(g, x, y, esquerda) {
+  sombra(g, x + 55, y + 48, 58);
+  caixa(g, x, y, 112, 42, 8, "#1f5fbf");
+  pintar(g, "#fff", x + 2, y + 27, 108, 4);
+  for (let i = 0; i < 4; i++) caixa(g, x + (esquerda ? 28 : 8) + i * 20, y + 12, 17, 13, 2, "#bfe3f2");
+  caixa(g, x + (esquerda ? 5 : 90), y + 12, 17, 24, 2, "#bfe3f2");
+  g.fillStyle = "#fff"; g.font = "bold 10px sans-serif"; g.textAlign = "center"; g.fillText("701U-10", x + (esquerda ? 66 : 46), y + 10);
+  [x + 22, x + 88].forEach(rx => { bola(g, "#26292c", rx, y + 42, 9); bola(g, "#aab2b8", rx, y + 42, 4); });
+}
+
+function desenharPonto(g) {
+  const px = PONTO[lugar].x * TILE, py = PONTO[lugar].y * TILE;
+  pintar(g, "#55606a", px + 18, py - 8, 4, 44);
+  caixa(g, px + 4, py - 22, 32, 18, 4, "#1f5fbf");
+  g.fillStyle = "#fff"; g.font = "bold 11px sans-serif"; g.textAlign = "center"; g.fillText("🚌", px + 20, py - 9);
+  desenharOnibus(g, px - 2, py + 28);
+}
+
+/* Viagem entre as duas regiões. A paisagem é uma faixa comprida (campus, ponte
+   sobre o rio, Pinheiros, Clínicas) e a câmera corre por ela. */
+/* Paradas do 701U-10 (fonte: lavemoonibus.com.br, consultado em 12/2026). O
+   primeiro nome é onde o aluno embarca; o último, onde desce. "rio" é a parada
+   depois da qual o ônibus atravessa o Rio Pinheiros; "marcos", o que aparece na janela. */
+const VIAGENS = {
+  pinheiros: {
+    titulo: "indo para as Clínicas", rio: 11,
+    marcos: { 7: "butantan", 18: "calixto", 21: "araca", 22: "fmusp" },
+    paradas: ["Biomédicas III", "Odontologia", "Biomédicas I e II", "Seade Etec", "Farmácia e Química II",
+      "História e Geografia II", "Cultura Japonesa", "Instituto Butantan", "Academia de Polícia",
+      "R. Alvarenga, 1676", "Av. Dr. Vital Brasil, 569", "Francisco Morato", "São Manuel", "Antônio Bicudo",
+      "R. Teodoro Sampaio, 1881", "R. Teodoro Sampaio, 1633", "R. Teodoro Sampaio, 1459",
+      "R. Teodoro Sampaio, 1111", "R. Teodoro Sampaio, 895", "R. Teodoro Sampaio, 637",
+      "R. Teodoro Sampaio, 483", "Dr. Arnaldo", "Faculdade de Medicina da USP"],
+  },
+  butanta: {
+    titulo: "voltando para a Cidade Universitária", rio: 11,
+    marcos: { 1: "araca", 5: "calixto", 24: "hu" },
+    paradas: ["Av. Dr. Arnaldo, 188", "Cemitério do Araçá", "R. Card. Arcoverde, 103", "R. Card. Arcoverde, 508",
+      "R. Card. Arcoverde, 950", "R. Card. Arcoverde, 1332", "R. Card. Arcoverde, 1674", "R. Card. Arcoverde, 2026",
+      "Cristóvão Gonçalves", "Padre Carvalho", "R. Gilberto Sabino, 135", "R. Eugênio de Medeiros, 96",
+      "Av. Dr. Vital Brasil, 334", "Pça. Vicente Rodrigues", "Av. Afrânio Peixoto, 401",
+      "Av. Afrânio Peixoto, 157", "Educação", "CRUSP II", "História e Geografia I", "Farmácia e Química I",
+      "Biblioteca de Farmácia e Química", "Rua do Lago", "Vila Indiana", "Pesquisas Nucleares",
+      "Hospital Universitário II"],
+  },
+};
+const ENTRE_PARADAS = 220; // distância na paisagem
+const MS_POR_PARADA = 550;
+
+/* Ponte Estaiada ao fundo: mastro em X, pista suspensa e cabos amarelos. */
+function desenharEstaiada(g, x, chao) {
+  const topo = chao - 145, pista = chao - 42;
+  g.lineCap = "round";
+  g.strokeStyle = "#e0b63a"; g.lineWidth = 1.5;
+  for (let i = 1; i <= 8; i++) {
+    [-1, 1].forEach(lado => {
+      g.beginPath(); g.moveTo(x + lado * 6, topo + i * 7); g.lineTo(x + lado * (30 + i * 24), pista); g.stroke();
+    });
+  }
+  g.strokeStyle = "#8d959c"; g.lineWidth = 11;
+  g.beginPath(); g.moveTo(x - 36, chao); g.lineTo(x + 18, topo); g.moveTo(x + 36, chao); g.lineTo(x - 18, topo); g.stroke();
+  pintar(g, "#b9c0c5", x - 235, pista, 470, 8);
+  g.lineCap = "butt";
+}
+
+function marco(g, tipo, x) {
+  const legenda = nome => {
+    g.font = "bold 13px sans-serif"; g.textAlign = "center";
+    const l = g.measureText(nome).width + 16;
+    caixa(g, x - l / 2, 124, l, 20, 5, "#24433d");
+    g.fillStyle = "#fff"; g.fillText(nome, x, 138);
+  };
+  if (tipo === "fmusp") return desenharFachada(g, "F", x - 140, 160, 280, 120, 140);
+  if (tipo === "hu") return desenharFachada(g, "U", x - 100, 160, 200, 120, 100);
+  if (tipo === "butantan") {
+    caixa(g, x - 80, 205, 160, 72, 4, "#e9dfc8");
+    pintar(g, "#a4553f", x - 88, 195, 176, 14);
+    for (let i = 0; i < 5; i++) pintar(g, "#5b86a3", x - 66 + i * 29, 224, 14, 26);
+    g.strokeStyle = "#3f8f5a"; g.lineWidth = 7; g.lineCap = "round"; // a cobra do soro
+    g.beginPath(); g.moveTo(x - 40, 185); g.bezierCurveTo(x - 15, 150, x + 5, 215, x + 38, 172); g.stroke();
+    bola(g, "#3f8f5a", x + 40, 170, 7);
+    g.lineCap = "butt";
+    return legenda("Instituto Butantan");
+  }
+  if (tipo === "calixto") {
+    ["#e8708a", "#f2c14e", "#4a83d6"].forEach((cor, i) => {
+      const bx = x - 78 + i * 55;
+      pintar(g, "#8a5a3b", bx + 4, 228, 4, 50); pintar(g, "#8a5a3b", bx + 38, 228, 4, 50);
+      pintar(g, "#c98d4d", bx, 252, 46, 8);
+      caixa(g, bx - 4, 214, 54, 18, 8, cor);
+      pintar(g, "#fff", bx + 9, 214, 9, 18); pintar(g, "#fff", bx + 29, 214, 9, 18);
+    });
+    return legenda("Pça. Benedito Calixto");
+  }
+  // Cemitério do Araçá: muro, portão e ciprestes.
+  [-70, -35, 40, 75].forEach(dx => { pintar(g, "#6b4a34", x + dx - 2, 250, 4, 20); caixa(g, x + dx - 9, 190, 18, 68, 9, "#3f6f4c"); });
+  pintar(g, "#cfc8b8", x - 95, 245, 190, 32);
+  caixa(g, x - 22, 222, 44, 55, 18, "#b7ad98");
+  pintar(g, "#4a453c", x - 13, 240, 26, 37);
+  legenda("Cemitério do Araçá");
+}
+
+/* A paisagem é uma faixa comprida, e a câmera corre por ela conforme as paradas. */
+function desenharViagem(g, destino, avanco, t) {
+  const { paradas, rio, marcos, titulo } = VIAGENS[destino];
+  const total = paradas.length - 1;
+  const xDaParada = i => 340 + i * ENTRE_PARADAS;
+  const fim = xDaParada(total) + 340;
+  const cam = avanco * total * ENTRE_PARADAS;
+  const inicioRio = xDaParada(rio) - 40, fimRio = inicioRio + 480;
+  const naTela = (x, folga) => x > cam - folga && x < cam + 680 + folga;
+
+  pintar(g, "#bfe3f2", 0, 0, 680, 480);
+  g.save();
+  g.translate(-cam, 0);
+  pintar(g, "#c7e2b4", 0, 270, fim, 210);
+  // São Paulo é prédio por todo lado: uma fileira ao fundo, outra na frente e poucas árvores.
+  for (let i = 0; i * 46 < fim; i++) { // fundo, mais claro
+    const x = i * 46;
+    if (!naTela(x, 60) || (x > inicioRio - 40 && x < fimRio + 10)) continue;
+    const alt = 80 + (i * 53) % 90;
+    pintar(g, i % 2 ? "#a9c9d8" : "#9dbfd0", x, 272 - alt, 40, alt);
+    for (let y = 280 - alt; y < 260; y += 18) pintar(g, "#cfe6ef", x + 8, y, 24, 6);
+  }
+  for (let i = 0; i * 75 < fim; i++) {
+    const x = i * 75 + 30;
+    if (!naTela(x, 80) || (x > inicioRio - 90 && x < fimRio + 60)) continue;
+    if (i % 5 === 2) { arvore(g, x, 262); continue; }
+    const alt = 70 + (i * 37) % 120;
+    pintar(g, ["#d9a88c", "#e8e2d6", "#e6d3a3", "#c3b6d6", "#b7c4cc"][i % 5], x - 28, 277 - alt, 56, alt);
+    pintar(g, "#6f7478", x - 30, 274 - alt, 60, 5);
+    for (let y = 287 - alt; y < 258; y += 20) [-19, 7].forEach(dx => pintar(g, "#5b86a3", x + dx, y, 12, 11));
+  }
+  pintar(g, "#6fb0cf", inicioRio, 270, 480, 210); // o rio
+  g.strokeStyle = "rgba(255,255,255,.8)"; g.lineWidth = 2;
+  for (let x = inicioRio + 20; x < fimRio - 30; x += 70) {
+    [290, 440].forEach((y, i) => { g.beginPath(); g.arc(x + i * 30 + (t / 40) % 20, y, 9, 0, Math.PI); g.stroke(); });
+  }
+  desenharEstaiada(g, inicioRio + 240, 270);
+  Object.entries(marcos).forEach(([i, tipo]) => { if (naTela(xDaParada(+i), 240)) marco(g, tipo, xDaParada(+i)); });
+
+  pintar(g, "#6f7478", 0, 330, fim, 80);
+  for (let x = 0; x < fim; x += 110) pintar(g, "#f2e7a8", x, 368, 55, 6);
+  [322, 408].forEach(y => { // guarda-corpo da ponte
+    pintar(g, "#c9ced2", inicioRio - 20, y, 520, 9);
+    for (let x = inicioRio - 10; x < fimRio + 20; x += 34) pintar(g, "#8d959c", x, y - 8, 6, 17);
+  });
+  g.fillStyle = "#14506a"; g.font = "bold 20px sans-serif"; g.textAlign = "center";
+  g.fillText("RIO PINHEIROS", inicioRio + 240, 462);
+  paradas.forEach((nome, i) => { // placas de ponto na calçada
+    const x = xDaParada(i) + 70;
+    if (!naTela(x, 20)) return;
+    pintar(g, "#55606a", x - 2, 296, 4, 34);
+    caixa(g, x - 9, 286, 18, 14, 3, "#1f5fbf");
+  });
+  g.restore();
+
+  g.save();
+  g.translate(340 - 112, 280 + Math.sin(t / 90) * 2);
+  g.scale(2, 2);
+  desenharOnibus(g, 0, 0);
+  g.restore();
+
+  // Painel do ônibus: parada atual e quanto falta.
+  const atual = Math.min(total, Math.round(avanco * total));
+  caixa(g, 40, 18, 600, 96, 10, "#24433d");
+  g.textAlign = "center";
+  g.fillStyle = "#cfe3dd"; g.font = "13px sans-serif";
+  g.fillText("701U-10 · " + titulo, 340, 40);
+  g.fillStyle = "#f2c14e"; g.font = "bold 20px sans-serif";
+  g.fillText(paradas[atual], 340, 66);
+  g.fillStyle = "#cfe3dd"; g.font = "12px sans-serif";
+  g.fillText(atual === 0 ? "embarcando" : atual === total ? "desça aqui" : "parada " + atual + " de " + total, 340, 86);
+  pintar(g, "#7fa89c", 70, 99, 540, 3);
+  for (let i = 0; i <= total; i++) bola(g, i <= atual ? "#f2c14e" : "#7fa89c", 70 + i * 540 / total, 100, 4);
+}
+
+let pularViagem = null; // encerra a viagem em andamento
+
+function pegarOnibus() {
+  const destino = lugar === "butanta" ? "pinheiros" : "butanta";
+  const g = document.querySelector("[data-mapa]").getContext("2d");
+  const inicio = Date.now(), duracao = (VIAGENS[destino].paradas.length - 1) * MS_POR_PARADA;
+  caminho = [];
+  clearInterval(passoTimer);
+  calar();
+  const painel = document.querySelector("[data-painel]");
+  if (painel) painel.hidden = true;
+  const botao = document.querySelector("[data-onibus]");
+  if (botao) botao.textContent = "⏩ Pular viagem";
+  falar(destino === "pinheiros" ? "Setecentos e um U, atravessando o Rio Pinheiros para as Clínicas." : "Setecentos e um U, voltando para a Cidade Universitária.", "F");
+  const chegar = () => {
+    clearInterval(viagem);
+    viagem = null;
+    pularViagem = null;
+    if (state.screen !== "mapa") return;
+    lugar = destino;
+    // Desce ao lado da placa, sem ficar em cima dela.
+    jogador = { x: PONTO[destino].x + (destino === "butanta" ? -1 : 1), y: PONTO[destino].y };
+    leitos = [];
+    render();
+  };
+  pularViagem = chegar;
+  viagem = setInterval(() => {
+    const t = Date.now() - inicio;
+    if (state.screen !== "mapa" || t >= duracao + 700) return chegar(); // 0,7 s parado no destino
+    g.setTransform(NITIDEZ, 0, 0, NITIDEZ, 0, 0);
+    desenharViagem(g, destino, Math.min(1, t / duracao), t);
+  }, 40);
+}
+
+/* Parede do fundo (as duas primeiras linhas) e móveis de cada tipo de lugar. */
+function enfeitarSala(g) {
+  const T = TILE, [a, b] = PISOS[lugar];
+  mapaAtual().forEach((linha, y) => [...linha].forEach((c, x) => {
+    if (c !== "#") {
+      pintar(g, (x + y) % 2 ? a : b, x * T, y * T, T, T);
+      pintar(g, "rgba(0,0,0,.05)", x * T, y * T + T - 1, T, 1);
+      pintar(g, "rgba(0,0,0,.05)", x * T + T - 1, y * T, 1, T);
+    }
+  }));
+  const parede = { icb: "#cfe0d5", fmusp: "#efe3c8", hc: "#d5e5ee", hu: "#e4e9d6", incor: "#efd9d6" }[lugar];
+  pintar(g, degrade(g, 0, 0, 0, 2 * T, ["#fbfbf6", parede]), T, 0, 13 * T, 2 * T);
+  pintar(g, "#8a6a52", T, 2 * T - 6, 13 * T, 6); // rodapé
+  pintar(g, degrade(g, 0, 2 * T, 0, 2 * T + 14, ["rgba(0,0,0,.2)", "rgba(0,0,0,0)"]), T, 2 * T, 13 * T, 14);
+
+  const janela = x => {
+    caixa(g, x * T, 22, 2 * T, 46, 3, "#a9d8ee");
+    bola(g, "#6cab6d", x * T + 18, 62, 11); bola(g, "#5f9c63", x * T + 36, 64, 9);
+    pintar(g, "#fff", x * T + T - 1, 22, 3, 46); pintar(g, "#fff", x * T, 43, 2 * T, 3);
+  };
+  if (lugar === "fmusp") {
+    // Lousa e tela de projeção com uma lâmina.
+    caixa(g, 3.6 * T, 24, 4 * T, 46, 3, "#2f5d4a");
+    g.strokeStyle = "rgba(255,255,255,.8)"; g.lineWidth = 1.4;
+    [[34, 70], [44, 52], [54, 90]].forEach(([y, w]) => { g.beginPath(); g.moveTo(3.9 * T, y); g.lineTo(3.9 * T + w, y); g.stroke(); });
+    g.beginPath(); g.arc(6.7 * T, 47, 14, 0, Math.PI * 2); g.stroke();
+    caixa(g, 8.2 * T, 22, 2.6 * T, 48, 2, "#fff");
+    [[18, 40, 11, "#c0508a"], [44, 52, 14, "#d978a8"], [72, 38, 12, "#8e4fa3"], [86, 58, 7, "#c0508a"]].forEach(([dx, y, r, cor]) => bola(g, cor, 8.2 * T + dx, y, r));
+    janela(1.3); janela(11.7);
+  } else if (lugar === "icb") {
+    // Prateleiras com vidraria e cartaz de célula.
+    [1.4, 9.2].forEach(x => [40, 66].forEach(y => {
+      pintar(g, "#8a6a52", x * T, y, 3.4 * T, 4);
+      ["#4fb3a9", "#e8708a", "#f2c14e", "#7c8fd6", "#6cab6d"].forEach((cor, i) => {
+        const fx = x * T + 10 + i * 26;
+        pintar(g, "#e8f4f6", fx + 4, y - 18, 6, 8); caixa(g, fx, y - 12, 14, 12, 4, cor);
+      });
+    }));
+    caixa(g, 5.8 * T, 24, 2.4 * T, 46, 3, "#fff");
+    bola(g, "#bfe3d0", 7 * T, 47, 19); bola(g, "#7c8fd6", 7 * T + 4, 45, 7); bola(g, "#e8708a", 7 * T - 9, 54, 3);
+  } else {
+    // Enfermaria: janelas, relógio e identificação.
+    janela(1.4); janela(11.6);
+    bola(g, "#fff", 10 * T, 44, 15); g.strokeStyle = "#2f3f45"; g.lineWidth = 2;
+    g.beginPath(); g.arc(10 * T, 44, 15, 0, Math.PI * 2); g.moveTo(10 * T, 34); g.lineTo(10 * T, 44); g.lineTo(10 * T + 8, 47); g.stroke();
+    if (lugar === "incor") {
+      caixa(g, 4.4 * T, 26, 3.4 * T, 42, 4, "#122a24");
+      g.strokeStyle = "#5dffa0"; g.lineWidth = 2; g.beginPath(); g.moveTo(4.5 * T, 50);
+      [0, 1, 2].forEach(i => [[12, 50], [18, 34], [24, 62], [30, 50], [42, 50]].forEach(([dx, y]) => g.lineTo(4.5 * T + i * 42 + dx, y)));
+      g.stroke();
+    } else {
+      caixa(g, 4.8 * T, 28, 38, 38, 6, "#fff");
+      pintar(g, "#d3453f", 4.8 * T + 15, 34, 8, 26); pintar(g, "#d3453f", 4.8 * T + 6, 43, 26, 8);
+      caixa(g, 6.4 * T, 30, 1.8 * T, 34, 4, "#1f6fb2");
+      g.fillStyle = "#fff"; g.font = "bold 20px sans-serif"; g.textAlign = "center";
+      g.fillText(lugar === "hu" ? "HU" : "HC", 7.3 * T, 54);
+    }
+  }
+
+  // Móveis.
+  const m = mapaAtual();
+  m.forEach((linha, y) => [...linha].forEach((c, x) => {
+    if (c !== "m") return;
+    const px = x * T, py = y * T;
+    if (lugar === "fmusp") { // carteira, cadeira e, em algumas, colega assistindo
+      caixa(g, px + 3, py + 4, T - 6, 17, 3, "#b98a5a");
+      pintar(g, "#fff", px + 10, py + 8, 14, 9); pintar(g, "#7c8fd6", px + 12, py + 11, 10, 1.5);
+      caixa(g, px + 9, py + 25, 22, 12, 4, "#4f6d8a");
+      if ((x * 3 + y) % 4 === 0) {
+        sprite(g, CABECA, px + 12, py + 16, 2, { h: ["#2a2320", "#8a5a2f", "#c9a04e"][x % 3] });
+      }
+    } else if (lugar === "icb") { // bancada com pia, frascos e microscópio
+      pintar(g, "#6e7f86", px, py + 8, T, 24); pintar(g, "#dfe7e9", px, py + 4, T, 14);
+      pintar(g, "rgba(0,0,0,.2)", px, py + 18, T, 2);
+      if (x % 3 === 0) { caixa(g, px + 8, py - 4, 12, 14, 4, "#4fb3a9"); caixa(g, px + 24, py + 1, 9, 9, 3, "#e8708a"); }
+      else if (x % 3 === 1) { caixa(g, px + 8, py + 7, 24, 9, 4, "#9fb7c0"); pintar(g, "#6e7f86", px + 19, py - 2, 3, 10); }
+      else sprite(g, MICROSCOPIO, px + 10, py - 12, 2);
+      pintar(g, "rgba(255,255,255,.35)", px + 6, py + 23, T - 12, 3);
+    } else if (y === 7) { // posto de enfermagem
+      pintar(g, "#7f9aa6", px, py + 10, T, 24); pintar(g, "#f2f5f6", px, py + 5, T, 9);
+      if (x === 11) { caixa(g, px + 9, py - 8, 22, 15, 2, "#26363d"); pintar(g, "#7fd6c2", px + 12, py - 5, 16, 9); }
+    } else { // leito vazio, suporte de soro e biombo
+      sombra(g, px + 20, py + 37, 17);
+      caixa(g, px + 5, py, 30, 8, 3, "#8fa3ad");
+      caixa(g, px + 6, py + 6, 28, 30, 4, "#fff");
+      caixa(g, px + 10, py + 8, 20, 8, 3, "#e8eef1");
+      caixa(g, px + 7, py + 20, 26, 15, 3, "#b9d8c9");
+      pintar(g, "#8fa3ad", px + 37, py - 8, 2, 38); caixa(g, px + 34, py - 12, 8, 11, 3, "#cfeaf3");
+    }
+  }));
+  if (m[5].includes("m") && m[5].indexOf("m") === 4 && lugar !== "fmusp") {
+    [4.95, 6.95, 8.95].forEach(x => { pintar(g, "#8fa3ad", x * T - 1, 5 * T - 10, 3, 44); pintar(g, "rgba(143,195,217,.55)", x * T + 1, 5 * T - 8, 7, 34); });
+  }
+
+  // Entrada e saída.
+  pintar(g, "#2f7d4f", 6.6 * T, 9.55 * T, 1.8 * T, .4 * T);
+  pintar(g, "#a9825a", 7 * T + 6, 10 * T + 4, T - 12, T - 4);
+  // Plantas nos cantos.
+  [[1, 2], [13, 2], [1, 9], [13, 9]].forEach(([x, y]) => {
+    pintar(g, "#b96a47", x * T + 12, y * T + 24, 16, 13);
+    bola(g, "#4f9a5b", x * T + 20, y * T + 16, 11); bola(g, "#62b06d", x * T + 13, y * T + 22, 7); bola(g, "#62b06d", x * T + 28, y * T + 21, 7);
+  });
+}
+
+document.addEventListener("keydown", e => {
+  if (state.screen !== "mapa" || viagem) return;
+  const dir = { arrowup: [0, -1], w: [0, -1], arrowdown: [0, 1], s: [0, 1], arrowleft: [-1, 0], a: [-1, 0], arrowright: [1, 0], d: [1, 0] }[e.key.toLowerCase()];
+  if (dir) {
+    e.preventDefault();
+    caminho = [];
+    const x = jogador.x + dir[0], y = jogador.y + dir[1];
+    if (!livre(x, y)) return;
+    jogador = { x, y };
+    if (conferirPorta()) return;
+    desenharMapa();
+    atualizarPainel();
+  } else if (e.key === "Enter" && pacienteAoLado() >= 0 && !e.target.closest("button")) {
+    atenderLeito(pacienteAoLado());
+  }
+});

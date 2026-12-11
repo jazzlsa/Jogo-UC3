@@ -148,7 +148,13 @@
       "texto": "Ultrassonografia (USG) de abdome superior",
       "custo": 10,
       "relevante": true,
-      "resposta": "Vesícula biliar de paredes finas, contendo múltiplos cálculos hiperecogênicos com sombra acústica posterior. Vias biliares de calibre normal."
+      "resposta": "Vesícula biliar de paredes finas, contendo múltiplos cálculos hiperecogênicos com sombra acústica posterior. Vias biliares de calibre normal.",
+      "imagem": [
+        {
+          "src": "assets/livre-colelitiase.jpg",
+          "legenda": "Vesícula com barro biliar, cálculos e sombra acústica. Imagem de exemplo, não é deste paciente. Mikael Häggström, CC0, Wikimedia Commons."
+        }
+      ]
     },
     {
       "texto": "Tomografia Computadorizada (TC) de abdome total",
@@ -181,15 +187,15 @@
       "correta": true
     },
     {
-      "texto": "Internação imediata, jejum, antibioticoterapia venosa empírica e cirurgia de urgência",
+      "texto": "Internação com jejum, antibioticoterapia venosa empírica e colecistectomia de urgência nas primeiras 24 horas",
       "correta": false
     },
     {
-      "texto": "Alta sem necessidade de acompanhamento cirúrgico, apenas prescrição de analgésicos sintomáticos",
+      "texto": "Alta com analgésicos e dieta hipogordurosa, indicando cirurgia apenas se surgirem icterícia ou febre",
       "correta": false
     },
     {
-      "texto": "Realização de Colangiopancreatografia Retrógrada Endoscópica (CPRE) de urgência",
+      "texto": "Internação para colangiopancreatografia retrógrada endoscópica (CPRE) com papilotomia e retirada de cálculos",
       "correta": false
     }
   ],

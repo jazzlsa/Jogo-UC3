@@ -84,7 +84,12 @@
       "relevante": true,
       "resposta": "Não, nenhuma crise convulsiva observada."
     },
-    { "texto": "Notou febre associada ao quadro?", "custo": 2, "relevante": false, "resposta": "Sem febre associada." }
+    {
+      "texto": "Notou febre associada ao quadro?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Sem febre associada."
+    }
   ],
   "exameFisico": [
     {
@@ -151,7 +156,13 @@
       "texto": "Tomografia de crânio sem contraste, com urgência máxima",
       "custo": 16,
       "relevante": true,
-      "resposta": "Coleção biconvexa (lenticular) hiperdensa em região temporal direita, não ultrapassando as suturas cranianas, com desvio de linha média, compatível com hematoma epidural agudo."
+      "resposta": "Coleção biconvexa (lenticular) hiperdensa em região temporal direita, não ultrapassando as suturas cranianas, com desvio de linha média, compatível com hematoma epidural agudo.",
+      "imagem": [
+        {
+          "src": "assets/livre-epidural.jpg",
+          "legenda": "Hematoma epidural biconvexo. Neste exemplo é à esquerda; no paciente, à direita. Imagem de exemplo, não é deste paciente. James Heilman, MD, CC BY-SA 4.0, Wikimedia Commons."
+        }
+      ]
     },
     {
       "texto": "Hemograma completo",

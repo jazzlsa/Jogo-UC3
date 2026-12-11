@@ -822,5 +822,13 @@
     "area": "Outra",
     "prova": "P4",
     "arquivo": "uc3-tema-85-01-medio.json"
+  },
+  {
+    "id": "uc3-tema-03-07-facil",
+    "tema": "Tema 03 · Ferramentas do Diagnóstico Patológico",
+    "dificuldade": "facil",
+    "area": "Patologia geral",
+    "prova": "Todas",
+    "arquivo": "uc3-tema-03-07-facil.json"
   }
 ]

@@ -178,15 +178,15 @@
       "correta": true
     },
     {
-      "texto": "Alta hospitalar com prescrição de broncodilatador de curta ação e orientações gerais de repouso",
+      "texto": "Alta hospitalar com broncodilatador de curta ação em casa, antibiótico oral por três dias, orientação de repouso e hidratação e retorno ambulatorial somente se houver piora",
       "correta": false
     },
     {
-      "texto": "Oxigenoterapia de alto fluxo sem restrição de SpO₂ (alvo 100%) e alta sem uso de antibióticos",
+      "texto": "Internação hospitalar com oxigênio de alto fluxo para atingir SpO₂ de 100%, broncodilatadores inalatórios e corticoide sistêmico, sem iniciar antibiótico até o resultado da cultura",
       "correta": false
     },
     {
-      "texto": "Apenas nebulização com soro fisiológico e observação clínica, sem antibiótico nem corticoide",
+      "texto": "Observação por seis horas no pronto-socorro com nebulização de soro fisiológico, fisioterapia respiratória e antitérmico, reservando antibiótico e corticoide para caso de piora",
       "correta": false
     }
   ],

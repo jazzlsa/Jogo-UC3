@@ -84,7 +84,12 @@
       "relevante": false,
       "resposta": "Não, sem febre ou sintomas respiratórios."
     },
-    { "texto": "Notou edema de membros inferiores recente?", "custo": 2, "relevante": false, "resposta": "Sem edema de membros inferiores." }
+    {
+      "texto": "Notou edema de membros inferiores recente?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Sem edema de membros inferiores."
+    }
   ],
   "exameFisico": [
     {
@@ -101,6 +106,10 @@
     },
     {
       "texto": "Ausculta pulmonar em busca de estertores",
+      "audio": {
+        "src": "assets/ausculta-estertores.mp3",
+        "legenda": "Estertores em pneumonia (gravação de exemplo, não é deste paciente). James Heilman, MD, CC BY-SA 3.0, Wikimedia Commons."
+      },
       "custo": 3,
       "relevante": true,
       "resposta": "Estertores crepitantes finos em bases pulmonares, sugerindo congestão inicial."
@@ -184,5 +193,11 @@
       "correta": false
     }
   ],
-  "explicacao": "No infarto agudo do miocárdio, a oclusão de uma artéria coronária interrompe o suprimento de oxigênio ao músculo cardíaco. Nos primeiros 20-40 minutos, a lesão ainda é potencialmente reversível, se o fluxo for restabelecido a tempo, os miócitos se recuperam. Além desse ponto, instala-se a necrose de coagulação: as proteínas estruturais e enzimáticas da célula são desnaturadas, mas a arquitetura básica do tecido é preservada por um tempo (diferente da necrose liquefativa, vista por exemplo no sistema nervoso central), o que permite reconhecer a área infartada histologicamente. Diferente da esteatose (lesão reversível vista no caso anterior), aqui não há volta: o tecido necrótico será substituído por cicatriz fibrótica, sem regeneração de miócitos funcionais. Por isso 'tempo é músculo', quanto mais rápido a artéria for reaberta (angioplastia primária), menor a área de necrose irreversível e melhor o prognóstico funcional do coração."
+  "explicacao": "No infarto agudo do miocárdio, a oclusão de uma artéria coronária interrompe o suprimento de oxigênio ao músculo cardíaco. Nos primeiros 20-40 minutos, a lesão ainda é potencialmente reversível, se o fluxo for restabelecido a tempo, os miócitos se recuperam. Além desse ponto, instala-se a necrose de coagulação: as proteínas estruturais e enzimáticas da célula são desnaturadas, mas a arquitetura básica do tecido é preservada por um tempo (diferente da necrose liquefativa, vista por exemplo no sistema nervoso central), o que permite reconhecer a área infartada histologicamente. Diferente da esteatose (lesão reversível vista no caso anterior), aqui não há volta: o tecido necrótico será substituído por cicatriz fibrótica, sem regeneração de miócitos funcionais. Por isso 'tempo é músculo', quanto mais rápido a artéria for reaberta (angioplastia primária), menor a área de necrose irreversível e melhor o prognóstico funcional do coração.",
+  "correlacao": [
+    {
+      "src": "assets/livre-infarto.jpg",
+      "legenda": "Infarto do miocárdio: neutrófilos infiltrando as fibras mortas. Imagem de exemplo, não é deste paciente. Michaud et al., CC BY 3.0, Wikimedia Commons."
+    }
+  ]
 }

@@ -150,7 +150,13 @@
       "texto": "Exame Histopatológico convencional (Coloração por Hematoxilina-Eosina)",
       "custo": 10,
       "relevante": true,
-      "resposta": "Neoplasia mesenquimal composta por proliferação de células fusiformes arranjadas em feixes interlaciados. Impossível diferenciar etiologia apenas pelo HE."
+      "resposta": "Neoplasia mesenquimal composta por proliferação de células fusiformes arranjadas em feixes interlaciados. Impossível diferenciar etiologia apenas pelo HE.",
+      "imagem": [
+        {
+          "src": "assets/livre-gist.jpg",
+          "legenda": "GIST: células fusiformes em feixes. Imagem de exemplo, não é deste paciente. CoRus13, CC BY-SA 4.0, Wikimedia Commons."
+        }
+      ]
     },
     {
       "texto": "Imunohistoquímica (Painel: CD117/c-KIT, DOG-1, S100, Desmina)",
@@ -181,11 +187,11 @@
       "correta": false
     },
     {
-      "texto": "Tratamento conservador com inibidor de bomba de prótons e erradicação de Helicobacter pylori",
+      "texto": "Tratamento com inibidor de bomba de prótons em dose plena e erradicação de Helicobacter pylori, repetindo a endoscopia em oito semanas",
       "correta": false
     },
     {
-      "texto": "Acompanhamento endoscópico semestral sem intervenção imediata",
+      "texto": "Acompanhamento endoscópico e ecoendoscópico semestral, indicando intervenção cirúrgica somente se houver crescimento da lesão",
       "correta": false
     }
   ],

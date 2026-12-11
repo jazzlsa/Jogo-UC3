@@ -53,6 +53,16 @@ const PESQUISA_CODIGO_REGEX = /^[A-Z0-9-]{3,20}$/;
 const PESQUISA_API = (window.UC3_CONFIG && window.UC3_CONFIG.pesquisaApi) || "";
 const VERSAO_JOGO = (window.UC3_CONFIG && window.UC3_CONFIG.versao) || "dev";
 
+// Progresso salvo no aparelho: casos no meio (pra fechar o app ou sair do caso
+// não zerar o PI já gasto), avaliação em andamento e resultado de cada caso.
+const ANDAMENTO_KEY = "uc3-casos-andamento";
+const AVALIACAO_KEY = "uc3-avaliacao-atual";
+const FEITOS_KEY = "uc3-casos-feitos";
+// Orçamento de PI como fração do custo de todos os itens do caso: sem folga
+// pra pedir tudo, mas sempre cabe todo item relevante mais FOLGA_PI.
+const FRACAO_PI = 0.65;
+const FOLGA_PI = 6;
+
 let casesIndex = [];
 let state = { screen: "home" };
 
@@ -80,6 +90,7 @@ async function boot() {
     console.error("Falha ao carregar cases/index.json", e);
     casesIndex = [];
   }
+  avaliacaoAtual = lerJSONLocal(AVALIACAO_KEY, null);
   render();
   enviarFilaPesquisa();
 }
@@ -203,27 +214,61 @@ function embaralharArray(arr) {
   return arr;
 }
 
+function chaveAndamento(arquivo, modoAvaliacao) {
+  return `${modoAvaliacao || "livre"}:${arquivo}`;
+}
+
+function orcamentoPI(caso) {
+  const itens = [...caso.anamnese, ...caso.exameFisico, ...caso.exames];
+  const soma = lista => lista.reduce((t, it) => t + it.custo, 0);
+  const total = soma(itens);
+  const relevantes = soma(itens.filter(it => it.relevante));
+  return Math.min(total, Math.max(Math.round(total * FRACAO_PI), relevantes + FOLGA_PI));
+}
+
+function salvarProgresso() {
+  if (avaliacaoAtual && !avaliacaoAtual.salvo) gravarJSONLocal(AVALIACAO_KEY, avaliacaoAtual);
+  else { try { localStorage.removeItem(AVALIACAO_KEY); } catch (e) { /* best-effort */ } }
+  if (state.screen !== "game") return;
+  const andamento = lerJSONLocal(ANDAMENTO_KEY, {});
+  const chave = chaveAndamento(state.arquivo, state.modoAvaliacao);
+  if (STAGES[state.stageIdx] === "resultado") delete andamento[chave];
+  // Na apresentação nada foi revelado ainda: não há o que guardar.
+  else if (state.stageIdx > 0) andamento[chave] = { ...state, versao: VERSAO_JOGO, decorrido: Date.now() - state.inicio };
+  gravarJSONLocal(ANDAMENTO_KEY, andamento);
+}
+
 async function selecionarCaso(arquivo, modoAvaliacao) {
+  const salvo = lerJSONLocal(ANDAMENTO_KEY, {})[chaveAndamento(arquivo, modoAvaliacao)];
+  if (salvo && salvo.versao === VERSAO_JOGO) {
+    state = { ...salvo, inicio: Date.now() - salvo.decorrido };
+    ultimaEtapaRolada = null;
+    render();
+    return;
+  }
   try {
     const res = await fetch(`cases/${arquivo}`);
     const caso = await res.json();
     embaralharArray(caso.hipoteses);
     embaralharArray(caso.condutas);
-    novoJogo(caso, modoAvaliacao || null);
+    caso.pi_inicial = orcamentoPI(caso);
+    novoJogo(caso, modoAvaliacao || null, arquivo);
   } catch (e) {
     console.error(`Falha ao carregar cases/${arquivo}`, e);
   }
 }
 
-function novoJogo(caso, modoAvaliacao) {
+function novoJogo(caso, modoAvaliacao, arquivo) {
   state = {
     screen: "game",
+    arquivo,
     caso,
     stageIdx: 0,
     pi: caso.pi_inicial,
     anamnesePicked: [],
     examePicked: [],
     hipotesesPicked: [],
+    hipotesesTravadas: false,
     examesPicked: [],
     diagnostico: null,
     conduta: null,
@@ -239,11 +284,14 @@ function novoJogo(caso, modoAvaliacao) {
 }
 
 function voltarMenu() {
+  // Quem entrou no caso pelo mapa volta pro hospital, não pra lista de casos.
+  if (veioDoMapa) { state = { screen: "mapa" }; render(); return; }
   state = { screen: "menu", menuTab: state.menuTab || "prova" };
   render();
 }
 
 function voltarHome() {
+  veioDoMapa = false;
   state = { screen: "home" };
   render();
 }
@@ -404,7 +452,7 @@ function dicaPopupHTML(stage) {
   if (!state.dicaAberta || stage === "intro" || stage === "resultado") return null;
   const dicas = state.caso.burns.dicas || [];
   if (state.dicasReveladas === 0) return null;
-  const texto = dicas.slice(0, state.dicasReveladas).map((d, i) => `Dica ${i + 1}: ${d}`).join("  •  ");
+  const texto = dicas.slice(0, state.dicasReveladas).map((d, i) => `Dica ${i + 1}: ${d}`).join("<br><br>");
   return { who: "dica", texto };
 }
 
@@ -414,7 +462,34 @@ function vitalsHTML() {
   `).join("")}</div>`;
 }
 
+let ultimaNarracao = null;
+let dicasFaladas = 0; // quantas dicas do caso atual o Burns já disse
+
+/* Voz dentro do caso: o Burns comenta, e o paciente responde na anamnese. Cada
+   fala sai uma vez só; da dica, fala apenas a que acabou de ser pedida. */
+function narrar(stage, dica) {
+  if (typeof falar !== "function") return; // as vozes vêm do mapa.js
+  if (stage === "intro") dicasFaladas = 0;
+  if (dica && state.dicasReveladas > dicasFaladas) {
+    dicasFaladas = state.dicasReveladas;
+    calar();
+    falar(`Dica ${dicasFaladas}. ${state.caso.burns.dicas[dicasFaladas - 1]}`, "M", .7);
+    return;
+  }
+  const entrada = burnsFor(stage);
+  const chave = entrada ? state.caso.id + "|" + entrada.texto : null;
+  if (!chave || chave === ultimaNarracao) return;
+  ultimaNarracao = chave;
+  calar();
+  falar(entrada.texto, "M", .7);
+}
+
 function render() {
+  desenhar();
+  salvarProgresso();
+}
+
+function desenhar() {
   const app = document.getElementById("app");
 
   // Fora da tela de jogo não há repetição de render() por clique dentro da
@@ -424,6 +499,8 @@ function render() {
   // coincidência caia na mesma etapa (stageIdx) de antes.
   if (state.screen === "home") {
     ultimaEtapaRolada = null;
+    ultimaNarracao = null;
+    if (typeof calar === "function") calar();
     app.innerHTML = `<div class="game-window">${renderHome()}</div>`;
     wireHome();
     window.scrollTo({ top: 0, behavior: "instant" });
@@ -460,6 +537,14 @@ function render() {
     return;
   }
 
+  if (state.screen === "mapa") {
+    ultimaEtapaRolada = null;
+    app.innerHTML = renderMapa();
+    wireMapa();
+    window.scrollTo({ top: 0, behavior: "instant" });
+    return;
+  }
+
   if (state.screen === "menu") {
     ultimaEtapaRolada = null;
     app.innerHTML = `
@@ -485,6 +570,7 @@ function render() {
       <div class="window-bar">
         <span class="window-dots"><i></i><i></i><i></i></span>
         <span class="window-title">🩺 Grand Round UC3 · ${state.caso.tema}</span>
+        ${typeof falar === "function" ? `<button class="hint-btn" data-som style="margin:0 0 0 auto;flex:none">${vozLigada() ? "🔊 Som" : "🔇 Mudo"}</button>` : ""}
       </div>
       ${hudHTML(stage)}
       <div class="scene">
@@ -495,6 +581,13 @@ function render() {
       </div>
     </div>`;
   wireStage(stage);
+  const som = app.querySelector("[data-som]");
+  if (som) som.addEventListener("click", () => {
+    gravarJSONLocal(VOZ_KEY, !vozLigada());
+    calar();
+    som.textContent = vozLigada() ? "🔊 Som" : "🔇 Mudo";
+  });
+  narrar(stage, dicaPop);
   // Só rola pro topo quando a etapa realmente muda (ex.: "Ir pro exame
   // físico"), não a cada clique dentro da mesma etapa (marcar um item,
   // abrir/fechar dica, reordenar hipótese) — senão a página pula pro topo
@@ -515,6 +608,7 @@ function renderHome() {
       <img class="home-burns" src="assets/burns.png" alt="Burns, o professor-guia">
       <div class="actions home-actions">
         <button class="btn primary" data-ir-jogar>Jogar</button>
+        <button class="btn ghost" data-ir-mapa>🗺️ Mapa (protótipo)</button>
         <button class="btn ghost" data-toggle-como-jogar>${state.mostrarComoJogar ? "Fechar" : "Como jogar"}</button>
         <button class="btn ghost" data-ir-ranking>🏆 Ranking</button>
         <button class="btn ghost" data-ir-pesquisa>🔬 Pesquisa${codigoPesquisa() ? ` · ${codigoPesquisa()}` : ""}</button>
@@ -527,6 +621,8 @@ function renderHome() {
 function wireHome() {
   const jogar = document.querySelector("[data-ir-jogar]");
   if (jogar) jogar.addEventListener("click", () => { state.screen = "menu"; render(); });
+  const mapa = document.querySelector("[data-ir-mapa]");
+  if (mapa) mapa.addEventListener("click", () => { state = { screen: "mapa" }; render(); });
   const ranking = document.querySelector("[data-ir-ranking]");
   if (ranking) ranking.addEventListener("click", () => { state.screen = "ranking"; render(); });
   const comoJogar = document.querySelector("[data-toggle-como-jogar]");
@@ -637,10 +733,10 @@ function comoJogarHTML() {
   return `
     <div class="intro-panel">
       <p class="intro-panel-title">Como jogar</p>
-      <p>Você é o médico(a). Cada caso simula um paciente chegando com uma queixa, e você percorre <strong>6 etapas</strong> até fechar o diagnóstico e a conduta: anamnese → exame físico → hipóteses diagnósticas → exames complementares → diagnóstico final → conduta. Dá pra voltar etapas anteriores a qualquer momento pra reler o que já descobriu.</p>
+      <p>Você é o médico(a). Cada caso simula um paciente chegando com uma queixa, e você percorre <strong>6 etapas</strong> até fechar o diagnóstico e a conduta: anamnese → exame físico → hipóteses diagnósticas → exames complementares → diagnóstico final → conduta. Dá pra voltar etapas anteriores a qualquer momento pra reler o que já descobriu, mas o que foi revelado continua pago e as hipóteses travam quando você avança pros exames.</p>
 
       <p class="intro-panel-subtitle">A barra "PI" durante o caso não é a nota</p>
-      <p>Enquanto você joga, a barra "PI" no topo mostra os <strong>PI (Pontos de Investigação)</strong>, um orçamento que começa em 100 e só desce: cada pergunta, manobra de exame ou exame complementar que você marca consome um custo fixo daquele item, relevante ou não. Esse número é só um medidor de tensão durante o caso — ele <strong>não vira nota</strong> em nenhum momento. A nota de verdade só é calculada do zero na tela de resultado, no final do caso.</p>
+      <p>Enquanto você joga, a barra "PI" no topo mostra os <strong>PI (Pontos de Investigação)</strong>, um orçamento que varia por caso, não cobre tudo o que dá pra pedir e só desce: cada pergunta, manobra de exame ou exame complementar que você marca consome um custo fixo daquele item, relevante ou não. Esse número é só um medidor de tensão durante o caso — ele <strong>não vira nota</strong> em nenhum momento. A nota de verdade só é calculada do zero na tela de resultado, no final do caso.</p>
 
       <p class="intro-panel-subtitle">Como a nota final do caso é calculada (0 a 10)</p>
       <p>No resultado, a nota soma 5 partes independentes, sem nenhuma trava entre elas — nenhum componente é obrigatório pra ganhar os outros:</p>
@@ -682,12 +778,18 @@ function renderMenu() {
    TODOS os grupos de prova existentes, em vez de formarem um grupo "Todas"
    isolado — assim quem filtra por P1, por exemplo, não perde esses temas. */
 function renderListaAgrupada(tab) {
+  const feitos = lerJSONLocal(FEITOS_KEY, {});
+  const nErrados = casesIndex.filter(c => feitos[c.arquivo] && !feitos[c.arquivo].acertou).length;
+  const soErrados = state.soErrados && nErrados > 0;
+  const lista = soErrados ? casesIndex.filter(c => feitos[c.arquivo] && !feitos[c.arquivo].acertou) : casesIndex;
   const chave = tab === "area" ? "area" : "prova";
   const grupos = {};
   if (chave === "prova") {
-    const provasReais = [...new Set(casesIndex.map(c => c.prova).filter(p => p && p !== "Todas"))];
+    const provasReais = [...new Set(lista.map(c => c.prova).filter(p => p && p !== "Todas"))];
+    // Só sobraram casos "Todas" no filtro: mostra num grupo próprio em vez de sumir.
+    if (provasReais.length === 0) provasReais.push("Todas as provas");
     provasReais.forEach(p => { grupos[p] = []; });
-    casesIndex.forEach(c => {
+    lista.forEach(c => {
       if (c.prova === "Todas") {
         provasReais.forEach(p => grupos[p].push(c));
       } else {
@@ -696,7 +798,7 @@ function renderListaAgrupada(tab) {
       }
     });
   } else {
-    casesIndex.forEach(c => {
+    lista.forEach(c => {
       const k = c[chave] || "Sem categoria";
       (grupos[k] = grupos[k] || []).push(c);
     });
@@ -706,12 +808,13 @@ function renderListaAgrupada(tab) {
     <p class="stage-kicker">Escolha um caso</p>
     <h1 class="stage-title">Casos clínicos disponíveis</h1>
     <p class="stage-hint">Cada caso é independente, com seu próprio orçamento de investigação (PI).</p>
+    ${nErrados > 0 ? `<div class="actions"><button class="btn ghost" data-so-errados>${soErrados ? "Ver todos os casos" : `Refazer os que errei (${nErrados})`}</button></div>` : ""}
     ${chaves.map(k => `
       <p class="group-title">${k}</p>
       <ul class="case-list">${grupos[k].map(c => `
         <li><button class="case-card" data-caso="${c.arquivo}">
           <span class="tema">${c.tema}</span>
-          <span class="meta">Dificuldade: ${c.dificuldade}</span>
+          <span class="meta">Dificuldade: ${c.dificuldade}${feitos[c.arquivo] ? ` · ${feitos[c.arquivo].acertou ? "✓ acertou" : "✗ revisar"} (${feitos[c.arquivo].nota.toFixed(1)})` : ""}</span>
         </button></li>
       `).join("")}</ul>
     `).join("")}
@@ -778,7 +881,7 @@ function renderStage(stage) {
     case "anamnese": return `
       <p class="stage-kicker">Etapa 02 · Anamnese dirigida</p>
       <h1 class="stage-title">O que você pergunta?</h1>
-      <p class="stage-hint">Cada pergunta custa PI, relevante ou não. Escolha com critério.</p>
+      <p class="stage-hint">Cada pergunta custa PI, relevante ou não, e não dá pra desfazer. O orçamento não cobre tudo.</p>
       <ul class="opts">${caso.anamnese.map((q, i) => optRow(i, q.texto, q.custo, state.anamnesePicked.includes(i))).join("")}</ul>
       <div class="actions">${voltarBtn}<button class="btn primary" data-next>Ir pro exame físico</button></div>`;
 
@@ -792,7 +895,7 @@ function renderStage(stage) {
     case "hipoteses": return `
       <p class="stage-kicker">Etapa 04 · Hipóteses diagnósticas</p>
       <h1 class="stage-title">Até 3 suspeitas, em ordem</h1>
-      <p class="stage-hint">Não custa PI, mas a ordem em que você escolhe define o placar. A primeira é sua principal suspeita.</p>
+      <p class="stage-hint">${state.hipotesesTravadas ? "Hipóteses já registradas: dá pra reler, mas não mudar." : "Não custa PI, mas a ordem em que você escolhe define o placar. A primeira é sua principal suspeita. Ao avançar, a lista fica travada."}</p>
       <ul class="opts">${caso.hipoteses.map((h, i) => rankRow(i, h.texto)).join("")}</ul>
       <div class="actions">${voltarBtn}<button class="btn primary" data-next ${state.hipotesesPicked.length === 0 ? "disabled" : ""}>Pedir exames complementares</button></div>`;
 
@@ -822,14 +925,27 @@ function renderStage(stage) {
 }
 
 function optRow(i, texto, custo, picked) {
-  return `<li><button class="opt-btn ${picked ? "picked" : ""}" data-opt="${i}"><span>${texto}</span><span class="cost">-${custo}</span></button>${picked ? `<div class="reveal">${revealFor(texto)}</div>` : ""}</li>`;
+  const semPI = !picked && custo > state.pi;
+  return `<li><button class="opt-btn ${picked ? "picked" : ""}" data-opt="${i}" ${semPI ? 'disabled title="PI insuficiente"' : ""}><span>${texto}</span><span class="cost">-${custo}</span></button>${picked ? `<div class="reveal">${revealFor(texto)}</div>` : ""}</li>`;
+}
+
+// Item de caso pode trazer uma figura (lâmina, radiografia): {src, legenda}.
+function imagemHTML(item) {
+  return [].concat(item.imagem || []).map(f => `<figure style="margin:8px 0 0"><img src="${f.src}" alt="${f.legenda}" style="max-width:100%;max-height:420px;border-radius:6px"><figcaption style="font-size:11px">${f.legenda}</figcaption></figure>`).join("");
+}
+
+// Gravação de ausculta ligada ao item: {src, legenda}.
+function audioHTML(item) {
+  const a = item.audio;
+  return a ? `<figure style="margin:8px 0 0"><audio controls preload="none" src="${a.src}" style="width:100%" onclick="event.stopPropagation()"></audio><figcaption style="font-size:11px">${a.legenda}</figcaption></figure>` : "";
 }
 
 function revealFor(texto) {
   const caso = state.caso;
   const all = [...caso.anamnese, ...caso.exameFisico, ...caso.exames];
   const item = all.find(x => x.texto === texto);
-  return item ? item.resposta : "";
+  const manobra = caso.exameFisico.includes(item) && typeof comoFazerHTML === "function";
+  return item ? item.resposta + audioHTML(item) + imagemHTML(item) + (manobra ? comoFazerHTML(item.texto) : "") : "";
 }
 
 function rankRow(i, texto) {
@@ -855,6 +971,8 @@ function wireMenu() {
   document.querySelectorAll("[data-voltar-home]").forEach(btn => {
     btn.addEventListener("click", voltarHome);
   });
+  const soErradosBtn = document.querySelector("[data-so-errados]");
+  if (soErradosBtn) soErradosBtn.addEventListener("click", () => { state.soErrados = !state.soErrados; render(); });
   const desafioIniciar = document.querySelector("[data-desafio-iniciar]");
   if (desafioIniciar) desafioIniciar.addEventListener("click", () => iniciarDesafio(DESAFIO_TAMANHO));
   const filtroProva = document.querySelector("[data-desafio-filtro-prova]");
@@ -882,19 +1000,21 @@ function wireStage(stage) {
       const listName = stage === "anamnese" ? "anamnesePicked" : stage === "exame" ? "examePicked" : "examesPicked";
       const src = stage === "anamnese" ? caso.anamnese : stage === "exame" ? caso.exameFisico : caso.exames;
       const already = state[listName].includes(i);
-      if (already) {
-        state[listName] = state[listName].filter(x => x !== i);
-        state.pi += src[i].custo;
-      } else {
-        if (state.pi < src[i].custo) return;
-        state[listName].push(i);
-        gastarPI(src[i].custo);
-      }
+      // Revelou, está pago: desmarcar devolveria o PI depois de já ter lido a resposta.
+      if (already || state.pi < src[i].custo) return;
+      state[listName].push(i);
+      gastarPI(src[i].custo);
       render();
+      // Ao ouvir uma pergunta da anamnese, o paciente responde em voz alta.
+      if (stage === "anamnese" && typeof falar === "function") {
+        calar();
+        falar(src[i].resposta, caso.paciente.sexo);
+      }
     });
   });
   document.querySelectorAll("[data-rank]").forEach(btn => {
     btn.addEventListener("click", () => {
+      if (state.hipotesesTravadas) return;
       const i = +btn.dataset.rank;
       const pos = state.hipotesesPicked.indexOf(i);
       if (pos !== -1) state.hipotesesPicked.splice(pos, 1);
@@ -912,9 +1032,13 @@ function wireStage(stage) {
   const back = document.querySelector("[data-back]");
   if (back) back.addEventListener("click", () => { state.stageIdx = Math.max(0, state.stageIdx - 1); render(); });
   const next = document.querySelector("[data-next]");
-  if (next) next.addEventListener("click", () => { state.stageIdx++; render(); });
+  if (next) next.addEventListener("click", () => {
+    if (STAGES[state.stageIdx] === "hipoteses") state.hipotesesTravadas = true;
+    state.stageIdx++;
+    render();
+  });
   const again = document.querySelector("[data-again]");
-  if (again) again.addEventListener("click", () => novoJogo(caso, null));
+  if (again) again.addEventListener("click", () => novoJogo(caso, null, state.arquivo));
   const menu = document.querySelector("[data-menu]");
   if (menu) menu.addEventListener("click", voltarMenu);
   const dica = document.querySelector("[data-dica]");
@@ -983,6 +1107,9 @@ function renderResultado() {
 
   // Mesmo cuidado do avaliacaoAplicada: registra uma vez só por caso.
   if (!state.registrado) {
+    const feitos = lerJSONLocal(FEITOS_KEY, {});
+    feitos[state.arquivo] = { acertou: diagCerto && !!condutaCerta, nota: +notaDoTotal(total).toFixed(1) };
+    gravarJSONLocal(FEITOS_KEY, feitos);
     state.registrado = true;
     registrarPesquisa({
       tipo: "caso",
@@ -1015,6 +1142,7 @@ function renderResultado() {
     <p class="stage-hint">O diagnóstico era <strong>${caso.hipoteses[diagCorretoIdx].texto}</strong>.</p>
     <p style="font-family:'IBM Plex Sans',sans-serif;font-size:14.5px;color:var(--ink-muted)">${caso.explicacao}</p>
     ${caso.materia_relacionada ? `<div class="materia-panel"><p class="materia-panel-title">📚 Relação com a matéria</p><p>${caso.materia_relacionada}</p></div>` : ""}
+    ${caso.correlacao ? `<div class="materia-panel"><p class="materia-panel-title">🔬 Correlação com a lâmina</p>${imagemHTML({ imagem: caso.correlacao })}</div>` : ""}
     <table class="result-table">
       <tr><td>Hipótese correta listada</td><td>${hipListaCerta ? `+${PONTOS_HIPOTESE_LISTADA}` : "0"}</td></tr>
       <tr><td>Hipótese correta em 1º lugar</td><td>${hipPrimeiraCerta ? `+${PONTOS_HIPOTESE_PRIMEIRO_LUGAR}` : "0"}</td></tr>
@@ -1028,7 +1156,7 @@ function renderResultado() {
     ${state.modoAvaliacao ? avaliacaoResultActionsHTML() : `
     <div class="actions">
       <button class="btn primary" data-again>Jogar de novo</button>
-      <button class="btn ghost" data-menu>Escolher outro caso</button>
+      <button class="btn ghost" data-menu>${veioDoMapa ? "Voltar ao mapa" : "Escolher outro caso"}</button>
     </div>`}
   `;
 }
@@ -1047,7 +1175,7 @@ function secaoRevisaoHTML(titulo, itens, escolhidos) {
         const detalhe = escolhido
           ? it.resposta
           : (it.relevante ? `Você não pediu isso, era relevante: ${it.resposta}` : "Distrator: bom não ter gastado PI aqui.");
-        return `<li class="revisao-item ${cls}"><span class="revisao-marca">${marca}</span><span class="revisao-corpo"><span class="revisao-texto">${it.texto}</span><span class="revisao-resposta">${detalhe}</span></span></li>`;
+        return `<li class="revisao-item ${cls}"><span class="revisao-marca">${marca}</span><span class="revisao-corpo"><span class="revisao-texto">${it.texto}</span><span class="revisao-resposta">${detalhe}${imagemHTML(it)}</span></span></li>`;
       }).join("")}</ul>
     </div>`;
 }

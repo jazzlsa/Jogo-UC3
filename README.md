@@ -91,8 +91,7 @@ Nenhum nome, e-mail ou nº USP é coletado.
   tela Pesquisa).
 - Se `pesquisaApi` estiver preenchido em [`app/src/config.js`](app/src/config.js),
   eles também são enviados pro servidor da pesquisa; sem internet, ficam numa
-  fila e são reenviados na próxima abertura do jogo. **Deixar vazio até a
-  aprovação do CEP.**
+  fila e são reenviados na próxima abertura do jogo. O projeto já foi aprovado pelo CEP.
 - Só códigos da lista de códigos distribuídos são aceitos: o jogo confere o
   código na hora em que o participante digita (`/api/codigo`) e o servidor
   recusa registros de qualquer outro código. Os códigos são gerados com
