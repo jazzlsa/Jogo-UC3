@@ -707,6 +707,129 @@ function wirePesquisa() {
   if (baixar) baixar.addEventListener("click", baixarRegistrosPesquisa);
 }
 
+/* ---------------- Ranking entre alunos (opcional) ---------------- */
+// Separado da pesquisa: sem código de participante. Só entra quem escolhe um
+// apelido e marca que entendeu que ele e a pontuação ficam visíveis a todos.
+const PLACAR_KEY = "uc3-placar";
+let placarCache = null; // {total, top, erro} do último GET
+let placarBuscando = false;
+let placarMsg = "";
+
+function placarURL() { return PESQUISA_API ? PESQUISA_API.replace(/\/registro$/, "/placar") : ""; }
+function placarLocal() { return lerJSONLocal(PLACAR_KEY, null); }
+
+function novoSegredo() {
+  const a = new Uint8Array(24);
+  crypto.getRandomValues(a);
+  return [...a].map(b => b.toString(16).padStart(2, "0")).join("");
+}
+
+async function enviarPlacar(apelidoNovo) {
+  const url = placarURL();
+  const eu = placarLocal();
+  if (!url || (!eu && !apelidoNovo)) return { ok: false, erro: "Ranking indisponível neste aparelho." };
+  const segredo = eu ? eu.segredo : novoSegredo();
+  const apelido = apelidoNovo || eu.apelido;
+  try {
+    const res = await fetch(url, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ segredo, apelido }) });
+    const d = await res.json().catch(() => ({}));
+    if (!res.ok) return { ok: false, erro: d.erro || "Não consegui entrar no ranking." };
+    gravarJSONLocal(PLACAR_KEY, { segredo, apelido });
+    return { ok: true };
+  } catch (e) {
+    return { ok: false, erro: "Sem conexão. Tente de novo mais tarde." };
+  }
+}
+
+/* O jogo manda o que o aluno escolheu (textos), nunca a nota: o servidor corrige
+   com o gabarito. Só a primeira conclusão de cada caso conta. */
+function enviarCasoPlacar(arquivo, caso) {
+  const eu = placarLocal();
+  if (!eu || !placarURL()) return;
+  const txt = (lista, idx) => idx.map(i => lista[i].texto);
+  fetch(placarURL(), { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({
+    segredo: eu.segredo, caso: arquivo,
+    anamnese: txt(caso.anamnese, state.anamnesePicked),
+    exameFisico: txt(caso.exameFisico, state.examePicked),
+    exames: txt(caso.exames, state.examesPicked),
+    hipoteses: txt(caso.hipoteses, state.hipotesesPicked),
+    diagnostico: caso.hipoteses[state.diagnostico].texto,
+    conduta: caso.condutas[state.conduta].texto,
+  }) }).then(() => { placarCache = null; }).catch(() => { /* sem internet: este caso não entra no ranking */ });
+}
+
+async function sairDoPlacar() {
+  const eu = placarLocal();
+  if (!eu) return;
+  try {
+    const res = await fetch(placarURL(), { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ segredo: eu.segredo, apagar: true }) });
+    if (!res.ok) throw new Error("falhou");
+    try { localStorage.removeItem(PLACAR_KEY); } catch (e) { /* best-effort */ }
+    placarMsg = "Pronto: seu apelido e sua pontuação foram apagados do ranking.";
+  } catch (e) {
+    placarMsg = "Sem conexão: não consegui apagar agora. Tente de novo.";
+  }
+}
+
+async function carregarPlacar() {
+  if (placarBuscando || !placarURL()) return;
+  placarBuscando = true;
+  try {
+    const res = await fetch(placarURL());
+    placarCache = res.ok ? await res.json() : { erro: true };
+  } catch (e) {
+    placarCache = { erro: true };
+  }
+  placarBuscando = false;
+  if (state.screen === "ranking") render();
+}
+
+function placarHTML() {
+  if (!placarURL()) return "";
+  if (!placarCache && !placarBuscando) carregarPlacar();
+  const eu = placarLocal();
+  const msg = placarMsg ? `<p class="stage-hint">${placarMsg}</p>` : "";
+  const lista = !placarCache ? `<p class="stage-hint">Carregando o ranking…</p>`
+    : placarCache.erro ? `<p class="stage-hint">Não consegui carregar o ranking agora (sem conexão?).</p>`
+    : !placarCache.top.length ? `<p class="stage-hint">Ninguém entrou ainda. Seja a primeira pessoa!</p>`
+    : `<ol class="ranking-list">${placarCache.top.map((r, i) => `<li class="ranking-item${eu && r.apelido.toLowerCase() === eu.apelido.toLowerCase() ? " ranking-eu" : ""}"><span class="ranking-pos">#${i + 1}</span><span class="ranking-pontos">${r.vencidos}</span><span class="ranking-meta">${escaparHTML(r.apelido)} · casos vencidos (nota 5 ou mais) de ${r.casos} · média ${r.media.toFixed(1)}</span></li>`).join("")}</ol>`;
+  const entrada = eu ? `
+      <p class="stage-hint">Você está no ranking como <strong>${escaparHTML(eu.apelido)}</strong>. Os casos que você concluir a partir de agora entram na sua pontuação.</p>
+      <div class="actions"><button class="btn ghost" data-placar-sair>Sair do ranking e apagar meus dados</button></div>` : `
+      <div class="intro-panel">
+        <p class="intro-panel-title">Quer entrar no ranking?</p>
+        <p>É opcional e <strong>não tem relação com a pesquisa</strong>. Vale só a brincadeira entre colegas. Guardamos apenas o apelido que você escolher e a nota de cada caso que você concluir depois de entrar (a nota é calculada pelo servidor, e só a primeira vez que você faz cada caso conta). Nada de nome, e-mail ou matrícula. Esses dados aparecem para todos que abrirem o ranking, e você pode sair e apagar tudo quando quiser. Não escolha um apelido que identifique você, se não quiser ser reconhecido.</p>
+        <input type="text" data-placar-apelido maxlength="20" placeholder="apelido (3 a 20 caracteres)" autocomplete="off">
+        <label class="placar-aviso"><input type="checkbox" data-placar-aceite> Entendi que meu apelido e minha pontuação ficarão visíveis para todos.</label>
+        <div class="actions"><button class="btn primary" data-placar-entrar>Entrar no ranking</button></div>
+      </div>`;
+  return `<p class="stage-kicker">Entre os alunos</p><h1 class="stage-title">Ranking geral</h1>${msg}${lista}${entrada}`;
+}
+
+function escaparHTML(s) {
+  return String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+}
+
+function wirePlacar() {
+  const entrar = document.querySelector("[data-placar-entrar]");
+  if (entrar) entrar.addEventListener("click", async () => {
+    const apelido = document.querySelector("[data-placar-apelido]").value.trim();
+    if (!document.querySelector("[data-placar-aceite]").checked) { placarMsg = "Marque a caixa para confirmar que entendeu."; render(); return; }
+    entrar.disabled = true;
+    const r = await enviarPlacar(apelido);
+    placarMsg = r.ok ? "Você entrou no ranking!" : r.erro;
+    placarCache = null;
+    render();
+  });
+  const sair = document.querySelector("[data-placar-sair]");
+  if (sair) sair.addEventListener("click", async () => {
+    if (!confirm("Apagar seu apelido e sua pontuação do ranking geral?")) return;
+    await sairDoPlacar();
+    placarCache = null;
+    render();
+  });
+}
+
 /* ---------------- Ranking ---------------- */
 function jornadaHTML() {
   const c = lerCampanha();
@@ -729,6 +852,7 @@ function renderRanking() {
   const ranking = carregarRanking();
   return `
     ${jornadaHTML()}
+    ${placarHTML()}
     <p class="stage-kicker">Seus desafios</p>
     <h1 class="stage-title">Ranking</h1>
     <p class="stage-hint">Cada desafio sorteia ${DESAFIO_TAMANHO} casos aleatórios e vira uma nota final, igual boletim. Precisa de ${NOTA_MINIMA_APROVACAO} pra passar.</p>
@@ -747,6 +871,7 @@ function renderRanking() {
 }
 
 function wireRanking() {
+  wirePlacar();
   const recomecar = document.querySelector("[data-recomecar]");
   if (recomecar) recomecar.addEventListener("click", () => { recomecarCampanha(); render(); });
   const voltar = document.querySelector("[data-voltar-home]");
@@ -1143,6 +1268,7 @@ function renderResultado() {
     feitos[state.arquivo] = { acertou: diagCerto && !!condutaCerta, nota: +notaDoTotal(total).toFixed(1), tentativas: tentativa };
     gravarJSONLocal(FEITOS_KEY, feitos);
     state.registrado = true;
+    enviarCasoPlacar(state.arquivo, caso);
     if (veioDoMapa && !state.modoAvaliacao) state.avisoFase = registrarNotaFase(state.arquivo, +notaDoTotal(total).toFixed(1));
     registrarPesquisa({
       tipo: "caso",

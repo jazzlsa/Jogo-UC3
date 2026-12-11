@@ -324,3 +324,7 @@ footer.note { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--b
   .pi-meter .pi-name { width: 100%; }
   .pi-meter .pi-track { width: 90px; }
 }
+
+.ranking-eu { border-color: var(--accent-ink); }
+.placar-aviso { display: block; margin: 10px 0; font-size: 13px; color: var(--ink-muted); }
+[data-placar-apelido] { width: 100%; max-width: 320px; padding: 8px 10px; border: 1px solid var(--border-strong); border-radius: 6px; font: inherit; }

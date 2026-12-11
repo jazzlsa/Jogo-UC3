@@ -33,3 +33,22 @@ CREATE TABLE IF NOT EXISTS codigos (
   fase TEXT,
   criado_em TEXT NOT NULL
 );
+
+-- Ranking opcional entre alunos (v0.6.0). Separado da pesquisa: sem código de
+-- participante, só um apelido escolhido pelo aluno. "chave" é o SHA-256 de um
+-- segredo que fica só no aparelho, pra ninguém mexer no apelido dos outros.
+-- A nota de cada caso é calculada pelo servidor a partir das escolhas do aluno
+-- (functions/api/placar.js); só a primeira conclusão de cada caso conta.
+CREATE TABLE IF NOT EXISTS placar (
+  chave TEXT PRIMARY KEY,
+  apelido TEXT NOT NULL,
+  apelido_min TEXT NOT NULL UNIQUE,
+  atualizado_em TEXT NOT NULL
+);
+CREATE TABLE IF NOT EXISTS placar_casos (
+  chave TEXT NOT NULL,
+  arquivo TEXT NOT NULL,
+  nota REAL NOT NULL,
+  ts TEXT NOT NULL,
+  PRIMARY KEY (chave, arquivo)
+);
