@@ -109,7 +109,7 @@
       "audio": {"src":"assets/ausculta-coracao-normal.mp3","legenda":"Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."}, "texto": "Ausculta cardíaca",
       "custo": 3,
       "relevante": false,
-      "resposta": "Bulhas normofonéticas, sem sopros, ritmo regular."
+      "resposta": "Bulhas cardíacas rítmicas, normofonéticas em 2 tempos, sem sopros."
     }
   ],
   "hipoteses": [

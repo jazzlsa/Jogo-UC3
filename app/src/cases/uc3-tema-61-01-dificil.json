@@ -42,7 +42,7 @@
     { "texto": "Inspeção de pele em busca de petéquias", "custo": 3, "relevante": true, "resposta": "Petéquias difusas pelo corpo." },
     { "texto": "Inspeção de pele e escleras em busca de icterícia", "custo": 3, "relevante": true, "resposta": "Icterícia presente, com padrão colestático." },
     { "texto": "Teste de emissões otoacústicas (triagem auditiva)", "custo": 3, "relevante": true, "resposta": "Alterado, sugerindo perda auditiva." },
-    { "audio": {"src":"assets/ausculta-coracao-normal.mp3","legenda":"Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."}, "texto": "Ausculta cardíaca", "custo": 3, "relevante": false, "resposta": "Bulhas normofonéticas, sem sopros." },
+    { "audio": {"src":"assets/ausculta-coracao-normal.mp3","legenda":"Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."}, "texto": "Ausculta cardíaca", "custo": 3, "relevante": false, "resposta": "Bulhas cardíacas rítmicas, normofonéticas em 2 tempos, sem sopros." },
     { "texto": "Avaliação de reflexos primitivos", "custo": 3, "relevante": false, "resposta": "Presentes e simétricos." }
   ],
   "hipoteses": [

@@ -40,7 +40,7 @@
   "exameFisico": [
     { "texto": "Punho-percussão lombar", "custo": 3, "relevante": true, "resposta": "Punho-percussão lombar positiva à direita." },
     { "texto": "Avaliação de febre e sinais de infecção sistêmica", "custo": 3, "relevante": true, "resposta": "Febre baixa presente, sem sinais de sepse no momento." },
-    { "audio": {"src":"assets/ausculta-coracao-normal.mp3","legenda":"Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."}, "texto": "Ausculta cardíaca", "custo": 3, "relevante": false, "resposta": "Bulhas normofonéticas, sem sopros." },
+    { "audio": {"src":"assets/ausculta-coracao-normal.mp3","legenda":"Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."}, "texto": "Ausculta cardíaca", "custo": 3, "relevante": false, "resposta": "Bulhas cardíacas rítmicas, normofonéticas em 2 tempos, sem sopros." },
     { "texto": "Avaliação de edema de membros inferiores", "custo": 3, "relevante": false, "resposta": "Ausente." }
   ],
   "hipoteses": [

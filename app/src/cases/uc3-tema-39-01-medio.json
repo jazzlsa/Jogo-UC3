@@ -39,7 +39,7 @@
     { "texto": "Avaliação de distensão e dor abdominal à palpação", "custo": 3, "relevante": true, "resposta": "Abdome discretamente distendido, dor difusa à palpação, sem sinais de irritação peritoneal." },
     { "texto": "Avaliação de sinais de desidratação", "custo": 3, "relevante": true, "resposta": "Mucosas secas, turgor de pele reduzido." },
     { "texto": "Palpação em busca de massa abdominal", "custo": 3, "relevante": false, "resposta": "Sem massas palpáveis." },
-    { "audio": {"src":"assets/ausculta-coracao-normal.mp3","legenda":"Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."}, "texto": "Ausculta cardíaca", "custo": 3, "relevante": false, "resposta": "Bulhas normofonéticas, sem sopros." }
+    { "audio": {"src":"assets/ausculta-coracao-normal.mp3","legenda":"Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."}, "texto": "Ausculta cardíaca", "custo": 3, "relevante": false, "resposta": "Bulhas cardíacas rítmicas, normofonéticas em 2 tempos, sem sopros." }
   ],
   "hipoteses": [
     { "texto": "Colite pseudomembranosa por Clostridioides difficile", "correta": true },

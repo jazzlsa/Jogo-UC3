@@ -122,7 +122,7 @@
       "texto": "Ausculta cardíaca",
       "custo": 3,
       "relevante": false,
-      "resposta": "Buldas normofonéticas em dois tempos, sem sopros ou atrito pericárdico."
+      "resposta": "Bulhas rítmicas, normofonéticas em 2 tempos, sem sopros ou atrito pericárdico."
     },
     {
       "texto": "Pesquisa de sinal de Homans em membros inferiores",

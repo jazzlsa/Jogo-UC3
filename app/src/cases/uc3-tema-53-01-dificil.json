@@ -43,7 +43,7 @@
     { "texto": "Avaliação de distensão abdominal e visceromegalias", "custo": 3, "relevante": true, "resposta": "Abdome distendido, com hepatoesplenomegalia palpável." },
     { "audio": {"src":"assets/ausculta-pulmao-normal.mp3","legenda":"Pulmão normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). Fraiwan et al., CC BY 4.0, Mendeley Data."}, "texto": "Ausculta pulmonar", "custo": 3, "relevante": true, "resposta": "Ausculta pulmonar normal, sem estertores ou sinais de acometimento pulmonar." },
     { "texto": "Avaliação de estado nutricional", "custo": 3, "relevante": false, "resposta": "Emagrecimento evidente para a idade." },
-    { "audio": {"src":"assets/ausculta-coracao-normal.mp3","legenda":"Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."}, "texto": "Ausculta cardíaca", "custo": 3, "relevante": false, "resposta": "Bulhas normofonéticas, sem sopros." }
+    { "audio": {"src":"assets/ausculta-coracao-normal.mp3","legenda":"Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."}, "texto": "Ausculta cardíaca", "custo": 3, "relevante": false, "resposta": "Bulhas cardíacas rítmicas, normofonéticas em 2 tempos, sem sopros." }
   ],
   "hipoteses": [
     { "texto": "Paracoccidioidomicose juvenil", "correta": true },

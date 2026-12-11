@@ -42,7 +42,7 @@
     { "texto": "Palpação de linfonodos cervicais", "custo": 3, "relevante": true, "resposta": "Linfonodomegalia cervical bilateral, endurecida." },
     { "texto": "Avaliação da voz e laringe", "custo": 3, "relevante": true, "resposta": "Rouquidão presente, sugestiva de possível acometimento laríngeo." },
     { "texto": "Avaliação de estado nutricional", "custo": 3, "relevante": false, "resposta": "Emagrecimento moderado, compatível com o quadro crônico." },
-    { "audio": {"src":"assets/ausculta-coracao-normal.mp3","legenda":"Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."}, "texto": "Ausculta cardíaca", "custo": 3, "relevante": false, "resposta": "Bulhas normofonéticas, sem sopros." }
+    { "audio": {"src":"assets/ausculta-coracao-normal.mp3","legenda":"Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."}, "texto": "Ausculta cardíaca", "custo": 3, "relevante": false, "resposta": "Bulhas cardíacas rítmicas, normofonéticas em 2 tempos, sem sopros." }
   ],
   "hipoteses": [
     { "texto": "Paracoccidioidomicose", "correta": true },

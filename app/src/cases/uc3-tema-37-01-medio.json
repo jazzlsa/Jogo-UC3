@@ -118,7 +118,7 @@
       "texto": "Ausculta cardíaca",
       "custo": 3,
       "relevante": false,
-      "resposta": "Bulhas normofonéticas, sem sopros."
+      "resposta": "Bulhas cardíacas rítmicas, normofonéticas em 2 tempos, sem sopros."
     }
   ],
   "hipoteses": [

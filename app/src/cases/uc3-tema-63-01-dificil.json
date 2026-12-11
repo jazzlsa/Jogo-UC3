@@ -42,7 +42,7 @@
     { "texto": "Inspeção detalhada das lesões de pele e mucosa oral", "custo": 3, "relevante": true, "resposta": "Placas e nódulos violáceos, bem delimitados, indolores, incluindo uma lesão no palato." },
     { "texto": "Avaliação de sangramento à manipulação leve da lesão", "custo": 3, "relevante": true, "resposta": "Sem sangramento fácil à manipulação cuidadosa." },
     { "texto": "Avaliação de linfedema em membros próximos a lesões extensas", "custo": 3, "relevante": true, "resposta": "Discreto linfedema numa perna com lesões mais extensas." },
-    { "audio": {"src":"assets/ausculta-coracao-normal.mp3","legenda":"Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."}, "texto": "Ausculta cardíaca", "custo": 3, "relevante": false, "resposta": "Bulhas normofonéticas, sem sopros." }
+    { "audio": {"src":"assets/ausculta-coracao-normal.mp3","legenda":"Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."}, "texto": "Ausculta cardíaca", "custo": 3, "relevante": false, "resposta": "Bulhas cardíacas rítmicas, normofonéticas em 2 tempos, sem sopros." }
   ],
   "hipoteses": [
     { "texto": "Sarcoma de Kaposi (HHV-8) associado a AIDS avançada", "correta": true },

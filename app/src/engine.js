@@ -405,7 +405,7 @@ function hudHTML(stage) {
         <span class="pi-text ${low ? "low" : ""}">${state.pi}/${state.caso.pi_inicial}</span>
       </div>`}
     </div>
-    <div class="hud-fase">Fase ${faseNum}/6</div>
+    <div class="hud-fase">Etapa ${faseNum}/6</div>
   </div>`;
 }
 

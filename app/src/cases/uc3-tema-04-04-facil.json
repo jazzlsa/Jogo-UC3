@@ -102,7 +102,7 @@
       "audio": [{"src":"assets/ausculta-coracao-normal.mp3","legenda":"Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."},{"src":"assets/ausculta-pulmao-normal.mp3","legenda":"Pulmão normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). Fraiwan et al., CC BY 4.0, Mendeley Data."}], "texto": "Ausculta cardíaca e pulmonar",
       "custo": 3,
       "relevante": false,
-      "resposta": "Sons cardíacos normais em 2 tempos, murmúrio vesicular presente sem ruídos adventícios."
+      "resposta": "Bulhas cardíacas rítmicas, normofonéticas em 2 tempos, sem sopros; murmúrio vesicular presente, sem ruídos adventícios."
     },
     {
       "texto": "Avaliando estabilidade da cintura pélvica",

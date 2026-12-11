@@ -42,7 +42,7 @@
     { "texto": "Avaliação de tônus e nível de consciência", "custo": 3, "relevante": true, "resposta": "Hipotonia e letargia importantes para a idade." },
     { "texto": "Palpação abdominal (hepatomegalia)", "custo": 3, "relevante": true, "resposta": "Hepatomegalia discreta à palpação." },
     { "texto": "Inspeção de pele e escleras em busca de icterícia", "custo": 3, "relevante": true, "resposta": "Icterícia leve presente." },
-    { "audio": {"src":"assets/ausculta-coracao-normal.mp3","legenda":"Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."}, "texto": "Ausculta cardíaca", "custo": 3, "relevante": false, "resposta": "Bulhas normofonéticas, sem sopros." },
+    { "audio": {"src":"assets/ausculta-coracao-normal.mp3","legenda":"Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."}, "texto": "Ausculta cardíaca", "custo": 3, "relevante": false, "resposta": "Bulhas cardíacas rítmicas, normofonéticas em 2 tempos, sem sopros." },
     { "texto": "Avaliação de fontanela", "custo": 3, "relevante": false, "resposta": "Fontanela normotensa, sem abaulamento." }
   ],
   "hipoteses": [

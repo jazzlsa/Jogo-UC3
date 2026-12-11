@@ -41,7 +41,7 @@
     { "texto": "Avaliação de emagrecimento e distensão abdominal", "custo": 3, "relevante": true, "resposta": "Emagrecimento evidente e discreta distensão abdominal." },
     { "texto": "Inspeção das lesões de pele nos cotovelos e joelhos", "custo": 3, "relevante": true, "resposta": "Lesões vesiculares agrupadas e muito pruriginosas em superfícies extensoras (cotovelos e joelhos)." },
     { "texto": "Avaliação de palidez de mucosas", "custo": 3, "relevante": true, "resposta": "Palidez de mucosas compatível com anemia." },
-    { "audio": {"src":"assets/ausculta-coracao-normal.mp3","legenda":"Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."}, "texto": "Ausculta cardíaca", "custo": 3, "relevante": false, "resposta": "Bulhas normofonéticas, sem sopros." },
+    { "audio": {"src":"assets/ausculta-coracao-normal.mp3","legenda":"Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."}, "texto": "Ausculta cardíaca", "custo": 3, "relevante": false, "resposta": "Bulhas cardíacas rítmicas, normofonéticas em 2 tempos, sem sopros." },
     { "texto": "Avaliação de edema de membros inferiores", "custo": 3, "relevante": false, "resposta": "Ausente." }
   ],
   "hipoteses": [

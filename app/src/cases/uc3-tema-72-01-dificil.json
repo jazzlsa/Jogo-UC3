@@ -40,7 +40,7 @@
     { "texto": "Inspeção da pele (extensão e características do eczema)", "custo": 3, "relevante": true, "resposta": "Eczema extenso, avermelhado e descamativo, cobrindo grande parte do tronco e membros." },
     { "texto": "Avaliação de sinais de desidratação e desnutrição", "custo": 3, "relevante": true, "resposta": "Sinais importantes de desidratação e peso bem abaixo do esperado para a idade." },
     { "texto": "Avaliação de petéquias ou sangramento cutâneo", "custo": 3, "relevante": false, "resposta": "Ausentes." },
-    { "audio": {"src":"assets/ausculta-coracao-normal.mp3","legenda":"Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."}, "texto": "Ausculta cardíaca", "custo": 3, "relevante": false, "resposta": "Bulhas normofonéticas, sem sopros." }
+    { "audio": {"src":"assets/ausculta-coracao-normal.mp3","legenda":"Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."}, "texto": "Ausculta cardíaca", "custo": 3, "relevante": false, "resposta": "Bulhas cardíacas rítmicas, normofonéticas em 2 tempos, sem sopros." }
   ],
   "hipoteses": [
     { "texto": "Síndrome IPEX", "correta": true },

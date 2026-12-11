@@ -42,7 +42,7 @@
     { "texto": "Avaliação de linfonodomegalias periféricas", "custo": 3, "relevante": true, "resposta": "Linfonodomegalias cervicais e inguinais discretas." },
     { "texto": "Avaliação de hepatoesplenomegalia", "custo": 3, "relevante": true, "resposta": "Fígado e baço aumentados, mas a massa dominante é claramente abdominal central, não esplênica isolada." },
     { "texto": "Avaliação de sinais de desidratação", "custo": 3, "relevante": false, "resposta": "Mucosas discretamente secas, hidratação global preservada." },
-    { "audio": {"src":"assets/ausculta-coracao-normal.mp3","legenda":"Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."}, "texto": "Ausculta cardíaca", "custo": 3, "relevante": false, "resposta": "Bulhas normofonéticas, sem sopros." }
+    { "audio": {"src":"assets/ausculta-coracao-normal.mp3","legenda":"Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."}, "texto": "Ausculta cardíaca", "custo": 3, "relevante": false, "resposta": "Bulhas cardíacas rítmicas, normofonéticas em 2 tempos, sem sopros." }
   ],
   "hipoteses": [
     { "texto": "Linfoma de Burkitt", "correta": true },
