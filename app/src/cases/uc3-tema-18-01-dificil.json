@@ -12,11 +12,36 @@
   },
   "queixa_principal": "A mãe relata: “Doutor, meu filho tem 4 meses e desde as primeiras semanas vive doente, agora tem uma candidíase na boca que não sai de jeito nenhum e diarreia direto, e ele não está ganhando peso.”",
   "sinais_vitais": [
-    { "l": "PA", "v": "78/48", "u": "mmHg", "flag": false },
-    { "l": "FC", "v": "138", "u": "bpm", "flag": true },
-    { "l": "Tax", "v": "37.6", "u": "°C", "flag": false },
-    { "l": "FR", "v": "38", "u": "irpm", "flag": true },
-    { "l": "SpO₂", "v": "94", "u": "%", "flag": true }
+    {
+      "l": "PA",
+      "v": "78/48",
+      "u": "mmHg",
+      "flag": false
+    },
+    {
+      "l": "FC",
+      "v": "138",
+      "u": "bpm",
+      "flag": true
+    },
+    {
+      "l": "Tax",
+      "v": "37.6",
+      "u": "°C",
+      "flag": false
+    },
+    {
+      "l": "FR",
+      "v": "38",
+      "u": "irpm",
+      "flag": true
+    },
+    {
+      "l": "SpO₂",
+      "v": "94",
+      "u": "%",
+      "flag": true
+    }
   ],
   "burns": {
     "abertura": "Bebê de 4 meses, infecções desde as primeiras semanas de vida, candidíase persistente, sem ganho de peso. Esse padrão pede investigação séria, não é só \"bebê fraquinho\".",
@@ -29,20 +54,84 @@
     ]
   },
   "anamnese": [
-    { "texto": "Já teve hipocalcemia neonatal ou é acompanhado por alguma cardiopatia congênita?", "custo": 2, "relevante": false, "resposta": "Sem hipocalcemia neonatal ou cardiopatia congênita conhecida." },
-    { "texto": "Alguma vez um hemograma anterior mostrou contagem de neutrófilos muito baixa, isoladamente?", "custo": 2, "relevante": false, "resposta": "Não há registro de neutropenia isolada em exames anteriores." },
-    { "texto": "Desde quando ele vive tendo infecções?", "custo": 2, "relevante": true, "resposta": "Desde as primeiras semanas de vida, quase sem intervalo saudável." },
-    { "texto": "Já teve alguma infecção grave ou incomum, como pneumonia atípica?", "custo": 2, "relevante": true, "resposta": "Teve uma pneumonia grave há um mês, tratada com dificuldade no hospital." },
-    { "texto": "A mãe teve HIV na gestação ou fez pré-natal completo com sorologias?", "custo": 2, "relevante": true, "resposta": "Pré-natal completo, todas as sorologias da mãe (incluindo HIV) negativas." },
-    { "texto": "Ele recebeu a vacina BCG ao nascer? Teve alguma reação diferente no local?", "custo": 2, "relevante": true, "resposta": "Recebeu BCG ao nascer e desenvolveu uma lesão local que não cicatriza direito, maior que o esperado." },
-    { "texto": "Há histórico de óbito infantil precoce por infecção em outros bebês da família?", "custo": 2, "relevante": true, "resposta": "Um tio materno morreu ainda bebê por infecção grave não esclarecida." },
-    { "texto": "O parto foi prematuro ou teve alguma complicação obstétrica?", "custo": 2, "relevante": false, "resposta": "Parto a termo, sem complicações obstétricas." }
+    {
+      "texto": "Já teve hipocalcemia neonatal ou é acompanhado por alguma cardiopatia congênita?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Sem hipocalcemia neonatal ou cardiopatia congênita conhecida."
+    },
+    {
+      "texto": "Alguma vez um hemograma anterior mostrou contagem de neutrófilos muito baixa, isoladamente?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não há registro de neutropenia isolada em exames anteriores."
+    },
+    {
+      "texto": "Desde quando ele vive tendo infecções?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Desde as primeiras semanas de vida, quase sem intervalo saudável."
+    },
+    {
+      "texto": "Já teve alguma infecção grave ou incomum, como pneumonia atípica?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Teve uma pneumonia grave há um mês, tratada com dificuldade no hospital."
+    },
+    {
+      "texto": "A mãe teve HIV na gestação ou fez pré-natal completo com sorologias?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Pré-natal completo, todas as sorologias da mãe (incluindo HIV) negativas."
+    },
+    {
+      "texto": "Ele recebeu a vacina BCG ao nascer? Teve alguma reação diferente no local?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Recebeu BCG ao nascer e desenvolveu uma lesão local que não cicatriza direito, maior que o esperado."
+    },
+    {
+      "texto": "Há histórico de óbito infantil precoce por infecção em outros bebês da família?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Um tio materno morreu ainda bebê por infecção grave não esclarecida."
+    },
+    {
+      "texto": "O parto foi prematuro ou teve alguma complicação obstétrica?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Parto a termo, sem complicações obstétricas."
+    }
   ],
   "exameFisico": [
-    { "texto": "Avaliação de tonsilas e linfonodos palpáveis", "custo": 3, "relevante": true, "resposta": "Ausência de tonsilas visíveis e nenhum linfonodo palpável em nenhuma cadeia." },
-    { "texto": "Inspeção da cavidade oral", "custo": 3, "relevante": true, "resposta": "Candidíase oral extensa, recobrindo boa parte da mucosa." },
-    { "texto": "Avaliação do estado nutricional e curva de peso", "custo": 3, "relevante": true, "resposta": "Peso bem abaixo do esperado pra idade, com curva de crescimento estagnada (falha de crescimento)." },
-    { "audio": {"src":"assets/ausculta-coracao-normal.mp3","legenda":"Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."}, "texto": "Ausculta cardíaca em busca de sopro congênito", "custo": 3, "relevante": false, "resposta": "Bulhas cardíacas rítmicas, normofonéticas em 2 tempos, sem sopros." },
+    {
+      "texto": "Avaliação de tonsilas e linfonodos palpáveis",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Ausência de tonsilas visíveis e nenhum linfonodo palpável em nenhuma cadeia."
+    },
+    {
+      "texto": "Inspeção da cavidade oral",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Candidíase oral extensa, recobrindo boa parte da mucosa."
+    },
+    {
+      "texto": "Avaliação do estado nutricional e curva de peso",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Peso bem abaixo do esperado pra idade, com curva de crescimento estagnada (falha de crescimento)."
+    },
+    {
+      "audio": {
+        "src": "assets/ausculta-coracao-normal.mp3",
+        "legenda": "Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."
+      },
+      "texto": "Ausculta cardíaca em busca de sopro congênito",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Bulhas cardíacas rítmicas, normofonéticas em 2 tempos, sem sopros."
+    },
     {
       "texto": "Inspeção de pele em busca de icterícia",
       "custo": 3,
@@ -51,25 +140,80 @@
     }
   ],
   "hipoteses": [
-    { "texto": "SCID por defeito de recombinação V(D)J", "correta": true },
-    { "texto": "Infecção por HIV de transmissão perinatal", "correta": false },
-    { "texto": "Agamaglobulinemia ligada ao X (doença de Bruton)", "correta": false },
-    { "texto": "Síndrome de DiGeorge (aplasia tímica isolada)", "correta": false },
-    { "texto": "SCID por deficiência de adenosina desaminase (ADA)", "correta": false },
-    { "texto": "Neutropenia congênita grave", "correta": false }
+    {
+      "texto": "SCID por defeito de recombinação V(D)J",
+      "correta": true
+    },
+    {
+      "texto": "Infecção por HIV de transmissão perinatal",
+      "correta": false
+    },
+    {
+      "texto": "Agamaglobulinemia ligada ao X (doença de Bruton)",
+      "correta": false
+    },
+    {
+      "texto": "Síndrome de DiGeorge (aplasia tímica isolada)",
+      "correta": false
+    },
+    {
+      "texto": "SCID por deficiência de adenosina desaminase (ADA)",
+      "correta": false
+    },
+    {
+      "texto": "Neutropenia congênita grave",
+      "correta": false
+    }
   ],
   "exames": [
-    { "texto": "Radiografia de tórax com avaliação da sombra tímica", "custo": 10, "relevante": true, "resposta": "Ausência de sombra tímica visível." },
-    { "texto": "Imunofenotipagem de linfócitos (contagem de células T, B e NK)", "custo": 16, "relevante": true, "resposta": "Linfócitos T ausentes, linfócitos B ausentes, células NK presentes em número normal (padrão T-B-NK+)." },
-    { "texto": "Sorologia e PCR para HIV", "custo": 10, "relevante": true, "resposta": "Negativos, afastando infecção perinatal por HIV." },
-    { "texto": "Dosagem de atividade de adenosina desaminase eritrocitária", "custo": 12, "relevante": true, "resposta": "Atividade enzimática normal, afastando deficiência de ADA como causa." },
-    { "texto": "Cariótipo com FISH para deleção 22q11", "custo": 12, "relevante": false, "resposta": "Sem a deleção 22q11, resultado não contribui além do já visto na imunofenotipagem." }
+    {
+      "texto": "Radiografia de tórax com avaliação da sombra tímica",
+      "custo": 10,
+      "relevante": true,
+      "resposta": "Ausência de sombra tímica visível."
+    },
+    {
+      "texto": "Imunofenotipagem de linfócitos (contagem de células T, B e NK)",
+      "custo": 16,
+      "relevante": true,
+      "resposta": "Linfócitos T ausentes, linfócitos B ausentes, células NK presentes em número normal (padrão T-B-NK+)."
+    },
+    {
+      "texto": "Sorologia e PCR para HIV",
+      "custo": 10,
+      "relevante": true,
+      "resposta": "Sorologia e PCR para HIV não reagentes."
+    },
+    {
+      "texto": "Dosagem de atividade de adenosina desaminase eritrocitária",
+      "custo": 12,
+      "relevante": true,
+      "resposta": "Atividade enzimática normal."
+    },
+    {
+      "texto": "Cariótipo com FISH para deleção 22q11",
+      "custo": 12,
+      "relevante": false,
+      "resposta": "Sem a deleção 22q11."
+    }
   ],
   "condutas": [
-    { "texto": "Isolamento, sem vacinas vivas e transplante urgente", "correta": true },
-    { "texto": "Repor imunoglobulina intravenosa mensalmente e seguir em ambulatório, sem indicar transplante", "correta": false },
-    { "texto": "Iniciar terapia antirretroviral empírica", "correta": false },
-    { "texto": "Encaminhar para timectomia", "correta": false }
+    {
+      "texto": "Isolamento, sem vacinas vivas e transplante urgente",
+      "correta": true
+    },
+    {
+      "texto": "Repor imunoglobulina intravenosa mensalmente e seguir em ambulatório, sem indicar transplante",
+      "correta": false
+    },
+    {
+      "texto": "Iniciar terapia antirretroviral empírica",
+      "correta": false
+    },
+    {
+      "texto": "Encaminhar para timectomia",
+      "correta": false
+    }
   ],
   "explicacao": "A recombinação V(D)J, mediada pelas enzimas RAG1/RAG2, é o mecanismo que monta o receptor de antígeno tanto de linfócitos T quanto de linfócitos B. Quando esse mecanismo falha, os dois braços da imunidade adaptativa deixam de se desenvolver ao mesmo tempo (ausência de linfócitos T e B), mas as células NK, que reconhecem alvos por outros receptores e não dependem dessa recombinação, permanecem presentes, exatamente o padrão T-B-NK+ encontrado na imunofenotipagem. Isso explica as infecções fúngicas e virais graves desde as primeiras semanas de vida, a ausência completa de tecido linfoide (tonsilas, linfonodos, timo) e a reação exagerada à BCG (uma vacina de bactéria viva atenuada, perigosa sem defesa celular funcionante). HIV negativo, adenosina desaminase normal (afastando outra causa de SCID) e ausência da deleção 22q11 (afastando DiGeorge, que preserva linfócitos B) fecham o raciocínio pra um defeito específico da própria recombinação do receptor antigênico."
 }

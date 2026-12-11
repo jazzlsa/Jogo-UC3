@@ -146,7 +146,7 @@
       "texto": "Gasometria arterial com cooximetria (dosagem de carboxi-hemoglobina)",
       "custo": 16,
       "relevante": true,
-      "resposta": "Carboxi-hemoglobina elevada (18%), confirmando exposição significativa ao monóxido de carbono."
+      "resposta": "Carboxi-hemoglobina elevada (18%)."
     },
     {
       "texto": "Comparação entre saturação medida no oxímetro de pulso e a calculada pela gasometria",

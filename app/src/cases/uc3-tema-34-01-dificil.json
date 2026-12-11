@@ -76,7 +76,7 @@
       "texto": "Sabe se essa outra paciente do quarto tinha alguma infecção por bactéria resistente conhecida?",
       "custo": 2,
       "relevante": true,
-      "resposta": "A equipe de enfermagem confirma que a colega de quarto estava em isolamento por uma bactéria multirresistente."
+      "resposta": "A equipe de enfermagem."
     },
     {
       "texto": "Usou algum antibiótico de amplo espectro recentemente, antes dessa nova infecção?",
@@ -96,7 +96,7 @@
       "texto": "Punho-percussão lombar",
       "custo": 3,
       "relevante": true,
-      "resposta": "Punho-percussão lombar positiva à direita, sugestiva de acometimento renal."
+      "resposta": "Punho-percussão lombar positiva à direita."
     },
     {
       "texto": "Avaliação de sinais de sepse (perfusão, hipotensão)",
@@ -164,19 +164,19 @@
       "texto": "Teste fenotípico de sinergismo de disco para confirmação de ESBL",
       "custo": 12,
       "relevante": true,
-      "resposta": "Positivo, confirmando produção de beta-lactamase de espectro estendido."
+      "resposta": "Aumento do halo de inibição entre os discos de cefalosporina e de clavulanato."
     },
     {
       "texto": "Teste rápido para carbapenemase (Carba NP ou similar)",
       "custo": 12,
       "relevante": true,
-      "resposta": "Negativo, afastando produção de carbapenemase (CRE)."
+      "resposta": "Teste negativo."
     },
     {
       "texto": "Urina tipo I",
       "custo": 8,
       "relevante": false,
-      "resposta": "Piúria e nitrito positivo, compatível com infecção urinária, sem informação adicional sobre o mecanismo de resistência."
+      "resposta": "Piúria e nitrito positivo."
     }
   ],
   "condutas": [

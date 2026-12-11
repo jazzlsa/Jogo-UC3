@@ -90,7 +90,12 @@
       "relevante": false,
       "resposta": "Não, nenhum dos dois."
     },
-    { "texto": "Teve contato com fezes de gato ou consumiu carne mal passada?", "custo": 2, "relevante": false, "resposta": "Não, sem esse tipo de exposição." }
+    {
+      "texto": "Teve contato com fezes de gato ou consumiu carne mal passada?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não, sem esse tipo de exposição."
+    }
   ],
   "exameFisico": [
     {
@@ -112,7 +117,11 @@
       "resposta": "Reflexo aquileu com fase de relaxamento lentificada, achado clássico de hipotireoidismo."
     },
     {
-      "audio": {"src":"assets/ausculta-bradicardia.mp3","legenda":"Bradicardia (gravação de exemplo, não é deste paciente; trecho e volume ajustados). Athletearrhythmia, CC0, Wikimedia Commons."}, "texto": "Ausculta cardíaca",
+      "audio": {
+        "src": "assets/ausculta-bradicardia.mp3",
+        "legenda": "Bradicardia (gravação de exemplo, não é deste paciente; trecho e volume ajustados). Athletearrhythmia, CC0, Wikimedia Commons."
+      },
+      "texto": "Ausculta cardíaca",
       "custo": 3,
       "relevante": false,
       "resposta": "Bradicárdica, ritmo regular, sem sopros."
@@ -155,19 +164,19 @@
       "texto": "TSH e T4 livre",
       "custo": 8,
       "relevante": true,
-      "resposta": "TSH muito elevado com T4 livre baixo, confirma hipotireoidismo primário (a hipófise está tentando estimular uma tireoide que não responde)."
+      "resposta": "TSH muito elevado com T4 livre baixo."
     },
     {
       "texto": "Anti-TPO (anticorpo antiperoxidase tireoidiana)",
       "custo": 10,
       "relevante": true,
-      "resposta": "Fortemente positivo, sugere etiologia autoimune (tireoidite de Hashimoto)."
+      "resposta": "Fortemente positivo."
     },
     {
       "texto": "Ultrassonografia de tireoide",
       "custo": 12,
       "relevante": false,
-      "resposta": "Glândula heterogênea, sem nódulos suspeitos, não muda a conduta inicial."
+      "resposta": "Glândula heterogênea, sem nódulos suspeitos."
     },
     {
       "texto": "Hemograma completo",

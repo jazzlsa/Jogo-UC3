@@ -12,11 +12,36 @@
   },
   "queixa_principal": "“Doutor, tenho infecção urinária de repetição há mais de um ano, a urina fica com um cheiro forte, tipo amônia, e agora comecei com uma dor forte nas costas do lado direito.”",
   "sinais_vitais": [
-    { "l": "PA", "v": "128/80", "u": "mmHg", "flag": false },
-    { "l": "FC", "v": "94", "u": "bpm", "flag": false },
-    { "l": "Tax", "v": "38.0", "u": "°C", "flag": true },
-    { "l": "FR", "v": "18", "u": "irpm", "flag": false },
-    { "l": "SpO₂", "v": "98", "u": "%", "flag": false }
+    {
+      "l": "PA",
+      "v": "128/80",
+      "u": "mmHg",
+      "flag": false
+    },
+    {
+      "l": "FC",
+      "v": "94",
+      "u": "bpm",
+      "flag": false
+    },
+    {
+      "l": "Tax",
+      "v": "38.0",
+      "u": "°C",
+      "flag": true
+    },
+    {
+      "l": "FR",
+      "v": "18",
+      "u": "irpm",
+      "flag": false
+    },
+    {
+      "l": "SpO₂",
+      "v": "98",
+      "u": "%",
+      "flag": false
+    }
   ],
   "burns": {
     "abertura": "Homem de 39 anos, infecção urinária de repetição há mais de um ano, urina com cheiro forte de amônia, agora com dor lombar. Esse cheiro específico não é só \"urina de gente doente\", é uma pista bioquímica de verdade.",
@@ -29,39 +54,148 @@
     ]
   },
   "anamnese": [
-    { "texto": "Teve febre alta, emagrecimento ou sudorese noturna associados a esses episódios?", "custo": 2, "relevante": false, "resposta": "Sem febre alta, emagrecimento ou sudorese noturna, só os sintomas urinários mesmo." },
-    { "texto": "Tem histórico familiar de câncer renal?", "custo": 2, "relevante": false, "resposta": "Sem histórico familiar de câncer renal." },
-    { "texto": "Há quanto tempo tem infecções urinárias de repetição?", "custo": 2, "relevante": true, "resposta": "Mais de um ano, com vários episódios tratados com antibiótico ao longo desse tempo." },
-    { "texto": "Notou algum episódio de sangue na urina junto com a dor nas costas?", "custo": 2, "relevante": true, "resposta": "Sim, notou um pouco de sangue na urina desde que a dor nas costas começou." },
-    { "texto": "Já teve diagnóstico de cálculo renal antes, e sabe de que tipo era?", "custo": 2, "relevante": true, "resposta": "Já foi informado que tinha \"uma pedrinha\" no rim há uns dois anos, mas nunca soube o tipo exato." },
-    { "texto": "Tem hábito alimentar rico em alimentos com muito oxalato (espinafre, chocolate, castanhas)?", "custo": 2, "relevante": false, "resposta": "Não tem esse hábito alimentar em excesso." },
-    { "texto": "Essa dor lombar atual é do tipo cólica, que vai e volta em ondas?", "custo": 2, "relevante": true, "resposta": "Sim, é uma dor em cólica, que piora e melhora em ondas." }
+    {
+      "texto": "Teve febre alta, emagrecimento ou sudorese noturna associados a esses episódios?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Sem febre alta, emagrecimento ou sudorese noturna, só os sintomas urinários mesmo."
+    },
+    {
+      "texto": "Tem histórico familiar de câncer renal?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Sem histórico familiar de câncer renal."
+    },
+    {
+      "texto": "Há quanto tempo tem infecções urinárias de repetição?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Mais de um ano, com vários episódios tratados com antibiótico ao longo desse tempo."
+    },
+    {
+      "texto": "Notou algum episódio de sangue na urina junto com a dor nas costas?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Sim, notou um pouco de sangue na urina desde que a dor nas costas começou."
+    },
+    {
+      "texto": "Já teve diagnóstico de cálculo renal antes, e sabe de que tipo era?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Já foi informado que tinha \"uma pedrinha\" no rim há uns dois anos, mas nunca soube o tipo exato."
+    },
+    {
+      "texto": "Tem hábito alimentar rico em alimentos com muito oxalato (espinafre, chocolate, castanhas)?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não tem esse hábito alimentar em excesso."
+    },
+    {
+      "texto": "Essa dor lombar atual é do tipo cólica, que vai e volta em ondas?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Sim, é uma dor em cólica, que piora e melhora em ondas."
+    }
   ],
   "exameFisico": [
-    { "texto": "Punho-percussão lombar", "custo": 3, "relevante": true, "resposta": "Punho-percussão lombar positiva à direita." },
-    { "texto": "Avaliação de febre e sinais de infecção sistêmica", "custo": 3, "relevante": true, "resposta": "Febre baixa presente, sem sinais de sepse no momento." },
-    { "audio": {"src":"assets/ausculta-coracao-normal.mp3","legenda":"Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."}, "texto": "Ausculta cardíaca", "custo": 3, "relevante": false, "resposta": "Bulhas cardíacas rítmicas, normofonéticas em 2 tempos, sem sopros." },
-    { "texto": "Avaliação de edema de membros inferiores", "custo": 3, "relevante": false, "resposta": "Ausente." }
+    {
+      "texto": "Punho-percussão lombar",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Punho-percussão lombar positiva à direita."
+    },
+    {
+      "texto": "Avaliação de febre e sinais de infecção sistêmica",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Febre baixa presente, sem sinais de sepse no momento."
+    },
+    {
+      "audio": {
+        "src": "assets/ausculta-coracao-normal.mp3",
+        "legenda": "Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."
+      },
+      "texto": "Ausculta cardíaca",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Bulhas cardíacas rítmicas, normofonéticas em 2 tempos, sem sopros."
+    },
+    {
+      "texto": "Avaliação de edema de membros inferiores",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Ausente."
+    }
   ],
   "hipoteses": [
-    { "texto": "Litíase coraliforme por Proteus", "correta": true },
-    { "texto": "Nefrolitíase por cálculo de oxalato de cálcio", "correta": false },
-    { "texto": "Pielonefrite aguda sem litíase associada", "correta": false },
-    { "texto": "Infecção urinária simples por E. coli", "correta": false },
-    { "texto": "Tuberculose renal", "correta": false },
-    { "texto": "Carcinoma de células renais", "correta": false }
+    {
+      "texto": "Litíase coraliforme por Proteus",
+      "correta": true
+    },
+    {
+      "texto": "Nefrolitíase por cálculo de oxalato de cálcio",
+      "correta": false
+    },
+    {
+      "texto": "Pielonefrite aguda sem litíase associada",
+      "correta": false
+    },
+    {
+      "texto": "Infecção urinária simples por E. coli",
+      "correta": false
+    },
+    {
+      "texto": "Tuberculose renal",
+      "correta": false
+    },
+    {
+      "texto": "Carcinoma de células renais",
+      "correta": false
+    }
   ],
   "exames": [
-    { "texto": "Urina tipo I com medida do pH urinário", "custo": 8, "relevante": true, "resposta": "pH urinário alcalino (8.0), acima do esperado para infecção por bactérias comuns como E. coli." },
-    { "texto": "Urocultura com teste de urease e observação do padrão de crescimento", "custo": 14, "relevante": true, "resposta": "Teste de urease fortemente positivo, com crescimento em ondas concêntricas (swarming) característico em ágar, compatível com Proteus mirabilis." },
-    { "texto": "Tomografia de abdome sem contraste", "custo": 16, "relevante": true, "resposta": "Cálculo coraliforme (em formato de galho) preenchendo grande parte do sistema pielocalicial direito." },
-    { "texto": "Hemograma completo", "custo": 8, "relevante": false, "resposta": "Leucocitose leve, sem outras alterações relevantes." }
+    {
+      "texto": "Urina tipo I com medida do pH urinário",
+      "custo": 8,
+      "relevante": true,
+      "resposta": "pH urinário alcalino (8.0), acima do esperado para infecção por bactérias comuns como E. coli."
+    },
+    {
+      "texto": "Urocultura com teste de urease e observação do padrão de crescimento",
+      "custo": 14,
+      "relevante": true,
+      "resposta": "Teste de urease fortemente positivo, com crescimento em ondas concêntricas (swarming) característico em ágar."
+    },
+    {
+      "texto": "Tomografia de abdome sem contraste",
+      "custo": 16,
+      "relevante": true,
+      "resposta": "Cálculo coraliforme (em formato de galho) preenchendo grande parte do sistema pielocalicial direito."
+    },
+    {
+      "texto": "Hemograma completo",
+      "custo": 8,
+      "relevante": false,
+      "resposta": "Leucocitose leve, sem outras alterações relevantes."
+    }
   ],
   "condutas": [
-    { "texto": "Retirar o cálculo por via percutânea e dar antibiótico", "correta": true },
-    { "texto": "Antibiótico oral prolongado em dose supressiva, mantendo o cálculo em acompanhamento", "correta": false },
-    { "texto": "Apenas aumentar a ingestão hídrica e observar a evolução", "correta": false },
-    { "texto": "Realizar litotripsia extracorpórea isolada, sem cobertura antibiótica prévia", "correta": false }
+    {
+      "texto": "Retirar o cálculo por via percutânea e dar antibiótico",
+      "correta": true
+    },
+    {
+      "texto": "Antibiótico oral prolongado em dose supressiva, mantendo o cálculo em acompanhamento",
+      "correta": false
+    },
+    {
+      "texto": "Apenas aumentar a ingestão hídrica e observar a evolução",
+      "correta": false
+    },
+    {
+      "texto": "Realizar litotripsia extracorpórea isolada, sem cobertura antibiótica prévia",
+      "correta": false
+    }
   ],
   "explicacao": "Proteus mirabilis produz urease em grande quantidade, enzima que quebra a ureia da urina em amônia e dióxido de carbono, alcalinizando o pH urinário (aqui 8.0) e favorecendo a precipitação de fosfato de amônio e magnésio, formando cálculos de estruvita que podem crescer até preencher todo o sistema coletor renal (cálculo coraliforme). O teste de urease positivo e o crescimento característico em ondas concêntricas (swarming) na cultura identificam o gênero Proteus, diferente de E. coli, que mantém a urina mais ácida e não forma esse tipo de cálculo. Como o cálculo funciona como um reservatório físico protegido para a bactéria, antibiótico isolado tende a falhar em erradicar a infecção definitivamente, sendo necessária a remoção mecânica do cálculo associada ao tratamento antimicrobiano."
 }

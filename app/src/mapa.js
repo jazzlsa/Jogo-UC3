@@ -183,6 +183,8 @@ function conferirPorta() {
 const CAMPANHA_KEY = "uc3-campanha";
 
 function localDoCaso(c) {
+  // Casos de microbiologia (bactérias, vírus, fungos) ficam no ICB mesmo se o paciente for criança.
+  if (c.lugar && LUGARES[c.lugar]) return c.lugar;
   if (c.pediatrico) return "icr";
   return Object.keys(LUGARES).find(k => (LUGARES[k].areas || []).includes(c.area)) || "hc";
 }

@@ -108,7 +108,7 @@
       "texto": "Inspeção de pele e dentição (fácies grosseira, dentes retidos)",
       "custo": 3,
       "relevante": false,
-      "resposta": "Fácies normal, dentição compatível com a idade, sem achados sugestivos de síndrome de Job."
+      "resposta": "Fácies e dentição normais para a idade."
     },
     {
       "texto": "Palpação abdominal (hepatoesplenomegalia)",
@@ -176,7 +176,7 @@
       "texto": "Dosagem de IgE sérica",
       "custo": 10,
       "relevante": true,
-      "resposta": "IgE dentro da normalidade, afastando síndrome de hiper-IgE."
+      "resposta": "IgE dentro da normalidade."
     },
     {
       "texto": "Cultura do material do abscesso",

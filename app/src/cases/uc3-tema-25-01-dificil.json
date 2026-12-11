@@ -148,13 +148,13 @@
       "texto": "Insulina e peptídeo C séricos no momento da hipoglicemia",
       "custo": 14,
       "relevante": true,
-      "resposta": "Ambos baixos, afastando produção excessiva de insulina endógena ou exógena."
+      "resposta": "Insulina e peptídeo C baixos."
     },
     {
       "texto": "Cortisol sérico basal",
       "custo": 10,
       "relevante": true,
-      "resposta": "Dentro da normalidade, afastando insuficiência adrenal."
+      "resposta": "Dentro da normalidade."
     },
     {
       "texto": "Gasometria venosa com lactato e cetonas",

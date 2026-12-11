@@ -84,7 +84,12 @@
       "relevante": true,
       "resposta": "Fumei um maço por dia durante vinte anos, mas parei há mais de dez anos."
     },
-    { "texto": "Tem histórico familiar de câncer de pulmão?", "custo": 2, "relevante": false, "resposta": "Não, sem histórico familiar de câncer de pulmão." }
+    {
+      "texto": "Tem histórico familiar de câncer de pulmão?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não, sem histórico familiar de câncer de pulmão."
+    }
   ],
   "exameFisico": [
     {
@@ -151,7 +156,7 @@
       "texto": "Doseamento de amilase no líquido pleural",
       "custo": 8,
       "relevante": false,
-      "resposta": "Níveis de amilase normais no líquido pleural, descartando etiologia pancreática."
+      "resposta": "Níveis de amilase normais no líquido pleural."
     },
     {
       "texto": "Biópsia pleural por toracoscopia com estudo anatomopatológico simples",

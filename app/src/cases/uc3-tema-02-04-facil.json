@@ -164,7 +164,7 @@
       "texto": "Tomografia computadorizada de tórax",
       "custo": 16,
       "relevante": false,
-      "resposta": "Confirma a presença de pneumotórax à direita, porém trata-se de exame desnecessário de alto custo e alta radiação para a suspeita inicial de pneumotórax não complicado."
+      "resposta": "Pneumotórax à direita, com colapso parcial do pulmão."
     },
     {
       "texto": "Eletrocardiograma (ECG)",

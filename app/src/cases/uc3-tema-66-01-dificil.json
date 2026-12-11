@@ -12,11 +12,36 @@
   },
   "queixa_principal": "A equipe cirúrgica relata: “Doutor, o rim transplantado dela ficou escurecido e parou de produzir urina poucos minutos depois de reperfundirmos o enxerto na sala de cirurgia.”",
   "sinais_vitais": [
-    { "l": "PA", "v": "108/68", "u": "mmHg", "flag": false },
-    { "l": "FC", "v": "96", "u": "bpm", "flag": true },
-    { "l": "Tax", "v": "36.7", "u": "°C", "flag": false },
-    { "l": "FR", "v": "16", "u": "irpm", "flag": false },
-    { "l": "SpO₂", "v": "97", "u": "%", "flag": false }
+    {
+      "l": "PA",
+      "v": "108/68",
+      "u": "mmHg",
+      "flag": false
+    },
+    {
+      "l": "FC",
+      "v": "96",
+      "u": "bpm",
+      "flag": true
+    },
+    {
+      "l": "Tax",
+      "v": "36.7",
+      "u": "°C",
+      "flag": false
+    },
+    {
+      "l": "FR",
+      "v": "16",
+      "u": "irpm",
+      "flag": false
+    },
+    {
+      "l": "SpO₂",
+      "v": "97",
+      "u": "%",
+      "flag": false
+    }
   ],
   "burns": {
     "abertura": "Mulher de 47 anos, transplante renal, o enxerto escureceu e parou de funcionar minutos depois de reperfundido. Minutos, não dias, esse detalhe de tempo já aponta o mecanismo.",
@@ -29,40 +54,150 @@
     ]
   },
   "anamnese": [
-    { "texto": "A equipe seguiu o protocolo padrão de anticoagulação durante a cirurgia de transplante?", "custo": 2, "relevante": false, "resposta": "Sim, protocolo de anticoagulação seguido normalmente, sem intercorrência técnica registrada." },
-    { "texto": "Ela já recebeu transfusões de sangue múltiplas vezes antes?", "custo": 2, "relevante": true, "resposta": "Sim, recebeu várias transfusões ao longo de anos em diálise." },
-    { "texto": "Já teve gestações antes do transplante?", "custo": 2, "relevante": true, "resposta": "Teve três gestações antes de precisar de diálise." },
-    { "texto": "Já fez algum transplante anteriormente, mesmo que rejeitado?", "custo": 2, "relevante": true, "resposta": "Sim, teve um transplante renal rejeitado há oito anos." },
-    { "texto": "O crossmatch pré-transplante tinha sido feito e informado como negativo?", "custo": 2, "relevante": true, "resposta": "Sim, o crossmatch prévio foi informado como negativo." },
-    { "texto": "Quanto tempo exatamente entre a reperfusão do enxerto e o problema aparecer?", "custo": 2, "relevante": true, "resposta": "Foi quase imediato, em poucos minutos após a reperfusão." },
-    { "texto": "Fez uso recente de contraste radiológico?", "custo": 2, "relevante": false, "resposta": "Não fez uso recente de contraste." },
-    { "texto": "Tem histórico familiar de doença renal?", "custo": 2, "relevante": false, "resposta": "Sem histórico familiar de doença renal conhecida." }
+    {
+      "texto": "A equipe seguiu o protocolo padrão de anticoagulação durante a cirurgia de transplante?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Sim, protocolo de anticoagulação seguido normalmente, sem intercorrência técnica registrada."
+    },
+    {
+      "texto": "Ela já recebeu transfusões de sangue múltiplas vezes antes?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Sim, recebeu várias transfusões ao longo de anos em diálise."
+    },
+    {
+      "texto": "Já teve gestações antes do transplante?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Teve três gestações antes de precisar de diálise."
+    },
+    {
+      "texto": "Já fez algum transplante anteriormente, mesmo que rejeitado?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Sim, teve um transplante renal rejeitado há oito anos."
+    },
+    {
+      "texto": "O crossmatch pré-transplante tinha sido feito e informado como negativo?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Sim, o crossmatch prévio foi informado como negativo."
+    },
+    {
+      "texto": "Quanto tempo exatamente entre a reperfusão do enxerto e o problema aparecer?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Foi quase imediato, em poucos minutos após a reperfusão."
+    },
+    {
+      "texto": "Fez uso recente de contraste radiológico?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não fez uso recente de contraste."
+    },
+    {
+      "texto": "Tem histórico familiar de doença renal?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Sem histórico familiar de doença renal conhecida."
+    }
   ],
   "exameFisico": [
-    { "texto": "Tempo de isquemia fria do enxerto (armazenamento entre a retirada e o transplante)", "custo": 3, "relevante": false, "resposta": "Dentro do tempo recomendado, sem prolongamento que justificasse necrose tubular por isquemia." },
-    { "texto": "Inspeção do aspecto do enxerto (cor, turgor)", "custo": 3, "relevante": true, "resposta": "Enxerto com aspecto cianótico e moteado, sem o turgor esperado de um rim bem perfundido." },
-    { "texto": "Avaliação de débito urinário pelo cateter", "custo": 3, "relevante": true, "resposta": "Ausência completa de débito urinário desde a reperfusão." },
-    { "texto": "Palpação da região do enxerto (dor, tensão)", "custo": 3, "relevante": false, "resposta": "Discreta tensão local, sem sinais de sangramento ativo evidente." }
+    {
+      "texto": "Tempo de isquemia fria do enxerto (armazenamento entre a retirada e o transplante)",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Dentro do tempo recomendado, sem prolongamento que justificasse necrose tubular por isquemia."
+    },
+    {
+      "texto": "Inspeção do aspecto do enxerto (cor, turgor)",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Enxerto com aspecto cianótico e moteado, sem o turgor esperado de um rim bem perfundido."
+    },
+    {
+      "texto": "Avaliação de débito urinário pelo cateter",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Ausência completa de débito urinário desde a reperfusão."
+    },
+    {
+      "texto": "Palpação da região do enxerto (dor, tensão)",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Discreta tensão local, sem sinais de sangramento ativo evidente."
+    }
   ],
   "hipoteses": [
-    { "texto": "Rejeição hiperaguda do enxerto renal", "correta": true },
-    { "texto": "Rejeição aguda celular", "correta": false },
-    { "texto": "Trombose vascular do enxerto (causa cirúrgica/técnica)", "correta": false },
-    { "texto": "Necrose tubular aguda pós-transplante", "correta": false },
-    { "texto": "Rejeição aguda mediada por anticorpo, de instalação ao longo dos primeiros dias", "correta": false },
-    { "texto": "Nefrotoxicidade por inibidor de calcineurina", "correta": false }
+    {
+      "texto": "Rejeição hiperaguda do enxerto renal",
+      "correta": true
+    },
+    {
+      "texto": "Rejeição aguda celular",
+      "correta": false
+    },
+    {
+      "texto": "Trombose vascular do enxerto (causa cirúrgica/técnica)",
+      "correta": false
+    },
+    {
+      "texto": "Necrose tubular aguda pós-transplante",
+      "correta": false
+    },
+    {
+      "texto": "Rejeição aguda mediada por anticorpo, de instalação ao longo dos primeiros dias",
+      "correta": false
+    },
+    {
+      "texto": "Nefrotoxicidade por inibidor de calcineurina",
+      "correta": false
+    }
   ],
   "exames": [
-    { "texto": "Biópsia do enxerto", "custo": 16, "relevante": true, "resposta": "Trombose de capilares glomerulares e arteríolas, neutrófilos intravasculares e depósito de C4d, padrão característico de rejeição hiperaguda." },
-    { "texto": "Pesquisa de anticorpos anti-HLA específicos do doador (DSA) no soro armazenado pré-transplante", "custo": 16, "relevante": true, "resposta": "Anticorpos específicos contra antígenos do doador já presentes antes mesmo da cirurgia." },
-    { "texto": "Doppler do enxerto", "custo": 12, "relevante": true, "resposta": "Ausência de fluxo vascular no parênquima renal." },
-    { "texto": "Repetição do crossmatch com técnica mais sensível", "custo": 10, "relevante": true, "resposta": "Revela anticorpo específico contra o doador não detectado pelo método usado antes do transplante." }
+    {
+      "texto": "Biópsia do enxerto",
+      "custo": 16,
+      "relevante": true,
+      "resposta": "Trombose de capilares glomerulares e arteríolas, neutrófilos intravasculares e depósito de C4d."
+    },
+    {
+      "texto": "Pesquisa de anticorpos anti-HLA específicos do doador (DSA) no soro armazenado pré-transplante",
+      "custo": 16,
+      "relevante": true,
+      "resposta": "Anticorpos específicos contra antígenos do doador já presentes antes mesmo da cirurgia."
+    },
+    {
+      "texto": "Doppler do enxerto",
+      "custo": 12,
+      "relevante": true,
+      "resposta": "Ausência de fluxo vascular no parênquima renal."
+    },
+    {
+      "texto": "Repetição do crossmatch com técnica mais sensível",
+      "custo": 10,
+      "relevante": true,
+      "resposta": "Revela anticorpo específico contra o doador não detectado pelo método usado antes do transplante."
+    }
   ],
   "condutas": [
-    { "texto": "Retirar o enxerto, voltar à diálise e rever a triagem de anticorpos", "correta": true },
-    { "texto": "Pulsoterapia e aumento da imunossupressão, tentando salvar o enxerto transplantado", "correta": false },
-    { "texto": "Realizar trombólise isolada do enxerto", "correta": false },
-    { "texto": "Apenas observação, sem qualquer intervenção", "correta": false }
+    {
+      "texto": "Retirar o enxerto, voltar à diálise e rever a triagem de anticorpos",
+      "correta": true
+    },
+    {
+      "texto": "Pulsoterapia e aumento da imunossupressão, tentando salvar o enxerto transplantado",
+      "correta": false
+    },
+    {
+      "texto": "Realizar trombólise isolada do enxerto",
+      "correta": false
+    },
+    {
+      "texto": "Apenas observação, sem qualquer intervenção",
+      "correta": false
+    }
   ],
   "explicacao": "A rejeição hiperaguda ocorre quando o receptor já possui anticorpos pré-formados contra antígenos HLA do doador, geralmente por sensibilização prévia (transfusões, gestações ou transplante anterior). Assim que o enxerto é reperfundido, esses anticorpos se ligam ao endotélio vascular do órgão e ativam o complemento quase instantaneamente, causando trombose maciça dos pequenos vasos em minutos, tornando o órgão inviável de forma irreversível, ao contrário da rejeição celular (que leva dias, mediada por linfócitos T) ou da rejeição aguda mediada por anticorpo mais tardia. A biópsia com trombose, neutrófilos intravasculares e depósito de C4d, junto à confirmação retrospectiva de anticorpos específicos contra o doador não detectados pelo crossmatch inicial, confirma o mecanismo. Como o dano é irreversível em minutos, não há tratamento que salve o enxerto nesse estágio, sendo necessária a remoção cirúrgica e a revisão do protocolo de triagem imunológica pré-transplante para evitar recorrência em futuros procedimentos."
 }

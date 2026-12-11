@@ -150,7 +150,7 @@
       "texto": "TC de abdome e pelve sem contraste",
       "custo": 12,
       "relevante": true,
-      "resposta": "Laceração renal direita profunda atingindo a medular. Coleção líquida peri-renal com densidade de 10 Unidades Hounsfield, compatível com urina ou fluido simples, mas sem definição de sangramento ativo ou vazamento de urina."
+      "resposta": "Laceração renal direita profunda atingindo a medular. Coleção líquida peri-renal com densidade de 10 Unidades Hounsfield."
     },
     {
       "texto": "TC de abdome e pelve com contraste (Fases arterial e portal)",
@@ -162,7 +162,7 @@
       "texto": "TC de abdome e pelve com contraste (Fase tardia / excretora de 10 minutos)",
       "custo": 15,
       "relevante": true,
-      "resposta": "Presença de extravasamento de urina densamente contrastada, com alta atenuação, acumulando-se no espaço peri-renal, confirmando comunicação da via coletora."
+      "resposta": "Presença de extravasamento de urina densamente contrastada, com alta atenuação, acumulando-se no espaço peri-renal."
     },
     {
       "texto": "Radiografia de tórax e bacia",

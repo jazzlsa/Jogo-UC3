@@ -152,7 +152,7 @@
       "texto": "Teste de liberação de interferon-gama (IGRA) ou PPD atual",
       "custo": 12,
       "relevante": true,
-      "resposta": "IGRA reagente, sugerindo infecção tuberculosa (lembrando que resultado falso-negativo é possível sob imunossupressão importante)."
+      "resposta": "IGRA reagente."
     },
     {
       "texto": "Radiografia e tomografia de tórax",

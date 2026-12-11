@@ -166,7 +166,7 @@
       "texto": "Tomografia de abdome com contraste",
       "custo": 16,
       "relevante": false,
-      "resposta": "Exame desnecessário nesse momento, mais radiação e custo sem ganho diagnóstico sobre o USG."
+      "resposta": "Cálculo na vesícula biliar, sem dilatação das vias biliares e sem líquido livre."
     },
     {
       "texto": "Bilirrubinas totais e frações",

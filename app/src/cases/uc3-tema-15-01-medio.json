@@ -12,11 +12,36 @@
   },
   "queixa_principal": "A mãe relata: “Doutor, meu filho parou de sair de casa, trancou a faculdade, e fica dizendo que os vizinhos estão espionando ele. Isso começou devagar faz uns oito meses.”",
   "sinais_vitais": [
-    { "l": "PA", "v": "118/76", "u": "mmHg", "flag": false },
-    { "l": "FC", "v": "82", "u": "bpm", "flag": false },
-    { "l": "Tax", "v": "36.5", "u": "°C", "flag": false },
-    { "l": "FR", "v": "16", "u": "irpm", "flag": false },
-    { "l": "SpO₂", "v": "98", "u": "%", "flag": false }
+    {
+      "l": "PA",
+      "v": "118/76",
+      "u": "mmHg",
+      "flag": false
+    },
+    {
+      "l": "FC",
+      "v": "82",
+      "u": "bpm",
+      "flag": false
+    },
+    {
+      "l": "Tax",
+      "v": "36.5",
+      "u": "°C",
+      "flag": false
+    },
+    {
+      "l": "FR",
+      "v": "16",
+      "u": "irpm",
+      "flag": false
+    },
+    {
+      "l": "SpO₂",
+      "v": "98",
+      "u": "%",
+      "flag": false
+    }
   ],
   "burns": {
     "abertura": "Rapaz de 22 anos, mudança de comportamento progressiva, achando que os vizinhos o vigiam. Antes de rotular qualquer coisa, vamos entender a história toda com calma.",
@@ -29,40 +54,154 @@
     ]
   },
   "anamnese": [
-    { "texto": "Há quanto tempo os sintomas estão presentes de forma contínua, sem melhora completa entre eles?", "custo": 2, "relevante": true, "resposta": "A mãe conta que começou devagar há cerca de 8 meses e nunca melhorou completamente." },
-    { "texto": "Uso de maconha, cocaína, anfetaminas ou outras substâncias?", "custo": 2, "relevante": true, "resposta": "Nega uso de qualquer substância; a mãe confirma que nunca notou nada nesse sentido." },
-    { "texto": "Já teve períodos de humor muito elevado, energia excessiva ou insônia sem se sentir cansado?", "custo": 2, "relevante": true, "resposta": "Nunca teve períodos assim, o humor sempre foi mais retraído, nunca eufórico." },
-    { "texto": "Tem histórico familiar de transtornos psiquiátricos?", "custo": 2, "relevante": false, "resposta": "Um tio paterno teve um diagnóstico psiquiátrico parecido, mas nunca foi bem detalhado pela família." },
-    { "texto": "Pode descrever o conteúdo específico do que ele acredita estar acontecendo?", "custo": 2, "relevante": false, "resposta": "Acredita que os vizinhos instalaram câmeras pra vigiá-lo e comentam sobre ele pelas paredes." },
-    { "texto": "Ele fala sozinho ou parece responder a vozes que mais ninguém escuta?", "custo": 2, "relevante": true, "resposta": "Sim, às vezes é visto conversando sozinho no quarto, como se estivesse respondendo a alguém." },
-    { "texto": "Tem histórico de trauma cranioencefálico recente?", "custo": 2, "relevante": false, "resposta": "Sem histórico de trauma cranioencefálico." }
+    {
+      "texto": "Há quanto tempo os sintomas estão presentes de forma contínua, sem melhora completa entre eles?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "A mãe conta que começou devagar há cerca de 8 meses e nunca melhorou completamente."
+    },
+    {
+      "texto": "Uso de maconha, cocaína, anfetaminas ou outras substâncias?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Nega uso de qualquer substância."
+    },
+    {
+      "texto": "Já teve períodos de humor muito elevado, energia excessiva ou insônia sem se sentir cansado?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Nunca teve períodos assim, o humor sempre foi mais retraído, nunca eufórico."
+    },
+    {
+      "texto": "Tem histórico familiar de transtornos psiquiátricos?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Um tio paterno teve um diagnóstico psiquiátrico parecido, mas nunca foi bem detalhado pela família."
+    },
+    {
+      "texto": "Pode descrever o conteúdo específico do que ele acredita estar acontecendo?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Acredita que os vizinhos instalaram câmeras pra vigiá-lo e comentam sobre ele pelas paredes."
+    },
+    {
+      "texto": "Ele fala sozinho ou parece responder a vozes que mais ninguém escuta?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Sim, às vezes é visto conversando sozinho no quarto, como se estivesse respondendo a alguém."
+    },
+    {
+      "texto": "Tem histórico de trauma cranioencefálico recente?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Sem histórico de trauma cranioencefálico."
+    }
   ],
   "exameFisico": [
-    { "texto": "Avaliação do afeto (embotamento, incongruência entre fala e expressão)", "custo": 3, "relevante": true, "resposta": "Afeto embotado, pouca expressão facial mesmo ao relatar o conteúdo persecutório." },
-    { "texto": "Avaliação do curso do pensamento (associações frouxas, fala desorganizada)", "custo": 3, "relevante": true, "resposta": "Discurso com associações frouxas em alguns momentos, mas ainda compreensível." },
-    { "texto": "Exame neurológico focal (força, sensibilidade, coordenação)", "custo": 3, "relevante": false, "resposta": "Exame neurológico sem déficits focais." },
-    { "audio": {"src":"assets/ausculta-coracao-normal.mp3","legenda":"Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."}, "texto": "Ausculta cardiovascular geral", "custo": 3, "relevante": false, "resposta": "Bulhas cardíacas rítmicas, normofonéticas em 2 tempos, sem sopros." },
-    { "texto": "Avaliação de orientação têmporo-espacial e nível de consciência", "custo": 3, "relevante": true, "resposta": "Orientado em tempo e espaço, consciência preservada, sem flutuação (contra causa orgânica aguda)." }
+    {
+      "texto": "Avaliação do afeto (embotamento, incongruência entre fala e expressão)",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Afeto embotado, pouca expressão facial mesmo ao relatar o conteúdo persecutório."
+    },
+    {
+      "texto": "Avaliação do curso do pensamento (associações frouxas, fala desorganizada)",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Discurso com associações frouxas em alguns momentos, mas ainda compreensível."
+    },
+    {
+      "texto": "Exame neurológico focal (força, sensibilidade, coordenação)",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Exame neurológico sem déficits focais."
+    },
+    {
+      "audio": {
+        "src": "assets/ausculta-coracao-normal.mp3",
+        "legenda": "Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."
+      },
+      "texto": "Ausculta cardiovascular geral",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Bulhas cardíacas rítmicas, normofonéticas em 2 tempos, sem sopros."
+    },
+    {
+      "texto": "Avaliação de orientação têmporo-espacial e nível de consciência",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Orientado em tempo e espaço, consciência preservada, sem flutuação (contra causa orgânica aguda)."
+    }
   ],
   "hipoteses": [
-    { "texto": "Esquizofrenia", "correta": true },
-    { "texto": "Transtorno esquizofreniforme", "correta": false },
-    { "texto": "Transtorno psicótico induzido por substância", "correta": false },
-    { "texto": "Episódio maníaco com sintomas psicóticos (transtorno bipolar tipo I)", "correta": false },
-    { "texto": "Transtorno delirante", "correta": false },
-    { "texto": "Transtorno esquizoafetivo", "correta": false }
+    {
+      "texto": "Esquizofrenia",
+      "correta": true
+    },
+    {
+      "texto": "Transtorno esquizofreniforme",
+      "correta": false
+    },
+    {
+      "texto": "Transtorno psicótico induzido por substância",
+      "correta": false
+    },
+    {
+      "texto": "Episódio maníaco com sintomas psicóticos (transtorno bipolar tipo I)",
+      "correta": false
+    },
+    {
+      "texto": "Transtorno delirante",
+      "correta": false
+    },
+    {
+      "texto": "Transtorno esquizoafetivo",
+      "correta": false
+    }
   ],
   "exames": [
-    { "texto": "Exame toxicológico de urina", "custo": 8, "relevante": true, "resposta": "Negativo para substâncias psicoativas." },
-    { "texto": "Tomografia de crânio", "custo": 14, "relevante": true, "resposta": "Sem alterações estruturais, exclui causa orgânica intracraniana." },
-    { "texto": "TSH", "custo": 8, "relevante": true, "resposta": "Dentro da normalidade, afasta causa tireoidiana para o quadro." },
-    { "texto": "Hemograma completo", "custo": 8, "relevante": false, "resposta": "Sem alterações relevantes." }
+    {
+      "texto": "Exame toxicológico de urina",
+      "custo": 8,
+      "relevante": true,
+      "resposta": "Negativo para substâncias psicoativas."
+    },
+    {
+      "texto": "Tomografia de crânio",
+      "custo": 14,
+      "relevante": true,
+      "resposta": "Sem alterações estruturais."
+    },
+    {
+      "texto": "TSH",
+      "custo": 8,
+      "relevante": true,
+      "resposta": "Dentro da normalidade."
+    },
+    {
+      "texto": "Hemograma completo",
+      "custo": 8,
+      "relevante": false,
+      "resposta": "Sem alterações relevantes."
+    }
   ],
   "condutas": [
-    { "texto": "Iniciar antipsicótico e acompanhamento psicossocial contínuo, envolvendo a família no plano de cuidado", "correta": true },
-    { "texto": "Prescrever apenas benzodiazepínico, sem antipsicótico", "correta": false },
-    { "texto": "Internação compulsória imediata em hospital psiquiátrico, sem tentativa prévia de manejo ambulatorial", "correta": false },
-    { "texto": "Orientar a família a aguardar remissão espontânea sem tratamento", "correta": false }
+    {
+      "texto": "Iniciar antipsicótico e acompanhamento psicossocial contínuo, envolvendo a família no plano de cuidado",
+      "correta": true
+    },
+    {
+      "texto": "Prescrever apenas benzodiazepínico, sem antipsicótico",
+      "correta": false
+    },
+    {
+      "texto": "Internação compulsória imediata em hospital psiquiátrico, sem tentativa prévia de manejo ambulatorial",
+      "correta": false
+    },
+    {
+      "texto": "Orientar a família a aguardar remissão espontânea sem tratamento",
+      "correta": false
+    }
   ],
   "explicacao": "Delírios persecutórios e alucinações (sintomas positivos) associados a embotamento afetivo, isolamento social e queda de funcionamento (sintomas negativos), presentes de forma contínua por 8 meses, preenchem o critério temporal da esquizofrenia (mínimo 6 meses incluindo pródromo e fase residual). O exame toxicológico negativo e a ausência de história de mania afastam, respectivamente, psicose induzida por substância e transtorno bipolar com sintomas psicóticos. A duração de 8 meses, maior que o limite de 6 meses usado para transtorno esquizofreniforme, e a ausência de um episódio de humor completo concomitante, que descartaria transtorno esquizoafetivo, fecham o diagnóstico. Tomografia normal e TSH normal excluem causas orgânicas estruturais e endócrinas que poderiam mimetizar psicose secundária."
 }

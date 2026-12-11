@@ -111,7 +111,17 @@
       "resposta": "Sem outras lesões cutâneas visíveis no momento."
     },
     {
-      "audio": [{"src":"assets/ausculta-coracao-normal.mp3","legenda":"Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."},{"src":"assets/ausculta-pulmao-normal.mp3","legenda":"Pulmão normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). Fraiwan et al., CC BY 4.0, Mendeley Data."}], "texto": "Ausculta cardíaca e pulmonar",
+      "audio": [
+        {
+          "src": "assets/ausculta-coracao-normal.mp3",
+          "legenda": "Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."
+        },
+        {
+          "src": "assets/ausculta-pulmao-normal.mp3",
+          "legenda": "Pulmão normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). Fraiwan et al., CC BY 4.0, Mendeley Data."
+        }
+      ],
+      "texto": "Ausculta cardíaca e pulmonar",
       "custo": 3,
       "relevante": false,
       "resposta": "Bulhas cardíacas rítmicas, normofonéticas em 2 tempos, sem sopros; murmúrio vesicular presente, sem ruídos adventícios."
@@ -160,7 +170,7 @@
       "texto": "Citometria de fluxo para CD18 em leucócitos",
       "custo": 14,
       "relevante": true,
-      "resposta": "Expressão de CD18 (integrina beta-2) ausente ou muito reduzida na superfície dos neutrófilos, confirma o defeito de adesão."
+      "resposta": "Expressão de CD18 (integrina beta-2) ausente ou muito reduzida na superfície dos neutrófilos."
     },
     {
       "texto": "Dosagem de imunoglobulinas séricas",

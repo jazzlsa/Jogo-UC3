@@ -12,11 +12,36 @@
   },
   "queixa_principal": "A mãe relata: “Doutor, ele vive de sinusite e otite, quase não passa um mês sem antibiótico, e também tem diarreia direto. Ano passado ele passou muito mal numa transfusão de sangue que precisou fazer.”",
   "sinais_vitais": [
-    { "l": "PA", "v": "102/64", "u": "mmHg", "flag": false },
-    { "l": "FC", "v": "92", "u": "bpm", "flag": false },
-    { "l": "Tax", "v": "37.0", "u": "°C", "flag": false },
-    { "l": "FR", "v": "20", "u": "irpm", "flag": false },
-    { "l": "SpO₂", "v": "97", "u": "%", "flag": false }
+    {
+      "l": "PA",
+      "v": "102/64",
+      "u": "mmHg",
+      "flag": false
+    },
+    {
+      "l": "FC",
+      "v": "92",
+      "u": "bpm",
+      "flag": false
+    },
+    {
+      "l": "Tax",
+      "v": "37.0",
+      "u": "°C",
+      "flag": false
+    },
+    {
+      "l": "FR",
+      "v": "20",
+      "u": "irpm",
+      "flag": false
+    },
+    {
+      "l": "SpO₂",
+      "v": "97",
+      "u": "%",
+      "flag": false
+    }
   ],
   "burns": {
     "abertura": "Menino de 8 anos, infecção de mucosa direto e um episódio ruim numa transfusão. Esses dois detalhes juntos não são coincidência, presta atenção neles.",
@@ -29,39 +54,148 @@
     ]
   },
   "anamnese": [
-    { "texto": "Tem alergias alimentares ou histórico de doença celíaca na família?", "custo": 2, "relevante": true, "resposta": "Não tem alergias alimentares conhecidas, mas uma prima tem doença celíaca." },
-    { "texto": "Tem diarreia crônica ou recorrente também?", "custo": 2, "relevante": true, "resposta": "Sim, episódios de diarreia recorrentes há mais de um ano." },
-    { "texto": "O que exatamente aconteceu durante a transfusão de sangue do ano passado?", "custo": 2, "relevante": true, "resposta": "Teve uma reação grave, com falta de ar e queda de pressão, logo no início da transfusão." },
-    { "texto": "Desde que idade essas infecções começaram?", "custo": 2, "relevante": true, "resposta": "Começaram por volta dos 3-4 anos, não desde bebê pequeno." },
-    { "texto": "Ele está com o peso e a altura esperados pra idade?", "custo": 2, "relevante": false, "resposta": "Peso e altura estão dentro do esperado pra idade, sem déficit de crescimento." },
-    { "texto": "Tem histórico familiar de imunodeficiência conhecida?", "custo": 2, "relevante": false, "resposta": "Não há nenhum caso conhecido de imunodeficiência na família." },
-    { "texto": "Teve reação alérgica grave a picada de inseto?", "custo": 2, "relevante": false, "resposta": "Nunca teve reação alérgica grave a picada de inseto." }
+    {
+      "texto": "Tem alergias alimentares ou histórico de doença celíaca na família?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Não tem alergias alimentares conhecidas, mas uma prima tem doença celíaca."
+    },
+    {
+      "texto": "Tem diarreia crônica ou recorrente também?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Sim, episódios de diarreia recorrentes há mais de um ano."
+    },
+    {
+      "texto": "O que exatamente aconteceu durante a transfusão de sangue do ano passado?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Teve uma reação grave, com falta de ar e queda de pressão, logo no início da transfusão."
+    },
+    {
+      "texto": "Desde que idade essas infecções começaram?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Começaram por volta dos 3-4 anos, não desde bebê pequeno."
+    },
+    {
+      "texto": "Ele está com o peso e a altura esperados pra idade?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Peso e altura estão dentro do esperado pra idade, sem déficit de crescimento."
+    },
+    {
+      "texto": "Tem histórico familiar de imunodeficiência conhecida?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não há nenhum caso conhecido de imunodeficiência na família."
+    },
+    {
+      "texto": "Teve reação alérgica grave a picada de inseto?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Nunca teve reação alérgica grave a picada de inseto."
+    }
   ],
   "exameFisico": [
-    { "texto": "Avaliação de tonsilas e linfonodos", "custo": 3, "relevante": true, "resposta": "Tonsilas e linfonodos presentes e de tamanho normal para a idade." },
-    { "texto": "Pele em busca de eczema crônico", "custo": 3, "relevante": false, "resposta": "Pele sem eczema ou lesões cutâneas crônicas." },
-    { "audio": {"src":"assets/ausculta-estertores.mp3","legenda":"Estertores (gravação de exemplo, não é deste paciente). James Heilman, MD, CC BY-SA 3.0, Wikimedia Commons."}, "texto": "Ausculta pulmonar detalhada", "custo": 3, "relevante": true, "resposta": "Estertores discretos em base direita, sugestivos de processo inflamatório crônico local." },
-    { "texto": "Palpação abdominal", "custo": 3, "relevante": false, "resposta": "Abdome flácido, indolor, sem massas ou visceromegalias." }
+    {
+      "texto": "Avaliação de tonsilas e linfonodos",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Tonsilas e linfonodos presentes e de tamanho normal para a idade."
+    },
+    {
+      "texto": "Pele em busca de eczema crônico",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Pele sem eczema ou lesões cutâneas crônicas."
+    },
+    {
+      "audio": {
+        "src": "assets/ausculta-estertores.mp3",
+        "legenda": "Estertores (gravação de exemplo, não é deste paciente). James Heilman, MD, CC BY-SA 3.0, Wikimedia Commons."
+      },
+      "texto": "Ausculta pulmonar detalhada",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Estertores discretos em base direita."
+    },
+    {
+      "texto": "Palpação abdominal",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Abdome flácido, indolor, sem massas ou visceromegalias."
+    }
   ],
   "hipoteses": [
-    { "texto": "Deficiência seletiva de IgA", "correta": true },
-    { "texto": "Imunodeficiência comum variável (CVID)", "correta": false },
-    { "texto": "Agamaglobulinemia ligada ao X (doença de Bruton)", "correta": false },
-    { "texto": "Deficiência isolada de subclasses de IgG", "correta": false },
-    { "texto": "Infecção pelo HIV", "correta": false },
-    { "texto": "Asma alérgica com infecções respiratórias recorrentes", "correta": false }
+    {
+      "texto": "Deficiência seletiva de IgA",
+      "correta": true
+    },
+    {
+      "texto": "Imunodeficiência comum variável (CVID)",
+      "correta": false
+    },
+    {
+      "texto": "Agamaglobulinemia ligada ao X (doença de Bruton)",
+      "correta": false
+    },
+    {
+      "texto": "Deficiência isolada de subclasses de IgG",
+      "correta": false
+    },
+    {
+      "texto": "Infecção pelo HIV",
+      "correta": false
+    },
+    {
+      "texto": "Asma alérgica com infecções respiratórias recorrentes",
+      "correta": false
+    }
   ],
   "exames": [
-    { "texto": "Dosagem sérica de imunoglobulinas (IgA, IgG, IgM)", "custo": 12, "relevante": true, "resposta": "IgA sérica muito baixa/indetectável, com IgG e IgM dentro da normalidade." },
-    { "texto": "Contagem de linfócitos B (CD19) no sangue periférico", "custo": 12, "relevante": true, "resposta": "Linfócitos B presentes em número normal." },
-    { "texto": "Sorologia para HIV", "custo": 10, "relevante": false, "resposta": "Não reagente." },
-    { "texto": "Teste do suor (cloro)", "custo": 8, "relevante": false, "resposta": "Dentro da normalidade, afasta fibrose cística." }
+    {
+      "texto": "Dosagem sérica de imunoglobulinas (IgA, IgG, IgM)",
+      "custo": 12,
+      "relevante": true,
+      "resposta": "IgA sérica muito baixa/indetectável, com IgG e IgM dentro da normalidade."
+    },
+    {
+      "texto": "Contagem de linfócitos B (CD19) no sangue periférico",
+      "custo": 12,
+      "relevante": true,
+      "resposta": "Linfócitos B presentes em número normal."
+    },
+    {
+      "texto": "Sorologia para HIV",
+      "custo": 10,
+      "relevante": false,
+      "resposta": "Não reagente."
+    },
+    {
+      "texto": "Teste do suor (cloro)",
+      "custo": 8,
+      "relevante": false,
+      "resposta": "Dentro da normalidade."
+    }
   ],
   "condutas": [
-    { "texto": "Alertar sobre transfusão, tratar infecções e não repor IgG", "correta": true },
-    { "texto": "Iniciar reposição mensal de imunoglobulina intravenosa, como se faz nas demais imunodeficiências humorais", "correta": false },
-    { "texto": "Iniciar terapia antirretroviral empírica", "correta": false },
-    { "texto": "Encaminhar para timectomia", "correta": false }
+    {
+      "texto": "Alertar sobre transfusão, tratar infecções e não repor IgG",
+      "correta": true
+    },
+    {
+      "texto": "Iniciar reposição mensal de imunoglobulina intravenosa, como se faz nas demais imunodeficiências humorais",
+      "correta": false
+    },
+    {
+      "texto": "Iniciar terapia antirretroviral empírica",
+      "correta": false
+    },
+    {
+      "texto": "Encaminhar para timectomia",
+      "correta": false
+    }
   ],
   "explicacao": "A IgA é a imunoglobulina predominante nas secreções de mucosa (respiratória e digestiva), então sua ausência isolada explica as infecções sinusais/de ouvido e a diarreia recorrente, com IgG e IgM normais compensando parcialmente outras funções, o que também explica por que as tonsilas e linfonodos estão preservados (diferente da agamaglobulinemia de Bruton, onde há ausência quase completa de linfócitos B e de tecido linfoide). Pacientes com deficiência seletiva de IgA podem desenvolver anticorpos anti-IgA, e ao receberem hemoderivados de doadores normais (que contêm IgA), correm risco de reação anafilática grave, exatamente o episódio de transfusão relatado. Por esse mesmo motivo, e porque a reposição rotineira de imunoglobulina intravenosa contém IgA, essa reposição não é indicada de rotina nessa condição, ao contrário do que se faz na imunodeficiência comum variável ou na agamaglobulinemia de Bruton."
 }

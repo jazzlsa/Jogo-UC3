@@ -12,11 +12,36 @@
   },
   "queixa_principal": "“Doutor, ando cansando com facilidade pra subir escada, e ultimamente ando dormindo com dois travesseiros porque sinto falta de ar deitado.”",
   "sinais_vitais": [
-    { "l": "PA", "v": "168/102", "u": "mmHg", "flag": true },
-    { "l": "FC", "v": "88", "u": "bpm", "flag": false },
-    { "l": "Tax", "v": "36.6", "u": "°C", "flag": false },
-    { "l": "FR", "v": "20", "u": "irpm", "flag": true },
-    { "l": "SpO₂", "v": "96", "u": "%", "flag": false }
+    {
+      "l": "PA",
+      "v": "168/102",
+      "u": "mmHg",
+      "flag": true
+    },
+    {
+      "l": "FC",
+      "v": "88",
+      "u": "bpm",
+      "flag": false
+    },
+    {
+      "l": "Tax",
+      "v": "36.6",
+      "u": "°C",
+      "flag": false
+    },
+    {
+      "l": "FR",
+      "v": "20",
+      "u": "irpm",
+      "flag": true
+    },
+    {
+      "l": "SpO₂",
+      "v": "96",
+      "u": "%",
+      "flag": false
+    }
   ],
   "burns": {
     "abertura": "Senhor de 58 anos, pressão alta há tempos, agora com falta de ar. Antes de pensar em pulmão ou sangue, vale ouvir a história direito.",
@@ -29,39 +54,148 @@
     ]
   },
   "anamnese": [
-    { "texto": "Tem diagnóstico de doença renal crônica ou faz diálise?", "custo": 2, "relevante": false, "resposta": "Sem diagnóstico de doença renal crônica, função renal nunca alterada em exames prévios." },
-    { "texto": "Há quanto tempo tem pressão alta e como é o controle da medicação?", "custo": 2, "relevante": true, "resposta": "Hipertenso há uns 15 anos, toma losartana mas admite esquecer bastante." },
-    { "texto": "Fuma ou fumou por muitos anos?", "custo": 2, "relevante": false, "resposta": "Nunca fumou." },
-    { "texto": "Notou sangramento ou fraqueza progressiva que sugerisse anemia?", "custo": 2, "relevante": false, "resposta": "Não notou sangramento nem fraqueza fora do comum." },
-    { "texto": "Acorda à noite com falta de ar, precisando de mais travesseiros pra dormir?", "custo": 2, "relevante": true, "resposta": "Sim, passou a usar dois travesseiros e às vezes acorda ofegante." },
-    { "texto": "Perdeu peso, sente palpitação ou intolerância ao calor?", "custo": 2, "relevante": false, "resposta": "Não notou nada disso." }
+    {
+      "texto": "Tem diagnóstico de doença renal crônica ou faz diálise?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Sem diagnóstico de doença renal crônica, função renal nunca alterada em exames prévios."
+    },
+    {
+      "texto": "Há quanto tempo tem pressão alta e como é o controle da medicação?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Hipertenso há uns 15 anos, toma losartana mas admite esquecer bastante."
+    },
+    {
+      "texto": "Fuma ou fumou por muitos anos?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Nunca fumou."
+    },
+    {
+      "texto": "Notou sangramento ou fraqueza progressiva que sugerisse anemia?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não notou sangramento nem fraqueza fora do comum."
+    },
+    {
+      "texto": "Acorda à noite com falta de ar, precisando de mais travesseiros pra dormir?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Sim, passou a usar dois travesseiros e às vezes acorda ofegante."
+    },
+    {
+      "texto": "Perdeu peso, sente palpitação ou intolerância ao calor?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não notou nada disso."
+    }
   ],
   "exameFisico": [
-    { "texto": "Ausculta cardíaca: presença de quarta bulha (B4)?", "custo": 3, "relevante": true, "resposta": "B4 audível, sugestivo de ventrículo pouco complacente." },
-    { "audio": {"src":"assets/ausculta-estertores-finos.mp3","legenda":"Estertores finos em velcro (gravação de exemplo, não é deste paciente; trecho e volume ajustados). IPFeditor, CC BY-SA 3.0, Wikimedia Commons."}, "texto": "Ausculta pulmonar: estertores em bases?", "custo": 3, "relevante": true, "resposta": "Estertores finos em ambas as bases pulmonares." },
-    { "texto": "Sopro sistólico em foco aórtico irradiando pra carótidas?", "custo": 3, "relevante": false, "resposta": "Ausculta sem sopros." },
-    { "texto": "Palpação de tireoide (bócio, nódulos)?", "custo": 3, "relevante": false, "resposta": "Tireoide normal à palpação." },
-    { "texto": "Ictus cordis desviado e hiperdinâmico?", "custo": 3, "relevante": true, "resposta": "Ictus impulsivo, sem desvio lateral importante." }
+    {
+      "texto": "Ausculta cardíaca: presença de quarta bulha (B4)?",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Quarta bulha (B4) audível em foco mitral."
+    },
+    {
+      "audio": {
+        "src": "assets/ausculta-estertores-finos.mp3",
+        "legenda": "Estertores finos em velcro (gravação de exemplo, não é deste paciente; trecho e volume ajustados). IPFeditor, CC BY-SA 3.0, Wikimedia Commons."
+      },
+      "texto": "Ausculta pulmonar: estertores em bases?",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Estertores finos em ambas as bases pulmonares."
+    },
+    {
+      "texto": "Sopro sistólico em foco aórtico irradiando pra carótidas?",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Ausculta sem sopros."
+    },
+    {
+      "texto": "Palpação de tireoide (bócio, nódulos)?",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Tireoide normal à palpação."
+    },
+    {
+      "texto": "Ictus cordis desviado e hiperdinâmico?",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Ictus impulsivo, sem desvio lateral importante."
+    }
   ],
   "hipoteses": [
-    { "texto": "Cardiopatia hipertensiva com HVE", "correta": true },
-    { "texto": "DPOC descompensado", "correta": false },
-    { "texto": "Anemia grave", "correta": false },
-    { "texto": "Estenose aórtica avançada", "correta": false },
-    { "texto": "Hipertireoidismo", "correta": false },
-    { "texto": "Insuficiência renal crônica com sobrecarga de volume", "correta": false }
+    {
+      "texto": "Cardiopatia hipertensiva com HVE",
+      "correta": true
+    },
+    {
+      "texto": "DPOC descompensado",
+      "correta": false
+    },
+    {
+      "texto": "Anemia grave",
+      "correta": false
+    },
+    {
+      "texto": "Estenose aórtica avançada",
+      "correta": false
+    },
+    {
+      "texto": "Hipertireoidismo",
+      "correta": false
+    },
+    {
+      "texto": "Insuficiência renal crônica com sobrecarga de volume",
+      "correta": false
+    }
   ],
   "exames": [
-    { "texto": "Eletrocardiograma", "custo": 8, "relevante": true, "resposta": "Critérios de sobrecarga ventricular esquerda (Sokolow-Lyon positivo)." },
-    { "texto": "Ecocardiograma", "custo": 14, "relevante": true, "resposta": "Hipertrofia concêntrica do ventrículo esquerdo, função sistólica preservada, relaxamento alterado." },
-    { "texto": "Hemograma completo", "custo": 8, "relevante": false, "resposta": "Hemoglobina e demais índices normais, sem anemia." },
-    { "texto": "TSH", "custo": 8, "relevante": false, "resposta": "TSH dentro da normalidade." }
+    {
+      "texto": "Eletrocardiograma",
+      "custo": 8,
+      "relevante": true,
+      "resposta": "Critérios de sobrecarga ventricular esquerda (Sokolow-Lyon positivo)."
+    },
+    {
+      "texto": "Ecocardiograma",
+      "custo": 14,
+      "relevante": true,
+      "resposta": "Hipertrofia concêntrica do ventrículo esquerdo, função sistólica preservada, relaxamento alterado."
+    },
+    {
+      "texto": "Hemograma completo",
+      "custo": 8,
+      "relevante": false,
+      "resposta": "Hemoglobina e demais índices normais, sem anemia."
+    },
+    {
+      "texto": "TSH",
+      "custo": 8,
+      "relevante": false,
+      "resposta": "TSH dentro da normalidade."
+    }
   ],
   "condutas": [
-    { "texto": "Intensificar o anti-hipertensivo (IECA/BRA + diurético) e reforçar a adesão", "correta": true },
-    { "texto": "Iniciar broncodilatador de longa duração e corticoide inalatório, tratando a dispneia como DPOC", "correta": false },
-    { "texto": "Transfusão sanguínea empírica", "correta": false },
-    { "texto": "Apenas anti-inflamatório para controle sintomático, sem otimizar o tratamento anti-hipertensivo", "correta": false }
+    {
+      "texto": "Intensificar o anti-hipertensivo (IECA/BRA + diurético) e reforçar a adesão",
+      "correta": true
+    },
+    {
+      "texto": "Iniciar broncodilatador de longa duração e corticoide inalatório, tratando a dispneia como DPOC",
+      "correta": false
+    },
+    {
+      "texto": "Transfusão sanguínea empírica",
+      "correta": false
+    },
+    {
+      "texto": "Apenas anti-inflamatório para controle sintomático, sem otimizar o tratamento anti-hipertensivo",
+      "correta": false
+    }
   ],
   "explicacao": "A hipertensão arterial crônica e mal controlada aumenta a pós-carga (resistência que o ventrículo esquerdo precisa vencer pra ejetar sangue). Como o miócito cardíaco adulto tem capacidade de divisão muito limitada, a resposta adaptativa não é proliferar, e sim hipertrofiar: cada célula aumenta de volume, engrossando a parede ventricular (hipertrofia concêntrica). Isso mantém a função sistólica por um tempo, mas o ventrículo hipertrofiado fica mais rígido e relaxa pior (disfunção diastólica), o que explica a dispneia aos esforços, a ortopneia (dois travesseiros) e os estertores em base por congestão pulmonar. B4 reflete justamente a contração atrial contra um ventrículo pouco complacente."
 }

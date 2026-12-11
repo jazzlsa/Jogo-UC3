@@ -12,11 +12,36 @@
   },
   "queixa_principal": "Os pais relatam: “Doutora, desde bebê, qualquer pouquinho de sol já deixa a pele dela toda vermelha e com bolhas, bem mais que o esperado. E agora apareceram umas manchas escuras e um carocinho estranho no rosto dela.”",
   "sinais_vitais": [
-    { "l": "PA", "v": "98/60", "u": "mmHg", "flag": false },
-    { "l": "FC", "v": "92", "u": "bpm", "flag": false },
-    { "l": "Tax", "v": "36.5", "u": "°C", "flag": false },
-    { "l": "FR", "v": "20", "u": "irpm", "flag": false },
-    { "l": "SpO₂", "v": "98", "u": "%", "flag": false }
+    {
+      "l": "PA",
+      "v": "98/60",
+      "u": "mmHg",
+      "flag": false
+    },
+    {
+      "l": "FC",
+      "v": "92",
+      "u": "bpm",
+      "flag": false
+    },
+    {
+      "l": "Tax",
+      "v": "36.5",
+      "u": "°C",
+      "flag": false
+    },
+    {
+      "l": "FR",
+      "v": "20",
+      "u": "irpm",
+      "flag": false
+    },
+    {
+      "l": "SpO₂",
+      "v": "98",
+      "u": "%",
+      "flag": false
+    }
   ],
   "burns": {
     "abertura": "Menina de 7 anos, queimaduras solares graves desde bebê com exposição mínima ao sol, e agora múltiplas manchas de pele e uma lesão suspeita no rosto, numa idade em que isso simplesmente não deveria estar acontecendo. Pergunta se os pais são parentes entre si.",
@@ -29,40 +54,154 @@
     ]
   },
   "anamnese": [
-    { "texto": "Os pais são parentes entre si (primos, por exemplo)?", "custo": 2, "relevante": true, "resposta": "Sim, os pais são primos de primeiro grau." },
-    { "texto": "Quanto tempo de exposição ao sol já é suficiente pra causar essas queimaduras?", "custo": 2, "relevante": true, "resposta": "Minutos de exposição direta já causam vermelhidão intensa e bolhas, bem menos do que o esperado para a idade e o fototipo dela." },
-    { "texto": "Algum outro irmão ou parente próximo tem o mesmo problema de pele?", "custo": 2, "relevante": true, "resposta": "Um irmão mais velho tem o mesmo padrão de fotossensibilidade grave desde bebê." },
-    { "texto": "Ela usa alguma medicação de uso contínuo que possa causar fotossensibilidade?", "custo": 2, "relevante": false, "resposta": "Não usa nenhuma medicação de uso contínuo." },
-    { "texto": "Notou dificuldade visual ou irritação ocular frequente?", "custo": 2, "relevante": true, "resposta": "Sim, os olhos ficam irritados e avermelhados com facilidade quando exposta à luz." },
-    { "texto": "Já teve alguma infecção de pele recorrente nas lesões?", "custo": 2, "relevante": false, "resposta": "Sem infecções de pele recorrentes nas lesões." },
-    { "texto": "Notou dificuldade de aprendizado ou atraso no desenvolvimento?", "custo": 2, "relevante": false, "resposta": "Desenvolvimento neurológico normal para a idade." }
+    {
+      "texto": "Os pais são parentes entre si (primos, por exemplo)?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Sim, os pais são primos de primeiro grau."
+    },
+    {
+      "texto": "Quanto tempo de exposição ao sol já é suficiente pra causar essas queimaduras?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Minutos de exposição direta já causam vermelhidão intensa e bolhas, bem menos do que o esperado para a idade e o fototipo dela."
+    },
+    {
+      "texto": "Algum outro irmão ou parente próximo tem o mesmo problema de pele?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Um irmão mais velho tem o mesmo padrão de fotossensibilidade grave desde bebê."
+    },
+    {
+      "texto": "Ela usa alguma medicação de uso contínuo que possa causar fotossensibilidade?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não usa nenhuma medicação de uso contínuo."
+    },
+    {
+      "texto": "Notou dificuldade visual ou irritação ocular frequente?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Sim, os olhos ficam irritados e avermelhados com facilidade quando exposta à luz."
+    },
+    {
+      "texto": "Já teve alguma infecção de pele recorrente nas lesões?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Sem infecções de pele recorrentes nas lesões."
+    },
+    {
+      "texto": "Notou dificuldade de aprendizado ou atraso no desenvolvimento?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Desenvolvimento neurológico normal para a idade."
+    }
   ],
   "exameFisico": [
-    { "texto": "Inspeção da pele em áreas fotoexpostas (face, mãos, braços)", "custo": 3, "relevante": true, "resposta": "Múltiplas manchas hipercrômicas e hipocrômicas irregulares (aspecto de pele envelhecida precocemente), sardas atípicas numerosas para a idade." },
-    { "texto": "Inspeção da lesão suspeita no rosto", "custo": 3, "relevante": true, "resposta": "Lesão nodular perolada com telangiectasias, de bordas bem definidas, em área fotoexposta." },
-    { "texto": "Avaliação oftalmológica externa", "custo": 3, "relevante": true, "resposta": "Conjuntivas hiperemiadas e ressecadas, com fotofobia importante ao exame." },
-    { "texto": "Avaliação de linfonodos cervicais", "custo": 3, "relevante": false, "resposta": "Sem linfonodomegalias cervicais." },
-    { "audio": {"src":"assets/ausculta-coracao-normal.mp3","legenda":"Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."}, "texto": "Ausculta cardíaca", "custo": 3, "relevante": false, "resposta": "Bulhas cardíacas rítmicas, normofonéticas em 2 tempos, sem sopros." }
+    {
+      "texto": "Inspeção da pele em áreas fotoexpostas (face, mãos, braços)",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Múltiplas manchas hipercrômicas e hipocrômicas irregulares (aspecto de pele envelhecida precocemente), sardas atípicas numerosas para a idade."
+    },
+    {
+      "texto": "Inspeção da lesão suspeita no rosto",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Lesão nodular perolada com telangiectasias, de bordas bem definidas, em área fotoexposta."
+    },
+    {
+      "texto": "Avaliação oftalmológica externa",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Conjuntivas hiperemiadas e ressecadas, com fotofobia importante ao exame."
+    },
+    {
+      "texto": "Avaliação de linfonodos cervicais",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Sem linfonodomegalias cervicais."
+    },
+    {
+      "audio": {
+        "src": "assets/ausculta-coracao-normal.mp3",
+        "legenda": "Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."
+      },
+      "texto": "Ausculta cardíaca",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Bulhas cardíacas rítmicas, normofonéticas em 2 tempos, sem sopros."
+    }
   ],
   "hipoteses": [
-    { "texto": "Xeroderma pigmentoso", "correta": true },
-    { "texto": "Albinismo oculocutâneo", "correta": false },
-    { "texto": "Porfiria cutânea tarda", "correta": false },
-    { "texto": "Lúpus eritematoso cutâneo", "correta": false },
-    { "texto": "Síndrome de Cockayne", "correta": false },
-    { "texto": "Epidermólise bolhosa", "correta": false }
+    {
+      "texto": "Xeroderma pigmentoso",
+      "correta": true
+    },
+    {
+      "texto": "Albinismo oculocutâneo",
+      "correta": false
+    },
+    {
+      "texto": "Porfiria cutânea tarda",
+      "correta": false
+    },
+    {
+      "texto": "Lúpus eritematoso cutâneo",
+      "correta": false
+    },
+    {
+      "texto": "Síndrome de Cockayne",
+      "correta": false
+    },
+    {
+      "texto": "Epidermólise bolhosa",
+      "correta": false
+    }
   ],
   "exames": [
-    { "texto": "Teste funcional de reparo por excisão de nucleotídeos em fibroblastos cultivados, após exposição a luz ultravioleta", "custo": 18, "relevante": true, "resposta": "Capacidade de reparo do DNA muito reduzida após o dano ultravioleta, bem abaixo do esperado para uma célula normal." },
-    { "texto": "Biópsia da lesão nodular perolada do rosto", "custo": 14, "relevante": true, "resposta": "Confirma tratar-se de um carcinoma basocelular, num paciente de apenas 7 anos." },
-    { "texto": "Sequenciamento genético dos genes de reparo por excisão de nucleotídeos", "custo": 16, "relevante": true, "resposta": "Mutação bialélica identificada num dos genes dessa via de reparo, em concordância com o padrão de herança autossômico recessivo esperado (pais consanguíneos)." },
-    { "texto": "Dosagem de porfirinas urinárias", "custo": 10, "relevante": false, "resposta": "Normal, afastando porfiria cutânea tarda." }
+    {
+      "texto": "Teste funcional de reparo por excisão de nucleotídeos em fibroblastos cultivados, após exposição a luz ultravioleta",
+      "custo": 18,
+      "relevante": true,
+      "resposta": "Capacidade de reparo do DNA muito reduzida após o dano ultravioleta, bem abaixo do esperado para uma célula normal."
+    },
+    {
+      "texto": "Biópsia da lesão nodular perolada do rosto",
+      "custo": 14,
+      "relevante": true,
+      "resposta": "Proliferação de células basaloides com paliçada periférica e fendas de retração."
+    },
+    {
+      "texto": "Sequenciamento genético dos genes de reparo por excisão de nucleotídeos",
+      "custo": 16,
+      "relevante": true,
+      "resposta": "Mutação bialélica identificada num dos genes dessa via de reparo, em concordância com o padrão de herança autossômico recessivo esperado (pais consanguíneos)."
+    },
+    {
+      "texto": "Dosagem de porfirinas urinárias",
+      "custo": 10,
+      "relevante": false,
+      "resposta": "Porfirinas urinárias dentro da faixa normal."
+    }
   ],
   "condutas": [
-    { "texto": "Fotoproteção rigorosa, vigilância de pele e olhos e aconselhamento genético", "correta": true },
-    { "texto": "Excisar a lesão facial e dar alta após a cicatrização, sem medidas adicionais de fotoproteção", "correta": false },
-    { "texto": "Suplementar vitamina D e reavaliar as manchas em seis meses, tratando como fotossensibilidade carencial", "correta": false },
-    { "texto": "Investigar apenas causa infecciosa para as manchas de pele", "correta": false }
+    {
+      "texto": "Fotoproteção rigorosa, vigilância de pele e olhos e aconselhamento genético",
+      "correta": true
+    },
+    {
+      "texto": "Excisar a lesão facial e dar alta após a cicatrização, sem medidas adicionais de fotoproteção",
+      "correta": false
+    },
+    {
+      "texto": "Suplementar vitamina D e reavaliar as manchas em seis meses, tratando como fotossensibilidade carencial",
+      "correta": false
+    },
+    {
+      "texto": "Investigar apenas causa infecciosa para as manchas de pele",
+      "correta": false
+    }
   ],
   "explicacao": "O xeroderma pigmentoso é uma doença autossômica recessiva causada por mutação bialélica num dos genes responsáveis pelo reparo por excisão de nucleotídeos, a via especializada em remover o dano ao DNA causado pela radiação ultravioleta antes da próxima duplicação celular. Sem essa via funcionando, o dano ultravioleta se acumula sem correção a cada exposição solar, mesmo mínima, explicando tanto as queimaduras solares desproporcionalmente graves desde bebê quanto o acúmulo acelerado de mutações que leva ao surgimento de múltiplos cânceres de pele (basocelular, espinocelular e melanoma) numa idade extremamente precoce, muito antes do esperado pela população geral. O acometimento ocular (fotofobia, conjuntivas ressecadas, maior risco de neoplasias conjuntivais) e o padrão familiar consistente com herança recessiva (pais consanguíneos, irmão também afetado) reforçam o diagnóstico, confirmado pelo teste funcional de reparo reduzido e pela identificação da mutação genética específica. Como não existe cura para o defeito genético em si, o manejo depende inteiramente de evitar a exposição que desencadeia o dano e de detectar e remover precocemente qualquer lesão maligna que surja."
 }

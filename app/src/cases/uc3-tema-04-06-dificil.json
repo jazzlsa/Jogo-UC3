@@ -78,7 +78,12 @@
       "relevante": false,
       "resposta": "Nunca passou por nenhuma cirurgia na vida."
     },
-    { "texto": "Notou febre associada à dor abdominal?", "custo": 2, "relevante": false, "resposta": "Sem febre associada." }
+    {
+      "texto": "Notou febre associada à dor abdominal?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Sem febre associada."
+    }
   ],
   "exameFisico": [
     {
@@ -88,7 +93,11 @@
       "resposta": "Abdome francamente distendido, assimétrico e com hipertimpanismo generalizado."
     },
     {
-      "audio": {"src":"assets/ausculta-intestino-obstrucao.mp3","legenda":"Ruídos intestinais metálicos (gravação de exemplo, não é deste paciente; trecho e volume ajustados). James Heilman, MD, CC BY-SA 3.0, Wikimedia Commons."}, "texto": "Ausculta de ruídos hidroaéreos",
+      "audio": {
+        "src": "assets/ausculta-intestino-obstrucao.mp3",
+        "legenda": "Ruídos intestinais metálicos (gravação de exemplo, não é deste paciente; trecho e volume ajustados). James Heilman, MD, CC BY-SA 3.0, Wikimedia Commons."
+      },
+      "texto": "Ausculta de ruídos hidroaéreos",
       "custo": 3,
       "relevante": true,
       "resposta": "Ruídos aumentados, com timbre metálico frequente."
@@ -106,7 +115,11 @@
       "resposta": "Ausência de hérnias palpáveis, canais livres."
     },
     {
-      "audio": {"src":"assets/ausculta-coracao-normal.mp3","legenda":"Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."}, "texto": "Ausculta cardíaca",
+      "audio": {
+        "src": "assets/ausculta-coracao-normal.mp3",
+        "legenda": "Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."
+      },
+      "texto": "Ausculta cardíaca",
       "custo": 3,
       "relevante": false,
       "resposta": "Bulhas cardíacas rítmicas, normofonéticas em 2 tempos, sem sopros."
@@ -157,7 +170,7 @@
       "texto": "Tomografia computadorizada de abdome e pelve",
       "custo": 25,
       "relevante": false,
-      "resposta": "Confirma a torção do cólon sigmóide com sinal do redemoinho no mesocólon, porém é um exame redundante e de custo muito elevado frente ao achado clássico da radiografia simples."
+      "resposta": "Alça sigmoide muito dilatada, com sinal do redemoinho no mesocólon."
     }
   ],
   "condutas": [

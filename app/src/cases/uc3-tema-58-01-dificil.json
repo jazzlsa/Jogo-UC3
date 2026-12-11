@@ -12,11 +12,36 @@
   },
   "queixa_principal": "“Doutor, comecei o remédio pra gripe certinho há cinco dias, tomei tudo direitinho, mas em vez de melhorar eu só fui piorando, a febre não passa e a falta de ar aumentou.”",
   "sinais_vitais": [
-    { "l": "PA", "v": "126/78", "u": "mmHg", "flag": false },
-    { "l": "FC", "v": "102", "u": "bpm", "flag": true },
-    { "l": "Tax", "v": "38.7", "u": "°C", "flag": true },
-    { "l": "FR", "v": "24", "u": "irpm", "flag": true },
-    { "l": "SpO₂", "v": "93", "u": "%", "flag": true }
+    {
+      "l": "PA",
+      "v": "126/78",
+      "u": "mmHg",
+      "flag": false
+    },
+    {
+      "l": "FC",
+      "v": "102",
+      "u": "bpm",
+      "flag": true
+    },
+    {
+      "l": "Tax",
+      "v": "38.7",
+      "u": "°C",
+      "flag": true
+    },
+    {
+      "l": "FR",
+      "v": "24",
+      "u": "irpm",
+      "flag": true
+    },
+    {
+      "l": "SpO₂",
+      "v": "93",
+      "u": "%",
+      "flag": true
+    }
   ],
   "burns": {
     "abertura": "Senhor de 68 anos, começou o antiviral pra gripe certinho há cinco dias e só piorou, nunca melhorou nem um pouco. Presta atenção nesse detalhe: nunca melhorou, não é uma piora depois de melhora.",
@@ -29,39 +54,148 @@
     ]
   },
   "anamnese": [
-    { "texto": "Teve perda de olfato e paladar junto com os sintomas atuais?", "custo": 2, "relevante": false, "resposta": "Sem perda de olfato ou paladar." },
-    { "texto": "Tem histórico de refluxo ou alergia que pudesse explicar reação ao remédio?", "custo": 2, "relevante": false, "resposta": "Sem histórico de refluxo ou alergia medicamentosa conhecida." },
-    { "texto": "Ele tomou o antiviral certinho, sem esquecer nenhuma dose?", "custo": 2, "relevante": true, "resposta": "A família confirma que tomou todas as doses no horário certo." },
-    { "texto": "Em algum momento ele chegou a melhorar antes de piorar de novo, ou só piorou direto?", "custo": 2, "relevante": true, "resposta": "Nunca melhorou nem um pouco, foi uma piora contínua desde o início." },
-    { "texto": "O escarro mudou de aspecto, ficou purulento ou esverdeado?", "custo": 2, "relevante": true, "resposta": "O escarro continua claro, sem mudança de aspecto." },
-    { "texto": "Teve contato com outras pessoas doentes recentemente, além do contato inicial que causou a gripe?", "custo": 2, "relevante": false, "resposta": "Não teve nenhum contato novo além do inicial." },
-    { "texto": "Já teve febre e falta de ar controladas em algum momento desde o início do quadro?", "custo": 2, "relevante": false, "resposta": "Não, os sintomas se mantiveram presentes o tempo todo." }
+    {
+      "texto": "Teve perda de olfato e paladar junto com os sintomas atuais?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Sem perda de olfato ou paladar."
+    },
+    {
+      "texto": "Tem histórico de refluxo ou alergia que pudesse explicar reação ao remédio?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Sem histórico de refluxo ou alergia medicamentosa conhecida."
+    },
+    {
+      "texto": "Ele tomou o antiviral certinho, sem esquecer nenhuma dose?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "A família diz que ele tomou todas as doses no horário certo."
+    },
+    {
+      "texto": "Em algum momento ele chegou a melhorar antes de piorar de novo, ou só piorou direto?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Nunca melhorou nem um pouco, foi uma piora contínua desde o início."
+    },
+    {
+      "texto": "O escarro mudou de aspecto, ficou purulento ou esverdeado?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "O escarro continua claro, sem mudança de aspecto."
+    },
+    {
+      "texto": "Teve contato com outras pessoas doentes recentemente, além do contato inicial que causou a gripe?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não teve nenhum contato novo além do inicial."
+    },
+    {
+      "texto": "Já teve febre e falta de ar controladas em algum momento desde o início do quadro?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não, os sintomas se mantiveram presentes o tempo todo."
+    }
   ],
   "exameFisico": [
-    { "audio": {"src":"assets/ausculta-estertores.mp3","legenda":"Estertores (gravação de exemplo, não é deste paciente). James Heilman, MD, CC BY-SA 3.0, Wikimedia Commons."}, "texto": "Ausculta pulmonar comparativa detalhada", "custo": 3, "relevante": true, "resposta": "Estertores difusos bilaterais, sem uma área de consolidação localizada nova." },
-    { "texto": "Avaliação do padrão de febre (contínua ou em dois picos)", "custo": 3, "relevante": true, "resposta": "Febre contínua desde o início, sem um padrão de melhora seguida de novo pico." },
-    { "texto": "Avaliação de perfusão e sinais de sepse", "custo": 3, "relevante": false, "resposta": "Perfusão periférica preservada, sem sinais de choque." },
-    { "texto": "Avaliação de icterícia", "custo": 3, "relevante": false, "resposta": "Ausente." }
+    {
+      "audio": {
+        "src": "assets/ausculta-estertores.mp3",
+        "legenda": "Estertores (gravação de exemplo, não é deste paciente). James Heilman, MD, CC BY-SA 3.0, Wikimedia Commons."
+      },
+      "texto": "Ausculta pulmonar comparativa detalhada",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Estertores difusos bilaterais, sem uma área de consolidação localizada nova."
+    },
+    {
+      "texto": "Avaliação do padrão de febre (contínua ou em dois picos)",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Febre contínua desde o início, sem um padrão de melhora seguida de novo pico."
+    },
+    {
+      "texto": "Avaliação de perfusão e sinais de sepse",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Perfusão periférica preservada, sem sinais de choque."
+    },
+    {
+      "texto": "Avaliação de icterícia",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Ausente."
+    }
   ],
   "hipoteses": [
-    { "texto": "Influenza por cepa resistente ao oseltamivir", "correta": true },
-    { "texto": "Pneumonia bacteriana secundária (superinfecção)", "correta": false },
-    { "texto": "COVID-19 concomitante", "correta": false },
-    { "texto": "Falha de adesão ao tratamento antiviral", "correta": false },
-    { "texto": "Outra infecção viral respiratória concomitante", "correta": false },
-    { "texto": "Reação adversa medicamentosa ao oseltamivir", "correta": false }
+    {
+      "texto": "Influenza por cepa resistente ao oseltamivir",
+      "correta": true
+    },
+    {
+      "texto": "Pneumonia bacteriana secundária (superinfecção)",
+      "correta": false
+    },
+    {
+      "texto": "COVID-19 concomitante",
+      "correta": false
+    },
+    {
+      "texto": "Falha de adesão ao tratamento antiviral",
+      "correta": false
+    },
+    {
+      "texto": "Outra infecção viral respiratória concomitante",
+      "correta": false
+    },
+    {
+      "texto": "Reação adversa medicamentosa ao oseltamivir",
+      "correta": false
+    }
   ],
   "exames": [
-    { "texto": "PCR para influenza com carga viral", "custo": 14, "relevante": true, "resposta": "Persistentemente positivo, sem a queda esperada de carga viral após alguns dias de tratamento." },
-    { "texto": "Genotipagem da neuraminidase viral", "custo": 16, "relevante": true, "resposta": "Identificada mutação (H275Y) conferindo resistência ao oseltamivir." },
-    { "texto": "Radiografia de tórax", "custo": 10, "relevante": true, "resposta": "Infiltrado difuso bilateral, sem consolidação focal nova sugestiva de pneumonia bacteriana." },
-    { "texto": "Procalcitonina sérica", "custo": 10, "relevante": true, "resposta": "Não elevada, tornando infecção bacteriana secundária menos provável." }
+    {
+      "texto": "PCR para influenza com carga viral",
+      "custo": 14,
+      "relevante": true,
+      "resposta": "Persistentemente positivo, sem a queda esperada de carga viral após alguns dias de tratamento."
+    },
+    {
+      "texto": "Genotipagem da neuraminidase viral",
+      "custo": 16,
+      "relevante": true,
+      "resposta": "Identificada mutação (H275Y) conferindo resistência ao oseltamivir."
+    },
+    {
+      "texto": "Radiografia de tórax",
+      "custo": 10,
+      "relevante": true,
+      "resposta": "Infiltrado difuso bilateral."
+    },
+    {
+      "texto": "Procalcitonina sérica",
+      "custo": 10,
+      "relevante": true,
+      "resposta": "Não elevada, tornando infecção bacteriana secundária menos provável."
+    }
   ],
   "condutas": [
-    { "texto": "Trocar por antiviral de outro mecanismo (baloxavir) e manter o suporte", "correta": true },
-    { "texto": "Dobrar a dose do oseltamivir e estender o tratamento por mais dez dias", "correta": false },
-    { "texto": "Iniciar antibiótico empírico de amplo espectro sem indicação clara de infecção bacteriana", "correta": false },
-    { "texto": "Suspender qualquer tratamento antiviral, aguardando resolução espontânea", "correta": false }
+    {
+      "texto": "Trocar por antiviral de outro mecanismo (baloxavir) e manter o suporte",
+      "correta": true
+    },
+    {
+      "texto": "Dobrar a dose do oseltamivir e estender o tratamento por mais dez dias",
+      "correta": false
+    },
+    {
+      "texto": "Iniciar antibiótico empírico de amplo espectro sem indicação clara de infecção bacteriana",
+      "correta": false
+    },
+    {
+      "texto": "Suspender qualquer tratamento antiviral, aguardando resolução espontânea",
+      "correta": false
+    }
   ],
   "explicacao": "A RNA polimerase dependente de RNA do vírus influenza não possui atividade de revisão (proofreading), gerando uma taxa de mutação muito alta a cada ciclo replicativo, uma característica geral de vírus RNA. Isso permite que, mesmo durante um único curso de tratamento, uma variante com mutação na neuraminidase (como a H275Y) surja e seja selecionada pela pressão do próprio antiviral, tornando o vírus resistente ao oseltamivir. A ausência de qualquer melhora inicial (diferente do padrão bifásico clássico de uma superinfecção bacteriana, que melhora e piora de novo), a ausência de consolidação focal nova na radiografia e a procalcitonina não elevada tornam pneumonia bacteriana secundária menos provável, enquanto a carga viral persistentemente alta e a mutação confirmada na neuraminidase fecham o diagnóstico de resistência antiviral, exigindo a troca para um agente com mecanismo de ação diferente."
 }

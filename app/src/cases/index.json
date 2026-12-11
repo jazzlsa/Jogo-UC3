@@ -397,7 +397,8 @@
     "dificuldade": "dificil",
     "area": "Infectologia",
     "prova": "P2",
-    "arquivo": "uc3-tema-26-01-dificil.json"
+    "arquivo": "uc3-tema-26-01-dificil.json",
+    "lugar": "icb"
   },
   {
     "id": "uc3-tema-27-01-dificil",
@@ -405,7 +406,8 @@
     "dificuldade": "dificil",
     "area": "Infectologia",
     "prova": "P2",
-    "arquivo": "uc3-tema-27-01-dificil.json"
+    "arquivo": "uc3-tema-27-01-dificil.json",
+    "lugar": "icb"
   },
   {
     "id": "uc3-tema-29-01-dificil",
@@ -414,7 +416,8 @@
     "area": "Infectologia",
     "prova": "P2",
     "arquivo": "uc3-tema-29-01-dificil.json",
-    "pediatrico": true
+    "pediatrico": true,
+    "lugar": "icb"
   },
   {
     "id": "uc3-tema-30-01-dificil",
@@ -422,7 +425,8 @@
     "dificuldade": "dificil",
     "area": "Infectologia",
     "prova": "P2",
-    "arquivo": "uc3-tema-30-01-dificil.json"
+    "arquivo": "uc3-tema-30-01-dificil.json",
+    "lugar": "icb"
   },
   {
     "id": "uc3-tema-31-01-dificil",
@@ -438,7 +442,8 @@
     "dificuldade": "dificil",
     "area": "Infectologia",
     "prova": "P2",
-    "arquivo": "uc3-tema-32-01-dificil.json"
+    "arquivo": "uc3-tema-32-01-dificil.json",
+    "lugar": "icb"
   },
   {
     "id": "uc3-tema-33-01-dificil",
@@ -454,7 +459,8 @@
     "dificuldade": "dificil",
     "area": "Infectologia",
     "prova": "P2",
-    "arquivo": "uc3-tema-34-01-dificil.json"
+    "arquivo": "uc3-tema-34-01-dificil.json",
+    "lugar": "icb"
   },
   {
     "id": "uc3-tema-35-01-dificil",
@@ -462,7 +468,8 @@
     "dificuldade": "dificil",
     "area": "Infectologia",
     "prova": "P2",
-    "arquivo": "uc3-tema-35-01-dificil.json"
+    "arquivo": "uc3-tema-35-01-dificil.json",
+    "lugar": "icb"
   },
   {
     "id": "uc3-tema-37-01-medio",
@@ -494,7 +501,8 @@
     "dificuldade": "dificil",
     "area": "Infectologia",
     "prova": "P2",
-    "arquivo": "uc3-tema-40-01-dificil.json"
+    "arquivo": "uc3-tema-40-01-dificil.json",
+    "lugar": "icb"
   },
   {
     "id": "uc3-tema-41-01-dificil",
@@ -510,7 +518,8 @@
     "dificuldade": "dificil",
     "area": "Infectologia",
     "prova": "P2",
-    "arquivo": "uc3-tema-42-01-dificil.json"
+    "arquivo": "uc3-tema-42-01-dificil.json",
+    "lugar": "icb"
   },
   {
     "id": "uc3-tema-43-01-dificil",
@@ -518,7 +527,8 @@
     "dificuldade": "dificil",
     "area": "Infectologia",
     "prova": "P3",
-    "arquivo": "uc3-tema-43-01-dificil.json"
+    "arquivo": "uc3-tema-43-01-dificil.json",
+    "lugar": "icb"
   },
   {
     "id": "uc3-tema-44-01-medio",
@@ -526,7 +536,8 @@
     "dificuldade": "medio",
     "area": "Infectologia",
     "prova": "P3",
-    "arquivo": "uc3-tema-44-01-medio.json"
+    "arquivo": "uc3-tema-44-01-medio.json",
+    "lugar": "icb"
   },
   {
     "id": "uc3-tema-45-01-dificil",
@@ -558,7 +569,8 @@
     "dificuldade": "medio",
     "area": "Infectologia",
     "prova": "P3",
-    "arquivo": "uc3-tema-48-01-medio.json"
+    "arquivo": "uc3-tema-48-01-medio.json",
+    "lugar": "icb"
   },
   {
     "id": "uc3-tema-49-01-dificil",
@@ -575,7 +587,8 @@
     "dificuldade": "dificil",
     "area": "Infectologia",
     "prova": "P3",
-    "arquivo": "uc3-tema-50-01-dificil.json"
+    "arquivo": "uc3-tema-50-01-dificil.json",
+    "lugar": "icb"
   },
   {
     "id": "uc3-tema-51-01-dificil",
@@ -601,7 +614,8 @@
     "area": "Infectologia",
     "prova": "P3",
     "arquivo": "uc3-tema-53-01-dificil.json",
-    "pediatrico": true
+    "pediatrico": true,
+    "lugar": "icb"
   },
   {
     "id": "uc3-tema-54-01-dificil",
@@ -625,7 +639,8 @@
     "dificuldade": "dificil",
     "area": "Infectologia",
     "prova": "P3",
-    "arquivo": "uc3-tema-57-01-dificil.json"
+    "arquivo": "uc3-tema-57-01-dificil.json",
+    "lugar": "icb"
   },
   {
     "id": "uc3-tema-58-01-dificil",
@@ -633,7 +648,8 @@
     "dificuldade": "dificil",
     "area": "Infectologia",
     "prova": "P3",
-    "arquivo": "uc3-tema-58-01-dificil.json"
+    "arquivo": "uc3-tema-58-01-dificil.json",
+    "lugar": "icb"
   },
   {
     "id": "uc3-tema-59-01-dificil",
@@ -642,7 +658,8 @@
     "area": "Neurologia",
     "prova": "P3",
     "arquivo": "uc3-tema-59-01-dificil.json",
-    "pediatrico": true
+    "pediatrico": true,
+    "lugar": "icb"
   },
   {
     "id": "uc3-tema-60-01-dificil",
@@ -651,7 +668,8 @@
     "area": "Infectologia",
     "prova": "P3",
     "arquivo": "uc3-tema-60-01-dificil.json",
-    "pediatrico": true
+    "pediatrico": true,
+    "lugar": "icb"
   },
   {
     "id": "uc3-tema-61-01-dificil",
@@ -660,7 +678,8 @@
     "area": "Infectologia",
     "prova": "P3",
     "arquivo": "uc3-tema-61-01-dificil.json",
-    "pediatrico": true
+    "pediatrico": true,
+    "lugar": "icb"
   },
   {
     "id": "uc3-tema-62-01-dificil",
@@ -676,7 +695,8 @@
     "dificuldade": "dificil",
     "area": "Infectologia",
     "prova": "P3",
-    "arquivo": "uc3-tema-63-01-dificil.json"
+    "arquivo": "uc3-tema-63-01-dificil.json",
+    "lugar": "icb"
   },
   {
     "id": "uc3-tema-64-01-dificil",
@@ -717,7 +737,8 @@
     "area": "Infectologia",
     "prova": "P3",
     "arquivo": "uc3-tema-68-01-dificil.json",
-    "pediatrico": true
+    "pediatrico": true,
+    "lugar": "icb"
   },
   {
     "id": "uc3-tema-69-01-dificil",

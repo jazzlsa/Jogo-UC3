@@ -118,7 +118,7 @@
       "texto": "Ausculta pulmonar",
       "custo": 3,
       "relevante": true,
-      "resposta": "Ausculta pulmonar praticamente normal, sem estertores ou sibilos localizados, achado que não exclui o diagnóstico."
+      "resposta": "Ausculta pulmonar praticamente normal, sem estertores ou sibilos localizados."
     },
     {
       "texto": "Avaliação de pulsos em quatro membros (assimetria)",
@@ -174,7 +174,7 @@
       "texto": "Angiotomografia de tórax",
       "custo": 18,
       "relevante": true,
-      "resposta": "Falha de enchimento em ramo da artéria pulmonar direita, compatível com êmbolo.",
+      "resposta": "Falha de enchimento em ramo da artéria pulmonar direita.",
       "imagem": [
         {
           "src": "assets/livre-embolia.jpg",
@@ -192,7 +192,7 @@
       "texto": "Gasometria arterial",
       "custo": 12,
       "relevante": true,
-      "resposta": "Hipoxemia com alcalose respiratória, compatível com hiperventilação por hipóxia."
+      "resposta": "Hipoxemia com alcalose respiratória."
     }
   ],
   "condutas": [

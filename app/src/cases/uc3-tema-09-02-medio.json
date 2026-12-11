@@ -112,7 +112,7 @@
       },
       "custo": 3,
       "relevante": true,
-      "resposta": "Estertores crepitantes finos em bases pulmonares, sugerindo congestão inicial."
+      "resposta": "Estertores crepitantes finos em bases pulmonares."
     },
     {
       "texto": "Palpação abdominal",
@@ -154,13 +154,13 @@
       "texto": "Eletrocardiograma de 12 derivações",
       "custo": 10,
       "relevante": true,
-      "resposta": "Supradesnivelamento do segmento ST em parede anterior (V1-V4), compatível com oclusão de artéria descendente anterior."
+      "resposta": "Supradesnivelamento do segmento ST em parede anterior (V1-V4)."
     },
     {
       "texto": "Troponina de alta sensibilidade",
       "custo": 10,
       "relevante": true,
-      "resposta": "Elevada e em ascensão na segunda dosagem, confirmando necrose miocárdica em curso."
+      "resposta": "Elevada e em ascensão na segunda dosagem."
     },
     {
       "texto": "Radiografia de tórax",

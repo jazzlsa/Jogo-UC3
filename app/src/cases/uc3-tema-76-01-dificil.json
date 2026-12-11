@@ -12,11 +12,36 @@
   },
   "queixa_principal": "A mãe relata: “Doutor, em algumas fotos com flash, o olho dele aparece com um reflexo branco estranho, tipo olho de gato, e reparei que ele também está vesgo.”",
   "sinais_vitais": [
-    { "l": "PA", "v": "90/56", "u": "mmHg", "flag": false },
-    { "l": "FC", "v": "110", "u": "bpm", "flag": false },
-    { "l": "Tax", "v": "36.6", "u": "°C", "flag": false },
-    { "l": "FR", "v": "24", "u": "irpm", "flag": false },
-    { "l": "SpO₂", "v": "98", "u": "%", "flag": false }
+    {
+      "l": "PA",
+      "v": "90/56",
+      "u": "mmHg",
+      "flag": false
+    },
+    {
+      "l": "FC",
+      "v": "110",
+      "u": "bpm",
+      "flag": false
+    },
+    {
+      "l": "Tax",
+      "v": "36.6",
+      "u": "°C",
+      "flag": false
+    },
+    {
+      "l": "FR",
+      "v": "24",
+      "u": "irpm",
+      "flag": false
+    },
+    {
+      "l": "SpO₂",
+      "v": "98",
+      "u": "%",
+      "flag": false
+    }
   ],
   "burns": {
     "abertura": "Bebê de 1 ano, reflexo branco esquisito no olho nas fotos e um estrabismo novo. Antes de pensar só em catarata, pergunta se alguém da família já teve algo parecido quando criança.",
@@ -29,38 +54,142 @@
     ]
   },
   "anamnese": [
-    { "texto": "Alguém da família já teve algum problema parecido no olho quando criança?", "custo": 2, "relevante": true, "resposta": "O pai contou que teve um tumor no olho quando era bebê e precisou remover um dos olhos." },
-    { "texto": "Como exatamente é esse reflexo branco, aparece nos dois olhos ou só em um?", "custo": 2, "relevante": true, "resposta": "A mãe já notou esse reflexo estranho nos dois olhos em fotos diferentes." },
-    { "texto": "Ele nasceu muito prematuro e precisou de oxigênio por tempo prolongado?", "custo": 2, "relevante": false, "resposta": "Nasceu a termo, sem necessidade de oxigenoterapia prolongada." },
-    { "texto": "Teve contato com terra contaminada por fezes de cão ou gato?", "custo": 2, "relevante": false, "resposta": "Sem exposição conhecida a terra contaminada por fezes de animais." },
-    { "texto": "Desde quando notaram esse estrabismo?", "custo": 2, "relevante": true, "resposta": "Notaram há cerca de um mês, é uma coisa nova." },
-    { "texto": "A criança teve alguma infecção ocular recente?", "custo": 2, "relevante": false, "resposta": "Sem infecção ocular recente." }
+    {
+      "texto": "Alguém da família já teve algum problema parecido no olho quando criança?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "O pai contou que teve um tumor no olho quando era bebê e precisou remover um dos olhos."
+    },
+    {
+      "texto": "Como exatamente é esse reflexo branco, aparece nos dois olhos ou só em um?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "A mãe já notou esse reflexo estranho nos dois olhos em fotos diferentes."
+    },
+    {
+      "texto": "Ele nasceu muito prematuro e precisou de oxigênio por tempo prolongado?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Nasceu a termo, sem necessidade de oxigenoterapia prolongada."
+    },
+    {
+      "texto": "Teve contato com terra contaminada por fezes de cão ou gato?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Sem exposição conhecida a terra contaminada por fezes de animais."
+    },
+    {
+      "texto": "Desde quando notaram esse estrabismo?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Notaram há cerca de um mês, é uma coisa nova."
+    },
+    {
+      "texto": "A criança teve alguma infecção ocular recente?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Sem infecção ocular recente."
+    }
   ],
   "exameFisico": [
-    { "texto": "Fundo de olho sob boa iluminação (avaliação de leucocoria)", "custo": 3, "relevante": true, "resposta": "Reflexo pupilar esbranquiçado presente nos dois olhos." },
-    { "texto": "Avaliação de alinhamento ocular (estrabismo)", "custo": 3, "relevante": true, "resposta": "Estrabismo convergente do olho direito." },
-    { "texto": "Avaliação de opacidade do cristalino à luz direta", "custo": 3, "relevante": false, "resposta": "Cristalino transparente, sem opacidade compatível com catarata." },
-    { "audio": {"src":"assets/ausculta-coracao-normal.mp3","legenda":"Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."}, "texto": "Ausculta cardíaca", "custo": 3, "relevante": false, "resposta": "Bulhas cardíacas rítmicas, normofonéticas em 2 tempos, sem sopros." }
+    {
+      "texto": "Fundo de olho sob boa iluminação (avaliação de leucocoria)",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Reflexo pupilar esbranquiçado presente nos dois olhos."
+    },
+    {
+      "texto": "Avaliação de alinhamento ocular (estrabismo)",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Estrabismo convergente do olho direito."
+    },
+    {
+      "texto": "Avaliação de opacidade do cristalino à luz direta",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Cristalino transparente."
+    },
+    {
+      "audio": {
+        "src": "assets/ausculta-coracao-normal.mp3",
+        "legenda": "Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."
+      },
+      "texto": "Ausculta cardíaca",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Bulhas cardíacas rítmicas, normofonéticas em 2 tempos, sem sopros."
+    }
   ],
   "hipoteses": [
-    { "texto": "Retinoblastoma bilateral hereditário", "correta": true },
-    { "texto": "Catarata congênita", "correta": false },
-    { "texto": "Toxocaríase ocular", "correta": false },
-    { "texto": "Doença de Coats", "correta": false },
-    { "texto": "Persistência de vasculatura fetal primária", "correta": false },
-    { "texto": "Retinopatia da prematuridade", "correta": false }
+    {
+      "texto": "Retinoblastoma bilateral hereditário",
+      "correta": true
+    },
+    {
+      "texto": "Catarata congênita",
+      "correta": false
+    },
+    {
+      "texto": "Toxocaríase ocular",
+      "correta": false
+    },
+    {
+      "texto": "Doença de Coats",
+      "correta": false
+    },
+    {
+      "texto": "Persistência de vasculatura fetal primária",
+      "correta": false
+    },
+    {
+      "texto": "Retinopatia da prematuridade",
+      "correta": false
+    }
   ],
   "exames": [
-    { "texto": "Exame de fundo de olho sob anestesia", "custo": 16, "relevante": true, "resposta": "Massas retinianas esbranquiçadas e calcificadas, bilaterais." },
-    { "texto": "Ressonância magnética de órbitas e crânio", "custo": 16, "relevante": true, "resposta": "Confirma as lesões retinianas bilaterais, sem lesão pineal associada (afastando retinoblastoma trilateral)." },
-    { "texto": "Teste genético para mutação germinativa no gene RB1", "custo": 18, "relevante": true, "resposta": "Mutação germinativa identificada no gene RB1." },
-    { "texto": "Sorologia para Toxocara", "custo": 10, "relevante": true, "resposta": "Negativa." }
+    {
+      "texto": "Exame de fundo de olho sob anestesia",
+      "custo": 16,
+      "relevante": true,
+      "resposta": "Massas retinianas esbranquiçadas e calcificadas, bilaterais."
+    },
+    {
+      "texto": "Ressonância magnética de órbitas e crânio",
+      "custo": 16,
+      "relevante": true,
+      "resposta": "Lesões retinianas bilaterais, sem lesão na região pineal."
+    },
+    {
+      "texto": "Teste genético para mutação germinativa no gene RB1",
+      "custo": 18,
+      "relevante": true,
+      "resposta": "Mutação germinativa identificada no gene RB1."
+    },
+    {
+      "texto": "Sorologia para Toxocara",
+      "custo": 10,
+      "relevante": true,
+      "resposta": "Negativa."
+    }
   ],
   "condutas": [
-    { "texto": "Oncologia pediátrica e ocular, aconselhamento genético e rastreio dos irmãos", "correta": true },
-    { "texto": "Programar facectomia com implante de lente intraocular, tratando o reflexo branco como catarata", "correta": false },
-    { "texto": "Iniciar antiparasitário para toxocaríase sem confirmação", "correta": false },
-    { "texto": "Apenas observação, sem encaminhamento oncológico", "correta": false }
+    {
+      "texto": "Oncologia pediátrica e ocular, aconselhamento genético e rastreio dos irmãos",
+      "correta": true
+    },
+    {
+      "texto": "Programar facectomia com implante de lente intraocular, tratando o reflexo branco como catarata",
+      "correta": false
+    },
+    {
+      "texto": "Iniciar antiparasitário para toxocaríase sem confirmação",
+      "correta": false
+    },
+    {
+      "texto": "Apenas observação, sem encaminhamento oncológico",
+      "correta": false
+    }
   ],
   "explicacao": "O gene RB1 é um supressor tumoral clássico que funciona como freio do ciclo celular; segundo a hipótese dos dois eventos de Knudson, é necessária a perda funcional das duas cópias do gene numa mesma célula para o controle ser perdido e o tumor se formar. Na forma hereditária, o paciente já nasce com uma cópia mutada em todas as células (herdada do pai, que também teve a doença), bastando um segundo evento somático em qualquer célula retiniana para desenvolver o tumor, o que explica a apresentação bilateral e mais precoce, diferente da forma esporádica (unilateral, sem histórico familiar, exigindo os dois eventos ocorrerem por acaso na mesma célula). A leucocoria bilateral, o estrabismo, a confirmação por fundo de olho sob anestesia e a mutação germinativa em RB1 fecham o diagnóstico. Sorologia negativa para Toxocara e ausência de prematuridade relevante afastam os principais diferenciais infecciosos e de retinopatia da prematuridade."
 }

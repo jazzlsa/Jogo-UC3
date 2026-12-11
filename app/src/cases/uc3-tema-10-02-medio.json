@@ -108,7 +108,7 @@
       "texto": "Exame ocular (exoftalmia, retração palpebral)",
       "custo": 3,
       "relevante": true,
-      "resposta": "Exoftalmia bilateral discreta, compatível com oftalmopatia de Graves."
+      "resposta": "Exoftalmia bilateral discreta."
     },
     {
       "audio": {
@@ -118,7 +118,7 @@
       "texto": "Ausculta cardíaca",
       "custo": 3,
       "relevante": true,
-      "resposta": "Taquiarritmia, ritmo irregularmente irregular sugestivo de fibrilação atrial."
+      "resposta": "Taquiarritmia, com ritmo irregularmente irregular e bulhas de intensidade variável."
     },
     {
       "texto": "Palpação abdominal",
@@ -160,19 +160,19 @@
       "texto": "TSH e T4 livre/T3",
       "custo": 8,
       "relevante": true,
-      "resposta": "TSH suprimido, T4 livre e T3 muito elevados, confirma tireotoxicose grave."
+      "resposta": "TSH suprimido, T4 livre e T3 muito elevados."
     },
     {
       "texto": "Escala de Burch-Wartofsky (critério clínico)",
       "custo": 4,
       "relevante": true,
-      "resposta": "Pontuação alta, compatível com tempestade tireotóxica, reforça que o diagnóstico é clínico e o tratamento não deve esperar o TSH."
+      "resposta": "Pontuação de 55 pontos."
     },
     {
       "texto": "Hemograma completo e proteína C reativa",
       "custo": 8,
       "relevante": false,
-      "resposta": "Leucocitose leve, inespecífica, não indica foco infeccioso claro que explique todo o quadro."
+      "resposta": "Leucocitose leve, sem desvio à esquerda."
     },
     {
       "texto": "Eletrocardiograma",

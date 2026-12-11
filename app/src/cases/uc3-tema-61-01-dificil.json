@@ -12,11 +12,36 @@
   },
   "queixa_principal": "A mãe relata: “Doutora, meu filho nasceu com a cabecinha pequena, tem uns pontinhos roxos na pele e o pediatra falou que o fígado e o baço dele estão grandes.”",
   "sinais_vitais": [
-    { "l": "PA", "v": "62/36", "u": "mmHg", "flag": false },
-    { "l": "FC", "v": "140", "u": "bpm", "flag": false },
-    { "l": "Tax", "v": "36.8", "u": "°C", "flag": false },
-    { "l": "FR", "v": "44", "u": "irpm", "flag": false },
-    { "l": "SpO₂", "v": "97", "u": "%", "flag": false }
+    {
+      "l": "PA",
+      "v": "62/36",
+      "u": "mmHg",
+      "flag": false
+    },
+    {
+      "l": "FC",
+      "v": "140",
+      "u": "bpm",
+      "flag": false
+    },
+    {
+      "l": "Tax",
+      "v": "36.8",
+      "u": "°C",
+      "flag": false
+    },
+    {
+      "l": "FR",
+      "v": "44",
+      "u": "irpm",
+      "flag": false
+    },
+    {
+      "l": "SpO₂",
+      "v": "97",
+      "u": "%",
+      "flag": false
+    }
   ],
   "burns": {
     "abertura": "Recém-nascido com microcefalia, petéquias e hepatoesplenomegalia. Antes de pensar só em toxoplasmose, pergunta bem sobre a saúde da mãe durante a gestação.",
@@ -29,41 +54,160 @@
     ]
   },
   "anamnese": [
-    { "texto": "Houve alguma picada de mosquito Aedes ou sintomas de febre com manchas na pele durante a gestação?", "custo": 2, "relevante": false, "resposta": "Não notou picada de mosquito específica nem manchas na pele durante a gestação." },
-    { "texto": "A mãe fez o pré-natal completo com todas as sorologias em dia?", "custo": 2, "relevante": false, "resposta": "Sim, pré-natal completo, todas as sorologias de rotina vieram normais na época." },
-    { "texto": "A mãe teve algum episódio de mal-estar tipo gripal ou \"mononucleose\" durante a gestação?", "custo": 2, "relevante": true, "resposta": "Teve um episódio de mal-estar com febre baixa e cansaço no segundo trimestre, achou que fosse só uma virose comum." },
-    { "texto": "Tem gato em casa ou consome carne mal cozida com frequência?", "custo": 2, "relevante": false, "resposta": "Não tem gato em casa e evita carne mal passada." },
-    { "texto": "A mãe teve exantema (manchas vermelhas pelo corpo) durante a gestação?", "custo": 2, "relevante": false, "resposta": "Não teve nenhum exantema durante a gestação." },
-    { "texto": "O VDRL da mãe no pré-natal foi negativo?", "custo": 2, "relevante": false, "resposta": "VDRL da mãe negativo em todas as consultas de pré-natal." },
-    { "texto": "A mãe viajou para área endêmica de Zika durante a gestação?", "custo": 2, "relevante": false, "resposta": "Não viajou para nenhuma área endêmica de Zika." }
+    {
+      "texto": "Houve alguma picada de mosquito Aedes ou sintomas de febre com manchas na pele durante a gestação?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não notou picada de mosquito específica nem manchas na pele durante a gestação."
+    },
+    {
+      "texto": "A mãe fez o pré-natal completo com todas as sorologias em dia?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Sim, pré-natal completo, todas as sorologias de rotina vieram normais na época."
+    },
+    {
+      "texto": "A mãe teve algum episódio de mal-estar tipo gripal ou \"mononucleose\" durante a gestação?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Teve um episódio de mal-estar com febre baixa e cansaço no segundo trimestre, achou que fosse só uma virose comum."
+    },
+    {
+      "texto": "Tem gato em casa ou consome carne mal cozida com frequência?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não tem gato em casa e evita carne mal passada."
+    },
+    {
+      "texto": "A mãe teve exantema (manchas vermelhas pelo corpo) durante a gestação?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não teve nenhum exantema durante a gestação."
+    },
+    {
+      "texto": "O VDRL da mãe no pré-natal foi negativo?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "VDRL da mãe negativo em todas as consultas de pré-natal."
+    },
+    {
+      "texto": "A mãe viajou para área endêmica de Zika durante a gestação?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não viajou para nenhuma área endêmica de Zika."
+    }
   ],
   "exameFisico": [
-    { "texto": "Medida do perímetro cefálico", "custo": 3, "relevante": true, "resposta": "Perímetro cefálico abaixo do esperado para a idade gestacional, compatível com microcefalia." },
-    { "texto": "Inspeção de pele em busca de petéquias", "custo": 3, "relevante": true, "resposta": "Petéquias difusas pelo corpo." },
-    { "texto": "Inspeção de pele e escleras em busca de icterícia", "custo": 3, "relevante": true, "resposta": "Icterícia presente, com padrão colestático." },
-    { "texto": "Teste de emissões otoacústicas (triagem auditiva)", "custo": 3, "relevante": true, "resposta": "Alterado, sugerindo perda auditiva." },
-    { "audio": {"src":"assets/ausculta-coracao-normal.mp3","legenda":"Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."}, "texto": "Ausculta cardíaca", "custo": 3, "relevante": false, "resposta": "Bulhas cardíacas rítmicas, normofonéticas em 2 tempos, sem sopros." },
-    { "texto": "Avaliação de reflexos primitivos", "custo": 3, "relevante": false, "resposta": "Presentes e simétricos." }
+    {
+      "texto": "Medida do perímetro cefálico",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Perímetro cefálico abaixo do esperado para a idade gestacional."
+    },
+    {
+      "texto": "Inspeção de pele em busca de petéquias",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Petéquias difusas pelo corpo."
+    },
+    {
+      "texto": "Inspeção de pele e escleras em busca de icterícia",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Icterícia presente, com padrão colestático."
+    },
+    {
+      "texto": "Teste de emissões otoacústicas (triagem auditiva)",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Ausência de emissões em ambas as orelhas."
+    },
+    {
+      "audio": {
+        "src": "assets/ausculta-coracao-normal.mp3",
+        "legenda": "Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."
+      },
+      "texto": "Ausculta cardíaca",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Bulhas cardíacas rítmicas, normofonéticas em 2 tempos, sem sopros."
+    },
+    {
+      "texto": "Avaliação de reflexos primitivos",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Presentes e simétricos."
+    }
   ],
   "hipoteses": [
-    { "texto": "Citomegalovirose congênita (CMV)", "correta": true },
-    { "texto": "Toxoplasmose congênita", "correta": false },
-    { "texto": "Rubéola congênita", "correta": false },
-    { "texto": "Sífilis congênita", "correta": false },
-    { "texto": "Zika congênito", "correta": false },
-    { "texto": "Herpes neonatal disseminado", "correta": false }
+    {
+      "texto": "Citomegalovirose congênita (CMV)",
+      "correta": true
+    },
+    {
+      "texto": "Toxoplasmose congênita",
+      "correta": false
+    },
+    {
+      "texto": "Rubéola congênita",
+      "correta": false
+    },
+    {
+      "texto": "Sífilis congênita",
+      "correta": false
+    },
+    {
+      "texto": "Zika congênito",
+      "correta": false
+    },
+    {
+      "texto": "Herpes neonatal disseminado",
+      "correta": false
+    }
   ],
   "exames": [
-    { "texto": "Tomografia de crânio", "custo": 14, "relevante": true, "resposta": "Calcificações periventriculares, distintas do padrão difuso da toxoplasmose." },
-    { "texto": "PCR para CMV em urina ou saliva do recém-nascido, colhido nas primeiras três semanas de vida", "custo": 16, "relevante": true, "resposta": "Positivo, confirmando infecção congênita (e não adquirida após o nascimento)." },
-    { "texto": "Sorologia materna para CMV (IgG e avidez)", "custo": 10, "relevante": true, "resposta": "IgG positivo com avidez baixa, sugerindo infecção materna relativamente recente na gestação." },
-    { "texto": "Sorologia para toxoplasmose e VDRL do recém-nascido", "custo": 10, "relevante": true, "resposta": "Ambos negativos." }
+    {
+      "texto": "Tomografia de crânio",
+      "custo": 14,
+      "relevante": true,
+      "resposta": "Calcificações periventriculares, distintas do padrão difuso da toxoplasmose."
+    },
+    {
+      "texto": "PCR para CMV em urina ou saliva do recém-nascido, colhido nas primeiras três semanas de vida",
+      "custo": 16,
+      "relevante": true,
+      "resposta": "Positivo, em amostra colhida na segunda semana de vida."
+    },
+    {
+      "texto": "Sorologia materna para CMV (IgG e avidez)",
+      "custo": 10,
+      "relevante": true,
+      "resposta": "IgG positivo com avidez baixa."
+    },
+    {
+      "texto": "Sorologia para toxoplasmose e VDRL do recém-nascido",
+      "custo": 10,
+      "relevante": true,
+      "resposta": "Ambos negativos."
+    }
   ],
   "condutas": [
-    { "texto": "Ganciclovir ou valganciclovir precoce, com seguimento auditivo e neurológico por longo prazo", "correta": true },
-    { "texto": "Iniciar pirimetamina, sulfadiazina e ácido folínico, tratando como toxoplasmose congênita", "correta": false },
-    { "texto": "Iniciar penicilina benzatina, tratando como sífilis congênita", "correta": false },
-    { "texto": "Apenas observação clínica, sem tratamento antiviral específico", "correta": false }
+    {
+      "texto": "Ganciclovir ou valganciclovir precoce, com seguimento auditivo e neurológico por longo prazo",
+      "correta": true
+    },
+    {
+      "texto": "Iniciar pirimetamina, sulfadiazina e ácido folínico, tratando como toxoplasmose congênita",
+      "correta": false
+    },
+    {
+      "texto": "Iniciar penicilina benzatina, tratando como sífilis congênita",
+      "correta": false
+    },
+    {
+      "texto": "Apenas observação clínica, sem tratamento antiviral específico",
+      "correta": false
+    }
   ],
   "explicacao": "O citomegalovírus infecta células e produz um efeito citopático característico: aumento nuclear com uma inclusão central bem definida cercada por um halo claro, o padrão \"olho de coruja\". Na infecção congênita, isso se traduz clinicamente em microcefalia, petéquias, hepatoesplenomegalia, icterícia e, um achado particularmente importante, perda auditiva neurossensorial progressiva. As calcificações periventriculares na tomografia (diferentes do padrão difuso da toxoplasmose) e o PCR positivo para CMV na urina/saliva colhido ainda nas primeiras semanas de vida (confirmando que a infecção é congênita, não adquirida depois do parto) fecham o diagnóstico. VDRL e sorologia para toxoplasmose negativos no recém-nascido afastam sífilis e toxoplasmose congênitas. O tratamento antiviral precoce reduz significativamente o risco de sequelas neurológicas e auditivas a longo prazo, o que reforça a importância de identificar a infecção rapidamente."
 }

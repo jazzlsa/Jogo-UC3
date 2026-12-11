@@ -12,11 +12,36 @@
   },
   "queixa_principal": "“Doutor, venho sentindo uma dor no peito ao subir escada há umas três semanas, ia e voltava, mas hoje começou uma dor bem mais forte e não passa, mesmo em repouso.”",
   "sinais_vitais": [
-    { "l": "PA", "v": "148/92", "u": "mmHg", "flag": true },
-    { "l": "FC", "v": "98", "u": "bpm", "flag": true },
-    { "l": "Tax", "v": "36.6", "u": "°C", "flag": false },
-    { "l": "FR", "v": "20", "u": "irpm", "flag": false },
-    { "l": "SpO₂", "v": "96", "u": "%", "flag": false }
+    {
+      "l": "PA",
+      "v": "148/92",
+      "u": "mmHg",
+      "flag": true
+    },
+    {
+      "l": "FC",
+      "v": "98",
+      "u": "bpm",
+      "flag": true
+    },
+    {
+      "l": "Tax",
+      "v": "36.6",
+      "u": "°C",
+      "flag": false
+    },
+    {
+      "l": "FR",
+      "v": "20",
+      "u": "irpm",
+      "flag": false
+    },
+    {
+      "l": "SpO₂",
+      "v": "96",
+      "u": "%",
+      "flag": false
+    }
   ],
   "burns": {
     "abertura": "Homem de 55 anos, dor no peito que vinha e ia embora há semanas, hoje ficou forte e não passa nem em repouso. Uma coisa que vinha se acumulando devagar, hoje decidiu explodir.",
@@ -29,40 +54,154 @@
     ]
   },
   "anamnese": [
-    { "texto": "Teve febre ou sintomas de infecção respiratória nas últimas semanas?", "custo": 2, "relevante": false, "resposta": "Sem febre ou sintomas respiratórios recentes." },
-    { "texto": "Tem histórico de doença do tecido conjuntivo, como síndrome de Marfan?", "custo": 2, "relevante": false, "resposta": "Sem histórico de doença do tecido conjuntivo." },
-    { "texto": "Quais fatores de risco cardiovascular ele tem (tabagismo, colesterol alto, hipertensão)?", "custo": 2, "relevante": true, "resposta": "Fumante há 30 anos, colesterol alto conhecido sem tratamento regular, hipertenso." },
-    { "texto": "Como essa dor no peito vinha evoluindo nas últimas semanas?", "custo": 2, "relevante": true, "resposta": "Vinha aparecendo ao subir escada ou se esforçar, e melhorava com o repouso, piorando progressivamente nas últimas semanas." },
-    { "texto": "Já usou cocaína ou outra substância estimulante recentemente?", "custo": 2, "relevante": false, "resposta": "Nunca usou cocaína ou substância estimulante." },
-    { "texto": "A dor de hoje irradia pro dorso, tipo rasgando, de início muito súbito?", "custo": 2, "relevante": false, "resposta": "Não é uma dor tipo rasgando nas costas, é uma pressão no peito mesmo." },
-    { "texto": "Teve algum sintoma viral (febre, mialgia) nos últimos dias?", "custo": 2, "relevante": false, "resposta": "Sem sintomas virais recentes." }
+    {
+      "texto": "Teve febre ou sintomas de infecção respiratória nas últimas semanas?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Sem febre ou sintomas respiratórios recentes."
+    },
+    {
+      "texto": "Tem histórico de doença do tecido conjuntivo, como síndrome de Marfan?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Sem histórico de doença do tecido conjuntivo."
+    },
+    {
+      "texto": "Quais fatores de risco cardiovascular ele tem (tabagismo, colesterol alto, hipertensão)?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Fumante há 30 anos, colesterol alto conhecido sem tratamento regular, hipertenso."
+    },
+    {
+      "texto": "Como essa dor no peito vinha evoluindo nas últimas semanas?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Vinha aparecendo ao subir escada ou se esforçar, e melhorava com o repouso, piorando progressivamente nas últimas semanas."
+    },
+    {
+      "texto": "Já usou cocaína ou outra substância estimulante recentemente?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Nunca usou cocaína ou substância estimulante."
+    },
+    {
+      "texto": "A dor de hoje irradia pro dorso, tipo rasgando, de início muito súbito?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não é uma dor tipo rasgando nas costas, é uma pressão no peito mesmo."
+    },
+    {
+      "texto": "Teve algum sintoma viral (febre, mialgia) nos últimos dias?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Sem sintomas virais recentes."
+    }
   ],
   "exameFisico": [
-    { "texto": "Avaliação de pulsos em quatro membros (assimetria)", "custo": 3, "relevante": true, "resposta": "Pulsos simétricos e presentes nos quatro membros." },
-    { "audio": {"src":"assets/ausculta-coracao-normal.mp3","legenda":"Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."}, "texto": "Ausculta cardíaca em busca de atrito pericárdico", "custo": 3, "relevante": true, "resposta": "Sem atrito pericárdico à ausculta." },
-    { "texto": "Avaliação de sinais de baixo débito (perfusão, sudorese)", "custo": 3, "relevante": true, "resposta": "Sudorese fria discreta, perfusão periférica ainda preservada." },
-    { "texto": "Avaliação de edema de membros inferiores", "custo": 3, "relevante": false, "resposta": "Ausente." },
-    { "texto": "Palpação abdominal", "custo": 3, "relevante": false, "resposta": "Abdome normal, sem massas ou dor à palpação." }
+    {
+      "texto": "Avaliação de pulsos em quatro membros (assimetria)",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Pulsos simétricos e presentes nos quatro membros."
+    },
+    {
+      "audio": {
+        "src": "assets/ausculta-coracao-normal.mp3",
+        "legenda": "Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."
+      },
+      "texto": "Ausculta cardíaca em busca de atrito pericárdico",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Sem atrito pericárdico à ausculta."
+    },
+    {
+      "texto": "Avaliação de sinais de baixo débito (perfusão, sudorese)",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Sudorese fria discreta, perfusão periférica ainda preservada."
+    },
+    {
+      "texto": "Avaliação de edema de membros inferiores",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Ausente."
+    },
+    {
+      "texto": "Palpação abdominal",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Abdome normal, sem massas ou dor à palpação."
+    }
   ],
   "hipoteses": [
-    { "texto": "Síndrome coronariana aguda", "correta": true },
-    { "texto": "Angina vasoespástica (Prinzmetal) com supradesnivelamento transitório do segmento ST", "correta": false },
-    { "texto": "Embolia coronariana", "correta": false },
-    { "texto": "Dissecção aguda de aorta", "correta": false },
-    { "texto": "Pericardite aguda", "correta": false },
-    { "texto": "Miocardite viral aguda", "correta": false }
+    {
+      "texto": "Síndrome coronariana aguda",
+      "correta": true
+    },
+    {
+      "texto": "Angina vasoespástica (Prinzmetal) com supradesnivelamento transitório do segmento ST",
+      "correta": false
+    },
+    {
+      "texto": "Embolia coronariana",
+      "correta": false
+    },
+    {
+      "texto": "Dissecção aguda de aorta",
+      "correta": false
+    },
+    {
+      "texto": "Pericardite aguda",
+      "correta": false
+    },
+    {
+      "texto": "Miocardite viral aguda",
+      "correta": false
+    }
   ],
   "exames": [
-    { "texto": "Eletrocardiograma", "custo": 8, "relevante": true, "resposta": "Infradesnivelamento de ST e inversão de onda T em parede anterior." },
-    { "texto": "Troponina seriada", "custo": 10, "relevante": true, "resposta": "Elevação progressiva com curva característica de necrose miocárdica aguda." },
-    { "texto": "Angiografia coronariana", "custo": 18, "relevante": true, "resposta": "Lesão obstrutiva com trombo sobreposto a placa aterosclerótica rota." },
-    { "texto": "Ecocardiograma", "custo": 14, "relevante": true, "resposta": "Sem derrame pericárdico significativo e sem sinais de dissecção aórtica; discreta hipocinesia segmentar." }
+    {
+      "texto": "Eletrocardiograma",
+      "custo": 8,
+      "relevante": true,
+      "resposta": "Infradesnivelamento de ST e inversão de onda T em parede anterior."
+    },
+    {
+      "texto": "Troponina seriada",
+      "custo": 10,
+      "relevante": true,
+      "resposta": "Elevação progressiva com curva."
+    },
+    {
+      "texto": "Angiografia coronariana",
+      "custo": 18,
+      "relevante": true,
+      "resposta": "Lesão obstrutiva com trombo sobreposto a placa aterosclerótica rota."
+    },
+    {
+      "texto": "Ecocardiograma",
+      "custo": 14,
+      "relevante": true,
+      "resposta": "Sem derrame pericárdico significativo e sem sinais de dissecção aórtica; discreta hipocinesia segmentar."
+    }
   ],
   "condutas": [
-    { "texto": "Antitrombóticos, revascularização e estatina", "correta": true },
-    { "texto": "Anti-inflamatório em dose alta e colchicina, com reavaliação ambulatorial em uma semana", "correta": false },
-    { "texto": "Realizar pericardiocentese", "correta": false },
-    { "texto": "Indicar apenas repouso, sem qualquer intervenção", "correta": false }
+    {
+      "texto": "Antitrombóticos, revascularização e estatina",
+      "correta": true
+    },
+    {
+      "texto": "Anti-inflamatório em dose alta e colchicina, com reavaliação ambulatorial em uma semana",
+      "correta": false
+    },
+    {
+      "texto": "Realizar pericardiocentese",
+      "correta": false
+    },
+    {
+      "texto": "Indicar apenas repouso, sem qualquer intervenção",
+      "correta": false
+    }
   ],
   "explicacao": "A aterosclerose é o exemplo clássico de inflamação crônica não resolvida: macrófagos recrutados para a parede arterial tentam continuamente eliminar partículas de LDL oxidado, mas não conseguem resolver o processo, acumulando-se como células espumosas e mantendo uma inflamação de baixo grau por anos, formando uma placa com um núcleo lipídico e uma capa fibrosa. Quando essa capa se rompe (frequentemente numa placa que nem era a mais obstrutiva, mas a mais inflamada e instável), o material trombogênico exposto ativa a cascata de coagulação, formando um trombo que obstrui o fluxo coronariano agudamente, uma síndrome coronariana aguda. O padrão de angina progressiva nas últimas semanas antes da piora aguda de hoje (angina instável evoluindo para infarto), a ausência de assimetria de pulsos (contra dissecção de aorta) e de atrito pericárdico (contra pericardite), junto à troponina em curva ascendente e à angiografia mostrando trombo sobre placa rota, fecham o diagnóstico."
 }

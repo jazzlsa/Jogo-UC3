@@ -120,7 +120,7 @@
       "texto": "Inspeção em busca de tofos gotosos",
       "custo": 3,
       "relevante": true,
-      "resposta": "Ausência de tofos ou depósitos característicos de gota."
+      "resposta": "Ausência de tofos ou depósitos."
     },
     {
       "texto": "Avaliação de sinais de trombose venosa (empastamento de panturrilha, sinal de Homans)",
@@ -178,7 +178,7 @@
       "texto": "Pesquisa de cristais no líquido sinovial sob luz polarizada",
       "custo": 12,
       "relevante": true,
-      "resposta": "Ausência de cristais, afastando gota e pseudogota."
+      "resposta": "Ausência de cristais."
     },
     {
       "texto": "Hemoculturas",

@@ -158,7 +158,7 @@
       "texto": "Radiografia de tórax",
       "custo": 8,
       "relevante": true,
-      "resposta": "Opacidade alveolar em base pulmonar direita, compatível com consolidação pneumônica."
+      "resposta": "Opacidade alveolar em base pulmonar direita."
     },
     {
       "texto": "Hemograma completo e PCR",

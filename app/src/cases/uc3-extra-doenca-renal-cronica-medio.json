@@ -176,13 +176,13 @@
       "texto": "Eletrocardiograma",
       "custo": 6,
       "relevante": true,
-      "resposta": "Ondas T apiculadas e alargamento do QRS, compatíveis com hipercalemia."
+      "resposta": "Ondas T apiculadas e alargamento do QRS."
     },
     {
       "texto": "Tomografia de abdome com contraste iodado",
       "custo": 14,
       "relevante": false,
-      "resposta": "Exame desnecessário que expõe um rim já falho a contraste nefrotóxico, sem ganho diagnóstico."
+      "resposta": "Rins de volume reduzido, com contornos irregulares e sem hidronefrose."
     }
   ],
   "condutas": [

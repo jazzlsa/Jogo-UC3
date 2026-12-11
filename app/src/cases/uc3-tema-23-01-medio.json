@@ -12,11 +12,36 @@
   },
   "queixa_principal": "A mãe relata: “Doutor, ele acordou com o rosto todo inchado, principalmente ao redor dos olhos, e nos últimos dias o inchaço desceu pro corpo todo. A urina dele também está fazendo bastante espuma.”",
   "sinais_vitais": [
-    { "l": "PA", "v": "102/64", "u": "mmHg", "flag": false },
-    { "l": "FC", "v": "92", "u": "bpm", "flag": false },
-    { "l": "Tax", "v": "36.6", "u": "°C", "flag": false },
-    { "l": "FR", "v": "20", "u": "irpm", "flag": false },
-    { "l": "SpO₂", "v": "98", "u": "%", "flag": false }
+    {
+      "l": "PA",
+      "v": "102/64",
+      "u": "mmHg",
+      "flag": false
+    },
+    {
+      "l": "FC",
+      "v": "92",
+      "u": "bpm",
+      "flag": false
+    },
+    {
+      "l": "Tax",
+      "v": "36.6",
+      "u": "°C",
+      "flag": false
+    },
+    {
+      "l": "FR",
+      "v": "20",
+      "u": "irpm",
+      "flag": false
+    },
+    {
+      "l": "SpO₂",
+      "v": "98",
+      "u": "%",
+      "flag": false
+    }
   ],
   "burns": {
     "abertura": "Menino de 6 anos, inchaço que começou no rosto de manhã e foi descendo pro corpo. Antes de pensar em coração, presta atenção em onde e como esse inchaço apareceu.",
@@ -29,20 +54,84 @@
     ]
   },
   "anamnese": [
-    { "texto": "Tem histórico de veias varicosas ou trombose venosa nas pernas?", "custo": 2, "relevante": false, "resposta": "Sem histórico de veias varicosas ou trombose venosa." },
-    { "texto": "Esse inchaço nas pernas está presente desde o nascimento?", "custo": 2, "relevante": false, "resposta": "Não, o inchaço é recente, começou há poucos dias." },
-    { "texto": "Onde o inchaço apareceu primeiro e como evoluiu?", "custo": 2, "relevante": true, "resposta": "Começou ao redor dos olhos pela manhã, e nos últimos três dias foi descendo até as pernas." },
-    { "texto": "Ele urina normalmente à noite, ou precisa acordar pra urinar (nictúria)?", "custo": 2, "relevante": true, "resposta": "Não tem nictúria, dorme a noite toda sem precisar levantar." },
-    { "texto": "Teve infecção de garganta ou de pele nas últimas semanas?", "custo": 2, "relevante": false, "resposta": "Não teve nenhuma infecção recente de garganta ou pele." },
-    { "texto": "Já teve algum problema cardíaco ou fica cansado com esforços pequenos?", "custo": 2, "relevante": true, "resposta": "Nunca teve problema cardíaco conhecido, brinca normalmente sem cansaço." },
-    { "texto": "A família tem histórico de doença hepática ou uso de álcool?", "custo": 2, "relevante": false, "resposta": "Sem histórico de doença hepática na família; criança sem exposição a álcool." },
-    { "texto": "Notou diminuição na quantidade de urina?", "custo": 2, "relevante": false, "resposta": "A quantidade de urina parece normal, apesar da espuma." }
+    {
+      "texto": "Tem histórico de veias varicosas ou trombose venosa nas pernas?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Sem histórico de veias varicosas ou trombose venosa."
+    },
+    {
+      "texto": "Esse inchaço nas pernas está presente desde o nascimento?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não, o inchaço é recente, começou há poucos dias."
+    },
+    {
+      "texto": "Onde o inchaço apareceu primeiro e como evoluiu?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Começou ao redor dos olhos pela manhã, e nos últimos três dias foi descendo até as pernas."
+    },
+    {
+      "texto": "Ele urina normalmente à noite, ou precisa acordar pra urinar (nictúria)?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Não tem nictúria, dorme a noite toda sem precisar levantar."
+    },
+    {
+      "texto": "Teve infecção de garganta ou de pele nas últimas semanas?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não teve nenhuma infecção recente de garganta ou pele."
+    },
+    {
+      "texto": "Já teve algum problema cardíaco ou fica cansado com esforços pequenos?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Nunca teve problema cardíaco conhecido, brinca normalmente sem cansaço."
+    },
+    {
+      "texto": "A família tem histórico de doença hepática ou uso de álcool?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Sem histórico de doença hepática na família; criança sem exposição a álcool."
+    },
+    {
+      "texto": "Notou diminuição na quantidade de urina?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "A quantidade de urina parece normal, apesar da espuma."
+    }
   ],
   "exameFisico": [
-    { "texto": "Avaliação de edema periorbital e generalizado com cacifo", "custo": 3, "relevante": true, "resposta": "Edema periorbital importante e edema de membros inferiores com cacifo positivo." },
-    { "texto": "Avaliação de turgência jugular", "custo": 3, "relevante": true, "resposta": "Sem turgência jugular." },
-    { "audio": {"src":"assets/ausculta-pulmao-normal.mp3","legenda":"Pulmão normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). Fraiwan et al., CC BY 4.0, Mendeley Data."}, "texto": "Ausculta pulmonar", "custo": 3, "relevante": true, "resposta": "Murmúrio vesicular presente, sem estertores." },
-    { "texto": "Inspeção de pele e abdome em busca de estigmas de hepatopatia (aranhas vasculares, ascite)", "custo": 3, "relevante": true, "resposta": "Sem aranhas vasculares, sem ascite visível, abdome apenas discretamente distendido." },
+    {
+      "texto": "Avaliação de edema periorbital e generalizado com cacifo",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Edema periorbital importante e edema de membros inferiores com cacifo positivo."
+    },
+    {
+      "texto": "Avaliação de turgência jugular",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Sem turgência jugular."
+    },
+    {
+      "audio": {
+        "src": "assets/ausculta-pulmao-normal.mp3",
+        "legenda": "Pulmão normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). Fraiwan et al., CC BY 4.0, Mendeley Data."
+      },
+      "texto": "Ausculta pulmonar",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Murmúrio vesicular presente, sem estertores."
+    },
+    {
+      "texto": "Inspeção de pele e abdome em busca de estigmas de hepatopatia (aranhas vasculares, ascite)",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Sem aranhas vasculares, sem ascite visível, abdome apenas discretamente distendido."
+    },
     {
       "texto": "Palpação de tireoide",
       "custo": 3,
@@ -57,24 +146,74 @@
     }
   ],
   "hipoteses": [
-    { "texto": "Síndrome nefrótica", "correta": true },
-    { "texto": "Insuficiência cardíaca congestiva", "correta": false },
-    { "texto": "Cirrose hepática com ascite", "correta": false },
-    { "texto": "Glomerulonefrite pós-estreptocócica (síndrome nefrítica)", "correta": false },
-    { "texto": "Insuficiência venosa crônica bilateral", "correta": false },
-    { "texto": "Linfedema congênito", "correta": false }
+    {
+      "texto": "Síndrome nefrótica",
+      "correta": true
+    },
+    {
+      "texto": "Insuficiência cardíaca congestiva",
+      "correta": false
+    },
+    {
+      "texto": "Cirrose hepática com ascite",
+      "correta": false
+    },
+    {
+      "texto": "Glomerulonefrite pós-estreptocócica (síndrome nefrítica)",
+      "correta": false
+    },
+    {
+      "texto": "Insuficiência venosa crônica bilateral",
+      "correta": false
+    },
+    {
+      "texto": "Linfedema congênito",
+      "correta": false
+    }
   ],
   "exames": [
-    { "texto": "Urina tipo I com relação proteína/creatinina", "custo": 10, "relevante": true, "resposta": "Proteinúria maciça, na faixa nefrótica." },
-    { "texto": "Albumina sérica", "custo": 8, "relevante": true, "resposta": "Albumina sérica reduzida (2.1 g/dL)." },
-    { "texto": "Perfil lipídico", "custo": 8, "relevante": true, "resposta": "Colesterol total elevado, compatível com síndrome nefrótica." },
-    { "texto": "Ecocardiograma", "custo": 14, "relevante": true, "resposta": "Função cardíaca normal, sem sinais de disfunção." }
+    {
+      "texto": "Urina tipo I com relação proteína/creatinina",
+      "custo": 10,
+      "relevante": true,
+      "resposta": "Proteinúria maciça, na faixa nefrótica."
+    },
+    {
+      "texto": "Albumina sérica",
+      "custo": 8,
+      "relevante": true,
+      "resposta": "Albumina sérica reduzida (2.1 g/dL)."
+    },
+    {
+      "texto": "Perfil lipídico",
+      "custo": 8,
+      "relevante": true,
+      "resposta": "Colesterol total elevado."
+    },
+    {
+      "texto": "Ecocardiograma",
+      "custo": 14,
+      "relevante": true,
+      "resposta": "Função cardíaca normal, sem sinais de disfunção."
+    }
   ],
   "condutas": [
-    { "texto": "Investigar a causa de base (com biópsia renal, se preciso), restringir o sal e usar diurético com cautela", "correta": true },
-    { "texto": "Tratar como insuficiência cardíaca descompensada, com furosemida em dose alta e restrição hídrica rigorosa", "correta": false },
-    { "texto": "Realizar paracentese de alívio sem investigar a causa do edema", "correta": false },
-    { "texto": "Prescrever apenas diurético, sem investigar proteinúria", "correta": false }
+    {
+      "texto": "Investigar a causa de base (com biópsia renal, se preciso), restringir o sal e usar diurético com cautela",
+      "correta": true
+    },
+    {
+      "texto": "Tratar como insuficiência cardíaca descompensada, com furosemida em dose alta e restrição hídrica rigorosa",
+      "correta": false
+    },
+    {
+      "texto": "Realizar paracentese de alívio sem investigar a causa do edema",
+      "correta": false
+    },
+    {
+      "texto": "Prescrever apenas diurético, sem investigar proteinúria",
+      "correta": false
+    }
   ],
   "explicacao": "O edema periorbital matinal que progride para generalizado, associado a urina espumosa (proteinúria), aponta para queda da pressão oncótica plasmática por perda maciça de proteína pelo rim, e não para aumento da pressão hidrostática venosa como na insuficiência cardíaca (que cursaria com turgência jugular e estertores, ausentes aqui) ou na cirrose (que cursaria com estigmas hepáticos, também ausentes). A proteinúria maciça, a hipoalbuminemia e a hipercolesterolemia fecham a tríade da síndrome nefrótica. A ausência de infecção recente de garganta/pele torna a síndrome nefrítica pós-estreptocócica (que cursa com hematúria e hipertensão, não com esse padrão de proteinúria maciça) menos provável."
 }

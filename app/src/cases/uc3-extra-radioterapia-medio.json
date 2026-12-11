@@ -174,7 +174,7 @@
       "texto": "Tomografia de crânio",
       "custo": 12,
       "relevante": false,
-      "resposta": "Sem lesões, exame desnecessário para a dor lombar deste paciente."
+      "resposta": "Sem lesões ósseas ou do parênquima cerebral."
     }
   ],
   "condutas": [

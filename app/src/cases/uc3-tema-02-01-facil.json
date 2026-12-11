@@ -154,7 +154,7 @@
       "texto": "Tomografia Computadorizada (TC) de abdome total",
       "custo": 18,
       "relevante": false,
-      "resposta": "Ausência de alterações significativas. Exame desnecessário: a maioria dos cálculos biliares é radiotransparente à TC e a radiação ionizante deve ser evitada quando o USG é superior."
+      "resposta": "Ausência de alterações significativas."
     },
     {
       "texto": "Radiografia simples de abdome (Raio-X)",
@@ -172,7 +172,7 @@
       "texto": "Ressonância Magnética (RM) / Colangiorressonância",
       "custo": 22,
       "relevante": false,
-      "resposta": "Identifica cálculos na vesícula biliar sem dilatação do colédoco. Exame de alto custo e desnecessário frente ao achado ultrassonográfico."
+      "resposta": "Identifica cálculos na vesícula biliar sem dilatação do colédoco."
     }
   ],
   "condutas": [

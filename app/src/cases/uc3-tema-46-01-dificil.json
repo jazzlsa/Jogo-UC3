@@ -12,11 +12,36 @@
   },
   "queixa_principal": "A mãe relata: “Doutor, minha filha tem 16 anos e ainda não menstruou nenhuma vez, apesar dos seios terem se desenvolvido normalmente há uns três anos.”",
   "sinais_vitais": [
-    { "l": "PA", "v": "110/70", "u": "mmHg", "flag": false },
-    { "l": "FC", "v": "78", "u": "bpm", "flag": false },
-    { "l": "Tax", "v": "36.5", "u": "°C", "flag": false },
-    { "l": "FR", "v": "16", "u": "irpm", "flag": false },
-    { "l": "SpO₂", "v": "98", "u": "%", "flag": false }
+    {
+      "l": "PA",
+      "v": "110/70",
+      "u": "mmHg",
+      "flag": false
+    },
+    {
+      "l": "FC",
+      "v": "78",
+      "u": "bpm",
+      "flag": false
+    },
+    {
+      "l": "Tax",
+      "v": "36.5",
+      "u": "°C",
+      "flag": false
+    },
+    {
+      "l": "FR",
+      "v": "16",
+      "u": "irpm",
+      "flag": false
+    },
+    {
+      "l": "SpO₂",
+      "v": "98",
+      "u": "%",
+      "flag": false
+    }
   ],
   "burns": {
     "abertura": "Adolescente de 16 anos, nunca menstruou, mas as mamas se desenvolveram normalmente. Repara com atenção no que mais deveria ter se desenvolvido junto com a puberdade dela, e não se desenvolveu.",
@@ -29,40 +54,154 @@
     ]
   },
   "anamnese": [
-    { "texto": "Já teve dor pélvica cíclica mensal, mesmo sem nunca ter menstruado?", "custo": 2, "relevante": false, "resposta": "Nunca teve dor pélvica cíclica." },
-    { "texto": "Tem acne importante ou pele muito oleosa (sinais de excesso de andrógeno circulante)?", "custo": 2, "relevante": false, "resposta": "Pele normal, sem acne ou oleosidade excessiva." },
-    { "texto": "Como foi o desenvolvimento dos pelos pubianos e axilares, comparado com as mamas?", "custo": 2, "relevante": true, "resposta": "Os pelos pubianos e axilares são bem escassos, quase ausentes, bem diferente do desenvolvimento das mamas." },
-    { "texto": "Já sentiu algum tipo de cólica menstrual, mesmo sem sangramento?", "custo": 2, "relevante": true, "resposta": "Nunca sentiu nada parecido com cólica menstrual." },
-    { "texto": "Tem histórico familiar de parentes mulheres (tias, primas maternas) com quadro parecido?", "custo": 2, "relevante": true, "resposta": "Uma tia materna também nunca menstruou e teve investigação parecida quando jovem." },
-    { "texto": "Notou alguma massa ou volume na região da virilha?", "custo": 2, "relevante": true, "resposta": "Sim, notaram um pequeno volume bilateral na região inguinal há um tempo, sem dor." },
-    { "texto": "Teve crescimento estatural e desenvolvimento geral normais para a idade?", "custo": 2, "relevante": false, "resposta": "Crescimento e desenvolvimento geral considerados normais para a idade." }
+    {
+      "texto": "Já teve dor pélvica cíclica mensal, mesmo sem nunca ter menstruado?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Nunca teve dor pélvica cíclica."
+    },
+    {
+      "texto": "Tem acne importante ou pele muito oleosa (sinais de excesso de andrógeno circulante)?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Pele normal, sem acne ou oleosidade excessiva."
+    },
+    {
+      "texto": "Como foi o desenvolvimento dos pelos pubianos e axilares, comparado com as mamas?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Os pelos pubianos e axilares são bem escassos, quase ausentes, bem diferente do desenvolvimento das mamas."
+    },
+    {
+      "texto": "Já sentiu algum tipo de cólica menstrual, mesmo sem sangramento?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Nunca sentiu nada parecido com cólica menstrual."
+    },
+    {
+      "texto": "Tem histórico familiar de parentes mulheres (tias, primas maternas) com quadro parecido?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Uma tia materna também nunca menstruou e teve investigação parecida quando jovem."
+    },
+    {
+      "texto": "Notou alguma massa ou volume na região da virilha?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Sim, notaram um pequeno volume bilateral na região inguinal há um tempo, sem dor."
+    },
+    {
+      "texto": "Teve crescimento estatural e desenvolvimento geral normais para a idade?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Crescimento e desenvolvimento geral considerados normais para a idade."
+    }
   ],
   "exameFisico": [
-    { "texto": "Avaliação do desenvolvimento mamário (estágio de Tanner)", "custo": 3, "relevante": false, "resposta": "Mamas bem desenvolvidas, estágio avançado de Tanner." },
-    { "texto": "Avaliação de pelos pubianos e axilares", "custo": 3, "relevante": true, "resposta": "Pelos pubianos e axilares escassos, bem abaixo do esperado para o desenvolvimento mamário observado." },
-    { "texto": "Exame ginecológico externo (genitália externa e comprimento vaginal)", "custo": 3, "relevante": true, "resposta": "Genitália externa de aparência feminina típica, mas vagina em fundo cego, mais curta que o esperado." },
-    { "texto": "Palpação da região inguinal", "custo": 3, "relevante": true, "resposta": "Massas palpáveis bilaterais na região inguinal, compatíveis com gônadas." },
-    { "audio": {"src":"assets/ausculta-coracao-normal.mp3","legenda":"Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."}, "texto": "Ausculta cardíaca", "custo": 3, "relevante": false, "resposta": "Bulhas cardíacas rítmicas, normofonéticas em 2 tempos, sem sopros." }
+    {
+      "texto": "Avaliação do desenvolvimento mamário (estágio de Tanner)",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Mamas bem desenvolvidas, estágio avançado de Tanner."
+    },
+    {
+      "texto": "Avaliação de pelos pubianos e axilares",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Pelos pubianos e axilares escassos, bem abaixo do esperado para o desenvolvimento mamário observado."
+    },
+    {
+      "texto": "Exame ginecológico externo (genitália externa e comprimento vaginal)",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Genitália externa de aparência feminina típica, mas vagina em fundo cego, mais curta que o esperado."
+    },
+    {
+      "texto": "Palpação da região inguinal",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Massas palpáveis bilaterais na região inguinal."
+    },
+    {
+      "audio": {
+        "src": "assets/ausculta-coracao-normal.mp3",
+        "legenda": "Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."
+      },
+      "texto": "Ausculta cardíaca",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Bulhas cardíacas rítmicas, normofonéticas em 2 tempos, sem sopros."
+    }
   ],
   "hipoteses": [
-    { "texto": "Síndrome de insensibilidade androgênica completa", "correta": true },
-    { "texto": "Síndrome de Mayer-Rokitansky-Küster-Hauser (agenesia mülleriana)", "correta": false },
-    { "texto": "Disgenesia gonadal", "correta": false },
-    { "texto": "Deficiência de 5-alfa-redutase", "correta": false },
-    { "texto": "Hiperplasia adrenal congênita", "correta": false },
-    { "texto": "Síndrome dos ovários policísticos", "correta": false }
+    {
+      "texto": "Síndrome de insensibilidade androgênica completa",
+      "correta": true
+    },
+    {
+      "texto": "Síndrome de Mayer-Rokitansky-Küster-Hauser (agenesia mülleriana)",
+      "correta": false
+    },
+    {
+      "texto": "Disgenesia gonadal",
+      "correta": false
+    },
+    {
+      "texto": "Deficiência de 5-alfa-redutase",
+      "correta": false
+    },
+    {
+      "texto": "Hiperplasia adrenal congênita",
+      "correta": false
+    },
+    {
+      "texto": "Síndrome dos ovários policísticos",
+      "correta": false
+    }
   ],
   "exames": [
-    { "texto": "Cariótipo", "custo": 14, "relevante": true, "resposta": "46,XY." },
-    { "texto": "Dosagem de testosterona sérica", "custo": 10, "relevante": true, "resposta": "Nível de testosterona dentro da faixa masculina, apesar do fenótipo externo feminino." },
-    { "texto": "Ultrassonografia pélvica", "custo": 14, "relevante": true, "resposta": "Ausência de útero e ovários; gônadas identificadas em topografia inguinal, compatíveis com testículos." },
-    { "texto": "Estudo genético do gene do receptor de andrógeno", "custo": 16, "relevante": true, "resposta": "Mutação confirmada no gene do receptor de andrógeno." }
+    {
+      "texto": "Cariótipo",
+      "custo": 14,
+      "relevante": true,
+      "resposta": "46,XY."
+    },
+    {
+      "texto": "Dosagem de testosterona sérica",
+      "custo": 10,
+      "relevante": true,
+      "resposta": "Nível de testosterona dentro da faixa masculina, apesar do fenótipo externo feminino."
+    },
+    {
+      "texto": "Ultrassonografia pélvica",
+      "custo": 14,
+      "relevante": true,
+      "resposta": "Ausência de útero e ovários; gônadas identificadas em topografia inguinal."
+    },
+    {
+      "texto": "Estudo genético do gene do receptor de andrógeno",
+      "custo": 16,
+      "relevante": true,
+      "resposta": "Mutação confirmada no gene do receptor de andrógeno."
+    }
   ],
   "condutas": [
-    { "texto": "Equipe multidisciplinar, gonadectomia programada e reposição hormonal", "correta": true },
-    { "texto": "Iniciar reposição de testosterona em dose crescente para estimular caracteres sexuais masculinos", "correta": false },
-    { "texto": "Indicar cirurgia de urgência sem investigação genética prévia", "correta": false },
-    { "texto": "Prescrever progestágeno tentando induzir menstruação", "correta": false }
+    {
+      "texto": "Equipe multidisciplinar, gonadectomia programada e reposição hormonal",
+      "correta": true
+    },
+    {
+      "texto": "Iniciar reposição de testosterona em dose crescente para estimular caracteres sexuais masculinos",
+      "correta": false
+    },
+    {
+      "texto": "Indicar cirurgia de urgência sem investigação genética prévia",
+      "correta": false
+    },
+    {
+      "texto": "Prescrever progestágeno tentando induzir menstruação",
+      "correta": false
+    }
   ],
   "explicacao": "Na síndrome de insensibilidade androgênica completa, um cariótipo 46,XY produz testosterona em níveis normais/masculinos, mas o receptor de andrógeno, defeituoso por mutação, não consegue mediar a ação desse hormônio nos tecidos-alvo. Parte da testosterona é convertida perifericamente em estrogênio (aromatização), explicando o desenvolvimento mamário normal, enquanto os efeitos diretos da testosterona sobre pelos pubianos/axilares e sobre a diferenciação genital masculina não ocorrem, resultando em genitália externa feminina, vagina em fundo cego e ausência de útero (já que o hormônio antimülleriano produzido pelos testículos ainda funciona normalmente, regredindo as estruturas müllerianas). O cariótipo 46,XY diferencia essa condição da síndrome de Rokitansky (46,XX, com ovários normais e pelos pubianos presentes) e a confirmação da mutação no receptor de andrógeno fecha o diagnóstico. As gônadas testiculares intra-abdominais/inguinais têm risco aumentado de malignização e geralmente são removidas em momento programado, após a puberdade."
 }

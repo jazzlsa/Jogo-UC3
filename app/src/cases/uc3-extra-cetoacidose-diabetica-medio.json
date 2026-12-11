@@ -178,7 +178,7 @@
       "texto": "Tomografia de abdome com contraste",
       "custo": 14,
       "relevante": false,
-      "resposta": "Sem alterações agudas, sem relevância para o quadro e com contraste desnecessário em paciente desidratada."
+      "resposta": "Sem alterações agudas."
     }
   ],
   "condutas": [

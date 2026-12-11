@@ -84,7 +84,12 @@
       "relevante": false,
       "resposta": "Não, nenhum dos dois."
     },
-    { "texto": "Tem histórico familiar de câncer de vesícula biliar?", "custo": 2, "relevante": false, "resposta": "Não, sem histórico familiar relevante." }
+    {
+      "texto": "Tem histórico familiar de câncer de vesícula biliar?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não, sem histórico familiar relevante."
+    }
   ],
   "exameFisico": [
     {
@@ -151,25 +156,25 @@
       "texto": "Hemograma completo",
       "custo": 8,
       "relevante": true,
-      "resposta": "Leucocitose com desvio à esquerda, compatível com processo infeccioso/inflamatório agudo."
+      "resposta": "Leucocitose com desvio à esquerda."
     },
     {
       "texto": "Bilirrubinas totais e frações + fosfatase alcalina",
       "custo": 8,
       "relevante": true,
-      "resposta": "Discretamente elevadas, mas sem padrão obstrutivo franco, não sugere coledocolitíase associada."
+      "resposta": "Discretamente elevadas, mas sem padrão obstrutivo franco."
     },
     {
       "texto": "Amilase e lipase",
       "custo": 10,
       "relevante": false,
-      "resposta": "Dentro da normalidade, afastando pancreatite associada."
+      "resposta": "Dentro da normalidade."
     },
     {
       "texto": "Urina tipo I",
       "custo": 8,
       "relevante": false,
-      "resposta": "Sem alterações, afasta causa urinária para o quadro."
+      "resposta": "Sem alterações."
     }
   ],
   "condutas": [

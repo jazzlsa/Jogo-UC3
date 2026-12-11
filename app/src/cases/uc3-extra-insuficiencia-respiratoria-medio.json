@@ -182,7 +182,7 @@
       "texto": "Angiotomografia de tórax",
       "custo": 14,
       "relevante": false,
-      "resposta": "Sem falhas de enchimento nas artérias pulmonares, exame caro que não muda a conduta neste quadro."
+      "resposta": "Sem falhas de enchimento nas artérias pulmonares."
     }
   ],
   "condutas": [

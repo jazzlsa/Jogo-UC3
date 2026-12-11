@@ -12,11 +12,36 @@
   },
   "queixa_principal": "“Doutor, minha falta de ar vem piorando devagar há uns dois meses, principalmente pra subir escada, não senti nenhuma dor forte no peito nem nada que começou de repente.”",
   "sinais_vitais": [
-    { "l": "PA", "v": "134/84", "u": "mmHg", "flag": false },
-    { "l": "FC", "v": "92", "u": "bpm", "flag": false },
-    { "l": "Tax", "v": "36.6", "u": "°C", "flag": false },
-    { "l": "FR", "v": "22", "u": "irpm", "flag": true },
-    { "l": "SpO₂", "v": "91", "u": "%", "flag": true }
+    {
+      "l": "PA",
+      "v": "134/84",
+      "u": "mmHg",
+      "flag": false
+    },
+    {
+      "l": "FC",
+      "v": "92",
+      "u": "bpm",
+      "flag": false
+    },
+    {
+      "l": "Tax",
+      "v": "36.6",
+      "u": "°C",
+      "flag": false
+    },
+    {
+      "l": "FR",
+      "v": "22",
+      "u": "irpm",
+      "flag": true
+    },
+    {
+      "l": "SpO₂",
+      "v": "91",
+      "u": "%",
+      "flag": true
+    }
   ],
   "burns": {
     "abertura": "Senhor de 68 anos, fumante de longa data, falta de ar que vem piorando aos poucos. A radiografia dele pode te enganar se você não pensar direito antes de agir.",
@@ -29,19 +54,74 @@
     ]
   },
   "anamnese": [
-    { "texto": "Teve pneumonia grave na infância que pudesse ter deixado uma cavidade cística congênita?", "custo": 2, "relevante": false, "resposta": "Sem histórico de pneumonia grave na infância ou cisto pulmonar conhecido." },
-    { "texto": "Tem histórico de bronquiectasias ou infecções pulmonares de repetição desde jovem?", "custo": 2, "relevante": false, "resposta": "Sem histórico de bronquiectasias ou infecções pulmonares de repetição na juventude." },
-    { "texto": "Há quanto tempo fuma e quantos cigarros por dia?", "custo": 2, "relevante": true, "resposta": "Fuma cerca de 30 cigarros por dia há mais de 40 anos." },
-    { "texto": "Essa falta de ar começou de repente, com dor no peito, ou foi piorando aos poucos?", "custo": 2, "relevante": true, "resposta": "Foi piorando aos poucos ao longo de dois meses, sem dor torácica associada." },
-    { "texto": "Teve febre, tosse produtiva ou emagrecimento importante recentes?", "custo": 2, "relevante": false, "resposta": "Nega febre, emagrecimento ou tosse com catarro." },
-    { "texto": "Teve alguma infecção pulmonar grave recente (pneumonia, abscesso)?", "custo": 2, "relevante": false, "resposta": "Não teve nenhuma infecção pulmonar recente." },
-    { "texto": "Já tem diagnóstico de DPOC ou fez espirometria antes?", "custo": 2, "relevante": true, "resposta": "Tem diagnóstico de DPOC há uns 5 anos, mas não faz acompanhamento regular." }
+    {
+      "texto": "Teve pneumonia grave na infância que pudesse ter deixado uma cavidade cística congênita?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Sem histórico de pneumonia grave na infância ou cisto pulmonar conhecido."
+    },
+    {
+      "texto": "Tem histórico de bronquiectasias ou infecções pulmonares de repetição desde jovem?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Sem histórico de bronquiectasias ou infecções pulmonares de repetição na juventude."
+    },
+    {
+      "texto": "Há quanto tempo fuma e quantos cigarros por dia?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Fuma cerca de 30 cigarros por dia há mais de 40 anos."
+    },
+    {
+      "texto": "Essa falta de ar começou de repente, com dor no peito, ou foi piorando aos poucos?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Foi piorando aos poucos ao longo de dois meses, sem dor torácica associada."
+    },
+    {
+      "texto": "Teve febre, tosse produtiva ou emagrecimento importante recentes?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Nega febre, emagrecimento ou tosse com catarro."
+    },
+    {
+      "texto": "Teve alguma infecção pulmonar grave recente (pneumonia, abscesso)?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não teve nenhuma infecção pulmonar recente."
+    },
+    {
+      "texto": "Já tem diagnóstico de DPOC ou fez espirometria antes?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Tem diagnóstico de DPOC há uns 5 anos, mas não faz acompanhamento regular."
+    }
   ],
   "exameFisico": [
-    { "texto": "Percussão torácica comparativa dos dois hemitórax", "custo": 3, "relevante": true, "resposta": "Hipertimpanismo localizado numa área específica do hemitórax direito." },
-    { "texto": "Ausculta pulmonar comparativa", "custo": 3, "relevante": true, "resposta": "Murmúrio vesicular bem diminuído na mesma área hipertimpânica, presente (ainda que reduzido) no restante do pulmão." },
-    { "texto": "Avaliação de desvio de traqueia e turgência jugular", "custo": 3, "relevante": true, "resposta": "Traqueia centrada, sem turgência jugular, sem sinais de hipertensão intratorácica aguda." },
-    { "texto": "Palpação de linfonodos cervicais e supraclaviculares", "custo": 3, "relevante": false, "resposta": "Sem linfonodomegalias palpáveis." },
+    {
+      "texto": "Percussão torácica comparativa dos dois hemitórax",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Hipertimpanismo localizado numa área específica do hemitórax direito."
+    },
+    {
+      "texto": "Ausculta pulmonar comparativa",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Murmúrio vesicular bem diminuído na mesma área hipertimpânica, presente (ainda que reduzido) no restante do pulmão."
+    },
+    {
+      "texto": "Avaliação de desvio de traqueia e turgência jugular",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Traqueia centrada, sem turgência jugular, sem sinais de hipertensão intratorácica aguda."
+    },
+    {
+      "texto": "Palpação de linfonodos cervicais e supraclaviculares",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Sem linfonodomegalias palpáveis."
+    },
     {
       "texto": "Avaliação de edema de membros inferiores",
       "custo": 3,
@@ -50,24 +130,74 @@
     }
   ],
   "hipoteses": [
-    { "texto": "Bolha de enfisema gigante (não pneumotórax)", "correta": true },
-    { "texto": "Pneumotórax espontâneo secundário à doença pulmonar obstrutiva crônica", "correta": false },
-    { "texto": "Cisto pulmonar congênito", "correta": false },
-    { "texto": "Pneumatocele pós-infecciosa", "correta": false },
-    { "texto": "Derrame pleural loculado", "correta": false },
-    { "texto": "Tuberculose cavitária", "correta": false }
+    {
+      "texto": "Bolha de enfisema gigante (não pneumotórax)",
+      "correta": true
+    },
+    {
+      "texto": "Pneumotórax espontâneo secundário à doença pulmonar obstrutiva crônica",
+      "correta": false
+    },
+    {
+      "texto": "Cisto pulmonar congênito",
+      "correta": false
+    },
+    {
+      "texto": "Pneumatocele pós-infecciosa",
+      "correta": false
+    },
+    {
+      "texto": "Derrame pleural loculado",
+      "correta": false
+    },
+    {
+      "texto": "Tuberculose cavitária",
+      "correta": false
+    }
   ],
   "exames": [
-    { "texto": "Radiografia de tórax", "custo": 10, "relevante": true, "resposta": "Área radiotransparente extensa sem trama vascular na base direita, achado que pode ser confundido com pneumotórax na radiografia simples." },
-    { "texto": "Tomografia de tórax", "custo": 18, "relevante": true, "resposta": "Espaço aéreo com parede fina bem definida (não a linha pleural fina do pneumotórax), comprimindo o parênquima adjacente, compatível com bolha enfisematosa gigante." },
-    { "texto": "Hemograma completo e PCR", "custo": 8, "relevante": false, "resposta": "Sem leucocitose ou elevação de PCR, contra causa infecciosa." },
-    { "texto": "Espirometria", "custo": 10, "relevante": true, "resposta": "Padrão obstrutivo com VEF1/CVF reduzido, compatível com DPOC de base." }
+    {
+      "texto": "Radiografia de tórax",
+      "custo": 10,
+      "relevante": true,
+      "resposta": "Área radiotransparente extensa sem trama vascular na base direita, achado que pode ser confundido com pneumotórax na radiografia simples."
+    },
+    {
+      "texto": "Tomografia de tórax",
+      "custo": 18,
+      "relevante": true,
+      "resposta": "Espaço aéreo com parede fina bem definida (não a linha pleural fina do pneumotórax), comprimindo o parênquima adjacente."
+    },
+    {
+      "texto": "Hemograma completo e PCR",
+      "custo": 8,
+      "relevante": false,
+      "resposta": "Sem leucocitose ou elevação de PCR, contra causa infecciosa."
+    },
+    {
+      "texto": "Espirometria",
+      "custo": 10,
+      "relevante": true,
+      "resposta": "Padrão obstrutivo com VEF1/CVF reduzido."
+    }
   ],
   "condutas": [
-    { "texto": "Seguimento e bulhectomia eletiva se preciso", "correta": true },
-    { "texto": "Drenagem torácica em selo d'água de urgência, tratando a imagem como um pneumotórax volumoso", "correta": false },
-    { "texto": "Toracocentese diagnóstica", "correta": false },
-    { "texto": "Iniciar tratamento antituberculose empírico", "correta": false }
+    {
+      "texto": "Seguimento e bulhectomia eletiva se preciso",
+      "correta": true
+    },
+    {
+      "texto": "Drenagem torácica em selo d'água de urgência, tratando a imagem como um pneumotórax volumoso",
+      "correta": false
+    },
+    {
+      "texto": "Toracocentese diagnóstica",
+      "correta": false
+    },
+    {
+      "texto": "Iniciar tratamento antituberculose empírico",
+      "correta": false
+    }
   ],
   "explicacao": "Décadas de tabagismo destroem progressivamente os septos alveolares (enfisema), e em alguns pontos essa destruição forma bolhas gigantes de parede fina dentro do próprio parênquima pulmonar. Na radiografia simples, uma bolha grande pode parecer indistinguível de um pneumotórax, um espaço radiotransparente sem trama vascular, mas a evolução insidiosa ao longo de meses (em vez de dor súbita), a ausência de desvio traqueal e a tomografia mostrando uma parede própria bem definida (e não a fina linha pleural característica do ar livre entre pulmão e caixa torácica) fecham o diagnóstico de bolha, não pneumotórax. Essa distinção é crítica na prática: inserir um dreno torácico numa bolha gigante, tratando-a como pneumotórax, pode causar uma fístula broncopleural persistente e piorar drasticamente o quadro do paciente."
 }

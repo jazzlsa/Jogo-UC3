@@ -12,11 +12,36 @@
   },
   "queixa_principal": "“Doutor, essa febre não sai do lugar. Toda vez que fazem antibiótico ela melhora, mas depois de um tempo volta de novo, e eu uso esse cateter no peito já tem uns quatro meses pra fazer minha quimioterapia.”",
   "sinais_vitais": [
-    { "l": "PA", "v": "112/70", "u": "mmHg", "flag": false },
-    { "l": "FC", "v": "100", "u": "bpm", "flag": true },
-    { "l": "Tax", "v": "38.4", "u": "°C", "flag": true },
-    { "l": "FR", "v": "19", "u": "irpm", "flag": false },
-    { "l": "SpO₂", "v": "97", "u": "%", "flag": false }
+    {
+      "l": "PA",
+      "v": "112/70",
+      "u": "mmHg",
+      "flag": false
+    },
+    {
+      "l": "FC",
+      "v": "100",
+      "u": "bpm",
+      "flag": true
+    },
+    {
+      "l": "Tax",
+      "v": "38.4",
+      "u": "°C",
+      "flag": true
+    },
+    {
+      "l": "FR",
+      "v": "19",
+      "u": "irpm",
+      "flag": false
+    },
+    {
+      "l": "SpO₂",
+      "v": "97",
+      "u": "%",
+      "flag": false
+    }
   ],
   "burns": {
     "abertura": "Mulher de 58 anos, cateter de longa permanência há quatro meses, febre que melhora com antibiótico e sempre volta. Esse padrão de vai-e-volta é a pista mais importante do caso inteiro.",
@@ -29,39 +54,148 @@
     ]
   },
   "anamnese": [
-    { "texto": "Há quanto tempo ela usa esse cateter e pra que serve?", "custo": 2, "relevante": true, "resposta": "Cateter venoso central de longa permanência, usado há quatro meses para quimioterapia." },
-    { "texto": "Como é o padrão dessa febre em relação aos antibióticos já usados?", "custo": 2, "relevante": true, "resposta": "Já fez dois cursos de antibiótico, melhora bem durante o tratamento e a febre volta poucas semanas depois de parar." },
-    { "texto": "As hemoculturas anteriores mostraram o mesmo organismo nas duas vezes?", "custo": 2, "relevante": true, "resposta": "Sim, o mesmo tipo de bactéria cresceu nas duas hemoculturas anteriores." },
-    { "texto": "Notou vermelhidão, dor ou secreção no local onde o cateter entra na pele?", "custo": 2, "relevante": true, "resposta": "Discreta vermelhidão ao redor da inserção do cateter, sem secreção purulenta visível." },
-    { "texto": "Teve sintomas urinários ou respiratórios que sugerissem outro foco de infecção?", "custo": 2, "relevante": false, "resposta": "Sem sintomas urinários ou respiratórios." },
-    { "texto": "Está neutropênica no momento pela quimioterapia?", "custo": 2, "relevante": false, "resposta": "Contagem de neutrófilos atual dentro da normalidade." },
-    { "texto": "Teve febre alta persistente mesmo antes de colocar o cateter?", "custo": 2, "relevante": false, "resposta": "Não, a febre começou só depois de o cateter estar instalado." }
+    {
+      "texto": "Há quanto tempo ela usa esse cateter e pra que serve?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Cateter venoso central de longa permanência, usado há quatro meses para quimioterapia."
+    },
+    {
+      "texto": "Como é o padrão dessa febre em relação aos antibióticos já usados?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Já fez dois cursos de antibiótico, melhora bem durante o tratamento e a febre volta poucas semanas depois de parar."
+    },
+    {
+      "texto": "As hemoculturas anteriores mostraram o mesmo organismo nas duas vezes?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Sim, o mesmo tipo de bactéria cresceu nas duas hemoculturas anteriores."
+    },
+    {
+      "texto": "Notou vermelhidão, dor ou secreção no local onde o cateter entra na pele?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Discreta vermelhidão ao redor da inserção do cateter, sem secreção purulenta visível."
+    },
+    {
+      "texto": "Teve sintomas urinários ou respiratórios que sugerissem outro foco de infecção?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Sem sintomas urinários ou respiratórios."
+    },
+    {
+      "texto": "Está neutropênica no momento pela quimioterapia?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Contagem de neutrófilos atual dentro da normalidade."
+    },
+    {
+      "texto": "Teve febre alta persistente mesmo antes de colocar o cateter?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não, a febre começou só depois de o cateter estar instalado."
+    }
   ],
   "exameFisico": [
-    { "texto": "Inspeção do sítio de inserção do cateter", "custo": 3, "relevante": true, "resposta": "Hiperemia discreta ao redor do óstio de inserção, sem secreção purulenta." },
-    { "texto": "Ausculta cardíaca em busca de sopro novo", "custo": 3, "relevante": true, "resposta": "Sem sopro novo à ausculta." },
-    { "texto": "Avaliação de foco urinário (punho-percussão lombar)", "custo": 3, "relevante": false, "resposta": "Punho-percussão lombar negativa bilateralmente." },
-    { "audio": {"src":"assets/ausculta-pulmao-normal.mp3","legenda":"Pulmão normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). Fraiwan et al., CC BY 4.0, Mendeley Data."}, "texto": "Ausculta pulmonar", "custo": 3, "relevante": false, "resposta": "Ausculta pulmonar normal." }
+    {
+      "texto": "Inspeção do sítio de inserção do cateter",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Hiperemia discreta ao redor do óstio de inserção, sem secreção purulenta."
+    },
+    {
+      "texto": "Ausculta cardíaca em busca de sopro novo",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Sem sopro novo à ausculta."
+    },
+    {
+      "texto": "Avaliação de foco urinário (punho-percussão lombar)",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Punho-percussão lombar negativa bilateralmente."
+    },
+    {
+      "audio": {
+        "src": "assets/ausculta-pulmao-normal.mp3",
+        "legenda": "Pulmão normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). Fraiwan et al., CC BY 4.0, Mendeley Data."
+      },
+      "texto": "Ausculta pulmonar",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Ausculta pulmonar normal."
+    }
   ],
   "hipoteses": [
-    { "texto": "Infecção de corrente sanguínea por cateter", "correta": true },
-    { "texto": "Bacteremia transitória sem foco definido", "correta": false },
-    { "texto": "Endocardite infecciosa", "correta": false },
-    { "texto": "Infecção do trato urinário associada a sonda", "correta": false },
-    { "texto": "Pneumonia hospitalar", "correta": false },
-    { "texto": "Febre neutropênica sem foco definido", "correta": false }
+    {
+      "texto": "Infecção de corrente sanguínea por cateter",
+      "correta": true
+    },
+    {
+      "texto": "Bacteremia transitória sem foco definido",
+      "correta": false
+    },
+    {
+      "texto": "Endocardite infecciosa",
+      "correta": false
+    },
+    {
+      "texto": "Infecção do trato urinário associada a sonda",
+      "correta": false
+    },
+    {
+      "texto": "Pneumonia hospitalar",
+      "correta": false
+    },
+    {
+      "texto": "Febre neutropênica sem foco definido",
+      "correta": false
+    }
   ],
   "exames": [
-    { "texto": "Hemoculturas pareadas (colhidas ao mesmo tempo, uma periférica e outra pelo cateter, comparando o tempo até positivar)", "custo": 16, "relevante": true, "resposta": "Hemocultura colhida pelo cateter positivou cerca de duas horas antes da periférica, sugerindo fortemente o cateter como fonte." },
-    { "texto": "Ecocardiograma (transtorácico ou transesofágico)", "custo": 16, "relevante": true, "resposta": "Sem vegetações valvares, afastando endocardite infecciosa." },
-    { "texto": "Urina tipo I e urocultura", "custo": 8, "relevante": false, "resposta": "Sem alterações sugestivas de infecção urinária." },
-    { "texto": "Hemograma completo", "custo": 8, "relevante": false, "resposta": "Contagem de neutrófilos normal, sem neutropenia." }
+    {
+      "texto": "Hemoculturas pareadas (colhidas ao mesmo tempo, uma periférica e outra pelo cateter, comparando o tempo até positivar)",
+      "custo": 16,
+      "relevante": true,
+      "resposta": "Hemocultura colhida pelo cateter positivou cerca de duas horas antes da periférica."
+    },
+    {
+      "texto": "Ecocardiograma (transtorácico ou transesofágico)",
+      "custo": 16,
+      "relevante": true,
+      "resposta": "Sem vegetações valvares."
+    },
+    {
+      "texto": "Urina tipo I e urocultura",
+      "custo": 8,
+      "relevante": false,
+      "resposta": "Sem alterações."
+    },
+    {
+      "texto": "Hemograma completo",
+      "custo": 8,
+      "relevante": false,
+      "resposta": "Contagem de neutrófilos normal, sem neutropenia."
+    }
   ],
   "condutas": [
-    { "texto": "Remover o cateter, cultivar a ponta e manter antibiótico dirigido", "correta": true },
-    { "texto": "Manter o cateter no lugar e trocar o antibiótico atual por outro de espectro mais amplo", "correta": false },
-    { "texto": "Fazer apenas selo antibiótico (antibiotic lock) no cateter, sem removê-lo, mesmo com recidiva", "correta": false },
-    { "texto": "Suspender o antibiótico e apenas observar a evolução", "correta": false }
+    {
+      "texto": "Remover o cateter, cultivar a ponta e manter antibiótico dirigido",
+      "correta": true
+    },
+    {
+      "texto": "Manter o cateter no lugar e trocar o antibiótico atual por outro de espectro mais amplo",
+      "correta": false
+    },
+    {
+      "texto": "Fazer apenas selo antibiótico (antibiotic lock) no cateter, sem removê-lo, mesmo com recidiva",
+      "correta": false
+    },
+    {
+      "texto": "Suspender o antibiótico e apenas observar a evolução",
+      "correta": false
+    }
   ],
   "explicacao": "A febre que melhora com antibiótico e recidiva repetidamente, com o mesmo organismo isolado em hemoculturas sucessivas, é o padrão clássico de infecção associada a biofilme: as bactérias aderidas à superfície do cateter se organizam numa matriz extracelular protetora (coordenada por quorum sensing) que reduz drasticamente a penetração e a eficácia do antibiótico, mesmo quando o organismo é sensível no antibiograma, permitindo que a infecção volte assim que o tratamento termina. O tempo diferencial de positivação das hemoculturas pareadas, a do cateter positivando bem antes da periférica, confirma que o dispositivo é a fonte, refletindo o maior inóculo bacteriano concentrado ali. Como o biofilme não é eliminado só com antibiótico sistêmico, a remoção do cateter é a conduta que realmente resolve a infecção nesse cenário de recidiva."
 }

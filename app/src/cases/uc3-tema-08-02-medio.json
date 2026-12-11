@@ -84,11 +84,20 @@
       "relevante": false,
       "resposta": "Não, o crescimento tem sido adequado apesar das infecções."
     },
-    { "texto": "Tem histórico de alergias alimentares?", "custo": 2, "relevante": false, "resposta": "Sem histórico de alergias alimentares." }
+    {
+      "texto": "Tem histórico de alergias alimentares?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Sem histórico de alergias alimentares."
+    }
   ],
   "exameFisico": [
     {
-      "audio": {"src":"assets/ausculta-estertores.mp3","legenda":"Estertores (gravação de exemplo, não é deste paciente). James Heilman, MD, CC BY-SA 3.0, Wikimedia Commons."}, "texto": "Ausculta pulmonar",
+      "audio": {
+        "src": "assets/ausculta-estertores.mp3",
+        "legenda": "Estertores (gravação de exemplo, não é deste paciente). James Heilman, MD, CC BY-SA 3.0, Wikimedia Commons."
+      },
+      "texto": "Ausculta pulmonar",
       "custo": 3,
       "relevante": true,
       "resposta": "Estertores crepitantes em base pulmonar direita, com diminuição do murmúrio vesicular local."
@@ -103,7 +112,7 @@
       "texto": "Palpação de linfonodos e avaliação de hepatoesplenomegalia",
       "custo": 3,
       "relevante": true,
-      "resposta": "Linfonodomegalia cervical e hepatoesplenomegalia leve, compatíveis com granulomas formados por infecção crônica mal resolvida."
+      "resposta": "Linfonodomegalia cervical e hepatoesplenomegalia leve."
     },
     {
       "texto": "Avaliação de mucosa oral",
@@ -145,7 +154,7 @@
       "texto": "Teste de explosão respiratória (burst oxidativo) por citometria de fluxo (DHR)",
       "custo": 14,
       "relevante": true,
-      "resposta": "Ausência de produção de espécies reativas de oxigênio pelos neutrófilos após estímulo, confirma o defeito da NADPH oxidase."
+      "resposta": "Ausência de produção de espécies reativas de oxigênio pelos neutrófilos após estímulo."
     },
     {
       "texto": "Cultura do material do abscesso/pneumonia",
@@ -157,7 +166,7 @@
       "texto": "Radiografia/tomografia de tórax",
       "custo": 14,
       "relevante": true,
-      "resposta": "Consolidação em base direita com áreas sugestivas de formação de granuloma, compatível com infecção fúngica/bacteriana de repetição mal resolvida."
+      "resposta": "Consolidação em base direita com áreas."
     },
     {
       "texto": "Dosagem de imunoglobulinas séricas",

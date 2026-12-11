@@ -117,7 +117,11 @@
       "resposta": "Discreta hemiparesia à esquerda, contralateral à pupila alterada."
     },
     {
-      "audio": {"src":"assets/ausculta-bradicardia.mp3","legenda":"Bradicardia (gravação de exemplo, não é deste paciente; trecho e volume ajustados). Athletearrhythmia, CC0, Wikimedia Commons."}, "texto": "Ausculta cardíaca",
+      "audio": {
+        "src": "assets/ausculta-bradicardia.mp3",
+        "legenda": "Bradicardia (gravação de exemplo, não é deste paciente; trecho e volume ajustados). Athletearrhythmia, CC0, Wikimedia Commons."
+      },
+      "texto": "Ausculta cardíaca",
       "custo": 3,
       "relevante": false,
       "resposta": "Bradicárdico, ritmo regular, sem sopros."
@@ -156,7 +160,7 @@
       "texto": "Tomografia de crânio sem contraste, com urgência máxima",
       "custo": 16,
       "relevante": true,
-      "resposta": "Coleção biconvexa (lenticular) hiperdensa em região temporal direita, não ultrapassando as suturas cranianas, com desvio de linha média, compatível com hematoma epidural agudo.",
+      "resposta": "Coleção biconvexa (lenticular) hiperdensa em região temporal direita, não ultrapassando as suturas cranianas, com desvio de linha média.",
       "imagem": [
         {
           "src": "assets/livre-epidural.jpg",

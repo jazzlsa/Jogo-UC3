@@ -152,25 +152,25 @@
       "texto": "Transaminases (TGO/TGP) e gama-GT",
       "custo": 8,
       "relevante": true,
-      "resposta": "Discretamente elevadas (TGP > TGO), padrão compatível com esteatose, sem sinais de insuficiência hepática."
+      "resposta": "Discretamente elevadas (TGP > TGO)."
     },
     {
       "texto": "Ultrassonografia de abdome",
       "custo": 12,
       "relevante": true,
-      "resposta": "Fígado com ecotextura heterogênea e aumento de ecogenicidade difusa, compatível com esteatose, sem nódulos, sem sinais de cirrose."
+      "resposta": "Fígado com ecotextura heterogênea e aumento de ecogenicidade difusa."
     },
     {
       "texto": "Sorologias para hepatites virais (B e C)",
       "custo": 10,
       "relevante": true,
-      "resposta": "Negativas, afasta hepatite viral como causa."
+      "resposta": "HBsAg e anti-HCV não reagentes."
     },
     {
       "texto": "Alfa-fetoproteína",
       "custo": 10,
       "relevante": false,
-      "resposta": "Dentro da normalidade, sem indicação de rastreio de hepatocarcinoma nesse estágio."
+      "resposta": "Dentro da normalidade."
     }
   ],
   "condutas": [

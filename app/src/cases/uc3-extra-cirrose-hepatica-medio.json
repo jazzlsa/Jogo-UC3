@@ -178,7 +178,7 @@
       "texto": "Tomografia de crânio sem contraste",
       "custo": 12,
       "relevante": false,
-      "resposta": "Sem lesão focal, exame que não explica o quadro e é dispensável aqui."
+      "resposta": "Sem lesão focal."
     }
   ],
   "condutas": [

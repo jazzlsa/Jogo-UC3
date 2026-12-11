@@ -12,11 +12,36 @@
   },
   "queixa_principal": "“Doutor, apareceram umas manchas roxas na pele e uma no céu da boca, não doem nem coçam, mas estão aumentando de tamanho.”",
   "sinais_vitais": [
-    { "l": "PA", "v": "112/70", "u": "mmHg", "flag": false },
-    { "l": "FC", "v": "84", "u": "bpm", "flag": false },
-    { "l": "Tax", "v": "36.8", "u": "°C", "flag": false },
-    { "l": "FR", "v": "17", "u": "irpm", "flag": false },
-    { "l": "SpO₂", "v": "98", "u": "%", "flag": false }
+    {
+      "l": "PA",
+      "v": "112/70",
+      "u": "mmHg",
+      "flag": false
+    },
+    {
+      "l": "FC",
+      "v": "84",
+      "u": "bpm",
+      "flag": false
+    },
+    {
+      "l": "Tax",
+      "v": "36.8",
+      "u": "°C",
+      "flag": false
+    },
+    {
+      "l": "FR",
+      "v": "17",
+      "u": "irpm",
+      "flag": false
+    },
+    {
+      "l": "SpO₂",
+      "v": "98",
+      "u": "%",
+      "flag": false
+    }
   ],
   "burns": {
     "abertura": "Homem de 41 anos, manchas violáceas na pele e no céu da boca, indolores, crescendo aos poucos. Confere primeiro como está a defesa imunológica dele antes de pensar em trauma ou outra bactéria.",
@@ -29,40 +54,154 @@
     ]
   },
   "anamnese": [
-    { "texto": "Notou perda de peso rápida ou sudorese noturna importante?", "custo": 2, "relevante": false, "resposta": "Sem perda de peso rápida ou sudorese noturna importante." },
-    { "texto": "Ele tem diagnóstico de HIV, e qual é o CD4 e a carga viral mais recentes?", "custo": 2, "relevante": true, "resposta": "Tem HIV diagnosticado há oito anos, CD4 atual muito baixo (32 células) e carga viral alta." },
-    { "texto": "Como está a adesão ao tratamento antirretroviral?", "custo": 2, "relevante": true, "resposta": "Abandonou o tratamento antirretroviral há mais de um ano." },
-    { "texto": "As lesões doem, coçam ou sangram fácil ao toque?", "custo": 2, "relevante": true, "resposta": "Não doem, não coçam, e não sangram fácil quando manipuladas com cuidado." },
-    { "texto": "Teve arranhão ou contato recente com gatos?", "custo": 2, "relevante": true, "resposta": "Não teve contato recente com gatos ou arranhões." },
-    { "texto": "Teve algum trauma na região onde as manchas apareceram?", "custo": 2, "relevante": false, "resposta": "Não houve nenhum trauma nessas áreas." },
-    { "texto": "Notou tosse persistente ou falta de ar?", "custo": 2, "relevante": false, "resposta": "Sem tosse ou falta de ar associada." }
+    {
+      "texto": "Notou perda de peso rápida ou sudorese noturna importante?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Sem perda de peso rápida ou sudorese noturna importante."
+    },
+    {
+      "texto": "Ele tem diagnóstico de HIV, e qual é o CD4 e a carga viral mais recentes?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Tem HIV diagnosticado há oito anos, CD4 atual muito baixo (32 células) e carga viral alta."
+    },
+    {
+      "texto": "Como está a adesão ao tratamento antirretroviral?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Abandonou o tratamento antirretroviral há mais de um ano."
+    },
+    {
+      "texto": "As lesões doem, coçam ou sangram fácil ao toque?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Não doem, não coçam, e não sangram fácil quando manipuladas com cuidado."
+    },
+    {
+      "texto": "Teve arranhão ou contato recente com gatos?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Não teve contato recente com gatos ou arranhões."
+    },
+    {
+      "texto": "Teve algum trauma na região onde as manchas apareceram?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não houve nenhum trauma nessas áreas."
+    },
+    {
+      "texto": "Notou tosse persistente ou falta de ar?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Sem tosse ou falta de ar associada."
+    }
   ],
   "exameFisico": [
-    { "texto": "Avaliação de assimetria e irregularidade de bordas da lesão (sinais de melanoma)", "custo": 3, "relevante": false, "resposta": "Lesões simétricas, bordas bem definidas, sem os sinais clássicos de melanoma." },
-    { "texto": "Inspeção detalhada das lesões de pele e mucosa oral", "custo": 3, "relevante": true, "resposta": "Placas e nódulos violáceos, bem delimitados, indolores, incluindo uma lesão no palato." },
-    { "texto": "Avaliação de sangramento à manipulação leve da lesão", "custo": 3, "relevante": true, "resposta": "Sem sangramento fácil à manipulação cuidadosa." },
-    { "texto": "Avaliação de linfedema em membros próximos a lesões extensas", "custo": 3, "relevante": true, "resposta": "Discreto linfedema numa perna com lesões mais extensas." },
-    { "audio": {"src":"assets/ausculta-coracao-normal.mp3","legenda":"Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."}, "texto": "Ausculta cardíaca", "custo": 3, "relevante": false, "resposta": "Bulhas cardíacas rítmicas, normofonéticas em 2 tempos, sem sopros." }
+    {
+      "texto": "Avaliação de assimetria e irregularidade de bordas da lesão (sinais de melanoma)",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Lesões simétricas, bordas bem definidas, sem os sinais clássicos de melanoma."
+    },
+    {
+      "texto": "Inspeção detalhada das lesões de pele e mucosa oral",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Placas e nódulos violáceos, bem delimitados, indolores, incluindo uma lesão no palato."
+    },
+    {
+      "texto": "Avaliação de sangramento à manipulação leve da lesão",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Sem sangramento fácil à manipulação cuidadosa."
+    },
+    {
+      "texto": "Avaliação de linfedema em membros próximos a lesões extensas",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Discreto linfedema numa perna com lesões mais extensas."
+    },
+    {
+      "audio": {
+        "src": "assets/ausculta-coracao-normal.mp3",
+        "legenda": "Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."
+      },
+      "texto": "Ausculta cardíaca",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Bulhas cardíacas rítmicas, normofonéticas em 2 tempos, sem sopros."
+    }
   ],
   "hipoteses": [
-    { "texto": "Sarcoma de Kaposi (HHV-8) associado a AIDS avançada", "correta": true },
-    { "texto": "Angiomatose bacilar disseminada por Bartonella henselae ou Bartonella quintana", "correta": false },
-    { "texto": "Hematoma/equimose", "correta": false },
-    { "texto": "Melanoma", "correta": false },
-    { "texto": "Linfoma cutâneo", "correta": false },
-    { "texto": "Sarcoma de partes moles", "correta": false }
+    {
+      "texto": "Sarcoma de Kaposi (HHV-8) associado a AIDS avançada",
+      "correta": true
+    },
+    {
+      "texto": "Angiomatose bacilar disseminada por Bartonella henselae ou Bartonella quintana",
+      "correta": false
+    },
+    {
+      "texto": "Hematoma/equimose",
+      "correta": false
+    },
+    {
+      "texto": "Melanoma",
+      "correta": false
+    },
+    {
+      "texto": "Linfoma cutâneo",
+      "correta": false
+    },
+    {
+      "texto": "Sarcoma de partes moles",
+      "correta": false
+    }
   ],
   "exames": [
-    { "texto": "Biópsia de pele com histopatológico", "custo": 16, "relevante": true, "resposta": "Proliferação de células fusiformes e neoformação vascular irregular, padrão característico de sarcoma de Kaposi." },
-    { "texto": "Imuno-histoquímica para antígeno LANA-1 do HHV-8", "custo": 14, "relevante": true, "resposta": "Positivo nas células fusiformes da lesão." },
-    { "texto": "Coloração de Warthin-Starry na biópsia (pesquisa de bacilos)", "custo": 10, "relevante": true, "resposta": "Negativa, afastando angiomatose bacilar." },
-    { "texto": "Contagem de CD4 e carga viral do HIV", "custo": 10, "relevante": true, "resposta": "CD4 muito baixo (32 células) e carga viral elevada, confirmando imunossupressão avançada não controlada." }
+    {
+      "texto": "Biópsia de pele com histopatológico",
+      "custo": 16,
+      "relevante": true,
+      "resposta": "Proliferação de células fusiformes e neoformação vascular irregular."
+    },
+    {
+      "texto": "Imuno-histoquímica para antígeno LANA-1 do HHV-8",
+      "custo": 14,
+      "relevante": true,
+      "resposta": "Positivo nas células fusiformes da lesão."
+    },
+    {
+      "texto": "Coloração de Warthin-Starry na biópsia (pesquisa de bacilos)",
+      "custo": 10,
+      "relevante": true,
+      "resposta": "Sem bacilos identificados."
+    },
+    {
+      "texto": "Contagem de CD4 e carga viral do HIV",
+      "custo": 10,
+      "relevante": true,
+      "resposta": "CD4 muito baixo (32 células) e carga viral elevada."
+    }
   ],
   "condutas": [
-    { "texto": "Reintroduzir a TARV e avaliar quimioterapia conforme a extensão", "correta": true },
-    { "texto": "Tratar com doxiciclina ou eritromicina prolongada, como angiomatose bacilar", "correta": false },
-    { "texto": "Indicar apenas excisão cirúrgica das lesões, sem tratar a imunossupressão de base", "correta": false },
-    { "texto": "Apenas observação clínica, sem qualquer intervenção", "correta": false }
+    {
+      "texto": "Reintroduzir a TARV e avaliar quimioterapia conforme a extensão",
+      "correta": true
+    },
+    {
+      "texto": "Tratar com doxiciclina ou eritromicina prolongada, como angiomatose bacilar",
+      "correta": false
+    },
+    {
+      "texto": "Indicar apenas excisão cirúrgica das lesões, sem tratar a imunossupressão de base",
+      "correta": false
+    },
+    {
+      "texto": "Apenas observação clínica, sem qualquer intervenção",
+      "correta": false
+    }
   ],
   "explicacao": "O HHV-8 permanece latente sob vigilância de linfócitos T citotóxicos eficazes em pessoas imunocompetentes, mas na imunossupressão avançada por HIV (CD4 muito baixo, carga viral não controlada por abandono da TARV), essa vigilância falha e o vírus reativa, infectando células endoteliais e induzindo proliferação vascular anormal que forma o sarcoma de Kaposi. As lesões violáceas indolores, sem sangramento fácil, e a lesão de mucosa oral são típicas, mas o diagnóstico diferencial mais importante é a angiomatose bacilar, causada por Bartonella, que pode ter aparência clínica semelhante mas costuma sangrar com facilidade e é tratável com antibiótico; a coloração de Warthin-Starry negativa afasta essa possibilidade aqui. A biópsia com proliferação de células fusiformes e a imuno-histoquímica positiva para LANA-1 confirmam o sarcoma de Kaposi. Como a doença está diretamente ligada ao grau de imunossupressão, retomar a terapia antirretroviral é essencial, e frequentemente já reduz as lesões, além do tratamento oncológico específico conforme a extensão."
 }

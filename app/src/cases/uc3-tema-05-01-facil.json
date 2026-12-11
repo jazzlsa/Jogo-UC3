@@ -90,7 +90,12 @@
       "relevante": false,
       "resposta": "Não, nunca teve problema de dor de cabeça."
     },
-    { "texto": "Notou zumbido ou perda auditiva após o trauma?", "custo": 2, "relevante": false, "resposta": "Sem zumbido ou perda auditiva." }
+    {
+      "texto": "Notou zumbido ou perda auditiva após o trauma?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Sem zumbido ou perda auditiva."
+    }
   ],
   "exameFisico": [
     {
@@ -118,7 +123,11 @@
       "resposta": "Força grau V em todos os membros, sensibilidade preservada."
     },
     {
-      "audio": {"src":"assets/ausculta-pulmao-normal.mp3","legenda":"Pulmão normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). Fraiwan et al., CC BY 4.0, Mendeley Data."}, "texto": "Ausculta pulmonar",
+      "audio": {
+        "src": "assets/ausculta-pulmao-normal.mp3",
+        "legenda": "Pulmão normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). Fraiwan et al., CC BY 4.0, Mendeley Data."
+      },
+      "texto": "Ausculta pulmonar",
       "custo": 3,
       "relevante": false,
       "resposta": "Murmúrio vesicular presente bilateralmente, sem ruídos adventícios."
@@ -161,7 +170,7 @@
       "texto": "Observação clínica seriada por algumas horas, sem exame de imagem imediato",
       "custo": 6,
       "relevante": true,
-      "resposta": "Paciente permanece com Glasgow 15, sem novos sintomas, confirma baixo risco."
+      "resposta": "Paciente permanece com Glasgow 15, sem novos sintomas."
     },
     {
       "texto": "Tomografia de crânio sem contraste",
@@ -179,7 +188,7 @@
       "texto": "Hemograma completo",
       "custo": 8,
       "relevante": false,
-      "resposta": "Sem relevância pra avaliação de TCE leve isolado."
+      "resposta": "Hemoglobina de 14,2 g/dL, leucócitos de 9.100/mm³ e plaquetas de 240.000/mm³."
     }
   ],
   "condutas": [

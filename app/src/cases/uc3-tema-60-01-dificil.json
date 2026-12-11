@@ -12,11 +12,36 @@
   },
   "queixa_principal": "A mãe relata: “Doutora, minha filha tem 6 dias de vida, apareceram umas bolhinhas agrupadas na pele, e hoje ela ficou molinha, sem reagir direito, e teve um tremor estranho no corpo.”",
   "sinais_vitais": [
-    { "l": "PA", "v": "64/38", "u": "mmHg", "flag": true },
-    { "l": "FC", "v": "168", "u": "bpm", "flag": true },
-    { "l": "Tax", "v": "38.1", "u": "°C", "flag": true },
-    { "l": "FR", "v": "48", "u": "irpm", "flag": true },
-    { "l": "SpO₂", "v": "94", "u": "%", "flag": false }
+    {
+      "l": "PA",
+      "v": "64/38",
+      "u": "mmHg",
+      "flag": true
+    },
+    {
+      "l": "FC",
+      "v": "168",
+      "u": "bpm",
+      "flag": true
+    },
+    {
+      "l": "Tax",
+      "v": "38.1",
+      "u": "°C",
+      "flag": true
+    },
+    {
+      "l": "FR",
+      "v": "48",
+      "u": "irpm",
+      "flag": true
+    },
+    {
+      "l": "SpO₂",
+      "v": "94",
+      "u": "%",
+      "flag": false
+    }
   ],
   "burns": {
     "abertura": "Recém-nascida de 6 dias, vesículas agrupadas na pele, letargia e um episódio de tremor. Isso não pode esperar, mas antes de tratar, pergunta bem sobre a mãe durante o parto.",
@@ -29,41 +54,160 @@
     ]
   },
   "anamnese": [
-    { "texto": "A bebê nasceu prematura ou teve alguma complicação respiratória ao nascer?", "custo": 2, "relevante": false, "resposta": "Nasceu a termo, sem complicações respiratórias ao nascer." },
-    { "texto": "Há histórico familiar de doença de pele bolhosa genética (epidermólise bolhosa)?", "custo": 2, "relevante": false, "resposta": "Sem histórico familiar de doença de pele bolhosa genética." },
-    { "texto": "A mãe teve alguma lesão genital ativa durante a gestação ou perto do parto?", "custo": 2, "relevante": true, "resposta": "A mãe teve uma lesão genital ativa nos últimos dias antes do parto, mas não foi investigada na hora." },
-    { "texto": "O parto foi vaginal ou cesárea eletiva?", "custo": 2, "relevante": true, "resposta": "Foi parto vaginal, sem indicação de cesárea eletiva apesar da lesão." },
-    { "texto": "Desde quando exatamente apareceram as bolhinhas na pele?", "custo": 2, "relevante": true, "resposta": "Apareceram há dois dias, foram aumentando em número." },
-    { "texto": "A mãe teve varicela confirmada durante a gestação?", "custo": 2, "relevante": false, "resposta": "Não teve varicela durante a gestação." },
-    { "texto": "A bebê está mamando e reagindo normalmente?", "custo": 2, "relevante": true, "resposta": "Está mamando pouco e reagindo menos que o esperado desde ontem." }
+    {
+      "texto": "A bebê nasceu prematura ou teve alguma complicação respiratória ao nascer?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Nasceu a termo, sem complicações respiratórias ao nascer."
+    },
+    {
+      "texto": "Há histórico familiar de doença de pele bolhosa genética (epidermólise bolhosa)?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Sem histórico familiar de doença de pele bolhosa genética."
+    },
+    {
+      "texto": "A mãe teve alguma lesão genital ativa durante a gestação ou perto do parto?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "A mãe teve uma lesão genital ativa nos últimos dias antes do parto, mas não foi investigada na hora."
+    },
+    {
+      "texto": "O parto foi vaginal ou cesárea eletiva?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Foi parto vaginal."
+    },
+    {
+      "texto": "Desde quando exatamente apareceram as bolhinhas na pele?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Apareceram há dois dias, foram aumentando em número."
+    },
+    {
+      "texto": "A mãe teve varicela confirmada durante a gestação?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não teve varicela durante a gestação."
+    },
+    {
+      "texto": "A bebê está mamando e reagindo normalmente?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Está mamando pouco e reagindo menos que o esperado desde ontem."
+    }
   ],
   "exameFisico": [
-    { "texto": "Inspeção das lesões de pele", "custo": 3, "relevante": true, "resposta": "Vesículas agrupadas sobre base eritematosa, em padrão herpetiforme." },
-    { "texto": "Avaliação de tônus e nível de consciência", "custo": 3, "relevante": true, "resposta": "Hipotonia e letargia importantes para a idade." },
-    { "texto": "Palpação abdominal (hepatomegalia)", "custo": 3, "relevante": true, "resposta": "Hepatomegalia discreta à palpação." },
-    { "texto": "Inspeção de pele e escleras em busca de icterícia", "custo": 3, "relevante": true, "resposta": "Icterícia leve presente." },
-    { "audio": {"src":"assets/ausculta-coracao-normal.mp3","legenda":"Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."}, "texto": "Ausculta cardíaca", "custo": 3, "relevante": false, "resposta": "Bulhas cardíacas rítmicas, normofonéticas em 2 tempos, sem sopros." },
-    { "texto": "Avaliação de fontanela", "custo": 3, "relevante": false, "resposta": "Fontanela normotensa, sem abaulamento." }
+    {
+      "texto": "Inspeção das lesões de pele",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Vesículas agrupadas sobre base eritematosa, em padrão herpetiforme."
+    },
+    {
+      "texto": "Avaliação de tônus e nível de consciência",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Hipotonia e letargia importantes para a idade."
+    },
+    {
+      "texto": "Palpação abdominal (hepatomegalia)",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Hepatomegalia discreta à palpação."
+    },
+    {
+      "texto": "Inspeção de pele e escleras em busca de icterícia",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Icterícia leve presente."
+    },
+    {
+      "audio": {
+        "src": "assets/ausculta-coracao-normal.mp3",
+        "legenda": "Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."
+      },
+      "texto": "Ausculta cardíaca",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Bulhas cardíacas rítmicas, normofonéticas em 2 tempos, sem sopros."
+    },
+    {
+      "texto": "Avaliação de fontanela",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Fontanela normotensa, sem abaulamento."
+    }
   ],
   "hipoteses": [
-    { "texto": "Herpes neonatal disseminado (HSV)", "correta": true },
-    { "texto": "Varicela neonatal", "correta": false },
-    { "texto": "Impetigo estafilocócico bolhoso", "correta": false },
-    { "texto": "Eritema tóxico neonatal", "correta": false },
-    { "texto": "Incontinência pigmentar", "correta": false },
-    { "texto": "Infecção neonatal por enterovírus", "correta": false }
+    {
+      "texto": "Herpes neonatal disseminado (HSV)",
+      "correta": true
+    },
+    {
+      "texto": "Varicela neonatal",
+      "correta": false
+    },
+    {
+      "texto": "Impetigo estafilocócico bolhoso",
+      "correta": false
+    },
+    {
+      "texto": "Eritema tóxico neonatal",
+      "correta": false
+    },
+    {
+      "texto": "Incontinência pigmentar",
+      "correta": false
+    },
+    {
+      "texto": "Infecção neonatal por enterovírus",
+      "correta": false
+    }
   ],
   "exames": [
-    { "texto": "Citologia de Tzanck (raspado da base da vesícula)", "custo": 10, "relevante": true, "resposta": "Presença de células gigantes multinucleadas, sugestivas de infecção por vírus da família herpes, sem diferenciar qual espécie." },
-    { "texto": "PCR para HSV em sangue, líquor e lesão de pele", "custo": 16, "relevante": true, "resposta": "Positivo especificamente para HSV, confirmando o diagnóstico e diferenciando de varicela-zóster." },
-    { "texto": "Provas de função hepática", "custo": 10, "relevante": true, "resposta": "Transaminases elevadas, sugerindo disseminação hepática da infecção." },
-    { "texto": "Análise do líquor", "custo": 14, "relevante": true, "resposta": "Pleocitose e PCR positivo para HSV, confirmando envolvimento do sistema nervoso central." }
+    {
+      "texto": "Citologia de Tzanck (raspado da base da vesícula)",
+      "custo": 10,
+      "relevante": true,
+      "resposta": "Presença de células gigantes multinucleadas."
+    },
+    {
+      "texto": "PCR para HSV em sangue, líquor e lesão de pele",
+      "custo": 16,
+      "relevante": true,
+      "resposta": "Positivo especificamente para HSV."
+    },
+    {
+      "texto": "Provas de função hepática",
+      "custo": 10,
+      "relevante": true,
+      "resposta": "Transaminases elevadas."
+    },
+    {
+      "texto": "Análise do líquor",
+      "custo": 14,
+      "relevante": true,
+      "resposta": "Pleocitose e PCR positivo para HSV."
+    }
   ],
   "condutas": [
-    { "texto": "Aciclovir venoso em dose alta imediatamente", "correta": true },
-    { "texto": "Aguardar a cultura viral antes de iniciar o tratamento", "correta": false },
-    { "texto": "Tratar como impetigo, com oxacilina venosa", "correta": false },
-    { "texto": "Apenas observação clínica, já que lesões de pele neonatais costumam ser benignas", "correta": false }
+    {
+      "texto": "Aciclovir venoso em dose alta imediatamente",
+      "correta": true
+    },
+    {
+      "texto": "Aguardar a cultura viral antes de iniciar o tratamento",
+      "correta": false
+    },
+    {
+      "texto": "Tratar como impetigo, com oxacilina venosa",
+      "correta": false
+    },
+    {
+      "texto": "Apenas observação clínica, já que lesões de pele neonatais costumam ser benignas",
+      "correta": false
+    }
   ],
   "explicacao": "A citologia de Tzanck é um método direto rápido e barato que mostra células gigantes multinucleadas características de infecção por vírus da família herpes (HSV ou varicela-zóster), mas não diferencia qual desses vírus está envolvido, uma limitação importante desse método. A história de lesão genital materna ativa próxima ao parto, associada à via de parto vaginal, à idade de início das lesões e aos sinais de disseminação (letargia, hepatomegalia, icterícia, convulsão), aponta fortemente para herpes neonatal disseminado, confirmado especificamente pelo PCR para HSV em sangue, líquor e lesão de pele. Como a forma disseminada tem mortalidade muito alta sem tratamento rápido, o aciclovir endovenoso deve ser iniciado empiricamente assim que a suspeita clínica é forte, sem esperar a confirmação completa por métodos mais lentos como a cultura viral."
 }
