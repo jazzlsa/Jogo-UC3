@@ -198,7 +198,8 @@
     "area": "Imunologia",
     "prova": "P1",
     "arquivo": "uc3-tema-08-01-facil.json",
-    "pediatrico": true
+    "pediatrico": true,
+    "lugar": "hc"
   },
   {
     "id": "uc3-tema-08-02-medio",
@@ -207,7 +208,8 @@
     "area": "Imunologia",
     "prova": "P1",
     "arquivo": "uc3-tema-08-02-medio.json",
-    "pediatrico": true
+    "pediatrico": true,
+    "lugar": "hc"
   },
   {
     "id": "uc3-tema-09-01-facil",
@@ -321,7 +323,8 @@
     "area": "Imunologia",
     "prova": "P1",
     "arquivo": "uc3-tema-17-01-dificil.json",
-    "pediatrico": true
+    "pediatrico": true,
+    "lugar": "hc"
   },
   {
     "id": "uc3-tema-18-01-dificil",
@@ -330,7 +333,8 @@
     "area": "Imunologia",
     "prova": "P1",
     "arquivo": "uc3-tema-18-01-dificil.json",
-    "pediatrico": true
+    "pediatrico": true,
+    "lugar": "hc"
   },
   {
     "id": "uc3-tema-19-01-dificil",
@@ -347,7 +351,8 @@
     "area": "Imunologia",
     "prova": "P1",
     "arquivo": "uc3-tema-20-01-dificil.json",
-    "pediatrico": true
+    "pediatrico": true,
+    "lugar": "hc"
   },
   {
     "id": "uc3-tema-21-01-dificil",
@@ -364,7 +369,8 @@
     "area": "Imunologia",
     "prova": "P1",
     "arquivo": "uc3-tema-22-01-dificil.json",
-    "pediatrico": true
+    "pediatrico": true,
+    "lugar": "hc"
   },
   {
     "id": "uc3-tema-23-01-medio",
@@ -579,7 +585,8 @@
     "area": "Imunologia",
     "prova": "P3",
     "arquivo": "uc3-tema-49-01-dificil.json",
-    "pediatrico": true
+    "pediatrico": true,
+    "lugar": "hc"
   },
   {
     "id": "uc3-tema-50-01-dificil",
@@ -771,7 +778,8 @@
     "area": "Imunologia",
     "prova": "P4",
     "arquivo": "uc3-tema-72-01-dificil.json",
-    "pediatrico": true
+    "pediatrico": true,
+    "lugar": "hc"
   },
   {
     "id": "uc3-tema-73-01-dificil",

@@ -70,7 +70,7 @@ const LUGARES = {
   pinheiros: { nome: "Clínicas · Av. Dr. Arnaldo", mapa: montarRegiao("pinheiros"), zona: true },
   icb: {
     nome: "ICB · Cidade Universitária", sigla: "ICB", porta: "I", mapa: LABORATORIO, tipo: "bancada",
-    areas: ["Infectologia", "Imunologia"],
+    areas: [], // só casos de microbiologia, marcados com "lugar": "icb" no cases/index.json
     fala: "No ICB você aprende quem são os bichos e como o corpo briga com eles. Escolha uma bancada.",
   },
   fmusp: {
