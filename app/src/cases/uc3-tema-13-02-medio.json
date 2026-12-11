@@ -12,11 +12,36 @@
   },
   "queixa_principal": "“Doutor, eu tropecei no tapete de casa e caí sentada, agora não consigo nem ficar em pé, dói muito o quadril.”",
   "sinais_vitais": [
-    { "l": "PA", "v": "132/80", "u": "mmHg", "flag": false },
-    { "l": "FC", "v": "92", "u": "bpm", "flag": true },
-    { "l": "Tax", "v": "36.5", "u": "°C", "flag": false },
-    { "l": "FR", "v": "18", "u": "irpm", "flag": false },
-    { "l": "SpO₂", "v": "97", "u": "%", "flag": false }
+    {
+      "l": "PA",
+      "v": "132/80",
+      "u": "mmHg",
+      "flag": false
+    },
+    {
+      "l": "FC",
+      "v": "92",
+      "u": "bpm",
+      "flag": true
+    },
+    {
+      "l": "Tax",
+      "v": "36.5",
+      "u": "°C",
+      "flag": false
+    },
+    {
+      "l": "FR",
+      "v": "18",
+      "u": "irpm",
+      "flag": false
+    },
+    {
+      "l": "SpO₂",
+      "v": "97",
+      "u": "%",
+      "flag": false
+    }
   ],
   "burns": {
     "abertura": "Senhora de 79 anos, caiu de um tropeço bobo e não consegue mais ficar em pé. Antes de só olhar a fratura, pensa no que fez ela cair tão fácil assim.",
@@ -29,37 +54,132 @@
     ]
   },
   "anamnese": [
-    { "texto": "O que aconteceu exatamente antes da queda, teve tontura, palpitação ou perda de consciência?", "custo": 2, "relevante": true, "resposta": "Não teve tontura nem apagão, foi puramente um tropeço no tapete." },
-    { "texto": "Notou perda de força ou dificuldade progressiva para se levantar de cadeiras nos últimos meses?", "custo": 2, "relevante": true, "resposta": "Sim, há uns seis meses vem sentindo mais dificuldade pra se levantar da cadeira sem apoiar as mãos." },
-    { "texto": "Teve dor no peito ou palpitação antes de cair?", "custo": 2, "relevante": false, "resposta": "Não sentiu nada no peito nem palpitação." },
-    { "texto": "Já foi diagnosticada com osteoporose antes?", "custo": 2, "relevante": true, "resposta": "Fez uma densitometria óssea há dois anos que mostrou osteoporose, mas não seguiu tratamento direito." },
-    { "texto": "Já apresentou episódios de fraqueza súbita de um lado do corpo?", "custo": 2, "relevante": false, "resposta": "Nunca teve fraqueza súbita de um lado do corpo." },
-    { "texto": "Notou febre ou sintomas de infecção urinária antes da queda?", "custo": 2, "relevante": false, "resposta": "Sem febre ou sintomas urinários antes da queda." }
+    {
+      "texto": "O que aconteceu exatamente antes da queda, teve tontura, palpitação ou perda de consciência?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Não teve tontura nem apagão, foi puramente um tropeço no tapete."
+    },
+    {
+      "texto": "Notou perda de força ou dificuldade progressiva para se levantar de cadeiras nos últimos meses?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Sim, há uns seis meses vem sentindo mais dificuldade pra se levantar da cadeira sem apoiar as mãos."
+    },
+    {
+      "texto": "Já foi diagnosticada com osteoporose antes?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Fez uma densitometria óssea há dois anos que mostrou osteoporose, mas não seguiu tratamento direito."
+    },
+    {
+      "texto": "Já apresentou episódios de fraqueza súbita de um lado do corpo?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Nunca teve fraqueza súbita de um lado do corpo."
+    },
+    {
+      "texto": "Notou febre ou sintomas de infecção urinária antes da queda?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Sem febre ou sintomas urinários antes da queda."
+    }
   ],
   "exameFisico": [
-    { "texto": "Inspeção e mobilização passiva do membro inferior direito", "custo": 3, "relevante": true, "resposta": "Membro inferior direito encurtado e rodado externamente, dor intensa à mobilização." },
-    { "texto": "Avaliação de força muscular proximal nos quatro membros", "custo": 3, "relevante": true, "resposta": "Força proximal reduzida globalmente, compatível com sarcopenia, sem assimetria focal." },
-    { "audio": {"src":"assets/ausculta-coracao-normal.mp3","legenda":"Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."}, "texto": "Ausculta cardíaca em busca de arritmia", "custo": 3, "relevante": false, "resposta": "Bulhas cardíacas rítmicas, normofonéticas em 2 tempos, sem sopros." },
-    { "texto": "Avaliação neurológica de pares cranianos e linguagem", "custo": 3, "relevante": false, "resposta": "Sem alteração de pares cranianos ou de linguagem." }
+    {
+      "texto": "Inspeção e mobilização passiva do membro inferior direito",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Membro inferior direito encurtado e rodado externamente, dor intensa à mobilização."
+    },
+    {
+      "texto": "Avaliação de força muscular proximal nos quatro membros",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Força proximal reduzida globalmente, compatível com sarcopenia, sem assimetria focal."
+    },
+    {
+      "audio": {
+        "src": "assets/ausculta-coracao-normal.mp3",
+        "legenda": "Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."
+      },
+      "texto": "Ausculta cardíaca em busca de arritmia",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Bulhas cardíacas rítmicas, normofonéticas em 2 tempos, sem sopros."
+    },
+    {
+      "texto": "Avaliação neurológica de pares cranianos e linguagem",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Sem alteração de pares cranianos ou de linguagem."
+    }
   ],
   "hipoteses": [
-    { "texto": "Fratura de fêmur proximal por fragilidade", "correta": true },
-    { "texto": "Síncope cardiogênica como causa da queda", "correta": false },
-    { "texto": "Acidente vascular cerebral causando a queda", "correta": false },
-    { "texto": "Osteoporose isolada sem fratura associada", "correta": false },
-    { "texto": "Fratura patológica por metástase óssea", "correta": false }
+    {
+      "texto": "Fratura de fêmur proximal por fragilidade",
+      "correta": true
+    },
+    {
+      "texto": "Síncope cardiogênica como causa da queda",
+      "correta": false
+    },
+    {
+      "texto": "Acidente vascular cerebral causando a queda",
+      "correta": false
+    },
+    {
+      "texto": "Osteoporose isolada sem fratura associada",
+      "correta": false
+    },
+    {
+      "texto": "Fratura patológica por metástase óssea",
+      "correta": false
+    }
   ],
   "exames": [
-    { "texto": "Radiografia de bacia e quadril direito", "custo": 10, "relevante": true, "resposta": "Fratura transtrocantérica de fêmur direito." },
-    { "texto": "Eletrocardiograma", "custo": 8, "relevante": false, "resposta": "Ritmo sinusal, sem alterações agudas." },
-    { "texto": "Tomografia de crânio", "custo": 14, "relevante": false, "resposta": "Sem sinais de isquemia ou hemorragia aguda." },
-    { "texto": "Hemograma completo", "custo": 8, "relevante": true, "resposta": "Hemoglobina discretamente reduzida, provavelmente por perda associada à fratura; sem outras alterações." }
+    {
+      "texto": "Radiografia de bacia e quadril direito",
+      "custo": 10,
+      "relevante": true,
+      "resposta": "Fratura transtrocantérica de fêmur direito."
+    },
+    {
+      "texto": "Eletrocardiograma",
+      "custo": 8,
+      "relevante": false,
+      "resposta": "Ritmo sinusal, sem alterações agudas."
+    },
+    {
+      "texto": "Tomografia de crânio",
+      "custo": 14,
+      "relevante": false,
+      "resposta": "Sem sinais de isquemia ou hemorragia aguda."
+    },
+    {
+      "texto": "Hemograma completo",
+      "custo": 8,
+      "relevante": true,
+      "resposta": "Hemoglobina discretamente reduzida, provavelmente por perda associada à fratura; sem outras alterações."
+    }
   ],
   "condutas": [
-    { "texto": "Fixação cirúrgica, analgesia, reabilitação e prevenção de novas quedas", "correta": true },
-    { "texto": "Tratar apenas com repouso prolongado no leito, sem avaliação cirúrgica", "correta": false },
-    { "texto": "Focar exclusivamente em investigação cardiológica extensa antes de tratar a fratura", "correta": false },
-    { "texto": "Adiar a cirurgia até que a osteoporose esteja controlada com bisfosfonato, mantendo repouso no leito", "correta": false }
+    {
+      "texto": "Fixação cirúrgica, analgesia, reabilitação e prevenção de novas quedas",
+      "correta": true
+    },
+    {
+      "texto": "Tratar apenas com repouso prolongado no leito, sem avaliação cirúrgica",
+      "correta": false
+    },
+    {
+      "texto": "Focar exclusivamente em investigação cardiológica extensa antes de tratar a fratura",
+      "correta": false
+    },
+    {
+      "texto": "Adiar a cirurgia até que a osteoporose esteja controlada com bisfosfonato, mantendo repouso no leito",
+      "correta": false
+    }
   ],
   "explicacao": "A perda progressiva de massa e força muscular relacionada à idade (sarcopenia) reduz a capacidade do corpo de corrigir um desequilíbrio antes que ele vire uma queda, o que combinado à fragilidade óssea da osteoporose já conhecida explica por que um tropeço banal resultou em fratura de fêmur, e não apenas um susto. A ausência de sintomas prévios sugestivos de síncope ou de déficit neurológico focal torna causas cardiogênicas ou vasculares centrais da queda menos prováveis. O tratamento não pode se limitar a corrigir a fratura: sem abordar a sarcopenia e o risco ambiental de queda, o risco de um novo episódio permanece alto."
 }

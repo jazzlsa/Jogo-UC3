@@ -79,12 +79,6 @@
       "resposta": "Não lembra de ter tomado nenhum reforço depois da cirurgia."
     },
     {
-      "texto": "Teve contato recente com alguém doente ou fez alguma viagem?",
-      "custo": 2,
-      "relevante": false,
-      "resposta": "Não, não saiu de casa nem teve contato com ninguém doente."
-    },
-    {
       "texto": "Tem histórico de doença autoimune ou uso de imunossupressor?",
       "custo": 2,
       "relevante": false,

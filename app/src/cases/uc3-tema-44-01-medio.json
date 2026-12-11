@@ -12,11 +12,36 @@
   },
   "queixa_principal": "“Doutor, tenho umas manchas mais claras no peito e nas costas há uns meses, mas notei mais agora depois que tomei sol, porque elas não bronzearam junto com o resto da pele.”",
   "sinais_vitais": [
-    { "l": "PA", "v": "118/74", "u": "mmHg", "flag": false },
-    { "l": "FC", "v": "76", "u": "bpm", "flag": false },
-    { "l": "Tax", "v": "36.5", "u": "°C", "flag": false },
-    { "l": "FR", "v": "16", "u": "irpm", "flag": false },
-    { "l": "SpO₂", "v": "98", "u": "%", "flag": false }
+    {
+      "l": "PA",
+      "v": "118/74",
+      "u": "mmHg",
+      "flag": false
+    },
+    {
+      "l": "FC",
+      "v": "76",
+      "u": "bpm",
+      "flag": false
+    },
+    {
+      "l": "Tax",
+      "v": "36.5",
+      "u": "°C",
+      "flag": false
+    },
+    {
+      "l": "FR",
+      "v": "16",
+      "u": "irpm",
+      "flag": false
+    },
+    {
+      "l": "SpO₂",
+      "v": "98",
+      "u": "%",
+      "flag": false
+    }
   ],
   "burns": {
     "abertura": "Rapaz de 24 anos, manchas mais claras no tronco que não bronzeiam com o sol. Antes de rotular como vitiligo ou outra coisa, testa a sensibilidade dessas manchas com cuidado.",
@@ -29,41 +54,150 @@
     ]
   },
   "anamnese": [
-    { "texto": "Tem histórico pessoal ou familiar de vitiligo ou outra doença autoimune de pele?", "custo": 2, "relevante": false, "resposta": "Sem histórico pessoal ou familiar de vitiligo ou doença autoimune de pele." },
-    { "texto": "Tem histórico de eczema ou asma (atopia) desde criança?", "custo": 2, "relevante": false, "resposta": "Sem histórico de eczema ou asma na infância." },
-    { "texto": "As manchas coçam ou incomodam de alguma forma?", "custo": 2, "relevante": true, "resposta": "Coça um pouco, principalmente quando transpira bastante." },
-    { "texto": "Notou coceira ou descamação fina nas manchas?", "custo": 2, "relevante": true, "resposta": "Sim, sente uma coceira leve às vezes e nota uma descamação bem fina quando coça." },
-    { "texto": "Notou perda de sensibilidade (dormência) nessas manchas?", "custo": 2, "relevante": true, "resposta": "Não notou nenhuma perda de sensibilidade nas manchas." },
-    { "texto": "Teve contato conhecido com alguém com hanseníase?", "custo": 2, "relevante": false, "resposta": "Não teve contato conhecido com ninguém com hanseníase." },
-    { "texto": "Transpira bastante ou usa óleos/cremes oleosos na pele com frequência?", "custo": 2, "relevante": true, "resposta": "Transpira bastante por praticar esporte ao ar livre quase todo dia." },
-    { "texto": "Tem histórico familiar de vitiligo?", "custo": 2, "relevante": false, "resposta": "Sem histórico familiar de vitiligo." }
+    {
+      "texto": "Tem histórico pessoal ou familiar de vitiligo ou outra doença autoimune de pele?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Sem histórico pessoal ou familiar de vitiligo ou doença autoimune de pele."
+    },
+    {
+      "texto": "Tem histórico de eczema ou asma (atopia) desde criança?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Sem histórico de eczema ou asma na infância."
+    },
+    {
+      "texto": "As manchas coçam ou incomodam de alguma forma?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Coça um pouco, principalmente quando transpira bastante."
+    },
+    {
+      "texto": "Notou coceira ou descamação fina nas manchas?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Sim, sente uma coceira leve às vezes e nota uma descamação bem fina quando coça."
+    },
+    {
+      "texto": "Notou perda de sensibilidade (dormência) nessas manchas?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Não notou nenhuma perda de sensibilidade nas manchas."
+    },
+    {
+      "texto": "Teve contato conhecido com alguém com hanseníase?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não teve contato conhecido com ninguém com hanseníase."
+    },
+    {
+      "texto": "Transpira bastante ou usa óleos/cremes oleosos na pele com frequência?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Transpira bastante por praticar esporte ao ar livre quase todo dia."
+    }
   ],
   "exameFisico": [
-    { "texto": "Raspagem suave da lesão em busca de descamação fina", "custo": 3, "relevante": true, "resposta": "Descamação furfurácea fina evidenciada à raspagem da lesão." },
-    { "texto": "Teste de sensibilidade tátil e dolorosa na área da mancha", "custo": 3, "relevante": true, "resposta": "Sensibilidade tátil e dolorosa preservadas, normais na área da lesão." },
-    { "texto": "Palpação de nervos periféricos (ulnar, fibular)", "custo": 3, "relevante": true, "resposta": "Nervos periféricos sem espessamento palpável." },
-    { "texto": "Avaliação da distribuição e bordas das lesões", "custo": 3, "relevante": false, "resposta": "Máculas hipocrômicas de bordas irregulares, distribuídas principalmente em tronco superior." },
-    { "texto": "Palpação de linfonodos regionais", "custo": 3, "relevante": false, "resposta": "Sem linfonodomegalias regionais." }
+    {
+      "texto": "Raspagem suave da lesão em busca de descamação fina",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Descamação furfurácea fina evidenciada à raspagem da lesão."
+    },
+    {
+      "texto": "Teste de sensibilidade tátil e dolorosa na área da mancha",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Sensibilidade tátil e dolorosa preservadas, normais na área da lesão."
+    },
+    {
+      "texto": "Palpação de nervos periféricos (ulnar, fibular)",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Nervos periféricos sem espessamento palpável."
+    },
+    {
+      "texto": "Avaliação da distribuição e bordas das lesões",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Máculas hipocrômicas de bordas irregulares, distribuídas principalmente em tronco superior."
+    },
+    {
+      "texto": "Palpação de linfonodos regionais",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Sem linfonodomegalias regionais."
+    }
   ],
   "hipoteses": [
-    { "texto": "Pitiríase versicolor", "correta": true },
-    { "texto": "Vitiligo", "correta": false },
-    { "texto": "Tinea corporis", "correta": false },
-    { "texto": "Pitiríase alba", "correta": false },
-    { "texto": "Hanseníase indeterminada", "correta": false },
-    { "texto": "Psoríase", "correta": false }
+    {
+      "texto": "Pitiríase versicolor",
+      "correta": true
+    },
+    {
+      "texto": "Vitiligo",
+      "correta": false
+    },
+    {
+      "texto": "Tinea corporis",
+      "correta": false
+    },
+    {
+      "texto": "Pitiríase alba",
+      "correta": false
+    },
+    {
+      "texto": "Hanseníase indeterminada",
+      "correta": false
+    },
+    {
+      "texto": "Psoríase",
+      "correta": false
+    }
   ],
   "exames": [
-    { "texto": "Exame micológico direto com hidróxido de potássio (KOH)", "custo": 10, "relevante": true, "resposta": "Visualização de hifas curtas e esporos arredondados agrupados, padrão característico (\"espaguete com almôndegas\")." },
-    { "texto": "Exame sob lâmpada de Wood", "custo": 8, "relevante": true, "resposta": "Fluorescência amarelo-dourada característica nas lesões." },
-    { "texto": "Teste de sensibilidade formal com monofilamentos", "custo": 8, "relevante": true, "resposta": "Sensibilidade preservada em todas as modalidades testadas, sem áreas de anestesia." },
-    { "texto": "Biópsia de pele", "custo": 14, "relevante": false, "resposta": "Não foi necessária, já que o exame micológico direto já confirmou o diagnóstico de forma menos invasiva." }
+    {
+      "texto": "Exame micológico direto com hidróxido de potássio (KOH)",
+      "custo": 10,
+      "relevante": true,
+      "resposta": "Visualização de hifas curtas e esporos arredondados agrupados, padrão característico (\"espaguete com almôndegas\")."
+    },
+    {
+      "texto": "Exame sob lâmpada de Wood",
+      "custo": 8,
+      "relevante": true,
+      "resposta": "Fluorescência amarelo-dourada característica nas lesões."
+    },
+    {
+      "texto": "Teste de sensibilidade formal com monofilamentos",
+      "custo": 8,
+      "relevante": true,
+      "resposta": "Sensibilidade preservada em todas as modalidades testadas, sem áreas de anestesia."
+    },
+    {
+      "texto": "Biópsia de pele",
+      "custo": 14,
+      "relevante": false,
+      "resposta": "Não foi necessária, já que o exame micológico direto já confirmou o diagnóstico de forma menos invasiva."
+    }
   ],
   "condutas": [
-    { "texto": "Antifúngico tópico; a cor demora a voltar", "correta": true },
-    { "texto": "Corticoide tópico de média potência por quatro semanas, com reavaliação das manchas depois", "correta": false },
-    { "texto": "Iniciar poliquimioterapia para hanseníase", "correta": false },
-    { "texto": "Orientar apenas fotoproteção, sem tratar a causa fúngica", "correta": false }
+    {
+      "texto": "Antifúngico tópico; a cor demora a voltar",
+      "correta": true
+    },
+    {
+      "texto": "Corticoide tópico de média potência por quatro semanas, com reavaliação das manchas depois",
+      "correta": false
+    },
+    {
+      "texto": "Iniciar poliquimioterapia para hanseníase",
+      "correta": false
+    },
+    {
+      "texto": "Orientar apenas fotoproteção, sem tratar a causa fúngica",
+      "correta": false
+    }
   ],
   "explicacao": "Malassezia furfur/globosa é um fungo lipofílico que já habita normalmente a pele humana, tornando-se oportunista em condições de calor, umidade e oleosidade excessiva (como sudorese intensa pela prática esportiva). Ele interfere na produção local de melanina, causando máculas hipocrômicas que não bronzeiam ao sol, ao contrário da pele ao redor, o que as torna mais visíveis após exposição solar. A descamação furfurácea à raspagem, a fluorescência amarelo-dourada sob luz de Wood e o padrão característico de hifas e esporos no exame micológico direto confirmam o diagnóstico. A sensibilidade preservada na lesão e a ausência de espessamento de nervos periféricos são essenciais para descartar hanseníase indeterminada, um diagnóstico diferencial importante de mancha hipocrômica que exige conduta completamente diferente (poliquimioterapia, não antifúngico) e cujo atraso no reconhecimento tem consequências neurológicas sérias."
 }

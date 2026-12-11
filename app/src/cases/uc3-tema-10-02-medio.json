@@ -61,12 +61,6 @@
       "resposta": "Não usou nenhum antipsicótico ou medicação psiquiátrica recentemente."
     },
     {
-      "texto": "Fez alguma cirurgia recente ou tem foco de infecção abdominal conhecido?",
-      "custo": 2,
-      "relevante": false,
-      "resposta": "Não fez cirurgia recente nem tem foco infeccioso abdominal conhecido."
-    },
-    {
       "texto": "Tem diagnóstico prévio de doença de tireoide? Qual e há quanto tempo?",
       "custo": 2,
       "relevante": true,
@@ -117,7 +111,11 @@
       "resposta": "Exoftalmia bilateral discreta, compatível com oftalmopatia de Graves."
     },
     {
-      "audio": {"src":"assets/ausculta-fibrilacao-atrial.mp3","legenda":"Fibrilação atrial (gravação de exemplo, não é deste paciente; trecho e volume ajustados). James Heilman, MD, CC BY-SA 3.0, Wikimedia Commons."}, "texto": "Ausculta cardíaca",
+      "audio": {
+        "src": "assets/ausculta-fibrilacao-atrial.mp3",
+        "legenda": "Fibrilação atrial (gravação de exemplo, não é deste paciente; trecho e volume ajustados). James Heilman, MD, CC BY-SA 3.0, Wikimedia Commons."
+      },
+      "texto": "Ausculta cardíaca",
       "custo": 3,
       "relevante": true,
       "resposta": "Taquiarritmia, ritmo irregularmente irregular sugestivo de fibrilação atrial."

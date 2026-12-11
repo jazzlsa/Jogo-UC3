@@ -79,12 +79,6 @@
       "resposta": "Não, a dor fica localizada no lado direito e não teve vômitos."
     },
     {
-      "texto": "Tem histórico de azia, queimação retroesternal ou empachamento constante?",
-      "custo": 2,
-      "relevante": false,
-      "resposta": "Refere azia ocasional, mas relata que é um desconforto completamente diferente da dor em cólica."
-    },
-    {
       "texto": "Notou alteração no hábito intestinal ou presença de sangue nas fezes?",
       "custo": 2,
       "relevante": false,

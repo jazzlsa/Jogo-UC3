@@ -83,12 +83,6 @@
       "custo": 2,
       "relevante": false,
       "resposta": "Não tem histórico familiar conhecido de doença no fígado."
-    },
-    {
-      "texto": "Usa algum medicamento contínuo ou suplemento?",
-      "custo": 2,
-      "relevante": false,
-      "resposta": "Não usa nenhum medicamento regular."
     }
   ],
   "exameFisico": [

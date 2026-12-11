@@ -59,9 +59,12 @@ const ANDAMENTO_KEY = "uc3-casos-andamento";
 const AVALIACAO_KEY = "uc3-avaliacao-atual";
 const FEITOS_KEY = "uc3-casos-feitos";
 // Orçamento de PI como fração do custo de todos os itens do caso: sem folga
-// pra pedir tudo, mas sempre cabe todo item relevante mais FOLGA_PI.
+// pra pedir tudo, mas sempre cabe todo item relevante mais uma folga pra erro:
+// FOLGA_PI fixo + FOLGA_PROPORCIONAL do custo dos relevantes (só com 6 pontos,
+// em casos de exames caros o aluno não podia errar nenhuma pergunta).
 const FRACAO_PI = 0.65;
 const FOLGA_PI = 6;
+const FOLGA_PROPORCIONAL = 0.25;
 
 let casesIndex = [];
 let state = { screen: "home" };
@@ -223,7 +226,7 @@ function orcamentoPI(caso) {
   const soma = lista => lista.reduce((t, it) => t + it.custo, 0);
   const total = soma(itens);
   const relevantes = soma(itens.filter(it => it.relevante));
-  return Math.min(total, Math.max(Math.round(total * FRACAO_PI), relevantes + FOLGA_PI));
+  return Math.min(total, Math.max(Math.round(total * FRACAO_PI), relevantes + FOLGA_PI + Math.round(relevantes * FOLGA_PROPORCIONAL)));
 }
 
 function salvarProgresso() {

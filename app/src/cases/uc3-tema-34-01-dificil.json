@@ -12,11 +12,36 @@
   },
   "queixa_principal": "“Doutor, voltei com aquela dor pra urinar e a febre, igual da última internação, mas dessa vez o antibiótico que sempre funcionou pra mim não está funcionando.”",
   "sinais_vitais": [
-    { "l": "PA", "v": "116/72", "u": "mmHg", "flag": false },
-    { "l": "FC", "v": "98", "u": "bpm", "flag": true },
-    { "l": "Tax", "v": "38.6", "u": "°C", "flag": true },
-    { "l": "FR", "v": "19", "u": "irpm", "flag": false },
-    { "l": "SpO₂", "v": "97", "u": "%", "flag": false }
+    {
+      "l": "PA",
+      "v": "116/72",
+      "u": "mmHg",
+      "flag": false
+    },
+    {
+      "l": "FC",
+      "v": "98",
+      "u": "bpm",
+      "flag": true
+    },
+    {
+      "l": "Tax",
+      "v": "38.6",
+      "u": "°C",
+      "flag": true
+    },
+    {
+      "l": "FR",
+      "v": "19",
+      "u": "irpm",
+      "flag": false
+    },
+    {
+      "l": "SpO₂",
+      "v": "97",
+      "u": "%",
+      "flag": false
+    }
   ],
   "burns": {
     "abertura": "Senhora de 71 anos, infecção urinária de repetição, dessa vez o antibiótico de sempre não funcionou. Antes de pensar só numa mutação nova, pensa em quem mais ela dividiu o quarto no hospital.",
@@ -29,18 +54,72 @@
     ]
   },
   "anamnese": [
-    { "texto": "Tem dor pélvica crônica associada, sem relação clara com as infecções urinárias?", "custo": 2, "relevante": false, "resposta": "Sem dor pélvica crônica, só desconforto durante os episódios de infecção mesmo." },
-    { "texto": "Tem diabetes ou uso de imunossupressor que justificasse infecção fúngica?", "custo": 2, "relevante": false, "resposta": "Não tem diabetes nem usa imunossupressor." },
-    { "texto": "Teve alguma internação recente antes desses sintomas voltarem?", "custo": 2, "relevante": true, "resposta": "Ficou internada há três semanas por outro motivo, dividindo o quarto com outra paciente." },
-    { "texto": "Sabe se essa outra paciente do quarto tinha alguma infecção por bactéria resistente conhecida?", "custo": 2, "relevante": true, "resposta": "A equipe de enfermagem confirma que a colega de quarto estava em isolamento por uma bactéria multirresistente." },
-    { "texto": "Usou algum antibiótico de amplo espectro recentemente, antes dessa nova infecção?", "custo": 2, "relevante": true, "resposta": "Usou uma cefalosporina há duas semanas, para outro motivo." },
-    { "texto": "As infecções urinárias anteriores sempre foram tratadas com sucesso com a mesma cefalosporina?", "custo": 2, "relevante": true, "resposta": "Sim, sempre respondeu bem à mesma cefalosporina em episódios anteriores." },
-    { "texto": "Tem diabetes ou alguma condição que reduza a imunidade?", "custo": 2, "relevante": false, "resposta": "Não tem diabetes nem outra condição que reduza a imunidade." }
+    {
+      "texto": "Tem dor pélvica crônica associada, sem relação clara com as infecções urinárias?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Sem dor pélvica crônica, só desconforto durante os episódios de infecção mesmo."
+    },
+    {
+      "texto": "Tem diabetes ou uso de imunossupressor que justificasse infecção fúngica?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não tem diabetes nem usa imunossupressor."
+    },
+    {
+      "texto": "Teve alguma internação recente antes desses sintomas voltarem?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Ficou internada há três semanas por outro motivo, dividindo o quarto com outra paciente."
+    },
+    {
+      "texto": "Sabe se essa outra paciente do quarto tinha alguma infecção por bactéria resistente conhecida?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "A equipe de enfermagem confirma que a colega de quarto estava em isolamento por uma bactéria multirresistente."
+    },
+    {
+      "texto": "Usou algum antibiótico de amplo espectro recentemente, antes dessa nova infecção?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Usou uma cefalosporina há duas semanas, para outro motivo."
+    },
+    {
+      "texto": "As infecções urinárias anteriores sempre foram tratadas com sucesso com a mesma cefalosporina?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Sim, sempre respondeu bem à mesma cefalosporina em episódios anteriores."
+    }
   ],
   "exameFisico": [
-    { "texto": "Punho-percussão lombar", "custo": 3, "relevante": true, "resposta": "Punho-percussão lombar positiva à direita, sugestiva de acometimento renal." },
-    { "texto": "Avaliação de sinais de sepse (perfusão, hipotensão)", "custo": 3, "relevante": true, "resposta": "Perfusão periférica preservada, sem sinais de sepse grave no momento." },
-    { "audio": [{"src":"assets/ausculta-coracao-normal.mp3","legenda":"Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."},{"src":"assets/ausculta-pulmao-normal.mp3","legenda":"Pulmão normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). Fraiwan et al., CC BY 4.0, Mendeley Data."}], "texto": "Ausculta cardíaca e pulmonar", "custo": 3, "relevante": false, "resposta": "Bulhas cardíacas rítmicas, normofonéticas em 2 tempos, sem sopros; murmúrio vesicular presente, sem ruídos adventícios." },
+    {
+      "texto": "Punho-percussão lombar",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Punho-percussão lombar positiva à direita, sugestiva de acometimento renal."
+    },
+    {
+      "texto": "Avaliação de sinais de sepse (perfusão, hipotensão)",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Perfusão periférica preservada, sem sinais de sepse grave no momento."
+    },
+    {
+      "audio": [
+        {
+          "src": "assets/ausculta-coracao-normal.mp3",
+          "legenda": "Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."
+        },
+        {
+          "src": "assets/ausculta-pulmao-normal.mp3",
+          "legenda": "Pulmão normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). Fraiwan et al., CC BY 4.0, Mendeley Data."
+        }
+      ],
+      "texto": "Ausculta cardíaca e pulmonar",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Bulhas cardíacas rítmicas, normofonéticas em 2 tempos, sem sopros; murmúrio vesicular presente, sem ruídos adventícios."
+    },
     {
       "texto": "Avaliação de edema de membros inferiores",
       "custo": 3,
@@ -49,24 +128,74 @@
     }
   ],
   "hipoteses": [
-    { "texto": "Infecção urinária por E. coli ESBL", "correta": true },
-    { "texto": "Infecção urinária por E. coli sensível, apenas recidivante", "correta": false },
-    { "texto": "Pielonefrite por mutação cromossômica espontânea de resistência", "correta": false },
-    { "texto": "Infecção urinária fúngica (Candida)", "correta": false },
-    { "texto": "Cistite intersticial", "correta": false },
-    { "texto": "Infecção urinária por Klebsiella pneumoniae produtora de carbapenemase (CRE)", "correta": false }
+    {
+      "texto": "Infecção urinária por E. coli ESBL",
+      "correta": true
+    },
+    {
+      "texto": "Infecção urinária por E. coli sensível, apenas recidivante",
+      "correta": false
+    },
+    {
+      "texto": "Pielonefrite por mutação cromossômica espontânea de resistência",
+      "correta": false
+    },
+    {
+      "texto": "Infecção urinária fúngica (Candida)",
+      "correta": false
+    },
+    {
+      "texto": "Cistite intersticial",
+      "correta": false
+    },
+    {
+      "texto": "Infecção urinária por Klebsiella pneumoniae produtora de carbapenemase (CRE)",
+      "correta": false
+    }
   ],
   "exames": [
-    { "texto": "Urocultura com antibiograma completo", "custo": 12, "relevante": true, "resposta": "Crescimento de E. coli resistente à ceftriaxona, mas ainda sensível a carbapenêmico." },
-    { "texto": "Teste fenotípico de sinergismo de disco para confirmação de ESBL", "custo": 12, "relevante": true, "resposta": "Positivo, confirmando produção de beta-lactamase de espectro estendido." },
-    { "texto": "Teste rápido para carbapenemase (Carba NP ou similar)", "custo": 12, "relevante": true, "resposta": "Negativo, afastando produção de carbapenemase (CRE)." },
-    { "texto": "Urina tipo I", "custo": 8, "relevante": false, "resposta": "Piúria e nitrito positivo, compatível com infecção urinária, sem informação adicional sobre o mecanismo de resistência." }
+    {
+      "texto": "Urocultura com antibiograma completo",
+      "custo": 12,
+      "relevante": true,
+      "resposta": "Crescimento de E. coli resistente à ceftriaxona, mas ainda sensível a carbapenêmico."
+    },
+    {
+      "texto": "Teste fenotípico de sinergismo de disco para confirmação de ESBL",
+      "custo": 12,
+      "relevante": true,
+      "resposta": "Positivo, confirmando produção de beta-lactamase de espectro estendido."
+    },
+    {
+      "texto": "Teste rápido para carbapenemase (Carba NP ou similar)",
+      "custo": 12,
+      "relevante": true,
+      "resposta": "Negativo, afastando produção de carbapenemase (CRE)."
+    },
+    {
+      "texto": "Urina tipo I",
+      "custo": 8,
+      "relevante": false,
+      "resposta": "Piúria e nitrito positivo, compatível com infecção urinária, sem informação adicional sobre o mecanismo de resistência."
+    }
   ],
   "condutas": [
-    { "texto": "Antibiótico anti-ESBL e isolamento de contato", "correta": true },
-    { "texto": "Repetir a mesma cefalosporina em dose mais alta e por um período mais prolongado", "correta": false },
-    { "texto": "Aguardar sem iniciar antibiótico, esperando resolução espontânea", "correta": false },
-    { "texto": "Iniciar antifúngico empírico", "correta": false }
+    {
+      "texto": "Antibiótico anti-ESBL e isolamento de contato",
+      "correta": true
+    },
+    {
+      "texto": "Repetir a mesma cefalosporina em dose mais alta e por um período mais prolongado",
+      "correta": false
+    },
+    {
+      "texto": "Aguardar sem iniciar antibiótico, esperando resolução espontânea",
+      "correta": false
+    },
+    {
+      "texto": "Iniciar antifúngico empírico",
+      "correta": false
+    }
   ],
   "explicacao": "A perda súbita de resposta a uma cefalosporina que sempre funcionou, logo após uma internação em que a paciente dividiu quarto com outra colonizada por bactéria multirresistente, sugere transferência horizontal de um plasmídeo carregando o gene de uma beta-lactamase de espectro estendido (ESBL), em vez de uma mutação cromossômica espontânea, que tenderia a ser mais gradual e não dependeria de contato com outro paciente resistente. O teste de sinergismo de disco confirma a produção de ESBL, enquanto o teste para carbapenemase negativo e a sensibilidade mantida a carbapenêmico no antibiograma afastam um mecanismo de resistência mais grave (CRE). Esse cenário reforça a importância do controle de infecção hospitalar, já que plasmídeos de resistência podem se espalhar entre bactérias diferentes dentro do mesmo ambiente, independentemente de qualquer antibiótico ao qual aquele paciente específico tenha sido exposto."
 }
