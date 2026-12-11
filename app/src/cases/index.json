@@ -999,5 +999,37 @@
     "arquivo": "uc3-extra-impetigo-facil.json",
     "pediatrico": true,
     "lugar": "icb"
+  },
+  {
+    "id": "uc3-extra-esofago-barrett-medio",
+    "tema": "Caso extra · Patologia: adaptação celular (metaplasia)",
+    "dificuldade": "medio",
+    "area": "Patologia geral",
+    "prova": "Todas",
+    "arquivo": "uc3-extra-esofago-barrett-medio.json"
+  },
+  {
+    "id": "uc3-extra-hiperplasia-prostatica-medio",
+    "tema": "Caso extra · Patologia: adaptação celular (hiperplasia)",
+    "dificuldade": "medio",
+    "area": "Patologia geral",
+    "prova": "Todas",
+    "arquivo": "uc3-extra-hiperplasia-prostatica-medio.json"
+  },
+  {
+    "id": "uc3-extra-embolia-pulmonar-tvp-medio",
+    "tema": "Caso extra · Patologia: distúrbios hemodinâmicos (trombose e embolia)",
+    "dificuldade": "medio",
+    "area": "Patologia geral",
+    "prova": "Todas",
+    "arquivo": "uc3-extra-embolia-pulmonar-tvp-medio.json"
+  },
+  {
+    "id": "uc3-extra-pe-diabetico-gangrena-medio",
+    "tema": "Caso extra · Patologia: lesão e morte celular (necrose)",
+    "dificuldade": "medio",
+    "area": "Patologia geral",
+    "prova": "Todas",
+    "arquivo": "uc3-extra-pe-diabetico-gangrena-medio.json"
   }
 ]

@@ -1,0 +1,207 @@
+{
+  "id": "uc3-extra-esofago-barrett-medio",
+  "tema": "Caso extra · Patologia: adaptação celular (metaplasia)",
+  "materia_relacionada": "Este caso ilustra a metaplasia, substituição reversível de um tipo de epitélio maduro por outro, como adaptação a uma agressão crônica. No esôfago de Barrett, o epitélio escamoso estratificado é trocado por epitélio colunar com células caliciformes (metaplasia intestinal) pela exposição repetida ao refluxo ácido. A metaplasia não é câncer, mas é o terreno onde pode surgir displasia e adenocarcinoma, por isso exige vigilância endoscópica com biópsias.",
+  "area": "Patologia geral",
+  "prova": "Todas",
+  "dificuldade": "medio",
+  "pi_inicial": 100,
+  "paciente": {
+    "idade": 58,
+    "sexo": "M"
+  },
+  "queixa_principal": "“Doutor, tenho azia todo dia há mais de dez anos e agora sinto a comida parando um pouco no peito.”",
+  "sinais_vitais": [
+    {
+      "l": "PA",
+      "v": "136/84",
+      "u": "mmHg",
+      "flag": false
+    },
+    {
+      "l": "FC",
+      "v": "78",
+      "u": "bpm",
+      "flag": false
+    },
+    {
+      "l": "Tax",
+      "v": "36.6",
+      "u": "°C",
+      "flag": false
+    },
+    {
+      "l": "FR",
+      "v": "16",
+      "u": "irpm",
+      "flag": false
+    },
+    {
+      "l": "SpO₂",
+      "v": "98",
+      "u": "%",
+      "flag": false
+    }
+  ],
+  "burns": {
+    "abertura": "Azia por mais de uma década e agora dificuldade para a comida passar. Um tecido agredido por tanto tempo pode se transformar em outro. Descubra o que há no esôfago.",
+    "piBaixo": "Seus pontos estão acabando. Neste caso o exame que responde é um só, e ele permite ver e colher material.",
+    "fechamento": "Uma adaptação do tecido ao ácido protege no curto prazo, mas aumenta o risco de câncer no longo prazo. O seguimento depende do que a biópsia mostrar.",
+    "dicas": [
+      "Pergunte sobre sinais de alarme: dificuldade para engolir, perda de peso e sangramento.",
+      "Um exame que permite olhar o esôfago por dentro e colher fragmentos é o caminho.",
+      "O laudo do patologista define se há apenas metaplasia ou algo além, e isso muda o seguimento."
+    ]
+  },
+  "anamnese": [
+    {
+      "texto": "Há quanto tempo tem azia e com que frequência?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Azia diária há cerca de 12 anos, pior à noite e depois de refeições grandes."
+    },
+    {
+      "texto": "Usa algum remédio para a azia e ele resolve?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Toma antiácido quando precisa, com alívio parcial e curto."
+    },
+    {
+      "texto": "Tem dificuldade para engolir, emagreceu ou teve vômito com sangue?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Sente a comida sólida parar atrás do esterno há dois meses e perdeu 3 kg, sem vômito com sangue."
+    },
+    {
+      "texto": "Fuma ou bebe álcool?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Fuma um maço por dia há 30 anos e bebe aos finais de semana."
+    },
+    {
+      "texto": "Alguém na família teve câncer de esôfago ou estômago?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "O pai teve câncer de estômago aos 70 anos."
+    },
+    {
+      "texto": "Tem tosse crônica ou rouquidão?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Tosse seca ocasional pela manhã, sem rouquidão."
+    }
+  ],
+  "exameFisico": [
+    {
+      "texto": "Inspeção geral e peso",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Índice de massa corporal de 31 kg/m², com obesidade abdominal."
+    },
+    {
+      "texto": "Palpação do abdome (epigástrio)",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Dor leve à palpação profunda do epigástrio, sem massas ou visceromegalias."
+    },
+    {
+      "texto": "Palpação de linfonodos supraclaviculares",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Sem linfonodomegalias."
+    },
+    {
+      "audio": {
+        "src": "assets/ausculta-coracao-normal.mp3",
+        "legenda": "Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."
+      },
+      "texto": "Ausculta cardíaca",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Bulhas cardíacas rítmicas, normofonéticas em 2 tempos, sem sopros."
+    },
+    {
+      "audio": {
+        "src": "assets/ausculta-pulmao-normal.mp3",
+        "legenda": "Pulmão normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). Fraiwan et al., CC BY 4.0, Mendeley Data."
+      },
+      "texto": "Ausculta pulmonar",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Murmúrio vesicular presente e simétrico, sem ruídos adventícios."
+    }
+  ],
+  "hipoteses": [
+    {
+      "texto": "Esôfago de Barrett (metaplasia intestinal)",
+      "correta": true
+    },
+    {
+      "texto": "Esofagite eosinofílica",
+      "correta": false
+    },
+    {
+      "texto": "Acalasia do esôfago",
+      "correta": false
+    },
+    {
+      "texto": "Esofagite por Candida",
+      "correta": false
+    },
+    {
+      "texto": "Hérnia de hiato por deslizamento sem metaplasia",
+      "correta": false
+    }
+  ],
+  "exames": [
+    {
+      "texto": "Endoscopia digestiva alta com biópsias",
+      "custo": 14,
+      "relevante": true,
+      "resposta": "Mucosa de coloração salmão, em línguas que sobem 4 cm acima da junção esofagogástrica, sem massas ou úlceras. Biópsias coletadas nos quatro quadrantes."
+    },
+    {
+      "texto": "Anatomopatológico das biópsias do esôfago",
+      "custo": 10,
+      "relevante": true,
+      "resposta": "Epitélio colunar com células caliciformes no lugar do epitélio escamoso, sem displasia."
+    },
+    {
+      "texto": "Pesquisa de Helicobacter pylori no estômago",
+      "custo": 6,
+      "relevante": false,
+      "resposta": "Negativa."
+    },
+    {
+      "texto": "Esofagograma baritado",
+      "custo": 8,
+      "relevante": false,
+      "resposta": "Esôfago de calibre normal, sem estenoses e sem falha de enchimento."
+    },
+    {
+      "texto": "Tomografia de tórax e abdome",
+      "custo": 22,
+      "relevante": false,
+      "resposta": "Sem massas ou linfonodomegalias."
+    }
+  ],
+  "condutas": [
+    {
+      "texto": "Inibidor de bomba de prótons contínuo, perder peso, parar de fumar e vigilância endoscópica com biópsias",
+      "correta": true
+    },
+    {
+      "texto": "Esofagectomia imediata para remover o epitélio metaplásico, antes que ele evolua para adenocarcinoma esofágico",
+      "correta": false
+    },
+    {
+      "texto": "Alta com antiácido a critério, sem novo exame, pois a metaplasia desaparece sozinha ao se tratar a azia com remédio",
+      "correta": false
+    },
+    {
+      "texto": "Quimioterapia e radioterapia concomitantes, como em câncer de esôfago, mesmo sem displasia na biópsia",
+      "correta": false
+    }
+  ],
+  "explicacao": "A azia diária por mais de dez anos com disfagia e perda de peso exige endoscopia. A mucosa em línguas de cor salmão acima da junção esofagogástrica e a biópsia com epitélio colunar com células caliciformes no lugar do epitélio escamoso caracterizam o esôfago de Barrett, uma metaplasia intestinal causada pelo refluxo ácido crônico. A metaplasia é adaptativa e reversível em teoria, mas favorece displasia e adenocarcinoma, por isso se trata o refluxo com inibidor de bomba, corrigem-se fatores de risco e mantém-se vigilância endoscópica com biópsias. Esofagectomia sem displasia é desproporcional, não tratar ignora o risco e quimiorradioterapia só se aplica a câncer comprovado."
+}

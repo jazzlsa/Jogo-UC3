@@ -1,0 +1,207 @@
+{
+  "id": "uc3-extra-hiperplasia-prostatica-medio",
+  "tema": "Caso extra · Patologia: adaptação celular (hiperplasia)",
+  "materia_relacionada": "Este caso ilustra a hiperplasia, aumento do número de células de um órgão em resposta a um estímulo hormonal ou de crescimento, mantendo o controle do crescimento. Na hiperplasia prostática benigna, a di-hidrotestosterona estimula a proliferação do estroma e das glândulas da zona de transição, que comprime a uretra e causa sintomas urinários. A hiperplasia é reversível se o estímulo cessa e difere da neoplasia, em que o crescimento é autônomo e não regride.",
+  "area": "Patologia geral",
+  "prova": "Todas",
+  "dificuldade": "medio",
+  "pi_inicial": 100,
+  "paciente": {
+    "idade": 68,
+    "sexo": "M"
+  },
+  "queixa_principal": "“Doutor, levanto três vezes à noite para urinar, o jato é fraco e parece que a bexiga nunca esvazia.”",
+  "sinais_vitais": [
+    {
+      "l": "PA",
+      "v": "142/86",
+      "u": "mmHg",
+      "flag": false
+    },
+    {
+      "l": "FC",
+      "v": "74",
+      "u": "bpm",
+      "flag": false
+    },
+    {
+      "l": "Tax",
+      "v": "36.5",
+      "u": "°C",
+      "flag": false
+    },
+    {
+      "l": "FR",
+      "v": "16",
+      "u": "irpm",
+      "flag": false
+    },
+    {
+      "l": "SpO₂",
+      "v": "97",
+      "u": "%",
+      "flag": false
+    }
+  ],
+  "burns": {
+    "abertura": "Jato fraco, levantar à noite para urinar e a sensação de esvaziamento incompleto num homem de 68 anos. Pense em como a próstata pode crescer sem ser câncer.",
+    "piBaixo": "Seus pontos estão acabando. O toque retal e dois exames de sangue resolvem a maior parte da dúvida.",
+    "fechamento": "Crescer não é o mesmo que virar câncer. O que separa hiperplasia de neoplasia é o controle do crescimento, e isso se vê no exame e na biópsia quando necessária.",
+    "dicas": [
+      "Quantifique os sintomas obstrutivos e os irritativos e pergunte sobre infecção urinária e sangue na urina.",
+      "O exame da próstata pelo reto diz muito sobre tamanho, consistência e superfície.",
+      "Um exame de sangue específico ajuda a descartar câncer, mas pode subir por motivos benignos."
+    ]
+  },
+  "anamnese": [
+    {
+      "texto": "Como é o jato e quantas vezes levanta à noite?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "O jato é fraco e entrecortado, e acorda três vezes por noite para urinar."
+    },
+    {
+      "texto": "Sente que a bexiga esvazia por completo?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Sente que sobra urina e volta ao banheiro logo depois."
+    },
+    {
+      "texto": "Teve sangue na urina, febre ou dor ao urinar?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Sem sangue, sem febre e sem dor ao urinar."
+    },
+    {
+      "texto": "Usa remédios para alergia ou para o resfriado?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Não usa descongestionantes nem anti-histamínicos."
+    },
+    {
+      "texto": "Tem dor nas costas ou perda de peso?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Sem dor óssea e sem perda de peso."
+    },
+    {
+      "texto": "Tem tosse ou falta de ar?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não tem."
+    }
+  ],
+  "exameFisico": [
+    {
+      "texto": "Toque retal",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Próstata aumentada de volume, de consistência fibroelástica, lisa, simétrica e sem nódulos."
+    },
+    {
+      "texto": "Palpação do hipogástrio (bexigoma)",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Massa suprapúbica de 6 cm, mal definida, indolor, que sobe à compressão."
+    },
+    {
+      "texto": "Inspeção do meato uretral e dos testículos",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Meato sem secreção, e testículos normais."
+    },
+    {
+      "audio": {
+        "src": "assets/ausculta-coracao-normal.mp3",
+        "legenda": "Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."
+      },
+      "texto": "Ausculta cardíaca",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Bulhas cardíacas rítmicas, normofonéticas em 2 tempos, sem sopros."
+    },
+    {
+      "audio": {
+        "src": "assets/ausculta-pulmao-normal.mp3",
+        "legenda": "Pulmão normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). Fraiwan et al., CC BY 4.0, Mendeley Data."
+      },
+      "texto": "Ausculta pulmonar",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Murmúrio vesicular presente e simétrico, sem ruídos adventícios."
+    }
+  ],
+  "hipoteses": [
+    {
+      "texto": "Hiperplasia prostática benigna",
+      "correta": true
+    },
+    {
+      "texto": "Adenocarcinoma de próstata",
+      "correta": false
+    },
+    {
+      "texto": "Prostatite crônica",
+      "correta": false
+    },
+    {
+      "texto": "Estenose de uretra",
+      "correta": false
+    },
+    {
+      "texto": "Bexiga neurogênica por neuropatia diabética",
+      "correta": false
+    }
+  ],
+  "exames": [
+    {
+      "texto": "PSA total sérico",
+      "custo": 6,
+      "relevante": true,
+      "resposta": "PSA de 2,8 ng/mL."
+    },
+    {
+      "texto": "Ultrassonografia de vias urinárias com resíduo pós-miccional",
+      "custo": 10,
+      "relevante": true,
+      "resposta": "Próstata de 62 g, com resíduo pós-miccional de 180 mL e sem dilatação das vias urinárias."
+    },
+    {
+      "texto": "Urina tipo 1",
+      "custo": 4,
+      "relevante": true,
+      "resposta": "Sem leucócitos, nitrito negativo e sem hemácias."
+    },
+    {
+      "texto": "Creatinina sérica",
+      "custo": 4,
+      "relevante": true,
+      "resposta": "Creatinina de 1,0 mg/dL."
+    },
+    {
+      "texto": "Cintilografia óssea",
+      "custo": 24,
+      "relevante": false,
+      "resposta": "Captação óssea normal."
+    }
+  ],
+  "condutas": [
+    {
+      "texto": "Alfabloqueador como tansulosina, com finasterida pelo volume prostático e retorno para reavaliação dos sintomas",
+      "correta": true
+    },
+    {
+      "texto": "Prostatectomia radical com linfadenectomia, pois qualquer aumento prostático nessa idade deve ser tratado como câncer",
+      "correta": false
+    },
+    {
+      "texto": "Antibiótico por 28 dias, pois o quadro é de prostatite crônica e deve ser tratado empiricamente",
+      "correta": false
+    },
+    {
+      "texto": "Apenas observar e orientar a reduzir líquidos, mesmo com resíduo pós-miccional elevado e sintomas incômodos",
+      "correta": false
+    }
+  ],
+  "explicacao": "Jato fraco, noctúria e sensação de esvaziamento incompleto com próstata aumentada, lisa e fibroelástica ao toque indicam obstrução infravesical por hiperplasia prostática benigna, um crescimento dependente de di-hidrotestosterona que mantém o controle do crescimento. O PSA de 2,8 e a ausência de nódulos tornam o câncer pouco provável, a urina normal afasta infecção e a ultrassonografia mostra próstata de 62 g com resíduo de 180 mL, sem repercussão renal. O tratamento é clínico, com alfabloqueador para relaxar a musculatura e finasterida para reduzir o volume. Cirurgia radical é desproporcional, antibiótico sem infecção não ajuda e apenas observar deixa a obstrução crescer."
+}

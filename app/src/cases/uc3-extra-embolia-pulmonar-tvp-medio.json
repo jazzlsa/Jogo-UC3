@@ -1,0 +1,203 @@
+{
+  "id": "uc3-extra-embolia-pulmonar-tvp-medio",
+  "tema": "Caso extra · Patologia: distúrbios hemodinâmicos (trombose e embolia)",
+  "materia_relacionada": "Este caso ilustra a tríade de Virchow, que reúne os três fatores da trombose: lesão endotelial, estase ou fluxo anormal e hipercoagulabilidade. Um trombo formado em veias profundas dos membros inferiores pode se desprender e viajar até as artérias pulmonares, causando embolia pulmonar, com obstrução do fluxo e aumento da carga no ventrículo direito. O quadro típico é dispneia súbita e dor pleurítica depois de imobilização prolongada, e a angiotomografia confirma o êmbolo.",
+  "area": "Patologia geral",
+  "prova": "Todas",
+  "dificuldade": "medio",
+  "pi_inicial": 100,
+  "paciente": {
+    "idade": 52,
+    "sexo": "F"
+  },
+  "queixa_principal": "“Doutor, comecei a ter falta de ar de repente e uma dor ao respirar do lado direito do peito.”",
+  "sinais_vitais": [
+    {
+      "l": "PA",
+      "v": "118/72",
+      "u": "mmHg",
+      "flag": false
+    },
+    {
+      "l": "FC",
+      "v": "112",
+      "u": "bpm",
+      "flag": true
+    },
+    {
+      "l": "Tax",
+      "v": "37.1",
+      "u": "°C",
+      "flag": false
+    },
+    {
+      "l": "FR",
+      "v": "26",
+      "u": "irpm",
+      "flag": true
+    },
+    {
+      "l": "SpO₂",
+      "v": "91",
+      "u": "%",
+      "flag": true
+    }
+  ],
+  "burns": {
+    "abertura": "Falta de ar súbita depois de dias parada e uma perna que pode ter dado o sinal antes. Pense em como um coágulo pode ir de uma veia da perna até o pulmão.",
+    "piBaixo": "Seus pontos estão acabando. Aqui o exame físico das pernas e uma imagem dos vasos do pulmão decidem o caso.",
+    "fechamento": "Estase, lesão da parede do vaso e sangue mais coagulável: quando os três se juntam, o trombo aparece. O tratamento é anticoagular.",
+    "dicas": [
+      "Procure fatores de risco: cirurgia, imobilização, hormônios e câncer.",
+      "Examine as panturrilhas: assimetria de volume e dor são pistas de trombose.",
+      "Uma tomografia com contraste dos vasos pulmonares mostra diretamente o coágulo."
+    ]
+  },
+  "anamnese": [
+    {
+      "texto": "Passou por cirurgia, viagem longa ou ficou acamada recentemente?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Operou o quadril há 12 dias e ficou muito tempo em repouso, andando pouco desde então."
+    },
+    {
+      "texto": "A dor é no peito ou na perna e piora ao respirar?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Dói do lado direito do peito ao inspirar fundo, e a perna esquerda está mais inchada e dolorida há 3 dias."
+    },
+    {
+      "texto": "Usa anticoncepcional ou reposição hormonal?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Usa terapia de reposição hormonal por via oral desde a menopausa."
+    },
+    {
+      "texto": "Tem tosse com sangue?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Teve um pouco de sangue no catarro hoje de manhã."
+    },
+    {
+      "texto": "Teve febre alta ou tosse com catarro por dias?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Sem febre e sem tosse produtiva antes disso."
+    },
+    {
+      "texto": "Tem dor no peito que piora com esforço?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "A dor não tem relação com esforço, e sim com a respiração."
+    }
+  ],
+  "exameFisico": [
+    {
+      "texto": "Inspeção e palpação das panturrilhas",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Panturrilha esquerda 3 cm maior do que a direita, com empastamento e dor à palpação."
+    },
+    {
+      "audio": {
+        "src": "assets/ausculta-pulmao-normal.mp3",
+        "legenda": "Pulmão normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). Fraiwan et al., CC BY 4.0, Mendeley Data."
+      },
+      "texto": "Ausculta pulmonar",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Murmúrio vesicular presente e simétrico, sem ruídos adventícios."
+    },
+    {
+      "texto": "Ausculta cardíaca",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Taquicardia regular, bulha B2 hiperfonética em foco pulmonar, sem sopros."
+    },
+    {
+      "texto": "Avaliação de turgência jugular",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Sem turgência jugular a 45 graus."
+    },
+    {
+      "texto": "Palpação abdominal",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Abdome flácido e indolor."
+    }
+  ],
+  "hipoteses": [
+    {
+      "texto": "Embolia pulmonar por trombose venosa profunda",
+      "correta": true
+    },
+    {
+      "texto": "Pneumonia comunitária do lobo inferior direito",
+      "correta": false
+    },
+    {
+      "texto": "Infarto agudo do miocárdio",
+      "correta": false
+    },
+    {
+      "texto": "Pneumotórax espontâneo à direita",
+      "correta": false
+    },
+    {
+      "texto": "Crise de ansiedade com hiperventilação",
+      "correta": false
+    }
+  ],
+  "exames": [
+    {
+      "texto": "Angiotomografia de artérias pulmonares",
+      "custo": 22,
+      "relevante": true,
+      "resposta": "Falha de enchimento no ramo lobar inferior direito, de contorno central e cercada por contraste."
+    },
+    {
+      "texto": "Ultrassonografia com Doppler de membros inferiores",
+      "custo": 14,
+      "relevante": true,
+      "resposta": "Veia poplítea esquerda não compressível, com material ecogênico e fluxo ausente."
+    },
+    {
+      "texto": "Eletrocardiograma",
+      "custo": 6,
+      "relevante": true,
+      "resposta": "Taquicardia sinusal, sem alterações do segmento ST."
+    },
+    {
+      "texto": "Radiografia de tórax",
+      "custo": 8,
+      "relevante": false,
+      "resposta": "Campos pulmonares sem consolidações e sem pneumotórax."
+    },
+    {
+      "texto": "Troponina e peptídeo natriurético (BNP)",
+      "custo": 12,
+      "relevante": false,
+      "resposta": "Troponina normal e BNP discretamente elevado."
+    }
+  ],
+  "condutas": [
+    {
+      "texto": "Anticoagulação plena imediata com heparina e oxigênio, seguida de anticoagulante oral por três meses",
+      "correta": true
+    },
+    {
+      "texto": "Antibiótico venoso por pneumonia, oxigênio e reavaliar em 72 horas, sem iniciar anticoagulante",
+      "correta": false
+    },
+    {
+      "texto": "Fibrinolítico em dose plena para todos, pois qualquer embolia pulmonar exige dissolver o coágulo o quanto antes",
+      "correta": false
+    },
+    {
+      "texto": "Analgésico, repouso absoluto e alta, pois a dor pleurítica é benigna e passa em poucos dias",
+      "correta": false
+    }
+  ],
+  "explicacao": "O pós-operatório de quadril com imobilização, a terapia de reposição hormonal e a panturrilha esquerda inchada reúnem os três elementos da tríade de Virchow, e a dispneia súbita com dor pleurítica, taquicardia, hipoxemia e hemoptise é a apresentação clássica de embolia pulmonar. A angiotomografia com falha de enchimento no ramo lobar inferior direito e o Doppler com veia poplítea não compressível confirmam o êmbolo e sua origem. A paciente está estável, sem hipotensão, então o tratamento é anticoagulação plena imediata com heparina, depois anticoagulante oral por pelo menos três meses. Fibrinolítico fica reservado a instabilidade hemodinâmica, antibiótico não trata coágulo e alta sem anticoagular é arriscada."
+}

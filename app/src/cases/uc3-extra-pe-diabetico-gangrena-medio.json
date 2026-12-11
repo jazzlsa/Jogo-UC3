@@ -1,0 +1,207 @@
+{
+  "id": "uc3-extra-pe-diabetico-gangrena-medio",
+  "tema": "Caso extra · Patologia: lesão e morte celular (necrose)",
+  "materia_relacionada": "Este caso ilustra a necrose, morte celular patológica com extravasamento do conteúdo celular e reação inflamatória. A necrose de coagulação é típica da isquemia, e a gangrena é a necrose de uma extremidade que pode ser seca, quando há isquemia sem infecção (tecido escuro, ressecado e mumificado), ou úmida, quando bactérias se somam e causam liquefação e odor fétido. No pé diabético, a aterosclerose e a neuropatia se associam: a isquemia mata o tecido e a perda de sensibilidade esconde a lesão.",
+  "area": "Patologia geral",
+  "prova": "Todas",
+  "dificuldade": "medio",
+  "pi_inicial": 100,
+  "paciente": {
+    "idade": 63,
+    "sexo": "M"
+  },
+  "queixa_principal": "“Doutor, o dedo do meu pé está preto há uma semana, e agora tem mau cheiro e secreção.”",
+  "sinais_vitais": [
+    {
+      "l": "PA",
+      "v": "150/90",
+      "u": "mmHg",
+      "flag": false
+    },
+    {
+      "l": "FC",
+      "v": "104",
+      "u": "bpm",
+      "flag": true
+    },
+    {
+      "l": "Tax",
+      "v": "38.2",
+      "u": "°C",
+      "flag": true
+    },
+    {
+      "l": "FR",
+      "v": "20",
+      "u": "irpm",
+      "flag": false
+    },
+    {
+      "l": "SpO₂",
+      "v": "96",
+      "u": "%",
+      "flag": false
+    }
+  ],
+  "burns": {
+    "abertura": "Um dedo do pé escuro, que ganhou odor e secreção num paciente diabético. Pense em qual processo faz um tecido morrer e em como a infecção piora o quadro.",
+    "piBaixo": "Seus pontos estão acabando. Aqui o pulso do pé e o exame da lesão contam muito mais do que exames de imagem de rotina.",
+    "fechamento": "A necrose avisa que o fluxo de sangue falhou, e a infecção sobre tecido morto pode ameaçar a vida. Tempo importa.",
+    "dicas": [
+      "Pergunte há quanto tempo o diabetes está sem controle e se havia ferida antes.",
+      "Palpe os pulsos do pé e teste a sensibilidade: eles mostram se faltam sangue e nervo.",
+      "Febre e taquicardia com pé necrosado sugerem que a infecção já passou para o resto do corpo."
+    ]
+  },
+  "anamnese": [
+    {
+      "texto": "Como começou a lesão no dedo?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Há duas semanas surgiu uma bolha pequena por um sapato apertado, que ele não percebeu, e depois escureceu."
+    },
+    {
+      "texto": "Há quanto tempo tem diabetes e como é o controle?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Tem diabetes há 18 anos, com glicemias sempre acima de 200 mg/dL e uso irregular da insulina."
+    },
+    {
+      "texto": "Sente dor na lesão ou nas pernas ao caminhar?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Não sente dor na lesão, mas as panturrilhas doem depois de andar 100 metros e melhoram parando."
+    },
+    {
+      "texto": "Fuma?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Fuma um maço e meio por dia há 40 anos."
+    },
+    {
+      "texto": "Tem febre, calafrios ou prostração?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Teve febre ontem à noite e está mais fraco."
+    },
+    {
+      "texto": "Tem dor no peito ou falta de ar?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não tem."
+    }
+  ],
+  "exameFisico": [
+    {
+      "texto": "Inspeção do pé e do dedo afetado",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Necrose escura do hálux direito, com bolhas, secreção purulenta de odor fétido e eritema que sobe até o dorso do pé."
+    },
+    {
+      "texto": "Palpação dos pulsos tibial posterior e pedioso",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Pulsos ausentes no pé direito, com pé frio e enchimento capilar lento."
+    },
+    {
+      "texto": "Testes de sensibilidade (monofilamento e vibração)",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Sensibilidade protetora ausente nos dois pés."
+    },
+    {
+      "audio": {
+        "src": "assets/ausculta-coracao-normal.mp3",
+        "legenda": "Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."
+      },
+      "texto": "Ausculta cardíaca",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Bulhas cardíacas rítmicas, normofonéticas em 2 tempos, sem sopros."
+    },
+    {
+      "audio": {
+        "src": "assets/ausculta-pulmao-normal.mp3",
+        "legenda": "Pulmão normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). Fraiwan et al., CC BY 4.0, Mendeley Data."
+      },
+      "texto": "Ausculta pulmonar",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Murmúrio vesicular presente e simétrico, sem ruídos adventícios."
+    }
+  ],
+  "hipoteses": [
+    {
+      "texto": "Gangrena úmida do hálux no pé diabético",
+      "correta": true
+    },
+    {
+      "texto": "Gangrena seca isolada do hálux sem infecção",
+      "correta": false
+    },
+    {
+      "texto": "Erisipela do membro inferior",
+      "correta": false
+    },
+    {
+      "texto": "Úlcera neuropática plantar sem isquemia",
+      "correta": false
+    },
+    {
+      "texto": "Trombose venosa profunda",
+      "correta": false
+    }
+  ],
+  "exames": [
+    {
+      "texto": "Glicemia capilar e gasometria arterial",
+      "custo": 6,
+      "relevante": true,
+      "resposta": "Glicemia de 410 mg/dL, pH de 7,38 e bicarbonato de 22 mEq/L."
+    },
+    {
+      "texto": "Hemograma e proteína C reativa",
+      "custo": 6,
+      "relevante": true,
+      "resposta": "Leucócitos de 19.800/mm³ com desvio à esquerda e PCR de 180 mg/L."
+    },
+    {
+      "texto": "Radiografia do pé direito",
+      "custo": 8,
+      "relevante": true,
+      "resposta": "Gás nos tecidos moles e erosão cortical da falange do hálux."
+    },
+    {
+      "texto": "Eco-Doppler arterial de membros inferiores",
+      "custo": 16,
+      "relevante": true,
+      "resposta": "Oclusão da artéria tibial posterior e fluxo monofásico de baixa amplitude na artéria pediosa."
+    },
+    {
+      "texto": "Ressonância magnética de coluna lombar",
+      "custo": 28,
+      "relevante": false,
+      "resposta": "Alterações degenerativas discretas, sem compressão radicular."
+    }
+  ],
+  "condutas": [
+    {
+      "texto": "Internar, antibiótico venoso de amplo espectro, controle glicêmico e desbridamento cirúrgico com avaliação vascular urgente",
+      "correta": true
+    },
+    {
+      "texto": "Antibiótico oral ambulatorial, curativo diário e retorno em uma semana, pois o dedo ainda pode se recuperar sozinho com o tempo",
+      "correta": false
+    },
+    {
+      "texto": "Aguardar a mumificação do dedo, sem tratar, como se faz na gangrena seca estável, e reavaliar em um mês",
+      "correta": false
+    },
+    {
+      "texto": "Apenas insulina e orientação sobre calçados adequados, sem qualquer intervenção na lesão, para evitar procedimentos",
+      "correta": false
+    }
+  ],
+  "explicacao": "Necrose escura do hálux com bolhas, secreção fétida e eritema ascendente, pulsos ausentes, perda de sensibilidade, febre e leucocitose caracterizam gangrena úmida, em que a necrose isquêmica de coagulação recebeu infecção bacteriana mista e liquefez. O Doppler com oclusão arterial e a radiografia com gás nos tecidos moles e osteíte mostram isquemia e infecção profunda, e a glicemia de 410 mg/dL com a taxa alta de leucócitos mostram a resposta sistêmica. Trata-se com internação, antibiótico venoso, controle glicêmico e desbridamento cirúrgico, com avaliação vascular para tentar revascularizar e salvar o máximo do membro. Antibiótico oral e esperar são arriscados, e na gangrena úmida a infecção avança e pode levar à sepse e à amputação maior."
+}
