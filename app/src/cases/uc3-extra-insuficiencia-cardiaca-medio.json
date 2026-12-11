@@ -1,0 +1,203 @@
+{
+  "id": "uc3-extra-insuficiencia-cardiaca-medio",
+  "tema": "Caso extra · Insuficiência cardíaca crônica",
+  "materia_relacionada": "Este caso ilustra a insuficiência cardíaca com fração de ejeção reduzida: o ventrículo esquerdo dilatado contrai mal, o débito cai e o sangue represa para trás, causando congestão pulmonar (dispneia, ortopneia, estertores) e sistêmica (turgência jugular, edema). O tratamento que muda a sobrevida não é o diurético, e sim o bloqueio dos sistemas neuro-hormonais ativados: inibidor da enzima conversora (ou sacubitril/valsartana), betabloqueador e antagonista da aldosterona. O NT-proBNP, liberado pelo miocárdio distendido, ajuda a separar dispneia cardíaca de pulmonar.",
+  "area": "Cardiologia",
+  "prova": "Todas",
+  "dificuldade": "medio",
+  "pi_inicial": 100,
+  "paciente": {
+    "idade": 67,
+    "sexo": "M"
+  },
+  "queixa_principal": "“Doutor, estou sem fôlego até para subir uma escada, preciso de dois travesseiros para dormir e meus pés incham no fim do dia.”",
+  "sinais_vitais": [
+    {
+      "l": "PA",
+      "v": "148/90",
+      "u": "mmHg",
+      "flag": true
+    },
+    {
+      "l": "FC",
+      "v": "92",
+      "u": "bpm",
+      "flag": true
+    },
+    {
+      "l": "Tax",
+      "v": "36.4",
+      "u": "°C",
+      "flag": false
+    },
+    {
+      "l": "FR",
+      "v": "20",
+      "u": "irpm",
+      "flag": false
+    },
+    {
+      "l": "SpO₂",
+      "v": "94",
+      "u": "%",
+      "flag": true
+    }
+  ],
+  "burns": {
+    "abertura": "Falta de ar aos esforços, travesseiros a mais e pés inchados. Três queixas que podem vir de lugares diferentes. Descubra qual órgão está falhando.",
+    "piBaixo": "Seus pontos estão acabando. Em dispneia crônica, poucos exames bem escolhidos valem mais do que uma bateria de tudo.",
+    "fechamento": "Quando o coração falha, o corpo reage guardando sal e água, e é essa reação que vira sintoma. Por isso o tratamento vai além de tirar o líquido.",
+    "dicas": [
+      "Dormir mais sentado e acordar sem ar são pistas do que acontece com a distribuição do líquido quando o paciente deita.",
+      "O exame físico mostra sinais de congestão em dois territórios diferentes do corpo. Procure nos dois.",
+      "Um exame de imagem do coração dá a medida que define o tipo de problema e o tratamento."
+    ]
+  },
+  "anamnese": [
+    {
+      "texto": "Acorda de madrugada com falta de ar ou precisa dormir sentado?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Acorda uma ou duas vezes por noite sufocado e dorme com dois travesseiros há alguns meses."
+    },
+    {
+      "texto": "Tem alguma doença do coração ou da pressão no passado?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Hipertenso há 20 anos e teve um infarto há 6 anos. Toma losartana de vez em quando."
+    },
+    {
+      "texto": "Como está o inchaço e o peso nas últimas semanas?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Os pés incham à tarde e melhoram de manhã. Ganhou uns 4 kg em um mês."
+    },
+    {
+      "texto": "Usa anti-inflamatórios ou come muito sal?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Toma ibuprofeno para dor no joelho quase todo dia e come comida bem salgada."
+    },
+    {
+      "texto": "A dor no peito piora ao respirar fundo?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não tem dor no peito, só cansaço."
+    },
+    {
+      "texto": "A urina está espumosa ou escura?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "A urina está normal, sem espuma."
+    }
+  ],
+  "exameFisico": [
+    {
+      "texto": "Avaliação de turgência jugular a 45° e refluxo hepatojugular",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Turgência jugular a 45° e refluxo hepatojugular positivo."
+    },
+    {
+      "audio": {
+        "src": "assets/ausculta-estertores.mp3",
+        "legenda": "Estertores (gravação de exemplo, não é deste paciente). James Heilman, MD, CC BY-SA 3.0, Wikimedia Commons."
+      },
+      "texto": "Ausculta pulmonar em busca de estertores",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Estertores crepitantes nas bases pulmonares, dos dois lados."
+    },
+    {
+      "texto": "Pesquisa de edema de membros inferiores",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Edema simétrico de 2+/4+, com cacifo, até a metade da perna."
+    },
+    {
+      "texto": "Ausculta cardíaca",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Terceira bulha (B3) em foco mitral, sem sopros."
+    },
+    {
+      "texto": "Palpação abdominal",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Abdome flácido e indolor, fígado no rebordo costal."
+    }
+  ],
+  "hipoteses": [
+    {
+      "texto": "Insuficiência cardíaca crônica com fração de ejeção reduzida",
+      "correta": true
+    },
+    {
+      "texto": "Doença pulmonar obstrutiva crônica agudizada por infecção respiratória",
+      "correta": false
+    },
+    {
+      "texto": "Síndrome nefrótica com edema generalizado e hipoalbuminemia",
+      "correta": false
+    },
+    {
+      "texto": "Tromboembolismo pulmonar crônico com hipertensão pulmonar",
+      "correta": false
+    },
+    {
+      "texto": "Cirrose hepática com ascite e edema de membros inferiores",
+      "correta": false
+    }
+  ],
+  "exames": [
+    {
+      "texto": "Ecocardiograma transtorácico",
+      "custo": 12,
+      "relevante": true,
+      "resposta": "Ventrículo esquerdo dilatado, hipocinesia difusa e fração de ejeção de 32%, sem valvopatia importante."
+    },
+    {
+      "texto": "NT-proBNP",
+      "custo": 8,
+      "relevante": true,
+      "resposta": "NT-proBNP de 3.400 pg/mL, muito acima do esperado."
+    },
+    {
+      "texto": "Radiografia de tórax (PA e perfil)",
+      "custo": 6,
+      "relevante": true,
+      "resposta": "Cardiomegalia com índice cardiotorácico de 0,60, redistribuição de fluxo para os ápices e velamento discreto dos seios costofrênicos."
+    },
+    {
+      "texto": "Eletrocardiograma de 12 derivações",
+      "custo": 6,
+      "relevante": true,
+      "resposta": "Ritmo sinusal, sobrecarga de ventrículo esquerdo e área inativa na parede inferior."
+    },
+    {
+      "texto": "Cintilografia pulmonar de ventilação e perfusão",
+      "custo": 14,
+      "relevante": false,
+      "resposta": "Exame normal, sem sinal de tromboembolismo, mas sem ajudar a explicar o quadro."
+    }
+  ],
+  "condutas": [
+    {
+      "texto": "IECA, betabloqueador e espironolactona, com diurético para o edema, restrição de sal, pesagem diária e suspensão do anti-inflamatório",
+      "correta": true
+    },
+    {
+      "texto": "Prescrever apenas furosemida em dose alta, manter o anti-inflamatório para o joelho e pedir retorno em três meses sem outros medicamentos",
+      "correta": false
+    },
+    {
+      "texto": "Usar digoxina e amiodarona como base do tratamento para melhorar a contração do coração e controlar o ritmo, sem outros medicamentos",
+      "correta": false
+    },
+    {
+      "texto": "Internar para dobutamina em infusão contínua e manter até o desaparecimento completo do edema, antes de iniciar qualquer outro tratamento",
+      "correta": false
+    }
+  ],
+  "explicacao": "A ortopneia, a dispneia paroxística noturna, o edema, a turgência jugular, os estertores nas bases e a terceira bulha mostram congestão pulmonar e sistêmica por falência da bomba. O ecocardiograma com fração de ejeção de 32%, o NT-proBNP muito alto e a cardiomegalia confirmam a insuficiência cardíaca com fração de ejeção reduzida, aqui com causa isquêmica e hipertensiva. O diurético alivia o sintoma, mas o que reduz mortalidade e internações é o tripé inibidor da ECA, betabloqueador e antagonista da aldosterona, com restrição de sal, controle do peso e suspensão de anti-inflamatórios, que retêm sódio e água. Digoxina e amiodarona não são a base do tratamento, e inotrópico venoso fica para o choque cardiogênico, não para o paciente compensado."
+}

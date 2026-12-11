@@ -1,0 +1,203 @@
+{
+  "id": "uc3-extra-cetoacidose-diabetica-medio",
+  "tema": "Caso extra · Descompensação metabólica no diabetes",
+  "materia_relacionada": "Este caso ilustra a cetoacidose diabética, a falência metabólica do diabetes tipo 1: sem insulina, a glicose não entra nas células, o fígado converte gordura em corpos cetônicos e o sangue acidifica, com respiração rápida e profunda (Kussmaul) para compensar. A diurese osmótica causa desidratação grave, e o potássio total do corpo fica baixo mesmo que o valor sérico pareça normal, porque a acidose empurra o potássio para fora das células. Por isso a ordem do tratamento importa: primeiro volume, depois insulina, com o potássio sempre dosado antes.",
+  "area": "Endocrinologia",
+  "prova": "Todas",
+  "dificuldade": "medio",
+  "pi_inicial": 100,
+  "paciente": {
+    "idade": 19,
+    "sexo": "F"
+  },
+  "queixa_principal": "“Doutor, minha filha passa mal há dois dias, vomita, está com muita sede, respira rápido e hoje está sonolenta.”",
+  "sinais_vitais": [
+    {
+      "l": "PA",
+      "v": "100/60",
+      "u": "mmHg",
+      "flag": false
+    },
+    {
+      "l": "FC",
+      "v": "124",
+      "u": "bpm",
+      "flag": true
+    },
+    {
+      "l": "Tax",
+      "v": "37.0",
+      "u": "°C",
+      "flag": false
+    },
+    {
+      "l": "FR",
+      "v": "30",
+      "u": "irpm",
+      "flag": true
+    },
+    {
+      "l": "SpO₂",
+      "v": "98",
+      "u": "%",
+      "flag": false
+    }
+  ],
+  "burns": {
+    "abertura": "Jovem sonolenta, vomitando e respirando rápido. Nem toda respiração rápida vem do pulmão, e é isso que você precisa descobrir.",
+    "piBaixo": "Você está gastando pontos depressa. Numa paciente instável, escolha o que muda a conduta nos próximos minutos.",
+    "fechamento": "Quando a insulina some, o corpo passa a queimar gordura e o sangue fica ácido. O tratamento segue uma ordem, e inverter essa ordem pode ser perigoso.",
+    "dicas": [
+      "A forma de respirar é um mecanismo de compensação de algo que está mudando no sangue.",
+      "Pergunte o que aconteceu com o remédio que ela usa todos os dias. A resposta explica o quadro.",
+      "Um exame de sangue arterial e um eletrólito definem a gravidade e o que fazer primeiro."
+    ]
+  },
+  "anamnese": [
+    {
+      "texto": "Tem alguma doença crônica e usa algum medicamento?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Tem diabetes tipo 1 desde os 12 anos e usa insulina NPH e regular. Parou de aplicar há 3 dias porque acabou e não comprou mais."
+    },
+    {
+      "texto": "Tem tido muita sede e urina em grande quantidade?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Sim, bebe água sem parar e urina muito há 3 dias."
+    },
+    {
+      "texto": "Teve vômitos ou dor na barriga?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Vomitou várias vezes desde ontem e sente dor difusa na barriga."
+    },
+    {
+      "texto": "Teve febre, tosse ou dor ao urinar recentemente?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Teve uma gripe na semana passada, sem febre hoje, e sem dor ao urinar."
+    },
+    {
+      "texto": "Sente dor no peito ou palpitações?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não tem dor no peito, só o coração acelerado."
+    },
+    {
+      "texto": "Notou inchaço nas pernas ou no rosto?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Sem inchaço."
+    }
+  ],
+  "exameFisico": [
+    {
+      "texto": "Avaliação do padrão respiratório e do hálito",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Respiração profunda e rápida, sem esforço aparente, e hálito com cheiro adocicado de fruta."
+    },
+    {
+      "texto": "Avaliação do estado de hidratação (mucosas, turgor, enchimento capilar)",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Mucosas secas, turgor diminuído e enchimento capilar lento, de 4 segundos."
+    },
+    {
+      "texto": "Avaliação do nível de consciência (Glasgow)",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Glasgow 14, sonolenta, mas desperta ao chamado e orientada."
+    },
+    {
+      "texto": "Palpação abdominal",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Dor difusa leve, sem defesa nem sinal de irritação peritoneal."
+    },
+    {
+      "audio": {
+        "src": "assets/ausculta-pulmao-normal.mp3",
+        "legenda": "Pulmão normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). Fraiwan et al., CC BY 4.0, Mendeley Data."
+      },
+      "texto": "Ausculta pulmonar",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Murmúrio vesicular presente, sem ruídos adventícios."
+    }
+  ],
+  "hipoteses": [
+    {
+      "texto": "Cetoacidose diabética grave",
+      "correta": true
+    },
+    {
+      "texto": "Estado hiperglicêmico hiperosmolar",
+      "correta": false
+    },
+    {
+      "texto": "Gastroenterite aguda com desidratação",
+      "correta": false
+    },
+    {
+      "texto": "Apendicite aguda com sepse",
+      "correta": false
+    },
+    {
+      "texto": "Intoxicação exógena por salicilato",
+      "correta": false
+    }
+  ],
+  "exames": [
+    {
+      "texto": "Glicemia capilar",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Glicemia de 486 mg/dL."
+    },
+    {
+      "texto": "Gasometria arterial",
+      "custo": 8,
+      "relevante": true,
+      "resposta": "pH 7,12, bicarbonato 7 mEq/L e pCO₂ 18 mmHg, com ânion gap elevado (acidose metabólica com compensação respiratória)."
+    },
+    {
+      "texto": "Cetonemia ou cetonúria",
+      "custo": 6,
+      "relevante": true,
+      "resposta": "Beta-hidroxibutirato de 5,8 mmol/L e cetonúria 3+."
+    },
+    {
+      "texto": "Eletrólitos séricos (sódio e potássio) e função renal",
+      "custo": 6,
+      "relevante": true,
+      "resposta": "Potássio de 5,3 mEq/L, sódio de 130 mEq/L, ureia de 52 mg/dL e creatinina de 1,3 mg/dL."
+    },
+    {
+      "texto": "Tomografia de abdome com contraste",
+      "custo": 14,
+      "relevante": false,
+      "resposta": "Sem alterações agudas, sem relevância para o quadro e com contraste desnecessário em paciente desidratada."
+    }
+  ],
+  "condutas": [
+    {
+      "texto": "Hidratar com soro fisiológico, insulina regular venosa contínua depois de checar o potássio e repor potássio, com glicemia horária",
+      "correta": true
+    },
+    {
+      "texto": "Infundir bicarbonato de sódio em bolus para corrigir o pH imediatamente e só depois aplicar insulina subcutânea em esquema habitual",
+      "correta": false
+    },
+    {
+      "texto": "Aplicar insulina NPH subcutânea, liberar dieta e hidratação oral e acompanhar em casa, com retorno em dois dias se houver piora",
+      "correta": false
+    },
+    {
+      "texto": "Dar insulina regular venosa em dose alta já na admissão, antes de hidratar e de dosar o potássio, para baixar a glicose depressa",
+      "correta": false
+    }
+  ],
+  "explicacao": "A glicemia de 486 mg/dL com pH de 7,12, bicarbonato de 7 e cetonemia elevada, num diabético tipo 1 que ficou três dias sem insulina e agora respira em Kussmaul, fecha o diagnóstico de cetoacidose diabética. A desidratação é o primeiro problema a tratar: a reposição com soro fisiológico restaura a perfusão e já reduz a glicemia. A insulina regular venosa em infusão contínua só começa depois de saber o potássio, porque ela leva o potássio para dentro das células e, se ele estiver baixo, pode causar arritmia grave. O potássio é reposto de acordo com a dosagem, e a glicemia é medida de hora em hora. Bicarbonato não é rotina, e só se justifica com pH menor que 6,9. Insulina subcutânea em casa não trata o quadro e deixa a paciente em risco."
+}

@@ -1,0 +1,199 @@
+{
+  "id": "uc3-extra-declaracao-de-obito-medio",
+  "tema": "Tema 14 · Declaração de Óbito",
+  "materia_relacionada": "Este caso ilustra o preenchimento da Declaração de Óbito. O raciocínio vai da causa mais imediata para a doença de base: na Parte I, cada linha é consequência da de baixo, e a última preenchida é a causa básica, a que desencadeou a cadeia e que entra nas estatísticas de saúde. Estados terminais como parada cardiorrespiratória não são causa e nunca devem ocupar a Parte I. As doenças que contribuíram sem fazer parte da cadeia vão na Parte II. Nas mortes naturais com diagnóstico conhecido, o médico assistente assina; nas violentas ou de causa indeterminada, o caso vai ao IML ou ao Serviço de Verificação de Óbito.",
+  "area": "Outra",
+  "prova": "Todas",
+  "dificuldade": "medio",
+  "pi_inicial": 100,
+  "paciente": {
+    "idade": 71,
+    "sexo": "M"
+  },
+  "queixa_principal": "“Doutor, o paciente do leito 12 acabou de falecer. A família está aqui e a enfermagem pediu para o senhor fazer a declaração de óbito.” (fala a enfermeira)",
+  "sinais_vitais": [
+    {
+      "l": "PA",
+      "v": "não detectável",
+      "u": "",
+      "flag": true
+    },
+    {
+      "l": "FC",
+      "v": "0",
+      "u": "bpm",
+      "flag": true
+    },
+    {
+      "l": "Tax",
+      "v": "35.1",
+      "u": "°C",
+      "flag": true
+    },
+    {
+      "l": "FR",
+      "v": "0",
+      "u": "irpm",
+      "flag": true
+    },
+    {
+      "l": "SpO₂",
+      "v": "sem sinal",
+      "u": "",
+      "flag": true
+    }
+  ],
+  "burns": {
+    "abertura": "Um paciente faleceu e agora cabe a você escrever como ele morreu. A declaração de óbito é um documento legal e um dado de saúde pública, e quase todo mundo erra o mesmo ponto.",
+    "piBaixo": "Seus pontos estão acabando. Aqui a investigação é sobre documentos e história, não sobre o paciente em si. Vá direto ao que diz a causa.",
+    "fechamento": "O que entra na estatística é a doença que começou a cadeia, não a forma como a vida terminou. Toda morte termina em parada do coração, e por isso ela nunca é causa.",
+    "dicas": [
+      "Pense na sequência de eventos, da doença que começou tudo até o último problema antes do óbito.",
+      "Perguntar se houve violência ou causa externa define quem pode assinar o documento.",
+      "Confirmar o agente da doença de base no prontuário dá o nome certo da causa básica."
+    ]
+  },
+  "anamnese": [
+    {
+      "texto": "Qual foi o motivo da internação e como foi a evolução?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Internado há 11 dias com pneumonia grave por COVID-19. Evoluiu com insuficiência respiratória, foi intubado no sexto dia, com síndrome do desconforto respiratório agudo, e parou o coração hoje cedo."
+    },
+    {
+      "texto": "Quais doenças prévias ele tinha?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Hipertensão arterial e diabetes tipo 2 há mais de 15 anos, em uso de medicação."
+    },
+    {
+      "texto": "Houve queda, trauma, suspeita de violência ou intoxicação?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Não. Estava internado desde a chegada, sem qualquer evento externo suspeito."
+    },
+    {
+      "texto": "Havia médico assistente acompanhando o caso?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Sim, a equipe da enfermaria acompanhava diariamente, com evolução em prontuário."
+    },
+    {
+      "texto": "Ele fumava ou usava álcool?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Ex-fumante, parou há dez anos. Não bebia."
+    },
+    {
+      "texto": "A família tem plano funerário?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "A família ainda não decidiu esse ponto."
+    }
+  ],
+  "exameFisico": [
+    {
+      "texto": "Constatação do óbito (pulso, bulhas e respiração)",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Ausência de pulso central, de bulhas cardíacas e de movimentos respiratórios, com monitor em assistolia."
+    },
+    {
+      "texto": "Pesquisa de lesões externas ou sinais de morte violenta",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Sem lesões, hematomas ou marcas de violência. Somente os dispositivos hospitalares (tubo e cateter)."
+    },
+    {
+      "texto": "Avaliação das pupilas",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Pupilas midriáticas e sem reação à luz."
+    },
+    {
+      "texto": "Palpação abdominal",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Abdome sem massas ou alterações relevantes."
+    },
+    {
+      "texto": "Percussão do tórax",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Hipersonoridade discreta nas bases, sem achado que mude a decisão."
+    }
+  ],
+  "hipoteses": [
+    {
+      "texto": "COVID-19 (SARS-CoV-2) como causa básica do óbito",
+      "correta": true
+    },
+    {
+      "texto": "Síndrome do desconforto respiratório agudo como causa básica",
+      "correta": false
+    },
+    {
+      "texto": "Parada cardiorrespiratória como causa básica",
+      "correta": false
+    },
+    {
+      "texto": "Hipertensão arterial sistêmica como causa básica",
+      "correta": false
+    },
+    {
+      "texto": "Pneumonia bacteriana associada à ventilação mecânica",
+      "correta": false
+    }
+  ],
+  "exames": [
+    {
+      "texto": "Revisão do prontuário e da evolução clínica",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Dias 1 a 11 descritos: COVID-19 confirmada, evolução para SDRA, intubação, choque e parada cardíaca, sem intercorrência externa."
+    },
+    {
+      "texto": "Resultado do RT-PCR para SARS-CoV-2",
+      "custo": 4,
+      "relevante": true,
+      "resposta": "Positivo no primeiro dia da internação."
+    },
+    {
+      "texto": "Tomografia de tórax da admissão",
+      "custo": 6,
+      "relevante": true,
+      "resposta": "Opacidades em vidro fosco bilaterais, com acometimento de cerca de 60% do parênquima pulmonar."
+    },
+    {
+      "texto": "Necropsia no Serviço de Verificação de Óbito",
+      "custo": 12,
+      "relevante": false,
+      "resposta": "Procedimento que não se aplica quando há causa natural definida e médico assistente."
+    },
+    {
+      "texto": "Boletim de ocorrência policial",
+      "custo": 4,
+      "relevante": false,
+      "resposta": "Não existe, pois não houve evento violento nem suspeita de causa externa."
+    }
+  ],
+  "condutas": [
+    {
+      "texto": "Médico assistente preenche e assina: SDRA, pneumonia viral e COVID-19 na Parte I, e hipertensão e diabetes na Parte II",
+      "correta": true
+    },
+    {
+      "texto": "Escrever parada cardiorrespiratória na linha a da Parte I e entregar a via à família para ir ao cartório sem outros dados",
+      "correta": false
+    },
+    {
+      "texto": "Encaminhar o corpo ao IML, por ser doença de notificação compulsória, e só depois de uma perícia preencher a declaração",
+      "correta": false
+    },
+    {
+      "texto": "Encaminhar ao SVO para necropsia obrigatória, pois a COVID-19 é uma causa de morte infecciosa que exige confirmação",
+      "correta": false
+    }
+  ],
+  "explicacao": "A morte foi natural, com causa conhecida e médico assistente que acompanhou o caso, então quem preenche e assina a Declaração de Óbito é o próprio médico assistente, sem IML nem SVO. O raciocínio vai da causa mais imediata para a doença de base: SDRA (a), consequência de pneumonia viral (b), consequência de COVID-19 (c), que é a causa básica e a que vai para as estatísticas. Hipertensão e diabetes entram na Parte II, porque contribuíram para a gravidade sem fazer parte da cadeia. Parada cardiorrespiratória nunca é causa, pois toda morte termina nela, e preencher assim é o erro mais comum e inutiliza o dado. O IML cuida das mortes violentas ou suspeitas, e o SVO, das naturais sem diagnóstico definido."
+}

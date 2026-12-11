@@ -1,0 +1,207 @@
+{
+  "id": "uc3-extra-insuficiencia-respiratoria-medio",
+  "tema": "Caso extra · Insuficiência respiratória aguda",
+  "materia_relacionada": "Este caso ilustra a insuficiência respiratória aguda hipercápnica: no DPOC agudizado, o pulmão hiperinsuflado e a musculatura fatigada não conseguem ventilar o suficiente, o CO₂ se acumula e o pH cai, o que explica a sonolência. A gasometria separa os tipos de insuficiência respiratória: hipoxêmica (PaO₂ baixa com CO₂ normal ou baixo) e hipercápnica (PaCO₂ acima de 45 com acidose). No paciente retentor de CO₂, oxigênio em excesso pode piorar a hipercapnia, por isso a meta de saturação é de 88 a 92%, e a ventilação não invasiva reduz intubação e mortalidade.",
+  "area": "Pneumologia",
+  "prova": "Todas",
+  "dificuldade": "medio",
+  "pi_inicial": 100,
+  "paciente": {
+    "idade": 71,
+    "sexo": "M"
+  },
+  "queixa_principal": "“Doutor, ele está com muita falta de ar desde ontem, mais tosse e catarro amarelo, e hoje de manhã começou a ficar meio sonolento.” (fala a filha)",
+  "sinais_vitais": [
+    {
+      "l": "PA",
+      "v": "150/90",
+      "u": "mmHg",
+      "flag": true
+    },
+    {
+      "l": "FC",
+      "v": "112",
+      "u": "bpm",
+      "flag": true
+    },
+    {
+      "l": "Tax",
+      "v": "37.8",
+      "u": "°C",
+      "flag": true
+    },
+    {
+      "l": "FR",
+      "v": "30",
+      "u": "irpm",
+      "flag": true
+    },
+    {
+      "l": "SpO₂",
+      "v": "84",
+      "u": "%",
+      "flag": true
+    }
+  ],
+  "burns": {
+    "abertura": "Falta de ar intensa, catarro amarelo e sonolência em quem já respira mal há anos. Respirar mal e respirar muito não são a mesma coisa. Pense no que a sonolência está dizendo.",
+    "piBaixo": "Seus pontos estão acabando e o paciente não pode esperar. Num quadro como esse, um exame de sangue arterial vale mais do que vários outros juntos.",
+    "fechamento": "Um paciente que sempre retém gás carbônico não reage ao oxigênio como os outros. A saturação-alvo dele é menor, e o que mais ajuda é apoiar a ventilação.",
+    "dicas": [
+      "A sonolência neste contexto pode ser sinal de que algo se acumulou no sangue por ventilar pouco.",
+      "Um exame de sangue arterial traz três respostas ao mesmo tempo: oxigênio, gás carbônico e acidez.",
+      "A forma de dar oxigênio importa. Mais nem sempre é melhor nesse tipo de paciente."
+    ]
+  },
+  "anamnese": [
+    {
+      "texto": "Fuma ou já fumou? Tem diagnóstico de doença pulmonar?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Fumou dois maços por dia por 45 anos e tem DPOC. Usa broncodilatador inalatório de vez em quando."
+    },
+    {
+      "texto": "Como estava o catarro e a tosse nos últimos dias?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Tosse aumentou há dois dias e o catarro mudou de claro para amarelo-esverdeado, em maior quantidade."
+    },
+    {
+      "texto": "Usa oxigênio em casa ou já foi internado por piora do pulmão?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Usa oxigênio domiciliar à noite e teve duas internações no último ano por piora da falta de ar."
+    },
+    {
+      "texto": "Teve dor no peito, perna inchada de um lado só ou viagem recente?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Sem dor no peito, sem edema assimétrico e sem viagem recente."
+    },
+    {
+      "texto": "Tem alguma doença do coração?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não tem problema no coração conhecido."
+    },
+    {
+      "texto": "Notou dor de cabeça pela manhã ou sono excessivo nos últimos dias?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Tem acordado com dor de cabeça e dorme bastante durante o dia desde a semana passada."
+    }
+  ],
+  "exameFisico": [
+    {
+      "texto": "Avaliação do esforço respiratório (musculatura acessória e tiragem)",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Usa musculatura acessória, com tiragem intercostal e respiração com lábios semicerrados."
+    },
+    {
+      "audio": {
+        "src": "assets/ausculta-sibilos.mp3",
+        "legenda": "Sibilos (gravação de exemplo, não é deste paciente; trecho e volume ajustados). James Heilman, MD, CC BY-SA 3.0, Wikimedia Commons."
+      },
+      "texto": "Ausculta pulmonar",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Sibilos difusos, expiração prolongada e murmúrio vesicular diminuído nas bases."
+    },
+    {
+      "texto": "Avaliação do nível de consciência e asterixis",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Sonolento, desperta ao chamado e responde com frases curtas, com flapping discreto das mãos."
+    },
+    {
+      "texto": "Percussão do tórax",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Hipersonoridade difusa nos dois hemitórax, sem assimetria."
+    },
+    {
+      "audio": {
+        "src": "assets/ausculta-coracao-normal.mp3",
+        "legenda": "Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."
+      },
+      "texto": "Ausculta cardíaca",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Bulhas cardíacas rítmicas, normofonéticas em 2 tempos, sem sopros."
+    }
+  ],
+  "hipoteses": [
+    {
+      "texto": "Insuficiência respiratória hipercápnica no DPOC agudizado",
+      "correta": true
+    },
+    {
+      "texto": "Tromboembolismo pulmonar agudo com infarto pulmonar",
+      "correta": false
+    },
+    {
+      "texto": "Edema agudo de pulmão cardiogênico por descompensação cardíaca",
+      "correta": false
+    },
+    {
+      "texto": "Pneumotórax hipertensivo com desvio do mediastino",
+      "correta": false
+    },
+    {
+      "texto": "Crise de pânico com hiperventilação e alcalose respiratória",
+      "correta": false
+    }
+  ],
+  "exames": [
+    {
+      "texto": "Gasometria arterial",
+      "custo": 8,
+      "relevante": true,
+      "resposta": "pH 7,26, PaCO₂ de 72 mmHg, bicarbonato de 31 mEq/L e PaO₂ de 52 mmHg (acidose respiratória aguda sobre crônica, com hipoxemia)."
+    },
+    {
+      "texto": "Radiografia de tórax",
+      "custo": 6,
+      "relevante": true,
+      "resposta": "Hiperinsuflação, retificação dos diafragmas e infiltrado no lobo inferior direito, sem pneumotórax."
+    },
+    {
+      "texto": "Hemograma e proteína C reativa",
+      "custo": 4,
+      "relevante": true,
+      "resposta": "Leucocitose de 15.800/mm³ com desvio à esquerda e PCR de 148 mg/L."
+    },
+    {
+      "texto": "Eletrocardiograma",
+      "custo": 6,
+      "relevante": false,
+      "resposta": "Taquicardia sinusal, sem alterações isquêmicas."
+    },
+    {
+      "texto": "Angiotomografia de tórax",
+      "custo": 14,
+      "relevante": false,
+      "resposta": "Sem falhas de enchimento nas artérias pulmonares, exame caro que não muda a conduta neste quadro."
+    }
+  ],
+  "condutas": [
+    {
+      "texto": "VNI, oxigênio titulado para 88 a 92%, broncodilatador, corticoide e antibiótico, com nova gasometria em 1 a 2 horas",
+      "correta": true
+    },
+    {
+      "texto": "Oferecer oxigênio em alto fluxo por máscara com reservatório até a saturação chegar a 100% e apenas observar a evolução",
+      "correta": false
+    },
+    {
+      "texto": "Sedar com benzodiazepínico para reduzir a ansiedade e a frequência respiratória, mantendo o paciente em ar ambiente",
+      "correta": false
+    },
+    {
+      "texto": "Aplicar furosemida venosa e nitrato sublingual para tratar edema pulmonar e reavaliar em seis horas sem nova gasometria",
+      "correta": false
+    }
+  ],
+  "explicacao": "O paciente é um DPOC com piora do escarro (provável infecção), taquipneia, uso de musculatura acessória, sibilos e sonolência com flapping. A gasometria com pH de 7,26 e PaCO₂ de 72 mmHg mostra acidose respiratória aguda sobre uma retenção crônica de CO₂, ou seja, insuficiência respiratória hipercápnica, além de hipoxemia. O tratamento tem várias frentes: ventilação não invasiva para descansar a musculatura e eliminar CO₂, oxigênio titulado para 88 a 92% (valores maiores podem agravar a hipercapnia), broncodilatador, corticoide sistêmico e antibiótico pelo escarro purulento, com nova gasometria logo em seguida. Oxigênio sem limite, sedativo (que deprime o drive respiratório) e diurético para um quadro que não é cardíaco pioram ou não tratam o problema."
+}

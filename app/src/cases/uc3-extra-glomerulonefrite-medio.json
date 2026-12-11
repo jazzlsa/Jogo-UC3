@@ -1,0 +1,203 @@
+{
+  "id": "uc3-extra-glomerulonefrite-medio",
+  "tema": "Caso extra · Glomerulopatias e síndrome nefrítica",
+  "materia_relacionada": "Este caso ilustra a síndrome nefrítica: lesão inflamatória dos glomérulos com hematúria, hipertensão, edema e queda da filtração. Na forma pós-estreptocócica, imunocomplexos formados depois de uma infecção por estreptococo beta-hemolítico do grupo A se depositam sob o epitélio da membrana basal glomerular e ativam o complemento pela via alternativa, por isso o C3 cai e volta ao normal em cerca de 8 semanas. É a doença que separa a síndrome nefrítica (urina escura, pressão alta, pouca proteinúria) da nefrótica (proteinúria maciça, edema e urina espumosa).",
+  "area": "Nefrologia/Urologia",
+  "prova": "Todas",
+  "dificuldade": "medio",
+  "pi_inicial": 100,
+  "paciente": {
+    "idade": 8,
+    "sexo": "M"
+  },
+  "queixa_principal": "“Doutor, o rosto do meu filho amanheceu inchado, o xixi está cor de Coca-Cola e ele quase não está urinando.”",
+  "sinais_vitais": [
+    {
+      "l": "PA",
+      "v": "138/92",
+      "u": "mmHg",
+      "flag": true
+    },
+    {
+      "l": "FC",
+      "v": "96",
+      "u": "bpm",
+      "flag": false
+    },
+    {
+      "l": "Tax",
+      "v": "36.8",
+      "u": "°C",
+      "flag": false
+    },
+    {
+      "l": "FR",
+      "v": "22",
+      "u": "irpm",
+      "flag": false
+    },
+    {
+      "l": "SpO₂",
+      "v": "98",
+      "u": "%",
+      "flag": false
+    }
+  ],
+  "burns": {
+    "abertura": "Criança com o rosto inchado e a urina escura. Antes de pensar em nome de doença, pense no que essas duas queixas dizem sobre o que está acontecendo dentro do rim.",
+    "piBaixo": "Você está gastando rápido. Numa criança com pressão alta e pouca urina, vale priorizar o que muda a conduta hoje, não tudo o que dá para pedir.",
+    "fechamento": "Urina cor de refrigerante, pressão alta e edema juntos formam uma síndrome clássica. A pergunta que fecha o caso é o que aconteceu duas semanas antes de os sintomas começarem.",
+    "dicas": [
+      "A cor da urina e a pressão alta apontam para inflamação do glomérulo, não para perda maciça de proteína.",
+      "Esse tipo de quadro costuma aparecer algumas semanas depois de uma infecção. Vale perguntar por ela.",
+      "O complemento sérico ajuda a separar essa síndrome de outras causas de hematúria com edema."
+    ]
+  },
+  "anamnese": [
+    {
+      "texto": "Teve dor de garganta, febre ou lesões de pele nas últimas semanas?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Há cerca de 2 semanas teve dor de garganta com febre por três dias. Não foi ao médico e não tomou antibiótico."
+    },
+    {
+      "texto": "Como está a cor da urina e quanto ele tem urinado?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "A urina está escura, cor de refrigerante de cola, em pouca quantidade, e ele não sente dor ao urinar."
+    },
+    {
+      "texto": "O inchaço começou onde e quando?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Começou ontem pelas pálpebras, pior pela manhã, e hoje já aparece um pouco nos tornozelos."
+    },
+    {
+      "texto": "Já teve infecção urinária ou problema nos rins antes?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Nunca. Vacinas em dia e nenhuma doença crônica."
+    },
+    {
+      "texto": "Tem tosse, diarreia ou febre agora?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Sem febre hoje, sem tosse e sem diarreia."
+    },
+    {
+      "texto": "Tem dor de cabeça ou alteração da visão?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Dor de cabeça leve desde ontem. A visão está normal."
+    }
+  ],
+  "exameFisico": [
+    {
+      "texto": "Aferição da pressão arterial com manguito adequado à idade",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "PA de 138/92 mmHg, acima do percentil 95 para idade e estatura."
+    },
+    {
+      "texto": "Inspeção de edema (pálpebras, face e membros inferiores)",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Edema periorbitário bilateral e edema discreto de tornozelos, com cacifo leve."
+    },
+    {
+      "texto": "Oroscopia e inspeção da pele em busca de foco infeccioso",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Orofaringe sem hiperemia importante hoje e pele sem lesões ativas."
+    },
+    {
+      "audio": {
+        "src": "assets/ausculta-coracao-normal.mp3",
+        "legenda": "Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."
+      },
+      "texto": "Ausculta cardíaca",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Bulhas cardíacas rítmicas, normofonéticas em 2 tempos, sem sopros."
+    },
+    {
+      "texto": "Palpação abdominal",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Abdome flácido, indolor, sem massas nem visceromegalias."
+    }
+  ],
+  "hipoteses": [
+    {
+      "texto": "Glomerulonefrite difusa aguda pós-estreptocócica",
+      "correta": true
+    },
+    {
+      "texto": "Síndrome nefrótica por doença de lesões mínimas",
+      "correta": false
+    },
+    {
+      "texto": "Infecção do trato urinário com hematúria macroscópica",
+      "correta": false
+    },
+    {
+      "texto": "Nefropatia por IgA com episódio de macro-hematúria",
+      "correta": false
+    },
+    {
+      "texto": "Nefrite lúpica na infância",
+      "correta": false
+    }
+  ],
+  "exames": [
+    {
+      "texto": "Urina tipo 1 com análise do sedimento",
+      "custo": 4,
+      "relevante": true,
+      "resposta": "Hematúria com hemácias dismórficas e cilindros hemáticos, proteinúria leve (1+) e sem leucocitúria significativa."
+    },
+    {
+      "texto": "Dosagem de complemento sérico (C3 e CH50)",
+      "custo": 8,
+      "relevante": true,
+      "resposta": "C3 baixo e CH50 reduzido, com C4 normal."
+    },
+    {
+      "texto": "ASLO e anti-DNase B",
+      "custo": 8,
+      "relevante": true,
+      "resposta": "ASLO elevado (800 UI/mL) e anti-DNase B positivo, mostrando infecção estreptocócica recente."
+    },
+    {
+      "texto": "Ureia e creatinina séricas",
+      "custo": 4,
+      "relevante": true,
+      "resposta": "Ureia de 58 mg/dL e creatinina de 1,1 mg/dL, discretamente acima do esperado para a idade."
+    },
+    {
+      "texto": "Biópsia renal percutânea",
+      "custo": 14,
+      "relevante": false,
+      "resposta": "Procedimento invasivo, sem indicação no quadro típico, que costuma se resolver espontaneamente."
+    }
+  ],
+  "condutas": [
+    {
+      "texto": "Restrição de sal e líquidos, furosemida e controle diário de pressão, peso e diurese, com penicilina para erradicar o estreptococo",
+      "correta": true
+    },
+    {
+      "texto": "Prednisona em dose alta por quatro semanas, que é o tratamento de base desse tipo de síndrome renal, com redução gradual depois",
+      "correta": false
+    },
+    {
+      "texto": "Pulsoterapia com metilprednisolona e ciclofosfamida para conter a inflamação imunológica, com internação em unidade de terapia intensiva",
+      "correta": false
+    },
+    {
+      "texto": "Alta com amoxicilina oral e retorno só se piorar, sem controle da pressão arterial nem seguimento da função renal nos primeiros dias",
+      "correta": false
+    }
+  ],
+  "explicacao": "O quadro de urina escura, edema periorbitário e pressão alta, duas semanas depois de uma faringite, é a apresentação clássica da glomerulonefrite pós-estreptocócica. O sedimento urinário com hemácias dismórficas e cilindros hemáticos confirma o dano glomerular, o C3 baixo mostra consumo de complemento por imunocomplexos e o ASLO elevado prova a infecção recente. A doença costuma se resolver sozinha, então o tratamento é de suporte: restrição de sal e água, diurético de alça para o edema e a hipertensão, vigilância da função renal e antibiótico para eliminar o foco e proteger os contactantes. Corticoide e imunossupressor não têm papel no quadro típico, e a biópsia fica para casos atípicos, como C3 baixo por mais de oito semanas ou queda rápida da função renal."
+}

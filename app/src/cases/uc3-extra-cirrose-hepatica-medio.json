@@ -1,0 +1,203 @@
+{
+  "id": "uc3-extra-cirrose-hepatica-medio",
+  "tema": "Caso extra · Insuficiência hepática crônica",
+  "materia_relacionada": "Este caso ilustra a cirrose hepática, estágio final de uma agressão crônica ao fígado (aqui o álcool): a fibrose destrói a arquitetura do órgão, cria nódulos de regeneração e aumenta a resistência ao fluxo da veia porta. Dois mecanismos dominam o quadro: a hipertensão portal (ascite, esplenomegalia, varizes esofágicas) e a falência da função sintética (albumina baixa, INR alto, icterícia, estigmas como aranhas vasculares). A ascite da cirrose tem gradiente soro-ascite de albumina (GASA) maior ou igual a 1,1 g/dL, o que a separa da ascite por doença peritoneal.",
+  "area": "Gastroenterologia",
+  "prova": "Todas",
+  "dificuldade": "medio",
+  "pi_inicial": 100,
+  "paciente": {
+    "idade": 58,
+    "sexo": "M"
+  },
+  "queixa_principal": "“Doutor, minha barriga está crescendo, as pernas incharam e os meus olhos ficaram amarelados.”",
+  "sinais_vitais": [
+    {
+      "l": "PA",
+      "v": "108/64",
+      "u": "mmHg",
+      "flag": false
+    },
+    {
+      "l": "FC",
+      "v": "84",
+      "u": "bpm",
+      "flag": false
+    },
+    {
+      "l": "Tax",
+      "v": "36.6",
+      "u": "°C",
+      "flag": false
+    },
+    {
+      "l": "FR",
+      "v": "18",
+      "u": "irpm",
+      "flag": false
+    },
+    {
+      "l": "SpO₂",
+      "v": "96",
+      "u": "%",
+      "flag": false
+    }
+  ],
+  "burns": {
+    "abertura": "Barriga crescendo, pernas inchadas e olhos amarelos. O corpo está acumulando líquido e perdendo uma função. Descubra de onde vem cada uma.",
+    "piBaixo": "Seus pontos estão acabando. Aqui o caminho é ir da história ao exame físico e escolher bem as poucas provas que confirmam.",
+    "fechamento": "Líquido na barriga e pele amarela falam de duas falhas diferentes do mesmo órgão: uma de pressão, outra de produção. O líquido ainda precisa ser analisado.",
+    "dicas": [
+      "Anos de uma exposição silenciosa podem deixar um órgão endurecido e sem reserva. Pergunte sobre o hábito de vida.",
+      "O exame físico do abdome e da pele mostra sinais que só aparecem quando esse órgão falha há tempo.",
+      "O líquido da barriga, quando analisado, diz de que tipo de problema ele veio."
+    ]
+  },
+  "anamnese": [
+    {
+      "texto": "Quanto e há quanto tempo bebe álcool?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Bebe cerca de meio litro de cachaça por dia há mais de 25 anos."
+    },
+    {
+      "texto": "Há quanto tempo a barriga está aumentando?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "A barriga cresce há uns dois meses, junto com o inchaço nas pernas."
+    },
+    {
+      "texto": "Teve vômito com sangue ou fezes muito escuras?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Teve fezes escuras uma vez, há duas semanas. Não vomitou sangue."
+    },
+    {
+      "texto": "Anda confuso, sonolento de dia ou com o sono invertido?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "A família diz que anda esquecido e dorme durante o dia, mas fica acordado à noite."
+    },
+    {
+      "texto": "Sente dor ou ardência ao urinar?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não tem sintomas urinários."
+    },
+    {
+      "texto": "Teve tosse ou febre nos últimos dias?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Sem tosse e sem febre."
+    }
+  ],
+  "exameFisico": [
+    {
+      "texto": "Exame do abdome (semiologia de ascite: macicez móvel e piparote)",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Abdome globoso, com macicez móvel nos flancos, piparote positivo e circulação colateral na parede."
+    },
+    {
+      "texto": "Pesquisa de estigmas de hepatopatia crônica",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Aranhas vasculares no tórax, eritema palmar, ginecomastia e atrofia de músculos temporais."
+    },
+    {
+      "texto": "Avaliação de icterícia e mucosas",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Icterícia leve de escleras e palidez discreta."
+    },
+    {
+      "texto": "Pesquisa de asterixis (flapping)",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Asterixis discreta ao estender os braços com as mãos em dorsiflexão."
+    },
+    {
+      "audio": {
+        "src": "assets/ausculta-coracao-normal.mp3",
+        "legenda": "Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."
+      },
+      "texto": "Ausculta cardíaca",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Bulhas cardíacas rítmicas, normofonéticas em 2 tempos, sem sopros."
+    }
+  ],
+  "hipoteses": [
+    {
+      "texto": "Cirrose hepática alcoólica com ascite",
+      "correta": true
+    },
+    {
+      "texto": "Insuficiência cardíaca direita com congestão hepática",
+      "correta": false
+    },
+    {
+      "texto": "Síndrome nefrótica com anasarca",
+      "correta": false
+    },
+    {
+      "texto": "Carcinomatose peritoneal com ascite neoplásica",
+      "correta": false
+    },
+    {
+      "texto": "Hepatite alcoólica aguda isolada, sem cirrose",
+      "correta": false
+    }
+  ],
+  "exames": [
+    {
+      "texto": "Albumina, bilirrubinas e coagulograma (INR)",
+      "custo": 6,
+      "relevante": true,
+      "resposta": "Albumina de 2,6 g/dL, bilirrubina total de 3,4 mg/dL e INR de 1,8."
+    },
+    {
+      "texto": "Ultrassonografia de abdome",
+      "custo": 8,
+      "relevante": true,
+      "resposta": "Fígado com contornos nodulares e ecotextura heterogênea, esplenomegalia, veia porta de 14 mm e ascite livre."
+    },
+    {
+      "texto": "Paracentese diagnóstica com análise do líquido ascítico",
+      "custo": 8,
+      "relevante": true,
+      "resposta": "Líquido citrino com GASA de 1,6 g/dL, proteína de 1,0 g/dL e 120 polimorfonucleares/mm³, sem sinal de infecção."
+    },
+    {
+      "texto": "Hemograma com plaquetas",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Hemoglobina de 10,8 g/dL e plaquetas de 78.000/mm³."
+    },
+    {
+      "texto": "Tomografia de crânio sem contraste",
+      "custo": 12,
+      "relevante": false,
+      "resposta": "Sem lesão focal, exame que não explica o quadro e é dispensável aqui."
+    }
+  ],
+  "condutas": [
+    {
+      "texto": "Restringir sódio, espironolactona com furosemida, abstinência alcoólica e endoscopia para rastrear varizes",
+      "correta": true
+    },
+    {
+      "texto": "Fazer paracentese de grande volume todos os dias, sem repor albumina, como tratamento principal da ascite",
+      "correta": false
+    },
+    {
+      "texto": "Prescrever antibiótico venoso por cinco dias e dar alta com orientações gerais, sem tratar a ascite nem falar do álcool",
+      "correta": false
+    },
+    {
+      "texto": "Usar furosemida isolada em dose alta e liberar a ingestão livre de líquidos e de sal para manter a diurese",
+      "correta": false
+    }
+  ],
+  "explicacao": "Mais de vinte anos de uso pesado de álcool, ascite com circulação colateral, aranhas vasculares, eritema palmar, icterícia, asterixis e plaquetopenia mostram uma hepatopatia crônica avançada. A albumina baixa e o INR alto mostram a falência sintética, e o ultrassom com fígado nodular, baço aumentado e veia porta dilatada mostra a hipertensão portal. O líquido ascítico com GASA de 1,6 g/dL confirma a origem portal e, sem polimorfonucleares acima de 250/mm³, afasta peritonite bacteriana espontânea. O tratamento é restringir sódio, usar espironolactona com furosemida, suspender o álcool de vez e rastrear varizes esofágicas, porque a melena recente mostra risco de sangramento. Paracentese de grande volume sem albumina piora a função renal, antibiótico isolado não trata a ascite e liberar sal e líquidos agrava o quadro."
+}

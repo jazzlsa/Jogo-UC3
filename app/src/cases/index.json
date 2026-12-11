@@ -850,5 +850,70 @@
     "area": "Patologia geral",
     "prova": "Todas",
     "arquivo": "uc3-tema-03-07-facil.json"
+  },
+  {
+    "id": "uc3-extra-glomerulonefrite-medio",
+    "tema": "Caso extra · Glomerulopatias e síndrome nefrítica",
+    "dificuldade": "medio",
+    "area": "Nefrologia/Urologia",
+    "prova": "Todas",
+    "arquivo": "uc3-extra-glomerulonefrite-medio.json",
+    "pediatrico": true
+  },
+  {
+    "id": "uc3-extra-insuficiencia-cardiaca-medio",
+    "tema": "Caso extra · Insuficiência cardíaca crônica",
+    "dificuldade": "medio",
+    "area": "Cardiologia",
+    "prova": "Todas",
+    "arquivo": "uc3-extra-insuficiencia-cardiaca-medio.json"
+  },
+  {
+    "id": "uc3-extra-cetoacidose-diabetica-medio",
+    "tema": "Caso extra · Descompensação metabólica no diabetes",
+    "dificuldade": "medio",
+    "area": "Endocrinologia",
+    "prova": "Todas",
+    "arquivo": "uc3-extra-cetoacidose-diabetica-medio.json"
+  },
+  {
+    "id": "uc3-extra-doenca-renal-cronica-medio",
+    "tema": "Caso extra · Insuficiência renal crônica",
+    "dificuldade": "medio",
+    "area": "Nefrologia/Urologia",
+    "prova": "Todas",
+    "arquivo": "uc3-extra-doenca-renal-cronica-medio.json"
+  },
+  {
+    "id": "uc3-extra-cirrose-hepatica-medio",
+    "tema": "Caso extra · Insuficiência hepática crônica",
+    "dificuldade": "medio",
+    "area": "Gastroenterologia",
+    "prova": "Todas",
+    "arquivo": "uc3-extra-cirrose-hepatica-medio.json"
+  },
+  {
+    "id": "uc3-extra-insuficiencia-respiratoria-medio",
+    "tema": "Caso extra · Insuficiência respiratória aguda",
+    "dificuldade": "medio",
+    "area": "Pneumologia",
+    "prova": "Todas",
+    "arquivo": "uc3-extra-insuficiencia-respiratoria-medio.json"
+  },
+  {
+    "id": "uc3-extra-declaracao-de-obito-medio",
+    "tema": "Tema 14 · Declaração de Óbito",
+    "dificuldade": "medio",
+    "area": "Outra",
+    "prova": "Todas",
+    "arquivo": "uc3-extra-declaracao-de-obito-medio.json"
+  },
+  {
+    "id": "uc3-extra-radioterapia-medio",
+    "tema": "Tema 84 · Princípios da Radioterapia",
+    "dificuldade": "medio",
+    "area": "Oncologia",
+    "prova": "Todas",
+    "arquivo": "uc3-extra-radioterapia-medio.json"
   }
 ]

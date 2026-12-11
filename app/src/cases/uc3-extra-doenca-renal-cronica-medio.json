@@ -1,0 +1,207 @@
+{
+  "id": "uc3-extra-doenca-renal-cronica-medio",
+  "tema": "Caso extra · Insuficiência renal crônica",
+  "materia_relacionada": "Este caso ilustra a doença renal crônica avançada: depois de anos de diabetes e hipertensão, a perda progressiva de néfrons reduz a filtração glomerular a ponto de o corpo não eliminar mais ureia, potássio e ácidos. O resultado é a síndrome urêmica (náuseas, prurido, fadiga), a hipercalemia com risco de arritmia, a acidose metabólica e a anemia pela falta de eritropoetina. Rins pequenos e hiperecogênicos no ultrassom indicam cronicidade e diferenciam o quadro de uma lesão renal aguda reversível.",
+  "area": "Nefrologia/Urologia",
+  "prova": "Todas",
+  "dificuldade": "medio",
+  "pi_inicial": 100,
+  "paciente": {
+    "idade": 62,
+    "sexo": "M"
+  },
+  "queixa_principal": "“Doutor, estou sem apetite, enjoado, com coceira no corpo todo, cansado demais e urinando muito pouco.”",
+  "sinais_vitais": [
+    {
+      "l": "PA",
+      "v": "170/100",
+      "u": "mmHg",
+      "flag": true
+    },
+    {
+      "l": "FC",
+      "v": "88",
+      "u": "bpm",
+      "flag": false
+    },
+    {
+      "l": "Tax",
+      "v": "36.5",
+      "u": "°C",
+      "flag": false
+    },
+    {
+      "l": "FR",
+      "v": "22",
+      "u": "irpm",
+      "flag": true
+    },
+    {
+      "l": "SpO₂",
+      "v": "95",
+      "u": "%",
+      "flag": true
+    }
+  ],
+  "burns": {
+    "abertura": "Enjoo, coceira, cansaço e pouca urina em quem tem anos de doença crônica. Pense no que o corpo não está conseguindo eliminar.",
+    "piBaixo": "Seus pontos estão no fim. Nesse paciente, poucos exames definem tudo: o que está acumulando e há quanto tempo.",
+    "fechamento": "Quando o rim deixa de filtrar, o que sobra no sangue vira o sintoma. Dois exames dizem se é novo ou antigo, e o resto vem do que está perigoso agora.",
+    "dicas": [
+      "Diabetes e pressão alta por muitos anos têm um órgão-alvo em comum, e ele está em silêncio há tempo.",
+      "O tamanho e a aparência dos rins no ultrassom ajudam a distinguir um problema recente de um antigo.",
+      "Um dos eletrólitos pode estar alto a ponto de causar arritmia. Um exame simples do coração também ajuda."
+    ]
+  },
+  "anamnese": [
+    {
+      "texto": "Tem diabetes ou hipertensão há quanto tempo e como faz o tratamento?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Diabético há 22 anos e hipertenso há 25. Usa insulina e anlodipino sem acompanhamento regular."
+    },
+    {
+      "texto": "Como está a urina, o apetite e a coceira?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Urina muito pouco, sem apetite, com náuseas e coceira intensa que piora à noite."
+    },
+    {
+      "texto": "Já foi avisado de que a creatinina estava alta?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Há dois anos disseram que a creatinina estava em 3, mas não voltou ao nefrologista."
+    },
+    {
+      "texto": "Usa anti-inflamatórios ou fez exame com contraste recentemente?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não usa anti-inflamatório e não fez exame com contraste."
+    },
+    {
+      "texto": "Teve diarreia, vômitos ou sangramento nos últimos dias?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Sem diarreia nem sangramento. Os vômitos são só os enjoos de manhã."
+    },
+    {
+      "texto": "Percebeu inchaço ou falta de ar ao deitar?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Pés inchados e um pouco de falta de ar ao deitar."
+    }
+  ],
+  "exameFisico": [
+    {
+      "texto": "Avaliação do estado de volume (edema, jugulares, pressão)",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Edema de 2+/4+ em pernas, jugulares discretamente ingurgitadas e pressão elevada."
+    },
+    {
+      "texto": "Inspeção da pele e das mucosas",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Palidez cutâneo-mucosa e escoriações de coçadura em tronco e braços."
+    },
+    {
+      "audio": {
+        "src": "assets/ausculta-estertores.mp3",
+        "legenda": "Estertores (gravação de exemplo, não é deste paciente). James Heilman, MD, CC BY-SA 3.0, Wikimedia Commons."
+      },
+      "texto": "Ausculta pulmonar",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Estertores finos nas bases pulmonares."
+    },
+    {
+      "audio": {
+        "src": "assets/ausculta-coracao-normal.mp3",
+        "legenda": "Coração normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). EmilyHopeS, CC BY-SA 4.0, Wikimedia Commons."
+      },
+      "texto": "Ausculta cardíaca",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Bulhas cardíacas rítmicas, normofonéticas em 2 tempos, sem sopros."
+    },
+    {
+      "texto": "Palpação abdominal",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Abdome flácido, sem massas nem dor. Bexiga não palpável."
+    }
+  ],
+  "hipoteses": [
+    {
+      "texto": "Doença renal crônica terminal por nefropatia diabética",
+      "correta": true
+    },
+    {
+      "texto": "Lesão renal aguda pré-renal por desidratação",
+      "correta": false
+    },
+    {
+      "texto": "Obstrução urinária por hiperplasia prostática",
+      "correta": false
+    },
+    {
+      "texto": "Insuficiência cardíaca descompensada com síndrome cardiorrenal",
+      "correta": false
+    },
+    {
+      "texto": "Cirrose com síndrome hepatorrenal",
+      "correta": false
+    }
+  ],
+  "exames": [
+    {
+      "texto": "Ureia e creatinina séricas",
+      "custo": 4,
+      "relevante": true,
+      "resposta": "Ureia de 190 mg/dL e creatinina de 8,4 mg/dL, com taxa de filtração glomerular estimada de 6 mL/min."
+    },
+    {
+      "texto": "Potássio e gasometria venosa",
+      "custo": 6,
+      "relevante": true,
+      "resposta": "Potássio de 6,2 mEq/L, pH de 7,25 e bicarbonato de 12 mEq/L."
+    },
+    {
+      "texto": "Ultrassonografia de rins e vias urinárias",
+      "custo": 8,
+      "relevante": true,
+      "resposta": "Rins de tamanho reduzido, com contornos irregulares e aumento da ecogenicidade, sem hidronefrose."
+    },
+    {
+      "texto": "Eletrocardiograma",
+      "custo": 6,
+      "relevante": true,
+      "resposta": "Ondas T apiculadas e alargamento do QRS, compatíveis com hipercalemia."
+    },
+    {
+      "texto": "Tomografia de abdome com contraste iodado",
+      "custo": 14,
+      "relevante": false,
+      "resposta": "Exame desnecessário que expõe um rim já falho a contraste nefrotóxico, sem ganho diagnóstico."
+    }
+  ],
+  "condutas": [
+    {
+      "texto": "Indicar hemodiálise por síndrome urêmica e hipercalemia, tratar a hipercalemia na hora e encaminhar para acesso vascular",
+      "correta": true
+    },
+    {
+      "texto": "Fazer hidratação vigorosa com soro fisiológico e reavaliar a creatinina em 48 horas antes de decidir qualquer outra coisa",
+      "correta": false
+    },
+    {
+      "texto": "Ajustar o anti-hipertensivo, orientar dieta e marcar retorno ambulatorial em três meses com novos exames",
+      "correta": false
+    },
+    {
+      "texto": "Usar furosemida venosa em dose alta para forçar a diurese e adiar a diálise o máximo possível",
+      "correta": false
+    }
+  ],
+  "explicacao": "Vinte e dois anos de diabetes e vinte e cinco de hipertensão, uma creatinina que já estava em 3, rins pequenos e hiperecogênicos no ultrassom e a taxa de filtração de 6 mL/min mostram doença renal crônica estágio 5, sem componente agudo reversível. O paciente tem sintomas urêmicos (náuseas, prurido), hipercalemia com alterações no eletrocardiograma, acidose metabólica e sobrecarga de volume, que são indicações de terapia renal substitutiva. A hipercalemia é tratada de imediato (gluconato de cálcio, insulina com glicose e outras medidas) e a hemodiálise é organizada com acesso vascular. Hidratar vigorosamente piora a sobrecarga, diurético não restaura a função de um rim esclerosado e esperar três meses é perigoso. Contraste iodado deve ser evitado."
+}

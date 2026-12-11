@@ -1,0 +1,199 @@
+{
+  "id": "uc3-extra-radioterapia-medio",
+  "tema": "Tema 84 · Princípios da Radioterapia",
+  "materia_relacionada": "Este caso ilustra o uso da radioterapia com intenção paliativa. A radiação ionizante causa quebras no DNA, e a resposta depende da radiossensibilidade do tumor e da tolerância dos tecidos normais vizinhos: a dose que mata o tumor é limitada pelo que o tecido ao redor aguenta. Na intenção curativa usam-se doses altas e fracionadas, e na paliativa, esquemas curtos e de menor dose, que aliviam o sintoma (como a dor óssea) com poucos efeitos tardios. Na metástase óssea dolorosa, um campo localizado resolve a dor em boa parte dos pacientes, e a radioterapia pode ser repetida se a dor voltar.",
+  "area": "Oncologia",
+  "prova": "Todas",
+  "dificuldade": "medio",
+  "pi_inicial": 100,
+  "paciente": {
+    "idade": 69,
+    "sexo": "M"
+  },
+  "queixa_principal": "“Doutor, estou com uma dor forte nas costas, na parte de baixo, que não passa com remédio e me acorda de noite.”",
+  "sinais_vitais": [
+    {
+      "l": "PA",
+      "v": "132/80",
+      "u": "mmHg",
+      "flag": false
+    },
+    {
+      "l": "FC",
+      "v": "78",
+      "u": "bpm",
+      "flag": false
+    },
+    {
+      "l": "Tax",
+      "v": "36.5",
+      "u": "°C",
+      "flag": false
+    },
+    {
+      "l": "FR",
+      "v": "16",
+      "u": "irpm",
+      "flag": false
+    },
+    {
+      "l": "SpO₂",
+      "v": "97",
+      "u": "%",
+      "flag": false
+    }
+  ],
+  "burns": {
+    "abertura": "Dor nas costas que acorda o paciente à noite, num homem de 69 anos com história de câncer. Não é um caso de coluna comum, e o que você pergunta primeiro precisa mostrar isso.",
+    "piBaixo": "Seus pontos estão acabando. Em dor óssea num paciente oncológico, o importante é saber se existe perigo para a medula e se a lesão é de origem tumoral.",
+    "fechamento": "Radioterapia não serve só para curar. Quando o objetivo é aliviar, usa-se pouca dose, em um só lugar e em poucos dias, para poupar o que está ao redor.",
+    "dicas": [
+      "Dor noturna que não melhora com analgésico, em quem já teve câncer, tem um significado diferente de dor mecânica.",
+      "Fraqueza nas pernas ou perda do controle do esfíncter mudariam a urgência. Procure esses sinais.",
+      "O objetivo do tratamento aqui define a dose: curar e aliviar usam estratégias bem diferentes."
+    ]
+  },
+  "anamnese": [
+    {
+      "texto": "Tem alguma doença de base, como câncer, e faz algum tratamento?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Tem câncer de próstata diagnosticado há 3 anos, em hormonioterapia contínua com bloqueio androgênico."
+    },
+    {
+      "texto": "Como é a dor (início, horário, o que alivia)?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Começou há dois meses, piora à noite e em repouso, e melhora pouco com dipirona e tramadol."
+    },
+    {
+      "texto": "Notou fraqueza nas pernas, formigamento ou perda de controle da urina ou das fezes?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Não tem fraqueza, formigamento nem perda de controle da urina ou das fezes."
+    },
+    {
+      "texto": "Perdeu peso ou teve febre nas últimas semanas?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Perdeu uns 4 kg em três meses e não teve febre."
+    },
+    {
+      "texto": "Teve queda ou trauma na coluna?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não houve queda nem trauma."
+    },
+    {
+      "texto": "Tem dor ou ardência ao urinar?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Jato urinário fraco, como sempre, sem ardência."
+    }
+  ],
+  "exameFisico": [
+    {
+      "texto": "Palpação e percussão da coluna lombar",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Dor intensa à percussão da região de L3, sem deformidade visível."
+    },
+    {
+      "texto": "Avaliação de força e reflexos de membros inferiores",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Força grau 5 e reflexos normais e simétricos, sem sinais de compressão medular."
+    },
+    {
+      "texto": "Avaliação de sensibilidade e tônus esfincteriano",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Sensibilidade preservada em membros e região perineal, tônus esfincteriano normal."
+    },
+    {
+      "texto": "Avaliação dos pulsos periféricos",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Pulsos presentes e simétricos, sem sinais de isquemia."
+    },
+    {
+      "texto": "Palpação abdominal",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Abdome flácido e indolor, sem massas nem visceromegalias."
+    }
+  ],
+  "hipoteses": [
+    {
+      "texto": "Metástase óssea dolorosa de câncer prostático avançado",
+      "correta": true
+    },
+    {
+      "texto": "Hérnia de disco lombar com radiculopatia compressiva",
+      "correta": false
+    },
+    {
+      "texto": "Lombalgia mecânica inespecífica por sobrecarga postural",
+      "correta": false
+    },
+    {
+      "texto": "Espondilodiscite infecciosa com abscesso paravertebral",
+      "correta": false
+    },
+    {
+      "texto": "Mieloma múltiplo com lesão lítica em corpo vertebral",
+      "correta": false
+    }
+  ],
+  "exames": [
+    {
+      "texto": "PSA total",
+      "custo": 4,
+      "relevante": true,
+      "resposta": "PSA de 86 ng/mL, muito acima do esperado, apesar da hormonioterapia."
+    },
+    {
+      "texto": "Cintilografia óssea",
+      "custo": 10,
+      "relevante": true,
+      "resposta": "Captação aumentada em L3 e em dois arcos costais, com padrão de metástases."
+    },
+    {
+      "texto": "Ressonância magnética da coluna lombar",
+      "custo": 12,
+      "relevante": true,
+      "resposta": "Lesão osteoblástica no corpo de L3, sem invasão do canal vertebral e sem compressão da medula ou das raízes."
+    },
+    {
+      "texto": "Fosfatase alcalina e cálcio sérico",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Fosfatase alcalina de 540 U/L e cálcio de 9,6 mg/dL."
+    },
+    {
+      "texto": "Tomografia de crânio",
+      "custo": 12,
+      "relevante": false,
+      "resposta": "Sem lesões, exame desnecessário para a dor lombar deste paciente."
+    }
+  ],
+  "condutas": [
+    {
+      "texto": "Radioterapia paliativa localizada em L3 em esquema curto, com analgesia escalonada, bisfosfonato e hormonioterapia mantida",
+      "correta": true
+    },
+    {
+      "texto": "Radioterapia radical de toda a coluna em dose alta fracionada, com o objetivo de curar a doença óssea e evitar novas lesões",
+      "correta": false
+    },
+    {
+      "texto": "Cirurgia de descompressão e fixação da coluna em caráter de urgência, antes de qualquer outro tratamento ou exame adicional",
+      "correta": false
+    },
+    {
+      "texto": "Manter apenas opioide e anti-inflamatório, sem tratar a lesão, e reavaliar em três meses com nova cintilografia óssea",
+      "correta": false
+    }
+  ],
+  "explicacao": "Um homem com câncer de próstata em tratamento, dor lombar noturna que não responde a analgésicos, PSA de 86, cintilografia com captações e lesão osteoblástica em L3 na ressonância tem metástase óssea sintomática, sem sinais de compressão medular (força, reflexos e esfíncteres normais). A intenção do tratamento é paliativa: aliviar a dor e prevenir complicações. A radioterapia localizada em L3, com um esquema curto (por exemplo dose única de 8 Gy ou poucas frações), alivia a dor em boa parte dos pacientes e poupa os tecidos normais vizinhos, como a medula. O bisfosfonato reduz eventos ósseos, a analgesia é escalonada e a hormonioterapia continua. Campo amplo com dose alta aumentaria a toxicidade sem benefício, a cirurgia de urgência é para compressão medular ou instabilidade, e apenas medicar deixa a lesão sem tratamento."
+}
