@@ -59,10 +59,10 @@
     { "texto": "Biópsia de pele da lesão perifolicular", "custo": 12, "relevante": true, "resposta": "Extravasamento de hemácias ao redor dos folículos pilosos, sem sinais de vasculite verdadeira." }
   ],
   "condutas": [
-    { "texto": "Repor vitamina C por via oral, orientar melhora da alimentação, e acompanhar a melhora esperada da cicatrização e do sangramento gengival", "correta": true },
+    { "texto": "Repor vitamina C, melhorar a alimentação e acompanhar", "correta": true },
     { "texto": "Transfundir plaquetas", "correta": false },
     { "texto": "Repor vitamina K", "correta": false },
-    { "texto": "Iniciar corticoide, tratando como vasculite", "correta": false }
+    { "texto": "Iniciar prednisona em dose alta, tratando como vasculite", "correta": false }
   ],
   "explicacao": "A vitamina C é cofator essencial das enzimas prolil e lisil-hidroxilase, responsáveis por formar as ligações cruzadas que dão estabilidade e resistência às fibras de colágeno. Sem esse cofator, o colágeno produzido é estruturalmente frágil, comprometendo a cicatrização de feridas (explicando a ferida cirúrgica que nunca fechou direito), a integridade da parede de pequenos vasos ao redor dos folículos capilares (as petéquias perifoliculares características, com pelos em saca-rolha) e o tecido conjuntivo gengival (sangramento e edema gengival). Plaquetas e coagulograma normais afastam causas plaquetárias ou de coagulação para o sangramento, e a biópsia mostrando apenas extravasamento de hemácias, sem vasculite verdadeira, reforça que o problema é estrutural (colágeno defeituoso), não inflamatório. A reposição de vitamina C costuma trazer melhora clínica notável em poucas semanas, incluindo a cicatrização da ferida antiga."
 }

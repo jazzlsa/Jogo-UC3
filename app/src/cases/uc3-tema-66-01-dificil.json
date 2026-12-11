@@ -49,7 +49,7 @@
     { "texto": "Rejeição aguda celular", "correta": false },
     { "texto": "Trombose vascular do enxerto (causa cirúrgica/técnica)", "correta": false },
     { "texto": "Necrose tubular aguda pós-transplante", "correta": false },
-    { "texto": "Rejeição aguda mediada por anticorpo (de instalação em dias)", "correta": false },
+    { "texto": "Rejeição aguda mediada por anticorpo, de instalação ao longo dos primeiros dias", "correta": false },
     { "texto": "Nefrotoxicidade por inibidor de calcineurina", "correta": false }
   ],
   "exames": [
@@ -59,8 +59,8 @@
     { "texto": "Repetição do crossmatch com técnica mais sensível", "custo": 10, "relevante": true, "resposta": "Revela anticorpo específico contra o doador não detectado pelo método usado antes do transplante." }
   ],
   "condutas": [
-    { "texto": "Remover o enxerto imediatamente (o dano por trombose maciça é irreversível), retornar à diálise, e revisar o protocolo de triagem de anticorpos pré-transplante", "correta": true },
-    { "texto": "Aumentar a imunossupressão tentando salvar o enxerto", "correta": false },
+    { "texto": "Retirar o enxerto, voltar à diálise e rever a triagem de anticorpos", "correta": true },
+    { "texto": "Pulsoterapia e aumento da imunossupressão, tentando salvar o enxerto transplantado", "correta": false },
     { "texto": "Realizar trombólise isolada do enxerto", "correta": false },
     { "texto": "Apenas observação, sem qualquer intervenção", "correta": false }
   ],

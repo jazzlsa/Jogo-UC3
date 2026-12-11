@@ -46,7 +46,7 @@
   ],
   "hipoteses": [
     { "texto": "Síndrome coronariana aguda por ruptura de placa aterosclerótica", "correta": true },
-    { "texto": "Angina vasoespástica (Prinzmetal)", "correta": false },
+    { "texto": "Angina vasoespástica (Prinzmetal) com supradesnivelamento transitório do segmento ST", "correta": false },
     { "texto": "Embolia coronariana", "correta": false },
     { "texto": "Dissecção aguda de aorta", "correta": false },
     { "texto": "Pericardite aguda", "correta": false },
@@ -59,8 +59,8 @@
     { "texto": "Ecocardiograma", "custo": 14, "relevante": true, "resposta": "Sem derrame pericárdico significativo e sem sinais de dissecção aórtica; discreta hipocinesia segmentar." }
   ],
   "condutas": [
-    { "texto": "Iniciar terapia antitrombótica dupla e encaminhar para revascularização (angioplastia primária conforme indicação), associada a controle agressivo dos fatores de risco (estatina de alta potência, cessação do tabagismo)", "correta": true },
-    { "texto": "Tratar apenas com anti-inflamatório, focando na \"inflamação\"", "correta": false },
+    { "texto": "Dupla antiagregação e anticoagulação, encaminhar para revascularização e controlar fatores de risco com estatina potente e cessação do tabagismo", "correta": true },
+    { "texto": "Anti-inflamatório em dose alta e colchicina, com reavaliação ambulatorial em uma semana", "correta": false },
     { "texto": "Realizar pericardiocentese", "correta": false },
     { "texto": "Indicar apenas repouso, sem qualquer intervenção", "correta": false }
   ],

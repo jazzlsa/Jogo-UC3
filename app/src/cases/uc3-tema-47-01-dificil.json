@@ -58,8 +58,8 @@
     { "texto": "PPD ou IGRA para tuberculose", "custo": 10, "relevante": true, "resposta": "Não reator/negativo." }
   ],
   "condutas": [
-    { "texto": "Manter observação clínica se assintomática/estável (a sarcoidose pode regredir espontaneamente), reservando corticoide para casos sintomáticos ou progressivos, sem tratamento antituberculose", "correta": true },
-    { "texto": "Iniciar esquema antituberculose (RIPE) empiricamente, sem confirmação", "correta": false },
+    { "texto": "Observar se estável; corticoide apenas se sintomática ou progressiva", "correta": true },
+    { "texto": "Iniciar esquema RIPE empiricamente por seis meses, mesmo sem confirmação microbiológica", "correta": false },
     { "texto": "Orientar afastamento ocupacional imediato, tratando como beriliose sem exposição confirmada", "correta": false },
     { "texto": "Iniciar quimioterapia para linfoma sem biópsia definitiva confirmando esse diagnóstico", "correta": false }
   ],

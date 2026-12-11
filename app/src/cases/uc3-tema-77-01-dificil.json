@@ -59,8 +59,8 @@
     { "texto": "Biópsia hepática guiada por imagem", "custo": 18, "relevante": true, "resposta": "Proliferação de células malignas de aspecto endotelial revestindo espaços vasculares irregulares e dissecando o parênquima hepático." }
   ],
   "condutas": [
-    { "texto": "Encaminhar para oncologia e cirurgia hepatobiliar para avaliar ressecabilidade, dado o prognóstico geralmente reservado e a ausência de tratamento sistêmico estabelecido de alta eficácia", "correta": true },
-    { "texto": "Tratar apenas como cirrose alcoólica descompensada, sem investigação oncológica adicional", "correta": false },
+    { "texto": "Encaminhar à oncologia e à cirurgia hepatobiliar para avaliar ressecabilidade, discutindo o prognóstico reservado com o paciente", "correta": true },
+    { "texto": "Manejar como cirrose alcoólica descompensada, com diurético, abstinência e sem investigação oncológica", "correta": false },
     { "texto": "Indicar transplante hepático assumindo carcinoma hepatocelular dentro dos critérios de Milão", "correta": false },
     { "texto": "Apenas paracentese de alívio, sem investigar a causa da ascite", "correta": false }
   ],

@@ -49,7 +49,7 @@
     { "texto": "Sarcoidose", "correta": false },
     { "texto": "Linfoma", "correta": false },
     { "texto": "Pneumonia bacteriana comunitária", "correta": false },
-    { "texto": "Atividade da própria doença de Crohn, sem infecção associada", "correta": false }
+    { "texto": "Atividade sistêmica da própria doença de Crohn por perda de resposta ao biológico, sem infecção", "correta": false }
   ],
   "exames": [
     { "texto": "Teste de liberação de interferon-gama (IGRA) ou PPD atual", "custo": 12, "relevante": true, "resposta": "IGRA reagente, sugerindo infecção tuberculosa (lembrando que resultado falso-negativo é possível sob imunossupressão importante)." },
@@ -58,9 +58,9 @@
     { "texto": "Antígeno urinário para Histoplasma", "custo": 12, "relevante": true, "resposta": "Negativo, tornando histoplasmose disseminada menos provável." }
   ],
   "condutas": [
-    { "texto": "Suspender temporariamente a terapia anti-TNF, iniciar esquema antituberculose completo, e só reavaliar a reintrodução do biológico após tratamento adequado da tuberculose", "correta": true },
+    { "texto": "Suspender o anti-TNF, iniciar o esquema antituberculose completo e reavaliar o retorno do biológico após tratamento adequado", "correta": true },
     { "texto": "Manter a terapia anti-TNF sem tratar a tuberculose", "correta": false },
-    { "texto": "Aumentar a dose do biológico, presumindo que é atividade da própria doença de Crohn", "correta": false },
+    { "texto": "Aumentar a dose do biológico, presumindo atividade da própria doença de Crohn", "correta": false },
     { "texto": "Apenas observação clínica, sem iniciar tratamento específico", "correta": false }
   ],
   "explicacao": "O TNF é essencial para manter a integridade estrutural e funcional do granuloma, a comunidade organizada de macrófagos e linfócitos T que contém uma infecção tuberculosa antiga em estado latente. Bloquear especificamente essa via com um medicamento anti-TNF (como o infliximabe) compromete essa contenção, permitindo a reativação da micobactéria mesmo anos depois da infecção original, exatamente o que ocorreu numa paciente sem rastreio adequado de tuberculose latente antes de iniciar a terapia biológica, uma falha reconhecida de manejo que as diretrizes recomendam evitar. O infiltrado cavitário em ápice pulmonar, o IGRA reagente e o TRM-TB positivo confirmam o diagnóstico, enquanto o antígeno urinário negativo para Histoplasma torna essa outra infecção oportunista clássica associada a anti-TNF menos provável. A conduta exige tratar a tuberculose antes de considerar retomar a imunossupressão biológica."

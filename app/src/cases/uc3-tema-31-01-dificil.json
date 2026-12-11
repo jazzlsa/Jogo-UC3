@@ -53,7 +53,7 @@
     { "texto": "Deficiência de componentes terminais do complemento (C5-C9)", "correta": true },
     { "texto": "Asplenia funcional ou anatômica", "correta": false },
     { "texto": "Deficiência de properdina", "correta": false },
-    { "texto": "Angioedema hereditário (deficiência de C1-inibidor)", "correta": false },
+    { "texto": "Angioedema hereditário por deficiência do inibidor de C1 esterase", "correta": false },
     { "texto": "Hipogamaglobulinemia", "correta": false },
     { "texto": "Infecção pelo HIV", "correta": false }
   ],
@@ -64,8 +64,8 @@
     { "texto": "Esfregaço de sangue periférico (corpos de Howell-Jolly)", "custo": 8, "relevante": true, "resposta": "Ausentes, compatível com função esplênica preservada." }
   ],
   "condutas": [
-    { "texto": "Tratar o episódio agudo com antibiótico dirigido, reforçar vacinação contra Neisseria (incluindo sorogrupos adicionais) e orientar sinais de alarme para futuros episódios", "correta": true },
-    { "texto": "Indicar esplenectomia profilática", "correta": false },
+    { "texto": "Antibiótico dirigido, reforçar vacinas contra Neisseria e orientar alarmes", "correta": true },
+    { "texto": "Indicar esplenectomia profilática para reduzir o risco de novos episódios invasivos", "correta": false },
     { "texto": "Repor imunoglobulina intravenosa isoladamente", "correta": false },
     { "texto": "Iniciar C1-inibidor purificado ou icatibanto", "correta": false }
   ],

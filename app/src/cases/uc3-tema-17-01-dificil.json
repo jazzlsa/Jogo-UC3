@@ -58,8 +58,8 @@
     { "texto": "Teste do suor (cloro)", "custo": 8, "relevante": false, "resposta": "Dentro da normalidade, afasta fibrose cística." }
   ],
   "condutas": [
-    { "texto": "Orientar risco de reação transfusional (usar hemocomponentes lavados ou de doador com deficiência de IgA se necessário) e tratar as infecções sintomaticamente, sem indicar reposição rotineira de imunoglobulina", "correta": true },
-    { "texto": "Iniciar reposição rotineira de imunoglobulina intravenosa, como se faz em outras imunodeficiências humorais", "correta": false },
+    { "texto": "Orientar o risco de reação transfusional (hemocomponentes lavados ou de doador sem IgA), tratar as infecções e não repor imunoglobulina de rotina", "correta": true },
+    { "texto": "Iniciar reposição mensal de imunoglobulina intravenosa, como se faz nas demais imunodeficiências humorais", "correta": false },
     { "texto": "Iniciar terapia antirretroviral empírica", "correta": false },
     { "texto": "Encaminhar para timectomia", "correta": false }
   ],

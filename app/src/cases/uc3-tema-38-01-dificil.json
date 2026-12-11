@@ -195,11 +195,11 @@
   ],
   "condutas": [
     {
-      "texto": "Realizar drenagem articular (artrocentese terapêutica ou lavagem cirúrgica) e iniciar antibioticoterapia endovenosa imediatamente, sem aguardar toda a confirmação laboratorial",
+      "texto": "Drenar a articulação e iniciar antibiótico venoso imediatamente",
       "correta": true
     },
     {
-      "texto": "Tratar com anti-inflamatório isolado, como se fosse crise de gota, sem investigar infecção",
+      "texto": "Tratar com anti-inflamatório e colchicina, como crise de gota, e reavaliar em 72 horas",
       "correta": false
     },
     {

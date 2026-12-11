@@ -59,9 +59,9 @@
     { "texto": "Tomografia de crânio", "custo": 14, "relevante": false, "resposta": "Sem alterações específicas." }
   ],
   "condutas": [
-    { "texto": "Cuidados de suporte em unidade de isolamento, notificação compulsória imediata e rastreio com profilaxia pós-exposição para os contactantes de risco (a doença é quase sempre fatal uma vez sintomática)", "correta": true },
-    { "texto": "Administrar soro antitetânico", "correta": false },
-    { "texto": "Iniciar aciclovir isolado, tratando como encefalite herpética", "correta": false },
+    { "texto": "Suporte intensivo em isolamento, notificar e fazer profilaxia dos contatos", "correta": true },
+    { "texto": "Administrar soro antitetânico, desbridar o ferimento antigo e internar em ambiente silencioso", "correta": false },
+    { "texto": "Iniciar aciclovir venoso e internar em enfermaria comum, tratando como encefalite herpética", "correta": false },
     { "texto": "Iniciar benzodiazepínico isolado, tratando como abstinência alcoólica", "correta": false }
   ],
   "explicacao": "O vírus da raiva, após inoculado pela saliva de um animal mordedor, se replica localmente e depois viaja de forma retrógrada pelos nervos periféricos até o sistema nervoso central, um processo que pode levar semanas a meses, período de incubação silenciosa em que o hospedeiro permanece assintomático e a resposta imune humoral muitas vezes ainda não se desenvolveu, explicando por que a sorologia pode vir negativa mesmo com a doença já estabelecida. A hidrofobia (espasmo ao tentar engolir água) e a aerofobia são achados praticamente patognomônicos, e a ausência de trismo/rigidez generalizada ajuda a descartar tétano. A ausência de profilaxia pós-exposição adequada após a mordida (vacina e, se indicado, soro antirrábico) permitiu a progressão para a forma sintomática, que é quase universalmente fatal, tornando essencial o cuidado de suporte e, principalmente, a profilaxia imediata de qualquer outra pessoa com exposição de risco ao mesmo animal."

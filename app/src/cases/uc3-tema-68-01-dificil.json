@@ -57,9 +57,9 @@
     { "texto": "Biópsia cerebral", "custo": 18, "relevante": false, "resposta": "Não realizada; o diagnóstico já ficou estabelecido pela combinação clínica, eletroencefalográfica e sorológica liquórica." }
   ],
   "condutas": [
-    { "texto": "Tratamento de suporte e anticonvulsivante para controle das mioclonias, considerar terapia antiviral/imunomoduladora para tentar retardar a progressão, e reforçar a importância da vacinação para prevenção primária", "correta": true },
+    { "texto": "Suporte, anticonvulsivante, tentar imunomodulação e reforçar vacinação", "correta": true },
     { "texto": "Iniciar aciclovir isolado, tratando como encefalite herpética", "correta": false },
-    { "texto": "Iniciar corticoide em altas doses isolado, tratando como encefalite autoimune", "correta": false },
+    { "texto": "Pulsoterapia com corticoide e imunossupressão prolongada, tratando como encefalite autoimune", "correta": false },
     { "texto": "Iniciar quimioterapia, tratando como tumor cerebral", "correta": false }
   ],
   "explicacao": "A panencefalite esclerosante subaguda é uma complicação tardia e rara do sarampo, causada pela persistência do vírus dentro do sistema nervoso central por anos após a infecção aguda, geralmente adquirida antes dos 2 anos de idade em crianças não vacinadas a tempo. O vírus persistente causa gliose, desmielinização, perda neuronal e infiltração linfoide perivascular, explicando o declínio cognitivo e comportamental progressivo e as mioclonias. O eletroencefalograma com complexos periódicos característicos e o título extremamente elevado de anticorpos antissarampo no líquor (desproporcional ao soro, com bandas oligoclonais) confirmam o diagnóstico, diferenciando-o de outras causas de declínio cognitivo com mioclonia, como a doença de Creutzfeldt-Jakob. Não existe cura estabelecida, e o prognóstico é reservado, o que reforça a importância da vacinação como a única forma real de evitar essa complicação, já que ela decorre diretamente da infecção natural pelo vírus selvagem do sarampo."

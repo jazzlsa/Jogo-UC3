@@ -60,8 +60,8 @@
     { "texto": "Avaliação cognitiva breve (rastreio de demência)", "custo": 8, "relevante": false, "resposta": "Sem déficit cognitivo importante além da lentidão de resposta já observada na entrevista." }
   ],
   "condutas": [
-    { "texto": "Iniciar antipsicótico com perfil favorável para sintomas negativos e estruturar reabilitação psicossocial", "correta": true },
-    { "texto": "Iniciar antidepressivo isolado, tratando como depressão maior", "correta": false },
+    { "texto": "Antipsicótico adequado aos sintomas negativos e reabilitação psicossocial", "correta": true },
+    { "texto": "Iniciar antidepressivo isolado em dose plena, tratando o quadro como episódio depressivo maior", "correta": false },
     { "texto": "Reposição de levotiroxina empírica sem exame confirmatório", "correta": false },
     { "texto": "Orientar apenas suspensão de eventual uso de substância, sem tratamento psiquiátrico específico", "correta": false }
   ],

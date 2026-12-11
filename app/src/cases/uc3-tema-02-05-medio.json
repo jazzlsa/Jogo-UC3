@@ -136,7 +136,7 @@
       "correta": false
     },
     {
-      "texto": "Isquemia mesentérica aguda",
+      "texto": "Isquemia mesentérica aguda do território da artéria mesentérica inferior",
       "correta": false
     }
   ],
@@ -174,11 +174,11 @@
   ],
   "condutas": [
     {
-      "texto": "Internação hospitalar, repouso intestinal com dieta líquida leve, analgesia e antibioticoterapia sistêmica",
+      "texto": "Internação, repouso intestinal com dieta líquida de progressão gradual, analgesia, antibioticoterapia sistêmica e reavaliação clínica e laboratorial diária",
       "correta": true
     },
     {
-      "texto": "Laparotomia de urgência com colectomia a Hartmann",
+      "texto": "Laparotomia de urgência com colectomia à Hartmann, colostomia terminal e reconstrução do trânsito intestinal em segundo tempo",
       "correta": false
     },
     {
@@ -186,7 +186,7 @@
       "correta": false
     },
     {
-      "texto": "Colonoscopia imediata para confirmar o diagnóstico antes de iniciar qualquer tratamento",
+      "texto": "Colonoscopia com preparo completo nas primeiras horas para confirmar o diagnóstico e biopsiar o segmento antes de iniciar o tratamento",
       "correta": false
     }
   ],

@@ -59,9 +59,9 @@
     { "texto": "Dosagem de porfirinas urinárias", "custo": 10, "relevante": false, "resposta": "Normal, afastando porfiria cutânea tarda." }
   ],
   "condutas": [
-    { "texto": "Orientar fotoproteção rigorosa e completa (evitar exposição solar direta, roupas específicas, filtro solar de amplo espectro reaplicado com frequência), estabelecer vigilância dermatológica e oftalmológica frequente com exérese precoce de qualquer lesão suspeita, e oferecer aconselhamento genético à família", "correta": true },
-    { "texto": "Tratar apenas a lesão facial isoladamente, sem orientar nenhuma medida de fotoproteção adicional", "correta": false },
-    { "texto": "Iniciar apenas suplementação de vitamina D, assumindo fotossensibilidade nutricional", "correta": false },
+    { "texto": "Fotoproteção rigorosa, vigilância de pele e olhos e aconselhamento genético", "correta": true },
+    { "texto": "Excisar a lesão facial e dar alta após a cicatrização, sem medidas adicionais de fotoproteção", "correta": false },
+    { "texto": "Suplementar vitamina D e reavaliar as manchas em seis meses, tratando como fotossensibilidade carencial", "correta": false },
     { "texto": "Investigar apenas causa infecciosa para as manchas de pele", "correta": false }
   ],
   "explicacao": "O xeroderma pigmentoso é uma doença autossômica recessiva causada por mutação bialélica num dos genes responsáveis pelo reparo por excisão de nucleotídeos, a via especializada em remover o dano ao DNA causado pela radiação ultravioleta antes da próxima duplicação celular. Sem essa via funcionando, o dano ultravioleta se acumula sem correção a cada exposição solar, mesmo mínima, explicando tanto as queimaduras solares desproporcionalmente graves desde bebê quanto o acúmulo acelerado de mutações que leva ao surgimento de múltiplos cânceres de pele (basocelular, espinocelular e melanoma) numa idade extremamente precoce, muito antes do esperado pela população geral. O acometimento ocular (fotofobia, conjuntivas ressecadas, maior risco de neoplasias conjuntivais) e o padrão familiar consistente com herança recessiva (pais consanguíneos, irmão também afetado) reforçam o diagnóstico, confirmado pelo teste funcional de reparo reduzido e pela identificação da mutação genética específica. Como não existe cura para o defeito genético em si, o manejo depende inteiramente de evitar a exposição que desencadeia o dano e de detectar e remover precocemente qualquer lesão maligna que surja."

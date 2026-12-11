@@ -173,11 +173,11 @@
   ],
   "condutas": [
     {
-      "texto": "Tratamento conservador com repouso, hidratação, vigilância hemodinâmica e inserção de duplo J se houver piora",
+      "texto": "Tratamento conservador com vigilância hemodinâmica e duplo J se houver piora",
       "correta": true
     },
     {
-      "texto": "Laparotomia exploradora imediata para nefrectomia total",
+      "texto": "Laparotomia exploradora imediata com nefrectomia total do rim acometido",
       "correta": false
     },
     {

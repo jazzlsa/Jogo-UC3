@@ -65,8 +65,8 @@
     { "texto": "Cultura do material do abscesso", "custo": 10, "relevante": true, "resposta": "Crescimento de Staphylococcus aureus, um organismo produtor de catalase." }
   ],
   "condutas": [
-    { "texto": "Profilaxia antibiótica e antifúngica contínua, considerar interferon-gama, e avaliar transplante de células-tronco hematopoiéticas em casos graves", "correta": true },
-    { "texto": "Apenas drenagem cirúrgica dos abscessos, sem profilaxia contínua", "correta": false },
+    { "texto": "Profilaxia contínua, interferon-gama e avaliar transplante se grave", "correta": true },
+    { "texto": "Drenagem cirúrgica de cada abscesso à medida que surgir, sem profilaxia antimicrobiana contínua", "correta": false },
     { "texto": "Corticoide isolado para tratar os granulomas", "correta": false },
     { "texto": "Reposição isolada de imunoglobulina intravenosa", "correta": false }
   ],

@@ -58,8 +58,8 @@
     { "texto": "Hemograma completo", "custo": 8, "relevante": false, "resposta": "Leucocitose leve, sem outras alterações relevantes." }
   ],
   "condutas": [
-    { "texto": "Remoção do cálculo por via endourológica (nefrolitotripsia percutânea) associada a antibioticoterapia dirigida, já que o cálculo funciona como reservatório bacteriano", "correta": true },
-    { "texto": "Tratar apenas com antibiótico oral prolongado, sem remover o cálculo", "correta": false },
+    { "texto": "Retirar todo o cálculo por nefrolitotripsia percutânea, com antibioticoterapia dirigida pela urocultura antes e depois do procedimento", "correta": true },
+    { "texto": "Antibiótico oral prolongado em dose supressiva, mantendo o cálculo em acompanhamento", "correta": false },
     { "texto": "Apenas aumentar a ingestão hídrica e observar a evolução", "correta": false },
     { "texto": "Realizar litotripsia extracorpórea isolada, sem cobertura antibiótica prévia", "correta": false }
   ],

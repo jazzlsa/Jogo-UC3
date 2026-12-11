@@ -48,7 +48,7 @@
     { "texto": "Púrpura trombocitopênica trombótica (PTT)", "correta": false },
     { "texto": "Trombocitopenia induzida por heparina (HIT)", "correta": false },
     { "texto": "Deficiência isolada de vitamina K", "correta": false },
-    { "texto": "Insuficiência hepática aguda com coagulopatia", "correta": false },
+    { "texto": "Insuficiência hepática aguda com coagulopatia por falha da síntese de fatores", "correta": false },
     { "texto": "Púrpura de Henoch-Schönlein", "correta": false }
   ],
   "exames": [
@@ -58,8 +58,8 @@
     { "texto": "D-dímero", "custo": 10, "relevante": true, "resposta": "Muito elevado." }
   ],
   "condutas": [
-    { "texto": "Tratar agressivamente a causa de base (antibioticoterapia e suporte hemodinâmico do choque séptico) e repor hemocomponentes (plaquetas, plasma fresco, crioprecipitado) conforme o sangramento ativo", "correta": true },
-    { "texto": "Iniciar plasmaférese isolada, tratando como PTT", "correta": false },
+    { "texto": "Tratar o choque séptico e repor hemocomponentes conforme o sangramento", "correta": true },
+    { "texto": "Iniciar plasmaférese diária e evitar transfusão de plaquetas, tratando como PTT", "correta": false },
     { "texto": "Repor apenas vitamina K", "correta": false },
     { "texto": "Suspender qualquer anticoagulante em uso, tratando como trombocitopenia induzida por heparina", "correta": false }
   ],

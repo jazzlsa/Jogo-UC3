@@ -185,11 +185,11 @@
   ],
   "condutas": [
     {
-      "texto": "Internação em UTI: betabloqueador, tionamida, iodo, corticoide e suporte intensivo, sem esperar resultado laboratorial",
+      "texto": "Internar em UTI e iniciar betabloqueador, tionamida, iodo (após a tionamida), corticoide e suporte intensivo do fator precipitante",
       "correta": true
     },
     {
-      "texto": "Aguardar resultado do TSH antes de iniciar qualquer tratamento",
+      "texto": "Manter suporte clínico e aguardar o resultado de TSH e T4 livre antes de iniciar qualquer tratamento específico",
       "correta": false
     },
     {

@@ -141,7 +141,7 @@
       "correta": false
     },
     {
-      "texto": "Demência descompensada por fator ambiental",
+      "texto": "Descompensação de demência prévia desencadeada por mudança de ambiente e privação de sono",
       "correta": false
     },
     {
@@ -181,11 +181,11 @@
   ],
   "condutas": [
     {
-      "texto": "Iniciar antibioticoterapia empírica para pneumonia comunitária, hidratação e monitorização, tratando a causa de base do delirium",
+      "texto": "Antibiótico para pneumonia, hidratação e monitorização do delirium",
       "correta": true
     },
     {
-      "texto": "Prescrever antipsicótico para agitação e liberar para casa",
+      "texto": "Prescrever antipsicótico em dose baixa para a agitação, orientar a família e liberar para casa",
       "correta": false
     },
     {

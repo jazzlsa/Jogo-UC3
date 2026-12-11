@@ -46,7 +46,7 @@
   ],
   "hipoteses": [
     { "texto": "Síndrome de insensibilidade androgênica completa", "correta": true },
-    { "texto": "Síndrome de Rokitansky (agenesia mülleriana)", "correta": false },
+    { "texto": "Síndrome de Mayer-Rokitansky-Küster-Hauser (agenesia mülleriana)", "correta": false },
     { "texto": "Disgenesia gonadal", "correta": false },
     { "texto": "Deficiência de 5-alfa-redutase", "correta": false },
     { "texto": "Hiperplasia adrenal congênita", "correta": false },
@@ -59,8 +59,8 @@
     { "texto": "Estudo genético do gene do receptor de andrógeno", "custo": 16, "relevante": true, "resposta": "Mutação confirmada no gene do receptor de andrógeno." }
   ],
   "condutas": [
-    { "texto": "Acompanhamento multidisciplinar (endocrinologia, genética e apoio psicológico), com gonadectomia programada pelo risco de malignização das gônadas, seguida de reposição hormonal adequada", "correta": true },
-    { "texto": "Iniciar reposição de testosterona, tentando estimular caracteres sexuais masculinos", "correta": false },
+    { "texto": "Equipe multidisciplinar, gonadectomia programada e reposição hormonal", "correta": true },
+    { "texto": "Iniciar reposição de testosterona em dose crescente para estimular caracteres sexuais masculinos", "correta": false },
     { "texto": "Indicar cirurgia de urgência sem investigação genética prévia", "correta": false },
     { "texto": "Prescrever progestágeno tentando induzir menstruação", "correta": false }
   ],

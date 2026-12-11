@@ -162,7 +162,7 @@
   ],
   "condutas": [
     {
-      "texto": "Uso de laxativos osmóticos por via oral e alta hospitalar",
+      "texto": "Laxativos osmóticos por via oral em dose fracionada, dieta rica em fibras e alta com retorno ambulatorial",
       "correta": false
     },
     {
@@ -174,7 +174,7 @@
       "correta": false
     },
     {
-      "texto": "Apenas dieta zero e sonda nasogástrica, sem descompressão endoscópica nem programação cirúrgica",
+      "texto": "Dieta zero, sonda nasogástrica aberta e enema glicerinado seriado, aguardando a resolução espontânea da torção",
       "correta": false
     }
   ],

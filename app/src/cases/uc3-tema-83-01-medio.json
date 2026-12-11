@@ -57,8 +57,8 @@
     { "texto": "PET-CT com FDG (análogo radioativo da glicose)", "custo": 20, "relevante": true, "resposta": "Área de hipermetabolismo intenso num nódulo pulmonar pequeno e discreto, além de captação aumentada em linfonodos mediastinais, achados não visíveis à palpação nem à radiografia simples." }
   ],
   "condutas": [
-    { "texto": "Realizar biópsia guiada da lesão pulmonar identificada no PET-CT, encaminhar para oncologia e iniciar suporte nutricional direcionado à caquexia", "correta": true },
-    { "texto": "Iniciar apenas suplementação nutricional intensiva, sem investigar a causa do emagrecimento", "correta": false },
+    { "texto": "Biopsiar a lesão pulmonar, encaminhar à oncologia e dar suporte nutricional", "correta": true },
+    { "texto": "Intensificar a suplementação nutricional e reavaliar o peso em três meses, sem investigar a causa", "correta": false },
     { "texto": "Iniciar apenas antidepressivo, assumindo causa psiquiátrica isolada", "correta": false },
     { "texto": "Iniciar reposição de hormônio tireoidiano empiricamente", "correta": false }
   ],

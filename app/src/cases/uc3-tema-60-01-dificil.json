@@ -60,9 +60,9 @@
     { "texto": "Análise do líquor", "custo": 14, "relevante": true, "resposta": "Pleocitose e PCR positivo para HSV, confirmando envolvimento do sistema nervoso central." }
   ],
   "condutas": [
-    { "texto": "Iniciar aciclovir endovenoso em dose alta imediatamente, mesmo antes da confirmação laboratorial completa, dado o alto risco de mortalidade da forma disseminada não tratada", "correta": true },
-    { "texto": "Aguardar o resultado da cultura viral (que demora dias) antes de iniciar qualquer tratamento", "correta": false },
-    { "texto": "Tratar apenas com antibiótico, como se fosse impetigo bacteriano", "correta": false },
+    { "texto": "Aciclovir venoso em dose alta imediatamente", "correta": true },
+    { "texto": "Aguardar a cultura viral antes de iniciar o tratamento", "correta": false },
+    { "texto": "Tratar como impetigo, com oxacilina venosa", "correta": false },
     { "texto": "Apenas observação clínica, já que lesões de pele neonatais costumam ser benignas", "correta": false }
   ],
   "explicacao": "A citologia de Tzanck é um método direto rápido e barato que mostra células gigantes multinucleadas características de infecção por vírus da família herpes (HSV ou varicela-zóster), mas não diferencia qual desses vírus está envolvido, uma limitação importante desse método. A história de lesão genital materna ativa próxima ao parto, associada à via de parto vaginal, à idade de início das lesões e aos sinais de disseminação (letargia, hepatomegalia, icterícia, convulsão), aponta fortemente para herpes neonatal disseminado, confirmado especificamente pelo PCR para HSV em sangue, líquor e lesão de pele. Como a forma disseminada tem mortalidade muito alta sem tratamento rápido, o aciclovir endovenoso deve ser iniciado empiricamente assim que a suspeita clínica é forte, sem esperar a confirmação completa por métodos mais lentos como a cultura viral."

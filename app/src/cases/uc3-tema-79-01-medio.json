@@ -59,9 +59,9 @@
     { "texto": "Antígeno carcinoembrionário (CEA)", "custo": 12, "relevante": true, "resposta": "Elevado, útil como marcador de acompanhamento." }
   ],
   "condutas": [
-    { "texto": "Encaminhar para colectomia com ressecção oncológica, estadiamento completo e avaliação de quimioterapia adjuvante conforme o estágio, além de reforçar a importância da colonoscopia de vigilância regular a partir de agora", "correta": true },
+    { "texto": "Colectomia oncológica, estadiar, avaliar adjuvância e manter vigilância", "correta": true },
     { "texto": "Tratar apenas como doença hemorroidária, com pomadas e dieta rica em fibras", "correta": false },
-    { "texto": "Iniciar apenas antibioticoterapia para diverticulite, sem investigação endoscópica", "correta": false },
+    { "texto": "Antibiótico para diverticulite, dieta com fibras e retorno clínico em seis meses, sem nova endoscopia", "correta": false },
     { "texto": "Repetir apenas a colonoscopia em três anos, sem tratar a lesão atual", "correta": false }
   ],
   "explicacao": "A carcinogênese colorretal é o exemplo clássico de processo multistep: um epitélio normal evolui pra um adenoma inicial após a perda de um gene supressor de tumor, progride pra um adenoma intermediário com a ativação de um oncogene, e finalmente pra carcinoma invasivo com a perda de outro gene supressor de tumor, um acúmulo sequencial e independente de mutações que costuma levar anos para se completar. O pólipo removido deste paciente há oito anos provavelmente já carregava as primeiras alterações dessa sequência, e a ausência de seguimento colonoscópico permitiu que as mutações seguintes se acumulassem sem interrupção, até a transição visível entre tecido adenomatoso residual e carcinoma invasivo encontrada na biópsia. A anemia ferropriva por perda sanguínea crônica, a mudança no calibre das fezes (por obstrução parcial do lúmen) e o emagrecimento são consequências diretas do crescimento tumoral já estabelecido. Esse caso reforça por que a colonoscopia de vigilância após polipectomia existe: interromper essa sequência numa etapa ainda benigna evita exatamente esse desfecho."

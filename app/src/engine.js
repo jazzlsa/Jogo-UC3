@@ -251,6 +251,10 @@ async function selecionarCaso(arquivo, modoAvaliacao) {
     const caso = await res.json();
     embaralharArray(caso.hipoteses);
     embaralharArray(caso.condutas);
+    // Itens de investigação também: nos arquivos os relevantes vêm no topo.
+    embaralharArray(caso.anamnese);
+    embaralharArray(caso.exameFisico);
+    embaralharArray(caso.exames);
     caso.pi_inicial = orcamentoPI(caso);
     novoJogo(caso, modoAvaliacao || null, arquivo);
   } catch (e) {
@@ -305,7 +309,7 @@ function voltarHome() {
    passar, a nota final trava em NOTA_APROVACAO_RECUPERACAO (nunca mais que
    isso), do jeito que funciona recuperação de verdade. */
 function embaralhar(lista) {
-  return [...lista].sort(() => Math.random() - 0.5);
+  return embaralharArray([...lista]);
 }
 
 /* Um caso com prova:"Todas" (tema que cai em qualquer prova da UC3) bate com
@@ -1112,11 +1116,16 @@ function renderResultado() {
   // Mesmo cuidado do avaliacaoAplicada: registra uma vez só por caso.
   if (!state.registrado) {
     const feitos = lerJSONLocal(FEITOS_KEY, {});
-    feitos[state.arquivo] = { acertou: diagCerto && !!condutaCerta, nota: +notaDoTotal(total).toFixed(1) };
+    // Quantas vezes este caso já foi concluído neste aparelho (contando agora):
+    // da 2ª em diante o jogador já viu as respostas.
+    const anterior = feitos[state.arquivo];
+    const tentativa = anterior ? (anterior.tentativas || 1) + 1 : 1;
+    feitos[state.arquivo] = { acertou: diagCerto && !!condutaCerta, nota: +notaDoTotal(total).toFixed(1), tentativas: tentativa };
     gravarJSONLocal(FEITOS_KEY, feitos);
     state.registrado = true;
     registrarPesquisa({
       tipo: "caso",
+      tentativa,
       casoId: caso.id,
       tema: caso.tema,
       area: caso.area,

@@ -143,7 +143,7 @@
       "correta": false
     },
     {
-      "texto": "Crise de ansiedade/síndrome do pânico",
+      "texto": "Crise de ansiedade com hiperventilação, no contexto de síndrome do pânico",
       "correta": false
     },
     {
@@ -189,11 +189,11 @@
   ],
   "condutas": [
     {
-      "texto": "Iniciar anticoagulação plena imediatamente, considerando trombólise se houver instabilidade hemodinâmica",
+      "texto": "Iniciar anticoagulação plena imediatamente, monitorizar a função do ventrículo direito e considerar trombólise se houver instabilidade",
       "correta": true
     },
     {
-      "texto": "Iniciar antibioticoterapia empírica, tratando como pneumonia",
+      "texto": "Iniciar antibioticoterapia empírica e oxigênio, tratando como pneumonia comunitária",
       "correta": false
     },
     {

@@ -168,11 +168,11 @@
   ],
   "condutas": [
     {
-      "texto": "Antibioticoterapia/antifúngica dirigida + profilaxia antimicrobiana contínua e encaminhamento para transplante de células-tronco hematopoiéticas",
+      "texto": "Antimicrobiano dirigido ao agente isolado, profilaxia antibacteriana e antifúngica contínua e avaliação para transplante de medula",
       "correta": true
     },
     {
-      "texto": "Apenas drenagem dos abscessos, sem investigação imunológica adicional",
+      "texto": "Drenagem cirúrgica dos abscessos e alta após a cicatrização, sem investigação imunológica adicional",
       "correta": false
     },
     {

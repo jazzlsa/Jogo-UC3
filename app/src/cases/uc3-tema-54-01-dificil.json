@@ -59,8 +59,8 @@
     { "texto": "Ecocardiograma", "custo": 14, "relevante": true, "resposta": "Espessamento miocárdico com padrão granular \"brilhante\" (sparkling), sugestivo de infiltração amiloide." }
   ],
   "condutas": [
-    { "texto": "Iniciar terapia com RNA de interferência (siRNA) direcionada contra o RNA mensageiro da transtirretina, associada a acompanhamento cardiológico e neurológico contínuo", "correta": true },
-    { "texto": "Tratar apenas a síndrome do túnel do carpo cirurgicamente, sem investigar causa sistêmica", "correta": false },
+    { "texto": "Iniciar RNA de interferência contra o RNA mensageiro da transtirretina, com acompanhamento cardiológico e neurológico contínuo", "correta": true },
+    { "texto": "Operar o túnel do carpo e seguir com a ortopedia, sem investigar causa sistêmica", "correta": false },
     { "texto": "Iniciar insulina, tratando como neuropatia diabética", "correta": false },
     { "texto": "Iniciar quimioterapia para mieloma múltiplo sem confirmação de amiloidose AL", "correta": false }
   ],

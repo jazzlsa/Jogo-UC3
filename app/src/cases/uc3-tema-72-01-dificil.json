@@ -58,8 +58,8 @@
     { "texto": "Contagem de plaquetas", "custo": 8, "relevante": false, "resposta": "Contagem de plaquetas normal, afastando síndrome de Wiskott-Aldrich." }
   ],
   "condutas": [
-    { "texto": "Iniciar imunossupressão sistêmica para controlar a autoimunidade multiorgânica e avaliar transplante de células-tronco hematopoiéticas como tratamento potencialmente curativo", "correta": true },
-    { "texto": "Tratar apenas com insulina, sem abordar a autoimunidade sistêmica", "correta": false },
+    { "texto": "Imunossupressão sistêmica e avaliar transplante de medula", "correta": true },
+    { "texto": "Controlar a glicemia com insulina e manter seguimento só com a endocrinologia", "correta": false },
     { "texto": "Iniciar dieta isenta de glúten isolada, sem imunossupressão", "correta": false },
     { "texto": "Repor apenas imunoglobulina intravenosa isolada", "correta": false }
   ],

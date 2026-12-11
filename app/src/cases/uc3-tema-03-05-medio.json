@@ -168,15 +168,15 @@
   ],
   "condutas": [
     {
-      "texto": "Crioterapia local e acompanhamento clínico sem nova abordagem cirúrgica",
+      "texto": "Crioterapia da cicatriz e do entorno, com acompanhamento clínico trimestral e sem nova abordagem cirúrgica no momento",
       "correta": false
     },
     {
-      "texto": "Ampliação de margens cirúrgicas conforme espessura de Breslow e pesquisa de linfonodo sentinela",
+      "texto": "Ampliar as margens cirúrgicas de acordo com a espessura de Breslow e realizar a pesquisa do linfonodo sentinela",
       "correta": true
     },
     {
-      "texto": "Início imediato de quimioterapia sistêmica paliativa sem estadiamento adicional",
+      "texto": "Início imediato de quimioterapia sistêmica paliativa com dacarbazina, dispensando estadiamento adicional",
       "correta": false
     },
     {

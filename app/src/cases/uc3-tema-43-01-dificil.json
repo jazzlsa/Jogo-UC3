@@ -189,11 +189,11 @@
   ],
   "condutas": [
     {
-      "texto": "Iniciar anfotericina B associada a flucitosina (fase de indução), realizar punções lombares seriadas de alívio para controlar a pressão intracraniana, e ajustar o momento de reintrodução da TARV para evitar síndrome inflamatória de reconstituição imune",
+      "texto": "Anfotericina B com flucitosina, punções de alívio e adiar a TARV",
       "correta": true
     },
     {
-      "texto": "Iniciar apenas fluconazol em dose baixa, sem terapia de indução",
+      "texto": "Fluconazol oral em dose baixa desde o início, reiniciando a TARV no mesmo dia",
       "correta": false
     },
     {

@@ -47,7 +47,7 @@
   ],
   "hipoteses": [
     { "texto": "Tuberculose disseminada com espondilodiscite (mal de Pott) em paciente com HIV", "correta": true },
-    { "texto": "Osteomielite piogênica vertebral por Staphylococcus aureus", "correta": false },
+    { "texto": "Osteomielite vertebral piogênica por Staphylococcus aureus de disseminação hematogênica", "correta": false },
     { "texto": "Metástase vertebral", "correta": false },
     { "texto": "Mieloma múltiplo", "correta": false },
     { "texto": "Linfoma vertebral", "correta": false },
@@ -60,10 +60,10 @@
     { "texto": "Tomografia de tórax", "custo": 14, "relevante": true, "resposta": "Discreto desvio e aumento do diâmetro da traqueia no terço proximal, sugestivo de acometimento ganglionar mediastinal associado." }
   ],
   "condutas": [
-    { "texto": "Iniciar esquema antituberculose (rifampicina, isoniazida, pirazinamida, etambutol) por tempo prolongado, ajustar a terapia antirretroviral conforme interações medicamentosas, e notificar o caso", "correta": true },
+    { "texto": "Esquema antituberculose prolongado, ajustar a TARV e notificar", "correta": true },
     { "texto": "Manter apenas o antibiótico de amplo espectro já iniciado empiricamente, mesmo com o TRM-TB positivo", "correta": false },
     { "texto": "Iniciar quimioterapia empírica, presumindo neoplasia sem biópsia adequada", "correta": false },
-    { "texto": "Aguardar o resultado da cultura convencional de micobactéria (6 a 8 semanas) antes de iniciar qualquer tratamento", "correta": false }
+    { "texto": "Aguardar a cultura para micobactéria (6 a 8 semanas) antes de iniciar qualquer tratamento específico", "correta": false }
   ],
   "explicacao": "A dor lombar arrastada por meses, o emagrecimento importante e a espondilodiscite em paciente vivendo com HIV, mesmo em uso regular de terapia antirretroviral, são compatíveis com tuberculose extrapulmonar (mal de Pott), uma reativação de infecção latente possível mesmo sem contato recente conhecido com um caso ativo. O PPD não reator feito no passado não exclui o diagnóstico: pacientes com HIV, principalmente com histórico de imunossupressão significativa (como a neurotoxoplasmose prévia), podem ter anergia cutânea e testes de base falsamente negativos. As culturas convencionais do material cirúrgico vieram negativas porque o Mycobacterium tuberculosis cresce muito mais lentamente que bactérias comuns (semanas a meses, contra horas a poucos dias), tornando a cultura tradicional inadequada para confirmação rápida; por isso, o teste molecular rápido (TRM-TB), que detecta o DNA do complexo M. tuberculosis e a resistência à rifampicina em poucas horas, foi o exame que efetivamente confirmou o diagnóstico e orientou o início imediato do tratamento específico, sem esperar o resultado lento da cultura de micobactéria."
 }

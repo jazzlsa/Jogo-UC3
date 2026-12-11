@@ -59,8 +59,8 @@
     { "texto": "Pesquisa de Pneumocystis jirovecii no lavado broncoalveolar atual", "custo": 14, "relevante": true, "resposta": "Positiva, confirmando novo episódio de pneumonia por Pneumocystis." }
   ],
   "condutas": [
-    { "texto": "Reposição regular de imunoglobulina intravenosa, profilaxia contra Pneumocystis (sulfametoxazol-trimetoprima) e avaliar transplante de células-tronco hematopoiéticas em casos graves", "correta": true },
-    { "texto": "Tratar apenas cada infecção isoladamente com antibiótico, sem reposição de imunoglobulina", "correta": false },
+    { "texto": "Imunoglobulina regular, profilaxia com SMX-TMP e avaliar transplante", "correta": true },
+    { "texto": "Tratar cada infecção isoladamente com antibiótico, sem reposição de imunoglobulina", "correta": false },
     { "texto": "Repor apenas IgM purificada", "correta": false },
     { "texto": "Encaminhar para timectomia", "correta": false }
   ],

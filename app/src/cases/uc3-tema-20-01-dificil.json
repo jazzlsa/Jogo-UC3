@@ -65,8 +65,8 @@
     { "texto": "Sorologia para HIV", "custo": 10, "relevante": false, "resposta": "Não reagente." }
   ],
   "condutas": [
-    { "texto": "Encaminhar para transplante de células-tronco hematopoiéticas (única opção curativa) e manter profilaxia para infecções oportunistas enquanto aguarda", "correta": true },
-    { "texto": "Repor apenas imunoglobulina intravenosa, sem avaliar transplante", "correta": false },
+    { "texto": "Transplante de medula, com profilaxia de infecções enquanto aguarda", "correta": true },
+    { "texto": "Repor imunoglobulina intravenosa mensalmente e seguir em ambulatório, sem indicar transplante", "correta": false },
     { "texto": "Iniciar terapia antirretroviral empírica", "correta": false },
     { "texto": "Iniciar corticoide em dose alta de forma empírica", "correta": false }
   ],

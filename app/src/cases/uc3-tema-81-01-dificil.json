@@ -58,8 +58,8 @@
     { "texto": "Sequenciamento do gene BRAF do tumor", "custo": 14, "relevante": true, "resposta": "Ausência de mutação BRAF, o que direciona para uma opção terapêutica que não depende dessa via." }
   ],
   "condutas": [
-    { "texto": "Iniciar imunoterapia com inibidor desse freio imunológico específico (bloqueio de ponto de checagem), reavaliando a resposta com exames de imagem seriados", "correta": true },
-    { "texto": "Iniciar apenas quimioterapia citotóxica convencional como primeira linha", "correta": false },
+    { "texto": "Imunoterapia com inibidor de checkpoint e imagem seriada", "correta": true },
+    { "texto": "Quimioterapia citotóxica convencional como primeira linha, reservando outras opções", "correta": false },
     { "texto": "Indicar apenas radioterapia paliativa em todas as lesões", "correta": false },
     { "texto": "Manter apenas observação clínica, já que uma lesão regrediu sozinha antes", "correta": false }
   ],

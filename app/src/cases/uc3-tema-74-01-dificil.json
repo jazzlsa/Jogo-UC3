@@ -57,8 +57,8 @@
     { "texto": "Anatomopatológico após biópsia/cirurgia", "custo": 18, "relevante": true, "resposta": "Confirma malignidade, com invasão do estroma adjacente pelo parênquima tumoral." }
   ],
   "condutas": [
-    { "texto": "Encaminhar para cirurgia oncológica com estadiamento cirúrgico completo e avaliar quimioterapia adjuvante", "correta": true },
-    { "texto": "Apenas acompanhamento clínico seriado, tratando como cisto funcional simples", "correta": false },
+    { "texto": "Cirurgia oncológica com estadiamento e avaliar quimioterapia", "correta": true },
+    { "texto": "Acompanhamento com ultrassom seriado, tratando como cisto funcional simples", "correta": false },
     { "texto": "Indicar drenagem de abscesso pélvico", "correta": false },
     { "texto": "Indicar miomectomia isolada", "correta": false }
   ],

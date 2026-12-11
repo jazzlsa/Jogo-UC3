@@ -62,10 +62,10 @@
     { "texto": "Sorologia para estreptococo (ASLO)", "custo": 8, "relevante": false, "resposta": "Negativa." }
   ],
   "condutas": [
-    { "texto": "Remover o tampão, iniciar antibioticoterapia (incluindo agente com ação antitoxina, como clindamicina, associado a cobertura anti-estafilocócica) e suporte hemodinâmico agressivo", "correta": true },
+    { "texto": "Retirar o tampão, repor volume e usar droga vasoativa se preciso, e associar clindamicina a um agente anti-estafilocócico", "correta": true },
     { "texto": "Apenas suporte hemodinâmico, sem antibiótico", "correta": false },
     { "texto": "Iniciar aciclovir empírico", "correta": false },
-    { "texto": "Iniciar corticoide isolado, sem antibiótico nem remoção do foco", "correta": false }
+    { "texto": "Iniciar corticoide em dose alta e anti-histamínico, tratando como reação medicamentosa", "correta": false }
   ],
   "explicacao": "O uso prolongado do mesmo tampão vaginal cria condições para proliferação de Staphylococcus aureus produtor da toxina TSST-1, um superantígeno que ativa de forma não específica uma proporção enorme de linfócitos T, liberando uma tempestade de citocinas sem precisar de bacteremia verdadeira, o que explica hemoculturas negativas apesar da gravidade do quadro. O eritema difuso tipo queimadura solar, a hipotensão, a hiperemia de mucosas e a disfunção de múltiplos órgãos (fígado, rim) compõem o quadro clássico da síndrome do choque tóxico estafilocócico, que tipicamente evolui para descamação de palmas e plantas dias depois. A ausência de faringite recente torna escarlatina menos provável, e hemocultura negativa torna sepse por Gram-negativo pouco compatível. Remover o foco (o tampão) e usar um antibiótico com ação de suprimir a produção da toxina, além do combate à bactéria, é essencial, não bastando apenas tratar a hipotensão."
 }

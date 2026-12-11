@@ -187,7 +187,7 @@
       "correta": true
     },
     {
-      "texto": "Internação com jejum, antibioticoterapia venosa empírica e colecistectomia de urgência nas primeiras 24 horas",
+      "texto": "Internação com jejum, antibioticoterapia venosa empírica de amplo espectro e colecistectomia de urgência nas primeiras 24 horas",
       "correta": false
     },
     {
@@ -195,7 +195,7 @@
       "correta": false
     },
     {
-      "texto": "Internação para colangiopancreatografia retrógrada endoscópica (CPRE) com papilotomia e retirada de cálculos",
+      "texto": "Internação para colangiopancreatografia retrógrada endoscópica (CPRE) com papilotomia e programação de nova avaliação em seis meses",
       "correta": false
     }
   ],

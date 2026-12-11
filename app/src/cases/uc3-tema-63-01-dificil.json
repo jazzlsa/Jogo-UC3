@@ -46,7 +46,7 @@
   ],
   "hipoteses": [
     { "texto": "Sarcoma de Kaposi (HHV-8) associado a AIDS avançada", "correta": true },
-    { "texto": "Angiomatose bacilar (Bartonella henselae/quintana)", "correta": false },
+    { "texto": "Angiomatose bacilar disseminada por Bartonella henselae ou Bartonella quintana", "correta": false },
     { "texto": "Hematoma/equimose", "correta": false },
     { "texto": "Melanoma", "correta": false },
     { "texto": "Linfoma cutâneo", "correta": false },
@@ -59,8 +59,8 @@
     { "texto": "Contagem de CD4 e carga viral do HIV", "custo": 10, "relevante": true, "resposta": "CD4 muito baixo (32 células) e carga viral elevada, confirmando imunossupressão avançada não controlada." }
   ],
   "condutas": [
-    { "texto": "Iniciar ou reintroduzir a terapia antirretroviral (o controle da imunossupressão costuma reduzir as lesões) e considerar quimioterapia sistêmica ou tratamento local conforme a extensão da doença", "correta": true },
-    { "texto": "Tratar apenas com antibioticoterapia, como se fosse angiomatose bacilar", "correta": false },
+    { "texto": "Reintroduzir a TARV e avaliar quimioterapia conforme a extensão", "correta": true },
+    { "texto": "Tratar com doxiciclina ou eritromicina prolongada, como angiomatose bacilar", "correta": false },
     { "texto": "Indicar apenas excisão cirúrgica das lesões, sem tratar a imunossupressão de base", "correta": false },
     { "texto": "Apenas observação clínica, sem qualquer intervenção", "correta": false }
   ],

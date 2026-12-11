@@ -60,8 +60,8 @@
     { "texto": "Sorologia por imunodifusão dupla para Paracoccidioides", "custo": 12, "relevante": true, "resposta": "Reagente, confirmando o diagnóstico." }
   ],
   "condutas": [
-    { "texto": "Suspender a quimioterapia empírica (que não trata fungo), iniciar antifúngico sistêmico (anfotericina B na fase inicial grave, seguida de manutenção com itraconazol ou sulfametoxazol-trimetoprima), com suporte multidisciplinar", "correta": true },
-    { "texto": "Manter ou aumentar a dose de quimioterapia, presumindo linfoma refratário ao tratamento inicial", "correta": false },
+    { "texto": "Suspender a quimioterapia e iniciar antifúngico sistêmico com manutenção", "correta": true },
+    { "texto": "Manter a quimioterapia e aumentar a dose, presumindo linfoma refratário ao primeiro ciclo", "correta": false },
     { "texto": "Iniciar apenas esquema antituberculose, sem tratar causa fúngica", "correta": false },
     { "texto": "Realizar apenas nova biópsia excisional de um linfonodo, sem iniciar qualquer tratamento sistêmico", "correta": false }
   ],

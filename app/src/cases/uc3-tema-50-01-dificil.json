@@ -59,9 +59,9 @@
     { "texto": "VDRL", "custo": 8, "relevante": true, "resposta": "Não reagente, afastando sífilis." }
   ],
   "condutas": [
-    { "texto": "Iniciar itraconazol (ou anfotericina B em casos graves) por período prolongado, com acompanhamento sorológico da resposta ao tratamento", "correta": true },
+    { "texto": "Itraconazol (anfotericina B se grave) prolongado e controle sorológico", "correta": true },
     { "texto": "Tratar com penicilina benzatina, como sífilis terciária", "correta": false },
-    { "texto": "Indicar ressecção cirúrgica isolada, presumindo carcinoma sem biópsia adequada", "correta": false },
+    { "texto": "Indicar ressecção cirúrgica ampla das lesões, presumindo carcinoma antes do resultado da biópsia", "correta": false },
     { "texto": "Iniciar esquema antituberculose empírico sem confirmação micológica", "correta": false }
   ],
   "explicacao": "Paracoccidioides brasiliensis é inalado do solo em áreas rurais e pode permanecer latente por décadas antes de se disseminar lentamente, atingindo mucosas da boca e garganta na forma crônica do adulto, típica de trabalhadores rurais do sexo masculino. A lesão de aspecto granular, pontilhado (estomatite moriforme), a linfonodomegalia cervical e o infiltrado pulmonar bilateral compõem o quadro clássico. O achado microscópico de leveduras com múltiplos brotamentos ao redor de uma célula-mãe central (padrão em \"roda de leme\") já sugere fortemente o diagnóstico antes mesmo da cultura, confirmado pela sorologia reagente. VDRL não reagente afasta sífilis terciária, e a ausência de tabagismo importante torna carcinoma espinocelular menos provável de imediato, embora a biópsia complementar continue sendo prudente em lesões desse tipo. O tratamento antifúngico prolongado, com monitorização sorológica da resposta, é essencial, já que a doença tende a recidivar se o tratamento for interrompido precocemente."

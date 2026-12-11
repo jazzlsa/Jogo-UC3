@@ -58,8 +58,8 @@
     { "texto": "TSH", "custo": 8, "relevante": false, "resposta": "TSH dentro da normalidade." }
   ],
   "condutas": [
-    { "texto": "Otimizar controle pressórico (IECA/BRA + diurético) e reforçar adesão ao tratamento", "correta": true },
-    { "texto": "Iniciar broncodilatador de longa duração como se fosse DPOC", "correta": false },
+    { "texto": "Intensificar o anti-hipertensivo (IECA/BRA + diurético) e reforçar a adesão", "correta": true },
+    { "texto": "Iniciar broncodilatador de longa duração e corticoide inalatório, tratando a dispneia como DPOC", "correta": false },
     { "texto": "Transfusão sanguínea empírica", "correta": false },
     { "texto": "Apenas anti-inflamatório para controle sintomático, sem otimizar o tratamento anti-hipertensivo", "correta": false }
   ],

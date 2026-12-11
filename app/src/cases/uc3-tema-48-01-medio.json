@@ -59,8 +59,8 @@
     { "texto": "PCR/sorologia para Leishmania", "custo": 12, "relevante": true, "resposta": "Negativa." }
   ],
   "condutas": [
-    { "texto": "Iniciar itraconazol oral por período prolongado", "correta": true },
-    { "texto": "Tratar apenas com antibiótico betalactâmico", "correta": false },
+    { "texto": "Itraconazol oral por período prolongado", "correta": true },
+    { "texto": "Antibiótico betalactâmico por 14 dias", "correta": false },
     { "texto": "Iniciar anfotericina B isolada de primeira linha", "correta": false },
     { "texto": "Aguardar resolução espontânea sem tratamento", "correta": false }
   ],

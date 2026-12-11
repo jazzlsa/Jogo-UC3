@@ -135,7 +135,7 @@
       "correta": true
     },
     {
-      "texto": "Meningococcemia em paciente com baço íntegro",
+      "texto": "Meningococcemia fulminante em paciente previamente hígido, com baço íntegro",
       "correta": false
     },
     {
@@ -185,11 +185,11 @@
   ],
   "condutas": [
     {
-      "texto": "Antibioticoterapia empírica de amplo espectro imediata + ressuscitação volêmica agressiva, sem esperar resultado de exames",
+      "texto": "Antibiótico de amplo espectro e ressuscitação volêmica imediatos",
       "correta": true
     },
     {
-      "texto": "Aguardar o resultado da hemocultura antes de iniciar antibiótico",
+      "texto": "Coletar duas amostras de hemocultura e aguardar o resultado parcial para escolher o antibiótico dirigido",
       "correta": false
     },
     {

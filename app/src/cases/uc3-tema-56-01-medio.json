@@ -58,8 +58,8 @@
     { "texto": "Dosagem de triptase sérica", "custo": 12, "relevante": false, "resposta": "Discretamente elevada, achado que não diferencia entre reação anafilactoide e anafilaxia verdadeira mediada por IgE." }
   ],
   "condutas": [
-    { "texto": "Interromper imediatamente a infusão do contraste e tratar com adrenalina intramuscular, anti-histamínico, corticoide e suporte respiratório conforme a gravidade, independente do mecanismo exato ser IgE ou não", "correta": true },
-    { "texto": "Continuar a infusão do contraste, já que não seria uma \"alergia verdadeira\"", "correta": false },
+    { "texto": "Parar o contraste, adrenalina IM, anti-histamínico, corticoide e suporte", "correta": true },
+    { "texto": "Seguir a infusão em velocidade menor, já que o mecanismo não é uma alergia mediada por IgE", "correta": false },
     { "texto": "Tratar apenas com atropina, como numa reação vasovagal", "correta": false },
     { "texto": "Aguardar resolução espontânea sem qualquer tratamento", "correta": false }
   ],

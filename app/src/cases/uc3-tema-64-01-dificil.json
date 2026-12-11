@@ -58,10 +58,10 @@
     { "texto": "FAN e anti-DNA de dupla hélice", "custo": 10, "relevante": true, "resposta": "Negativos, afastando lúpus eritematoso sistêmico." }
   ],
   "condutas": [
-    { "texto": "Iniciar plasmaférese associada a imunossupressão (corticoide e ciclofosfamida), removendo rapidamente os anticorpos circulantes antes que o dano renal e pulmonar se torne irreversível", "correta": true },
-    { "texto": "Tratar apenas com corticoide isolado, sem plasmaférese", "correta": false },
+    { "texto": "Plasmaférese com corticoide e ciclofosfamida", "correta": true },
+    { "texto": "Pulsoterapia com corticoide isolado e reavaliação", "correta": false },
     { "texto": "Iniciar antibioticoterapia, tratando como pneumonia com insuficiência renal aguda coincidente", "correta": false },
-    { "texto": "Iniciar apenas diálise, sem qualquer imunossupressão", "correta": false }
+    { "texto": "Hemodiálise de urgência, sem imunossupressão", "correta": false }
   ],
   "explicacao": "Na síndrome de Goodpasture, um anticorpo IgG se liga diretamente ao colágeno tipo IV presente na membrana basal glomerular e na membrana basal alveolar pulmonar, uma hipersensibilidade do tipo II (citotóxica, mediada por anticorpo contra antígeno tecidual fixo), causando hemorragia alveolar e glomerulonefrite rapidamente progressiva simultaneamente, mesmo os dois órgãos parecendo não relacionados à primeira vista. A imunofluorescência renal mostra um padrão linear contínuo de depósito de IgG ao longo da membrana basal, característico da ligação direta do anticorpo, diferente do padrão granular visto em doenças mediadas por imunocomplexo circulante (hipersensibilidade tipo III), como lúpus ou Henoch-Schönlein. ANCA negativo torna a granulomatose com poliangiite menos provável. Como a progressão para falência renal e insuficiência respiratória pode ser rápida e irreversível, a plasmaférese para remover fisicamente os anticorpos circulantes, associada a imunossupressão para impedir novos anticorpos, é a conduta que realmente muda o prognóstico."
 }

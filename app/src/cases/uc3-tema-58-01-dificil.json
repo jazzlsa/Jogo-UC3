@@ -58,8 +58,8 @@
     { "texto": "Procalcitonina sérica", "custo": 10, "relevante": true, "resposta": "Não elevada, tornando infecção bacteriana secundária menos provável." }
   ],
   "condutas": [
-    { "texto": "Trocar para um antiviral com mecanismo de ação diferente (por exemplo, baloxavir marboxil, que atua em outra etapa da replicação viral) e manter suporte clínico", "correta": true },
-    { "texto": "Aumentar a dose do mesmo oseltamivir", "correta": false },
+    { "texto": "Trocar por antiviral de outro mecanismo (baloxavir) e manter o suporte", "correta": true },
+    { "texto": "Dobrar a dose do oseltamivir e estender o tratamento por mais dez dias", "correta": false },
     { "texto": "Iniciar antibiótico empírico de amplo espectro sem indicação clara de infecção bacteriana", "correta": false },
     { "texto": "Suspender qualquer tratamento antiviral, aguardando resolução espontânea", "correta": false }
   ],

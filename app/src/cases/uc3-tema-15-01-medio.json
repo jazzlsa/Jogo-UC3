@@ -59,9 +59,9 @@
     { "texto": "Hemograma completo", "custo": 8, "relevante": false, "resposta": "Sem alterações relevantes." }
   ],
   "condutas": [
-    { "texto": "Iniciar antipsicótico e estruturar acompanhamento psicossocial contínuo com a família", "correta": true },
+    { "texto": "Antipsicótico e acompanhamento psicossocial com a família", "correta": true },
     { "texto": "Prescrever apenas benzodiazepínico, sem antipsicótico", "correta": false },
-    { "texto": "Internação compulsória imediata, sem avaliação ambulatorial prévia", "correta": false },
+    { "texto": "Internação compulsória imediata em hospital psiquiátrico, sem tentativa prévia de manejo ambulatorial", "correta": false },
     { "texto": "Orientar a família a aguardar remissão espontânea sem tratamento", "correta": false }
   ],
   "explicacao": "Delírios persecutórios e alucinações (sintomas positivos) associados a embotamento afetivo, isolamento social e queda de funcionamento (sintomas negativos), presentes de forma contínua por 8 meses, preenchem o critério temporal da esquizofrenia (mínimo 6 meses incluindo pródromo e fase residual). O exame toxicológico negativo e a ausência de história de mania afastam, respectivamente, psicose induzida por substância e transtorno bipolar com sintomas psicóticos. A duração de 8 meses, maior que o limite de 6 meses usado para transtorno esquizofreniforme, e a ausência de um episódio de humor completo concomitante, que descartaria transtorno esquizoafetivo, fecham o diagnóstico. Tomografia normal e TSH normal excluem causas orgânicas estruturais e endócrinas que poderiam mimetizar psicose secundária."

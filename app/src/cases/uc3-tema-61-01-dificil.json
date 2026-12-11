@@ -60,8 +60,8 @@
     { "texto": "Sorologia para toxoplasmose e VDRL do recém-nascido", "custo": 10, "relevante": true, "resposta": "Ambos negativos." }
   ],
   "condutas": [
-    { "texto": "Iniciar ganciclovir ou valganciclovir precocemente (reduz sequelas neurológicas e auditivas) e programar acompanhamento audiológico e neurológico de longo prazo", "correta": true },
-    { "texto": "Iniciar pirimetamina e sulfadiazina, tratando como toxoplasmose congênita", "correta": false },
+    { "texto": "Ganciclovir ou valganciclovir precoce e seguimento auditivo e neurológico", "correta": true },
+    { "texto": "Iniciar pirimetamina, sulfadiazina e ácido folínico, tratando como toxoplasmose congênita", "correta": false },
     { "texto": "Iniciar penicilina benzatina, tratando como sífilis congênita", "correta": false },
     { "texto": "Apenas observação clínica, sem tratamento antiviral específico", "correta": false }
   ],

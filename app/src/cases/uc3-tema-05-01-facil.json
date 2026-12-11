@@ -184,11 +184,11 @@
   ],
   "condutas": [
     {
-      "texto": "Alta com orientações de sinais de alarme (vômito, sonolência excessiva, confusão) e retorno se piorar",
+      "texto": "Alta orientando sinais de alarme e retorno se piorar",
       "correta": true
     },
     {
-      "texto": "Tomografia de crânio de urgência antes de liberar o paciente",
+      "texto": "Tomografia de crânio de urgência antes de qualquer decisão sobre a liberação do paciente",
       "correta": false
     },
     {

@@ -175,7 +175,7 @@
       "correta": false
     },
     {
-      "texto": "Encaminhamento para avaliação da cirurgia geral e monitorização em sala vermelha",
+      "texto": "Avaliação da cirurgia geral e monitorização em sala vermelha",
       "correta": true
     },
     {
@@ -183,7 +183,7 @@
       "correta": false
     },
     {
-      "texto": "Apenas tomografia de abdome de rotina em 24 horas, sem monitorização hemodinâmica imediata",
+      "texto": "Observação em leito comum com tomografia de abdome programada para 24 horas e controle de sinais vitais a cada seis horas",
       "correta": false
     }
   ],

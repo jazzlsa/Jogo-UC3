@@ -135,7 +135,7 @@
       "correta": false
     },
     {
-      "texto": "Linfoma gástrico MALT",
+      "texto": "Linfoma gástrico do tecido linfoide associado à mucosa (MALT)",
       "correta": false
     }
   ],
@@ -179,7 +179,7 @@
   ],
   "condutas": [
     {
-      "texto": "Ressecção cirúrgica da lesão gástrica e avaliação de terapia-alvo adjuvante com Imatinibe (inibidor de tirosina quinase)",
+      "texto": "Ressecção cirúrgica da lesão e avaliação de Imatinibe adjuvante",
       "correta": true
     },
     {

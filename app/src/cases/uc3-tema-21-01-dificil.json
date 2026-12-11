@@ -58,8 +58,8 @@
     { "texto": "Cetonemia/cetonúria no momento da consulta", "custo": 8, "relevante": false, "resposta": "Sem cetonemia ou cetonúria significativas no momento atual." }
   ],
   "condutas": [
-    { "texto": "Iniciar insulinoterapia precocemente (em vez de apenas hipoglicemiante oral) e rastrear outras condições autoimunes associadas", "correta": true },
-    { "texto": "Manter apenas metformina e orientação dietética, como em diabetes tipo 2 clássico", "correta": false },
+    { "texto": "Iniciar insulina precocemente para preservar a célula beta residual e rastrear outras doenças autoimunes associadas", "correta": true },
+    { "texto": "Manter metformina e orientação dietética, intensificando a dose como no diabetes tipo 2 habitual", "correta": false },
     { "texto": "Aguardar sem tratamento farmacológico, orientando só mudança de estilo de vida", "correta": false },
     { "texto": "Iniciar sulfonilureia em dose alta isolada", "correta": false }
   ],

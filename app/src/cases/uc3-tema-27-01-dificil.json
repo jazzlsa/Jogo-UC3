@@ -58,8 +58,8 @@
     { "texto": "Hemograma completo", "custo": 8, "relevante": false, "resposta": "Contagem de neutrófilos normal, sem neutropenia." }
   ],
   "condutas": [
-    { "texto": "Remover o cateter, enviar a ponta para cultura e manter antibioticoterapia direcionada", "correta": true },
-    { "texto": "Manter o cateter e apenas trocar o antibiótico por outro de amplo espectro", "correta": false },
+    { "texto": "Remover o cateter, cultivar a ponta e manter antibiótico dirigido", "correta": true },
+    { "texto": "Manter o cateter no lugar e trocar o antibiótico atual por outro de espectro mais amplo", "correta": false },
     { "texto": "Fazer apenas selo antibiótico (antibiotic lock) no cateter, sem removê-lo, mesmo com recidiva", "correta": false },
     { "texto": "Suspender o antibiótico e apenas observar a evolução", "correta": false }
   ],

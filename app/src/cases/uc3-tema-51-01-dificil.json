@@ -58,8 +58,8 @@
     { "texto": "Complemento sérico (C3/C4)", "custo": 10, "relevante": true, "resposta": "Níveis reduzidos, também perdidos pela urina junto com a albumina." }
   ],
   "condutas": [
-    { "texto": "Iniciar antibioticoterapia empírica cobrindo pneumococo (por exemplo, cefalosporina de terceira geração), sem indicação cirúrgica, e otimizar o tratamento da síndrome nefrótica de base", "correta": true },
-    { "texto": "Indicar laparotomia exploradora de urgência", "correta": false },
+    { "texto": "Iniciar cefalosporina de terceira geração para cobrir pneumococo, sem indicação cirúrgica, e otimizar o tratamento da síndrome nefrótica", "correta": true },
+    { "texto": "Indicar laparotomia exploradora de urgência para procurar o foco de perfuração", "correta": false },
     { "texto": "Apenas hidratação venosa, sem antibiótico", "correta": false },
     { "texto": "Realizar apendicectomia empírica", "correta": false }
   ],

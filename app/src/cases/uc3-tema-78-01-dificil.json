@@ -59,8 +59,8 @@
     { "texto": "Sorologia e carga viral para o vírus Epstein-Barr", "custo": 12, "relevante": true, "resposta": "Carga viral elevada, consistente com a forma associada à imunodeficiência dessa neoplasia." }
   ],
   "condutas": [
-    { "texto": "Iniciar quimioterapia intensiva de curta duração específica para esse tipo de linfoma, com profilaxia rigorosa de síndrome de lise tumoral, e retomar a TARV de forma supervisionada", "correta": true },
-    { "texto": "Iniciar apenas o esquema de quimioterapia padrão usado para linfomas indolentes de crescimento lento", "correta": false },
+    { "texto": "Quimioterapia intensiva, prevenir lise tumoral e retomar a TARV", "correta": true },
+    { "texto": "Iniciar o esquema usado em linfomas indolentes, com ciclos espaçados e seguimento trimestral", "correta": false },
     { "texto": "Indicar apenas ressecção cirúrgica isolada da massa abdominal", "correta": false },
     { "texto": "Manter apenas observação clínica até a próxima consulta de infectologia", "correta": false }
   ],

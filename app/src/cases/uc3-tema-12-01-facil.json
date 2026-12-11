@@ -58,8 +58,8 @@
     { "texto": "Doppler arterial de membros inferiores", "custo": 12, "relevante": false, "resposta": "Fluxo arterial preservado, sem sinais de obstrução." }
   ],
   "condutas": [
-    { "texto": "Tratamento conservador (analgesia, anti-inflamatório, fisioterapia) com reavaliação; cirurgia reservada a falha do tratamento ou déficit progressivo", "correta": true },
-    { "texto": "Cirurgia de urgência sem tentativa de tratamento conservador prévio", "correta": false },
+    { "texto": "Analgesia, anti-inflamatório e fisioterapia, com reavaliação seriada; indicar cirurgia se houver falha do tratamento ou déficit progressivo", "correta": true },
+    { "texto": "Discectomia cirúrgica de urgência, antes de qualquer tentativa de tratamento conservador", "correta": false },
     { "texto": "Repouso absoluto prolongado no leito por várias semanas", "correta": false },
     { "texto": "Encaminhar direto para infiltração epidural de urgência, sem tentativa de tratamento conservador padrão", "correta": false }
   ],

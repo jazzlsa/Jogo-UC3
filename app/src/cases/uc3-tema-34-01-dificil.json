@@ -49,12 +49,12 @@
     }
   ],
   "hipoteses": [
-    { "texto": "Infecção urinária por E. coli produtora de beta-lactamase de espectro estendido (ESBL), adquirida por transferência horizontal de plasmídeo", "correta": true },
+    { "texto": "Infecção urinária por E. coli produtora de ESBL adquirida por plasmídeo", "correta": true },
     { "texto": "Infecção urinária por E. coli sensível, apenas recidivante", "correta": false },
     { "texto": "Pielonefrite por mutação cromossômica espontânea de resistência", "correta": false },
     { "texto": "Infecção urinária fúngica (Candida)", "correta": false },
     { "texto": "Cistite intersticial", "correta": false },
-    { "texto": "Infecção por Klebsiella pneumoniae produtora de carbapenemase (CRE)", "correta": false }
+    { "texto": "Infecção urinária por Klebsiella pneumoniae produtora de carbapenemase (CRE)", "correta": false }
   ],
   "exames": [
     { "texto": "Urocultura com antibiograma completo", "custo": 12, "relevante": true, "resposta": "Crescimento de E. coli resistente à ceftriaxona, mas ainda sensível a carbapenêmico." },
@@ -63,8 +63,8 @@
     { "texto": "Urina tipo I", "custo": 8, "relevante": false, "resposta": "Piúria e nitrito positivo, compatível com infecção urinária, sem informação adicional sobre o mecanismo de resistência." }
   ],
   "condutas": [
-    { "texto": "Tratar com antibiótico ativo contra o organismo produtor de ESBL conforme o antibiograma, e reforçar medidas de controle de infecção (higiene de mãos, isolamento de contato)", "correta": true },
-    { "texto": "Repetir a mesma cefalosporina em dose mais alta", "correta": false },
+    { "texto": "Antibiótico ativo contra ESBL pelo antibiograma e isolamento de contato", "correta": true },
+    { "texto": "Repetir a mesma cefalosporina em dose mais alta e por um período mais prolongado", "correta": false },
     { "texto": "Aguardar sem iniciar antibiótico, esperando resolução espontânea", "correta": false },
     { "texto": "Iniciar antifúngico empírico", "correta": false }
   ],

@@ -58,8 +58,8 @@
     { "texto": "Sorologia/antígeno NS1 para dengue", "custo": 10, "relevante": false, "resposta": "Negativo." }
   ],
   "condutas": [
-    { "texto": "Iniciar antibiótico dirigido (ceftriaxona ou fluoroquinolona conforme sensibilidade), manter isolamento entérico e notificar o caso (doença de notificação compulsória)", "correta": true },
-    { "texto": "Tratar apenas com sintomáticos, aguardando resolução espontânea", "correta": false },
+    { "texto": "Antibiótico dirigido, isolamento entérico e notificação", "correta": true },
+    { "texto": "Hidratação e sintomáticos em casa, aguardando a resolução espontânea do quadro", "correta": false },
     { "texto": "Iniciar antimalárico empírico", "correta": false },
     { "texto": "Iniciar corticoide isolado, sem antibiótico", "correta": false }
   ],

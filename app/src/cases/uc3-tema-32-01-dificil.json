@@ -43,10 +43,10 @@
     { "texto": "Avaliação de sinais sistêmicos de sepse", "custo": 3, "relevante": false, "resposta": "Sem sinais de sepse, paciente estável clinicamente." }
   ],
   "hipoteses": [
-    { "texto": "Abscesso cutâneo por Staphylococcus aureus resistente à meticilina com resistência induzível à clindamicina", "correta": true },
+    { "texto": "Abscesso por Staphylococcus aureus MRSA com resistência induzível à clindamicina", "correta": true },
     { "texto": "Abscesso por Streptococcus pyogenes", "correta": false },
     { "texto": "Celulite não supurativa simples", "correta": false },
-    { "texto": "Foliculite por Pseudomonas aeruginosa (banheira de hidromassagem)", "correta": false },
+    { "texto": "Foliculite profunda por Pseudomonas aeruginosa após uso de banheira de hidromassagem contaminada", "correta": false },
     { "texto": "Furunculose por corpo estranho retido", "correta": false },
     { "texto": "Abscesso tuberculoso (frio)", "correta": false }
   ],
@@ -57,8 +57,8 @@
     { "texto": "Hemograma completo", "custo": 8, "relevante": false, "resposta": "Leucocitose leve, sem outras alterações relevantes." }
   ],
   "condutas": [
-    { "texto": "Drenar o abscesso e tratar com antibiótico ativo contra MRSA que não seja a clindamicina (por exemplo, sulfametoxazol-trimetoprima), já que o teste D foi positivo", "correta": true },
-    { "texto": "Tratar com clindamicina isolada, confiando apenas no resultado \"sensível\" do antibiograma padrão", "correta": false },
+    { "texto": "Drenar e usar antibiótico anti-MRSA que não seja clindamicina", "correta": true },
+    { "texto": "Drenar e tratar com clindamicina, já que o antibiograma padrão mostrou sensibilidade", "correta": false },
     { "texto": "Tratar com amoxicilina isolada", "correta": false },
     { "texto": "Apenas drenar o abscesso, sem qualquer antibiótico sistêmico, apesar da celulite associada", "correta": false }
   ],

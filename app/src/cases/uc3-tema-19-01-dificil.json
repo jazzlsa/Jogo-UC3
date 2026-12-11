@@ -51,7 +51,7 @@
   ],
   "hipoteses": [
     { "texto": "Bolha de enfisema gigante (não pneumotórax)", "correta": true },
-    { "texto": "Pneumotórax espontâneo secundário a DPOC", "correta": false },
+    { "texto": "Pneumotórax espontâneo secundário à doença pulmonar obstrutiva crônica", "correta": false },
     { "texto": "Cisto pulmonar congênito", "correta": false },
     { "texto": "Pneumatocele pós-infecciosa", "correta": false },
     { "texto": "Derrame pleural loculado", "correta": false },
@@ -64,8 +64,8 @@
     { "texto": "Espirometria", "custo": 10, "relevante": true, "resposta": "Padrão obstrutivo com VEF1/CVF reduzido, compatível com DPOC de base." }
   ],
   "condutas": [
-    { "texto": "Conduta conservadora com acompanhamento pneumológico, considerando bulhectomia eletiva se muito sintomática, sem drenagem torácica de urgência", "correta": true },
-    { "texto": "Drenagem torácica de urgência como se fosse pneumotórax", "correta": false },
+    { "texto": "Acompanhamento pneumológico e bulhectomia eletiva se muito sintomática", "correta": true },
+    { "texto": "Drenagem torácica em selo d'água de urgência, tratando a imagem como um pneumotórax volumoso", "correta": false },
     { "texto": "Toracocentese diagnóstica", "correta": false },
     { "texto": "Iniciar tratamento antituberculose empírico", "correta": false }
   ],

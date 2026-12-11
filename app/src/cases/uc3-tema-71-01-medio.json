@@ -59,9 +59,9 @@
     { "texto": "Cateterismo cardíaco com angiografia coronariana", "custo": 18, "relevante": true, "resposta": "Lesão obstrutiva significativa em artéria coronária, compatível com doença arterial coronariana crônica." }
   ],
   "condutas": [
-    { "texto": "Otimizar o tratamento medicamentoso anti-anginoso e dos fatores de risco, associado à avaliação de revascularização eletiva conforme o cateterismo", "correta": true },
+    { "texto": "Otimizar anti-anginosos e fatores de risco; avaliar revascularização", "correta": true },
     { "texto": "Tranquilizar e prescrever apenas ansiolítico, sem investigação cardíaca adicional", "correta": false },
-    { "texto": "Tratar como refluxo gastroesofágico com inibidor de bomba de prótons isolado", "correta": false },
+    { "texto": "Prescrever inibidor de bomba de prótons por oito semanas, tratando a dor como refluxo", "correta": false },
     { "texto": "Encaminhar direto para artroplastia de joelho, sem investigar a dor torácica", "correta": false }
   ],
   "explicacao": "A dor torácica desencadeada especificamente pelo esforço físico e aliviada pelo repouso, com irradiação para queixo e braço esquerdo, náusea e sudorese fria, ao longo de meses (não um evento único), é o padrão clássico de angina estável: um estreitamento coronariano que limita o fluxo sanguíneo apenas quando a demanda de oxigênio do coração aumenta. Os múltiplos fatores de risco (idade, hipertensão, tabagismo, dislipidemia, histórico pessoal de suspeita de infarto não investigada e histórico familiar importante) reforçam a suspeita. Troponina normal e ausência de alterações agudas no ECG de repouso afastam um infarto em curso, enquanto o teste de esforço positivo e a lesão obstrutiva no cateterismo confirmam a doença coronariana crônica subjacente. O caso ilustra um ponto importante: mulheres, especialmente idosas, tendem a ter apresentações mais atípicas e a terem seus sintomas atribuídos precocemente à ansiedade, o que atrasa o diagnóstico e o tratamento adequados."

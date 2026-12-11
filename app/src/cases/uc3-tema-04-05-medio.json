@@ -177,7 +177,7 @@
       "correta": false
     },
     {
-      "texto": "Início de antibioticoterapia empírica para pneumonia comunitária e medicação sintomática",
+      "texto": "Iniciar antibioticoterapia empírica para pneumonia comunitária, com sintomáticos, hidratação e reavaliação clínica em 48 a 72 horas",
       "correta": true
     },
     {
@@ -185,7 +185,7 @@
       "correta": false
     },
     {
-      "texto": "Apenas repouso e hidratação oral, sem antibiótico, aguardando resultado de cultura de escarro",
+      "texto": "Repouso, hidratação oral e sintomáticos em casa, aguardando o resultado da cultura de escarro para decidir sobre antibiótico",
       "correta": false
     }
   ],

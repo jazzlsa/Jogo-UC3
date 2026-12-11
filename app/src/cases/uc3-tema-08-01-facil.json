@@ -177,11 +177,11 @@
   ],
   "condutas": [
     {
-      "texto": "Encaminhar para imunologia pediátrica, profilaxia rigorosa de infecções e avaliação para transplante de células-tronco hematopoiéticas",
+      "texto": "Encaminhar à imunologia, prevenir infecções e avaliar transplante de medula",
       "correta": true
     },
     {
-      "texto": "Tranquilizar a família de que é só atraso normal na queda do coto e dar alta sem investigação",
+      "texto": "Tranquilizar a família, explicando que a queda tardia do coto é variação do normal, e dar alta sem investigação",
       "correta": false
     },
     {

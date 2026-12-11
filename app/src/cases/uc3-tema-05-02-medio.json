@@ -147,7 +147,7 @@
       "correta": false
     },
     {
-      "texto": "Crise convulsiva pós-traumática isolada",
+      "texto": "Crise convulsiva pós-traumática isolada, em período pós-ictal prolongado",
       "correta": false
     }
   ],
@@ -185,15 +185,15 @@
   ],
   "condutas": [
     {
-      "texto": "Craniotomia de urgência para drenagem do hematoma",
+      "texto": "Craniotomia de urgência para drenagem do hematoma e hemostasia do vaso lesado, com cuidados neurointensivos em seguida",
       "correta": true
     },
     {
-      "texto": "Observação clínica em leito comum, sem intervenção cirúrgica",
+      "texto": "Observação clínica em leito comum, com escala de Glasgow a cada seis horas e nova tomografia no dia seguinte",
       "correta": false
     },
     {
-      "texto": "Apenas manitol endovenoso e reavaliação em 12 horas",
+      "texto": "Manitol endovenoso em bolus repetidos e reavaliação neurológica em 12 horas antes de decidir sobre cirurgia",
       "correta": false
     },
     {

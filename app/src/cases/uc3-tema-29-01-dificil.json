@@ -64,8 +64,8 @@
     { "texto": "Teste rápido para estreptococo do grupo A", "custo": 8, "relevante": false, "resposta": "Negativo." }
   ],
   "condutas": [
-    { "texto": "Administrar antitoxina diftérica o quanto antes (mesmo antes da confirmação laboratorial completa), associar antibiótico (penicilina ou eritromicina), isolamento respiratório e monitorização cardíaca contínua", "correta": true },
-    { "texto": "Tratar apenas com antibiótico, sem antitoxina", "correta": false },
+    { "texto": "Antitoxina precoce, antibiótico, isolamento e monitor cardíaco", "correta": true },
+    { "texto": "Iniciar penicilina, aguardar a cultura confirmar o diagnóstico e só então avaliar antitoxina", "correta": false },
     { "texto": "Tratar apenas com corticoide, sem antibiótico ou antitoxina", "correta": false },
     { "texto": "Indicar drenagem cirúrgica da placa, como se fosse um abscesso", "correta": false }
   ],

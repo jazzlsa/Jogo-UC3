@@ -130,7 +130,7 @@
       "correta": false
     },
     {
-      "texto": "Aneurisma de aorta abdominal roto",
+      "texto": "Aneurisma de aorta abdominal roto com hematoma retroperitoneal à esquerda",
       "correta": false
     }
   ],
@@ -162,7 +162,7 @@
   ],
   "condutas": [
     {
-      "texto": "Analgesia otimizada (AINEs e opioides se necessário), hidratação e terapia expulsiva médica (tansulosina) com seguimento ambulatorial",
+      "texto": "Analgesia otimizada (AINE e, se preciso, opioide), hidratação, tansulosina para expulsão do cálculo e seguimento ambulatorial com imagem de controle",
       "correta": true
     },
     {
@@ -170,7 +170,7 @@
       "correta": false
     },
     {
-      "texto": "Antibioticoterapia venosa de largo espectro, internação hospitalar e hidratação vigorosa até a eliminação do cálculo",
+      "texto": "Internação hospitalar, antibioticoterapia venosa de largo espectro e hidratação vigorosa com diurético até a eliminação espontânea do cálculo",
       "correta": false
     },
     {

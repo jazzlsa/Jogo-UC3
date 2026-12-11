@@ -145,7 +145,7 @@
       "correta": false
     },
     {
-      "texto": "Refluxo gastroesofágico com dor torácica atípica",
+      "texto": "Refluxo gastroesofágico com espasmo esofágico e dor torácica atípica",
       "correta": false
     }
   ],
@@ -181,11 +181,11 @@
       "correta": true
     },
     {
-      "texto": "Observação clínica com reavaliação da troponina em 6 horas antes de decidir conduta",
+      "texto": "Observação em leito monitorizado com nova dosagem de troponina em 6 horas antes de decidir sobre reperfusão",
       "correta": false
     },
     {
-      "texto": "Apenas analgesia e alta com encaminhamento ambulatorial ao cardiologista",
+      "texto": "Analgesia, repouso e alta com encaminhamento prioritário para o ambulatório de cardiologia em uma semana",
       "correta": false
     },
     {

@@ -56,8 +56,8 @@
     { "texto": "Eletrocardiograma", "custo": 8, "relevante": false, "resposta": "Ritmo sinusal, sem sinais de arritmia embolizante." }
   ],
   "condutas": [
-    { "texto": "Ativar protocolo de AVC agudo, avaliar elegibilidade para terapia de reperfusão e internar em unidade especializada", "correta": true },
-    { "texto": "Prescrever antivertiginoso e liberar para casa com retorno ambulatorial", "correta": false },
+    { "texto": "Protocolo de AVC: avaliar reperfusão e internar em unidade especializada", "correta": true },
+    { "texto": "Prescrever antivertiginoso e antiemético, observar por algumas horas e liberar com retorno ambulatorial", "correta": false },
     { "texto": "Solicitar apenas tomografia de crânio e, por estar normal, encerrar a investigação", "correta": false },
     { "texto": "Apenas anticoagulação plena empírica antes de qualquer exame de imagem", "correta": false }
   ],

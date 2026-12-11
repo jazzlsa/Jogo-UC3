@@ -60,8 +60,8 @@
     { "texto": "Ressonância magnética de medula espinhal", "custo": 16, "relevante": true, "resposta": "Alteração de sinal unilateral no corno anterior da medula, correspondente aos neurônios motores inferiores acometidos." }
   ],
   "condutas": [
-    { "texto": "Suporte respiratório se necessário, fisioterapia motora precoce, notificação compulsória imediata e reforço de vacinação da comunidade com busca ativa de contatos", "correta": true },
-    { "texto": "Iniciar imunoglobulina intravenosa ou plasmaférese, como no tratamento de Guillain-Barré", "correta": false },
+    { "texto": "Suporte, fisioterapia, notificar e vacinar a comunidade", "correta": true },
+    { "texto": "Iniciar imunoglobulina intravenosa ou plasmaférese, como na síndrome de Guillain-Barré", "correta": false },
     { "texto": "Administrar antitoxina botulínica", "correta": false },
     { "texto": "Apenas fisioterapia, sem notificação compulsória", "correta": false }
   ],

@@ -177,7 +177,7 @@
   ],
   "condutas": [
     {
-      "texto": "Orientação de mudança de estilo de vida (dieta, atividade física, redução do álcool) e reavaliação em alguns meses",
+      "texto": "Mudança de estilo de vida (dieta, exercício, menos álcool) e reavaliação",
       "correta": true
     },
     {
@@ -189,7 +189,7 @@
       "correta": false
     },
     {
-      "texto": "Iniciar corticoide sistêmico para reduzir a inflamação hepática",
+      "texto": "Iniciar corticoide sistêmico em esquema de desmame para reduzir a inflamação hepática e repetir as enzimas",
       "correta": false
     }
   ],

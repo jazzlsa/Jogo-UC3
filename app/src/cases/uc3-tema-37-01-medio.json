@@ -165,11 +165,11 @@
   ],
   "condutas": [
     {
-      "texto": "Tratamento conservador com antibioticoterapia e observação clínica, programando apendicectomia de intervalo (eletiva) semanas depois",
+      "texto": "Antibiótico, observação e apendicectomia eletiva semanas depois",
       "correta": true
     },
     {
-      "texto": "Apendicectomia de urgência imediata, mesmo com a massa já formada",
+      "texto": "Apendicectomia de urgência por via aberta nas próximas horas, mesmo com a massa já formada",
       "correta": false
     },
     {
