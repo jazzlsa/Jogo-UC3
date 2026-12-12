@@ -229,6 +229,52 @@ function orcamentoPI(caso) {
   return Math.min(total, Math.max(Math.round(total * FRACAO_PI), relevantes + FOLGA_PI + Math.round(relevantes * FOLGA_PROPORCIONAL)));
 }
 
+/* ---------------- Tempo de consulta ----------------
+   No mapa e no desafio, cada caso tem 15 minutos de relógio (o parâmetro de
+   agenda do SUS), que correm 3x mais rápido: 5 minutos de verdade. A hora de
+   início fica salva, então sair ou recarregar a página não zera o relógio. */
+const CONSULTA_SEG = 15 * 60;
+const RELOGIO_VELOCIDADE = 3;
+const RELOGIOS_KEY = "uc3-relogios";
+
+function ligarRelogio() {
+  const chave = chaveAndamento(state.arquivo, state.modoAvaliacao);
+  const relogios = lerJSONLocal(RELOGIOS_KEY, {});
+  if (!relogios[chave]) { relogios[chave] = Date.now(); gravarJSONLocal(RELOGIOS_KEY, relogios); }
+  state.cronometrado = true;
+  state.relogioInicio = relogios[chave];
+}
+
+// Sem argumento de modo apaga só o caso; com prefixo, apaga a avaliação inteira.
+function desligarRelogios(prefixo) {
+  const relogios = lerJSONLocal(RELOGIOS_KEY, {});
+  Object.keys(relogios).filter(k => k.startsWith(prefixo)).forEach(k => delete relogios[k]);
+  gravarJSONLocal(RELOGIOS_KEY, relogios);
+}
+
+const segundosRestantes = () => Math.max(0, CONSULTA_SEG - (Date.now() - state.relogioInicio) / 1000 * RELOGIO_VELOCIDADE);
+function textoRelogio() {
+  const s = Math.ceil(segundosRestantes());
+  return `${String(Math.floor(s / 60)).padStart(2, "0")}:${String(s % 60).padStart(2, "0")}`;
+}
+
+setInterval(() => {
+  if (state.screen !== "game" || !state.cronometrado || STAGES[state.stageIdx] === "resultado") return;
+  if (segundosRestantes() <= 0) {
+    state.tempoEsgotado = true;
+    state.dicaAberta = false;
+    state.stageIdx = STAGES.indexOf("resultado");
+    if (typeof calar === "function") calar();
+    render();
+    return;
+  }
+  const el = document.querySelector("[data-relogio]");
+  if (el) {
+    el.textContent = textoRelogio();
+    el.parentElement.classList.toggle("acabando", segundosRestantes() <= 180);
+  }
+}, 200);
+
 function salvarProgresso() {
   if (avaliacaoAtual && !avaliacaoAtual.salvo) gravarJSONLocal(AVALIACAO_KEY, avaliacaoAtual);
   else { try { localStorage.removeItem(AVALIACAO_KEY); } catch (e) { /* best-effort */ } }
@@ -246,6 +292,7 @@ async function selecionarCaso(arquivo, modoAvaliacao) {
   if (salvo && salvo.versao === VERSAO_JOGO) {
     state = { ...salvo, inicio: Date.now() - salvo.decorrido };
     ultimaEtapaRolada = null;
+    if (veioDoMapa || modoAvaliacao || state.cronometrado) ligarRelogio();
     render();
     return;
   }
@@ -287,6 +334,7 @@ function novoJogo(caso, modoAvaliacao, arquivo) {
     inicio: Date.now(),
     registrado: false,
   };
+  if (veioDoMapa || modoAvaliacao) ligarRelogio();
   render();
 }
 
@@ -327,6 +375,7 @@ function casesFiltrados() {
 }
 
 function iniciarDesafio(tamanho) {
+  desligarRelogios("desafio:");
   const pool = casesFiltrados();
   const escolhidos = embaralhar(pool).slice(0, Math.min(tamanho, pool.length));
   avaliacaoAtual = { tipo: "desafio", arquivos: escolhidos.map(c => c.arquivo), indice: 0, somaTotais: 0, acertos: 0, salvo: false };
@@ -334,6 +383,7 @@ function iniciarDesafio(tamanho) {
 }
 
 function iniciarRecuperacao(notaOriginal) {
+  desligarRelogios("recuperacao:");
   const dificeis = embaralhar(casesIndex.filter(c => c.dificuldade === "dificil"));
   const resto = embaralhar(casesIndex.filter(c => c.dificuldade !== "dificil"));
   const escolhidos = [...dificeis, ...resto].slice(0, Math.min(RECUPERACAO_TAMANHO, casesIndex.length));
@@ -408,6 +458,7 @@ function hudHTML(stage) {
         <span class="pi-text ${low ? "low" : ""}">${state.pi}/${state.caso.pi_inicial}</span>
       </div>`}
     </div>
+    ${state.cronometrado && stage !== "resultado" ? `<div class="relogio ${segundosRestantes() <= 180 ? "acabando" : ""}" title="15 minutos de consulta, em relógio acelerado">Tempo de consulta <strong data-relogio>${textoRelogio()}</strong></div>` : ""}
     <div class="hud-fase">Etapa ${faseNum}/6</div>
   </div>`;
 }
@@ -954,6 +1005,7 @@ function comoJogarHTML() {
     ${secao("O atendimento", `<ol class="como-etapas"><li>Anamnese</li><li>Exame físico</li><li>Hipóteses</li><li>Exames complementares</li><li>Diagnóstico</li><li>Conduta</li></ol>
       <p>Dá para voltar e reler o que já descobriu. As hipóteses travam quando você avança para os exames. A barra de pontos de investigação é um orçamento: cada pergunta, manobra ou exame consome uma parte, e ela <strong>não vira nota</strong>.</p>
       <p>Quando travar, peça uma dica ao professor Burns. Dá para ligar e desligar o som.</p>`)}
+    ${secao("O relógio", `<p>No mapa e no desafio, cada caso tem <strong>15 minutos de consulta</strong>, o tempo que o SUS usa para marcar a agenda. O relógio corre 3 vezes mais rápido, então são 5 minutos de verdade, e continua contando se você sair. Jogando por casos, não há relógio.</p>`)}
     ${secao("A nota", `<table class="result-table">
         <tr><td>Hipótese certa entre as três escolhidas</td><td>+${PONTOS_HIPOTESE_LISTADA}</td></tr>
         <tr><td>Hipótese certa em 1º lugar</td><td>+${PONTOS_HIPOTESE_PRIMEIRO_LUGAR}</td></tr>
@@ -1342,6 +1394,7 @@ function renderResultado() {
     feitos[state.arquivo] = { acertou: diagCerto && !!condutaCerta, nota: +notaDoTotal(total).toFixed(1), tentativas: tentativa };
     gravarJSONLocal(FEITOS_KEY, feitos);
     state.registrado = true;
+    desligarRelogios(chaveAndamento(state.arquivo, state.modoAvaliacao));
     enviarCasoPlacar(state.arquivo, caso);
     if (veioDoMapa && !state.modoAvaliacao) state.avisoFase = registrarNotaFase(state.arquivo, +notaDoTotal(total).toFixed(1));
     registrarPesquisa({
@@ -1367,12 +1420,14 @@ function renderResultado() {
       nota: +notaDoTotal(total).toFixed(2),
       dicasUsadas: state.dicasReveladas,
       piRestante: state.pi,
+      tempoEsgotado: !!state.tempoEsgotado,
     });
   }
 
   return `
     <p class="stage-kicker">Resultado</p>
     <h1 class="stage-title">${diagCerto ? "Diagnóstico correto" : "Não foi dessa vez"}</h1>
+    ${state.tempoEsgotado ? `<p class="stage-hint"><strong>O tempo de consulta acabou.</strong> A nota considera o que você fez até ali.</p>` : ""}
     <p class="stage-hint">O diagnóstico era <strong>${caso.hipoteses[diagCorretoIdx].texto}</strong>.</p>
     <p style="font-family:'IBM Plex Sans',sans-serif;font-size:14.5px;color:var(--ink-muted)">${caso.explicacao}</p>
     ${caso.materia_relacionada ? `<div class="materia-panel"><p class="materia-panel-title">Relação com a matéria</p><p>${caso.materia_relacionada}</p></div>` : ""}
