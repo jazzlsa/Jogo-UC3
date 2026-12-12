@@ -387,3 +387,11 @@ footer.note { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--b
 .report-card { max-height: 100%; overflow: auto; }
 .report-status { min-height: 1.2em; margin: 8px 0; font-size: 14px; }
 .report-actions { display: flex; gap: 8px; justify-content: flex-end; }
+
+/* Conta */
+.home-conta { display: block; width: calc(100% - 32px); margin: 8px 16px 16px; padding: 10px; background: none; border: 2px dashed #b9c6d8; border-radius: 12px; color: #17325c; font: 14px "IBM Plex Sans", sans-serif; cursor: pointer; }
+.conta-form { display: flex; flex-direction: column; gap: 12px; max-width: 340px; margin-bottom: 12px; }
+.conta-form label { display: flex; flex-direction: column; gap: 4px; font-size: 13px; font-weight: 600; }
+.conta-form input { font-size: 16px; padding: 10px; border: 1px solid #b9c6d8; border-radius: 8px; }
+.conta-msg { color: #b9482f; font-weight: 600; font-size: 14px; }
+.conta-codigo { font: 600 22px "IBM Plex Mono", monospace; letter-spacing: 1px; background: #fff3c4; color: #17325c; padding: 16px; border-radius: 12px; text-align: center; user-select: all; }

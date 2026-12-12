@@ -96,6 +96,7 @@ async function boot() {
   avaliacaoAtual = lerJSONLocal(AVALIACAO_KEY, null);
   render();
   enviarFilaPesquisa();
+  contaIniciar();
 }
 
 function lerJSONLocal(chave, padrao) {
@@ -565,6 +566,21 @@ function desenhar() {
     return;
   }
 
+  if (state.screen === "conta") {
+    ultimaEtapaRolada = null;
+    app.innerHTML = `
+      <div class="game-window">
+        <div class="window-bar"><span class="window-title">Grand Round UC3 · Minha conta</span></div>
+        <div class="scene">
+          <div class="actions menu-topo"><button class="btn ghost" data-voltar-home>← Voltar</button></div>
+          ${contaHTML()}
+        </div>
+      </div>`;
+    app.querySelector("[data-voltar-home]").addEventListener("click", voltarHome);
+    wireConta();
+    return;
+  }
+
   if (state.screen === "como") {
     ultimaEtapaRolada = null;
     app.innerHTML = `
@@ -703,6 +719,7 @@ function renderHome() {
         <button class="roxo" data-ir-ranking>Ranking</button>
         <button class="verde" data-ir-pesquisa>Pesquisa${codigoPesquisa() ? ` · ${codigoPesquisa()}` : ""}</button>
       </nav>
+      ${contaLinkHTML()}
     </div>`;
 }
 
@@ -735,6 +752,8 @@ function desenharCapa() {
 
 function wireHome() {
   desenharCapa();
+  const conta = document.querySelector("[data-ir-conta]");
+  if (conta) conta.addEventListener("click", () => { state = { screen: "conta" }; render(); });
   const jogar = document.querySelector("[data-ir-jogar]");
   if (jogar) jogar.addEventListener("click", () => { state.screen = "menu"; render(); });
   const mapa = document.querySelector("[data-ir-mapa]");
@@ -1006,6 +1025,7 @@ function comoJogarHTML() {
       <p>Dá para voltar e reler o que já descobriu. As hipóteses travam quando você avança para os exames. A barra de pontos de investigação é um orçamento: cada pergunta, manobra ou exame consome uma parte, e ela <strong>não vira nota</strong>.</p>
       <p>Quando travar, peça uma dica ao professor Burns. Dá para ligar e desligar o som.</p>`)}
     ${secao("O relógio", `<p>No mapa e no desafio, cada caso tem <strong>15 minutos de consulta</strong>, o tempo que o SUS usa para marcar a agenda. O relógio corre 3 vezes mais rápido, então são 5 minutos de verdade, e continua contando se você sair. Jogando por casos, não há relógio.</p>`)}
+    ${secao("Sua conta", `<p>Crie uma conta só com apelido e senha, na tela inicial, para continuar de onde parou em qualquer aparelho. Sem conta, o progresso fica apenas neste navegador.</p>`)}
     ${secao("A nota", `<table class="result-table">
         <tr><td>Hipótese certa entre as três escolhidas</td><td>+${PONTOS_HIPOTESE_LISTADA}</td></tr>
         <tr><td>Hipótese certa em 1º lugar</td><td>+${PONTOS_HIPOTESE_PRIMEIRO_LUGAR}</td></tr>
