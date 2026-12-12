@@ -133,11 +133,11 @@
   ],
   "hipoteses": [
     {
-      "texto": "Síndrome de Chilaiditi (Pseudopneumoperitônio)",
+      "texto": "Síndrome de Chilaiditi",
       "correta": false
     },
     {
-      "texto": "Úlcera péptica perfurada (Pneumoperitônio)",
+      "texto": "Úlcera péptica perfurada",
       "correta": true
     },
     {
@@ -201,7 +201,7 @@
       "correta": false
     },
     {
-      "texto": "Laparotomia exploradora com rafia da úlcera e patch de omento",
+      "texto": "Laparotomia com rafia da úlcera",
       "correta": true
     },
     {

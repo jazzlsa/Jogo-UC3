@@ -135,7 +135,7 @@
   ],
   "hipoteses": [
     {
-      "texto": "Esporotricose linfocutânea (Sporothrix spp.)",
+      "texto": "Esporotricose linfocutânea",
       "correta": true
     },
     {
@@ -151,7 +151,7 @@
       "correta": false
     },
     {
-      "texto": "Piodermite bacteriana (erisipela/impetigo)",
+      "texto": "Piodermite bacteriana",
       "correta": false
     },
     {

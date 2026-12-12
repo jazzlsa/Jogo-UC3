@@ -576,7 +576,7 @@ function desenhar() {
     <div class="game-window">
       <div class="window-bar">
         <span class="window-dots"><i></i><i></i><i></i></span>
-        <span class="window-title">🩺 Grand Round UC3 · ${state.caso.tema}</span>
+        <span class="window-title">🩺 Grand Round UC3${stage === "resultado" ? " · " + state.caso.tema : ""}</span>
         ${typeof falar === "function" ? `<button class="hint-btn" data-som style="margin:0 0 0 auto;flex:none">${vozLigada() ? "🔊 Som" : "🔇 Mudo"}</button>` : ""}
       </div>
       ${hudHTML(stage)}
@@ -965,7 +965,7 @@ function renderListaAgrupada(tab) {
       <p class="group-title">${k}</p>
       <ul class="case-list">${grupos[k].map(c => `
         <li><button class="case-card" data-caso="${c.arquivo}">
-          <span class="tema">${c.tema}</span>
+          <span class="tema">${c.tema.startsWith("Caso extra") ? "Caso extra · " + c.area : c.tema}</span>
           <span class="meta">Dificuldade: ${c.dificuldade}${feitos[c.arquivo] ? ` · ${feitos[c.arquivo].acertou ? "✓ acertou" : "✗ revisar"} (${feitos[c.arquivo].nota.toFixed(1)})` : ""}</span>
         </button></li>
       `).join("")}</ul>

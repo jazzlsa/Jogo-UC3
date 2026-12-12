@@ -125,11 +125,11 @@
   ],
   "hipoteses": [
     {
-      "texto": "Sepse fulminante pós-esplenectomia (OPSI)",
+      "texto": "Sepse fulminante pós-esplenectomia",
       "correta": true
     },
     {
-      "texto": "Meningococcemia fulminante em paciente previamente hígido, com baço íntegro",
+      "texto": "Meningococcemia fulminante",
       "correta": false
     },
     {
@@ -141,7 +141,7 @@
       "correta": false
     },
     {
-      "texto": "Púrpura trombocitopênica trombótica (PTT)",
+      "texto": "Púrpura trombocitopênica trombótica",
       "correta": false
     }
   ],

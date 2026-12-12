@@ -135,11 +135,11 @@
   ],
   "hipoteses": [
     {
-      "texto": "Sarcoma de Kaposi (HHV-8) associado a AIDS avançada",
+      "texto": "Sarcoma de Kaposi",
       "correta": true
     },
     {
-      "texto": "Angiomatose bacilar disseminada por Bartonella henselae ou Bartonella quintana",
+      "texto": "Angiomatose bacilar",
       "correta": false
     },
     {

@@ -131,7 +131,7 @@
   ],
   "hipoteses": [
     {
-      "texto": "Angina estável por doença arterial coronariana crônica",
+      "texto": "Angina estável",
       "correta": true
     },
     {
@@ -147,7 +147,7 @@
       "correta": false
     },
     {
-      "texto": "Síndrome coronariana aguda em curso (infarto agudo)",
+      "texto": "Síndrome coronariana aguda",
       "correta": false
     },
     {

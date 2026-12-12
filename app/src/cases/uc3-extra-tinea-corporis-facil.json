@@ -125,15 +125,15 @@
   ],
   "hipoteses": [
     {
-      "texto": "Tinha do corpo (dermatofitose)",
+      "texto": "Tinha do corpo",
       "correta": true
     },
     {
-      "texto": "Pitiríase versicolor causada por Malassezia",
+      "texto": "Pitiríase versicolor",
       "correta": false
     },
     {
-      "texto": "Hanseníase tuberculoide com mancha hipocrômica",
+      "texto": "Hanseníase tuberculoide",
       "correta": false
     },
     {

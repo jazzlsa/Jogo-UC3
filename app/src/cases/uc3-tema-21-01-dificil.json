@@ -125,7 +125,7 @@
   ],
   "hipoteses": [
     {
-      "texto": "Diabetes autoimune latente do adulto (LADA)",
+      "texto": "Diabetes autoimune latente do adulto",
       "correta": true
     },
     {
@@ -137,7 +137,7 @@
       "correta": false
     },
     {
-      "texto": "Diabetes tipo MODY (diabetes monogênico de início na maturidade)",
+      "texto": "Diabetes tipo MODY",
       "correta": false
     },
     {

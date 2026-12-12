@@ -133,7 +133,7 @@
   ],
   "hipoteses": [
     {
-      "texto": "Esôfago de Barrett (metaplasia intestinal)",
+      "texto": "Esôfago de Barrett",
       "correta": true
     },
     {
@@ -149,7 +149,7 @@
       "correta": false
     },
     {
-      "texto": "Hérnia de hiato por deslizamento sem metaplasia",
+      "texto": "Hérnia de hiato por deslizamento",
       "correta": false
     }
   ],

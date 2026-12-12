@@ -117,11 +117,11 @@
   ],
   "hipoteses": [
     {
-      "texto": "Sarcoidose (granuloma não caseoso)",
+      "texto": "Sarcoidose",
       "correta": true
     },
     {
-      "texto": "Tuberculose (granuloma caseoso)",
+      "texto": "Tuberculose",
       "correta": false
     },
     {
@@ -129,7 +129,7 @@
       "correta": false
     },
     {
-      "texto": "Beriliose (reação granulomatosa a corpo estranho ocupacional)",
+      "texto": "Beriliose",
       "correta": false
     },
     {

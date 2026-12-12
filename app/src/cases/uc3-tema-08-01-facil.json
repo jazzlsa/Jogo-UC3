@@ -135,11 +135,11 @@
   ],
   "hipoteses": [
     {
-      "texto": "Deficiência de adesão leucocitária (LAD)",
+      "texto": "Deficiência de adesão leucocitária",
       "correta": true
     },
     {
-      "texto": "Onfalite bacteriana simples em recém-nascido saudável",
+      "texto": "Onfalite bacteriana simples",
       "correta": false
     },
     {
@@ -147,7 +147,7 @@
       "correta": false
     },
     {
-      "texto": "Imunodeficiência combinada grave (SCID)",
+      "texto": "Imunodeficiência combinada grave",
       "correta": false
     },
     {
