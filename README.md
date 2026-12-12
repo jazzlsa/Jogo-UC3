@@ -13,8 +13,7 @@ direito a prova de recuperação) registrada no ranking.
 🎮 **Jogue agora, no navegador, sem instalar nada:**
 [grand-round-uc3.pages.dev](https://grand-round-uc3.pages.dev/) (versão
 oficial, com o modo pesquisa; publicada com `cd app && npx wrangler pages deploy`).
-A versão antiga continua em [jazzlsa.github.io/Jogo-UC3](https://jazzlsa.github.io/Jogo-UC3/),
-congelada (o workflow `pages.yml` agora só roda manualmente).
+Este é o único endereço do jogo na web.
 
 ## Estrutura do repo
 
@@ -27,8 +26,6 @@ congelada (o workflow `pages.yml` agora só roda manualmente).
   máquina de quem está criando conteúdo — nunca entra no jogo empacotado.
 - `.github/workflows/build-release.yml` — builda os três instaladores e
   publica numa GitHub Release.
-- `.github/workflows/pages.yml` — publica `app/src/` no GitHub Pages, só
-  quando disparado manualmente (a versão de lá está congelada).
 
 ## Jogar em desenvolvimento
 
@@ -105,8 +102,7 @@ Nenhum nome, e-mail ou nº USP é coletado.
 
 ### Publicar no Cloudflare Pages (jogo + servidor da pesquisa)
 
-O GitHub Pages só serve arquivos estáticos, por isso não consegue receber os
-registros. No Cloudflare Pages, o mesmo `app/src/` é publicado junto com as
+No Cloudflare Pages, o mesmo `app/src/` é publicado junto com as
 Functions. Uma vez só:
 
 ```
