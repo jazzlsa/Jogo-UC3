@@ -563,7 +563,7 @@ function desenharMapa() {
     PREDIOS.filter(p => p.porta && p.zona === lugar).forEach(p => {
       const n = pendentes.filter(c => LUGARES[localDoCaso(c)].porta === p.porta).length;
       if (!n) return;
-      const bx = (p.x + p.w) * TILE - 6, by = p.y * TILE - PREDIO_3D[p.porta].alto + 14;
+      const bx = (p.x + p.w) * TILE + 4, by = (p.y + p.h) * TILE - PREDIO_3D[p.porta].alto - (p.porta === "F" ? 84 : 26);
       bola(g, "#fff", bx, by, 13); bola(g, "#c8453b", bx, by, 11);
       g.fillStyle = "#fff"; g.font = "bold 14px sans-serif"; g.textAlign = "center"; g.fillText(n, bx, by + 5);
     });
@@ -870,33 +870,64 @@ const PREDIO_3D = {
   U: { nome: "HU · USP", alto: 26, parede: "#e9e4d6", lado: "#bdb6a4", telhado: "#b9654a", placa: "#8f3f2a", janelas: "grade" },
 };
 
+/* Silhueta de cada prédio: blocos [início, largura, altura, avanço], em fração
+   da largura e da altura e em pixels pra frente. */
+const PLANTAS = {
+  H: [[.2, .6, 1, 0], [0, .22, .82, 8], [.78, .22, .82, 8]],   // corpo alto e duas alas que avançam
+  U: [[0, 1, .8, 0], [.06, .2, 1, 6], [.74, .2, 1, 6]],
+  C: [[0, .5, .78, 0], [.4, .6, 1, 6]],                         // dois blocos desencontrados
+  E: [[0, 1, .24, 10], [.14, .72, 1, 0]],                       // torre sobre um embasamento
+  T: [[0, .68, 1, 0], [.62, .38, .68, 8]],
+  R: [[0, .55, 1, 0], [.5, .5, .72, 8]],
+  I: [[0, 1, .82, 0], [.3, .4, 1, 8]],
+};
+const TELHA = "#a75f45";
+
 function predio25D(g, p) {
-  const e = p.porta ? PREDIO_3D[p.porta] : p.estilo, T = TILE, funda = 12;
+  const e = p.porta ? PREDIO_3D[p.porta] : p.estilo, T = TILE;
   if (e.tipo) return areaVerde(g, p, e);
-  const x = p.x * T + 4, larg = p.w * T - 8 - funda;
-  const base = (p.y + p.h) * T - 2, frente = base - e.alto, topo = p.y * T - e.alto + funda;
-  const poli = (cor, pontos) => { g.fillStyle = cor; g.beginPath(); pontos.forEach(([a, b], i) => i ? g.lineTo(a, b) : g.moveTo(a, b)); g.closePath(); g.fill(); g.strokeStyle = "rgba(60,50,40,.5)"; g.lineWidth = 1; g.stroke(); };
-  poli("rgba(0,0,0,.16)", [[x + 10, base + 7], [x + larg + 22, base + 7], [x + larg + 22, frente + 16], [x + 10, frente + 16]]);
-  poli(e.lado, [[x + larg, base], [x + larg + funda, base - funda], [x + larg + funda, topo - funda], [x + larg, topo]]);
-  poli(e.telhado, [[x, topo], [x + funda, topo - funda], [x + larg + funda, topo - funda], [x + larg, topo], [x + larg, frente], [x, frente]]);
-  poli(e.parede, [[x, frente], [x + larg, frente], [x + larg, base], [x, base]]);
-  if (e.torre) fachadaMedicina(g, x, larg, base, frente, poli);
-  else if (p.porta) fachada(g, p, e, { x, larg, base, frente, topo, funda, poli });
-  else janelas(g, e, x, larg, base, frente);
-  if (p.porta && !p.cima && !e.torre) { // entrada só aparece em quem está de frente
-    const px = (p.dx + .5) * T;
-    pintar(g, "#3f5563", px - 11, base - 22, 22, 22); pintar(g, "#a9d3e6", px - 9, base - 20, 8, 20); pintar(g, "#a9d3e6", px + 1, base - 20, 8, 20);
-    pintar(g, e.placa, px - 20, base - 29, 40, 7);
+  // Na Dr. Arnaldo se olha ladeira abaixo: o que está longe (e mais baixo) fica menor.
+  const k = p.zona === "pinheiros" ? Math.max(.84, 1 - (13 - p.y) * .015) : 1;
+  const funda = Math.round(14 * k), alto = Math.round(e.alto * k * (e.torre ? 1 : 1.25)), aperto = (1 - k) * 14;
+  const x = p.x * T + 4 + aperto, larg = p.w * T - 8 - funda - 2 * aperto;
+  const base = (p.y + p.h) * T - 2;
+  const poli = (cor, pontos) => { g.fillStyle = cor; g.beginPath(); pontos.forEach(([a, b], i) => i ? g.lineTo(a, b) : g.moveTo(a, b)); g.closePath(); g.fill(); g.strokeStyle = "rgba(60,50,40,.45)"; g.lineWidth = 1; g.stroke(); };
+  if (e.torre) { // a Medicina é o marco da avenida: um pouco maior que o terreno
+    g.save(); g.translate(x + (larg + funda) / 2, base); g.scale(1.1, 1.1); g.translate(-x - (larg + funda) / 2, -base);
+    fachadaMedicina(g, x, larg + funda, base, poli);
+    return g.restore();
   }
-  if (e.torre) return;
+  g.fillStyle = "rgba(0,0,0,.16)"; g.beginPath(); g.ellipse(x + larg / 2 + 14, base + 1, larg / 2 + 14, 10, 0, 0, Math.PI * 2); g.fill();
+  const telha = e.telhado === TELHA && !p.porta || p.porta === "Q";
+  (PLANTAS[p.porta] || [[0, 1, 1, 0]]).forEach(([a, w, h, avanca]) => {
+    const bx = x + a * larg, bw = w * larg, bb = base + (avanca ? Math.min(avanca, 8) - 8 : -8), bf = bb - alto * h;
+    const fundo = Math.max(funda, Math.min(p.h * T * .6, 34) * k);
+    poli(e.lado, [[bx + bw, bb], [bx + bw + funda, bb - funda], [bx + bw + funda, bf - funda], [bx + bw, bf]]);
+    if (telha) { // telhado de quatro águas
+      poli(e.telhado, [[bx - 3, bf], [bx + bw * .2, bf - fundo], [bx + bw * .8, bf - fundo], [bx + bw + 3, bf]]);
+      poli("#8d4c36", [[bx + bw + 3, bf], [bx + bw * .8, bf - fundo], [bx + bw + funda, bf - funda]]);
+    } else { // laje com platibanda
+      poli(e.telhado, [[bx, bf], [bx + funda, bf - funda], [bx + bw + funda, bf - funda], [bx + bw, bf]]);
+      poli("rgba(0,0,0,.1)", [[bx + 7, bf - 3], [bx + funda + 2, bf - funda + 3], [bx + bw + funda - 7, bf - funda + 3], [bx + bw - 3, bf - 3]]);
+    }
+    poli(e.parede, [[bx, bf], [bx + bw, bf], [bx + bw, bb], [bx, bb]]);
+    const m = { x: bx, larg: bw, base: bb, frente: bf, topo: bf, funda, poli };
+    if (p.porta) fachada(g, p, e, m); else janelas(g, e, bx, bw, bb, bf);
+    const sombra = g.createLinearGradient(bx, 0, bx + bw, 0); // dá volume: um lado mais claro
+    sombra.addColorStop(0, "rgba(255,255,255,.16)"); sombra.addColorStop(1, "rgba(0,0,0,.14)");
+    g.fillStyle = sombra; g.fillRect(bx, bf, bw, bb - bf);
+  });
+  if (p.porta && !p.cima) { // entrada só aparece em quem está de frente
+    const px = (p.dx + .5) * T, pb = base - 2;
+    pintar(g, "#3f5563", px - 11, pb - 20, 22, 20); pintar(g, "#a9d3e6", px - 9, pb - 18, 8, 18); pintar(g, "#a9d3e6", px + 1, pb - 18, 8, 18);
+    pintar(g, e.placa, px - 19, pb - 26, 38, 6);
+  }
   g.font = "bold " + (p.porta ? 12 : 10) + "px sans-serif"; g.textAlign = "center";
-  const cx = x + larg / 2 + funda / 2, cy = (topo + frente) / 2, lw = g.measureText(e.nome).width + 12;
+  const cx = x + larg / 2 + funda / 2, cy = base - 8 - alto - funda / 2 - 2, lw = g.measureText(e.nome).width + 12;
   caixa(g, cx - lw / 2, cy - 9, lw, 18, 4, e.placa);
   g.fillStyle = "#fff"; g.fillText(e.nome, cx, cy + 4);
 }
 
-/* A Medicina de frente, como se vê da Dr. Arnaldo: corpo creme, pavilhão
-   central com frontão, janelas em arco, colunas e escadaria. */
 function janelas(g, e, x, larg, base, frente) {
   const vidro = "#5d86a0", cols = Math.max(3, Math.floor((larg - 8) / 20)), passo = (larg - 8) / cols;
   for (let y = frente + 6; y + 10 < base - 4; y += 15) {
@@ -953,20 +984,54 @@ function fachada(g, p, e, m) {
   }
 }
 
-function fachadaMedicina(g, x, larg, base, frente, poli) {
-  const cx = x + larg / 2, alto = base - frente, vidro = "#4f7590";
-  const arco = (ax, ay, w, h) => { bola(g, "#fff", ax, ay, w / 2 + 1.5); pintar(g, "#fff", ax - w / 2 - 1.5, ay, w + 3, h + 1.5); bola(g, vidro, ax, ay, w / 2); pintar(g, vidro, ax - w / 2, ay, w, h); };
-  pintar(g, "#e2d3ac", x, frente, larg, 6);
-  [frente + 17, frente + 45].forEach(y => [14, 32, 50].forEach(d => { arco(x + d, y, 9, 12); arco(x + larg - d, y, 9, 12); }));
-  poli("#f8f1de", [[cx - 37, frente - 12], [cx + 37, frente - 12], [cx + 37, base], [cx - 37, base]]);
-  poli("#e2d3ac", [[cx - 42, frente - 12], [cx, frente - 32], [cx + 42, frente - 12]]);
-  bola(g, "#c9b77f", cx, frente - 19, 5);
+function fachadaMedicina(g, x, larg, base, poli) {
+  const cx = x + larg / 2, pe = base - 8;
+  const parede = "#f4eddb", sombra = "#d9cfb4", friso = "#cdbf9c", vidro = "#4a6b85";
+  const ogiva = (ax, ay, w, h) => { // janela em arco
+    bola(g, "#fffaf0", ax, ay, w / 2 + 1.5); pintar(g, "#fffaf0", ax - w / 2 - 1.5, ay, w + 3, h + 1.5);
+    bola(g, vidro, ax, ay, w / 2); pintar(g, vidro, ax - w / 2, ay, w, h); pintar(g, "#fffaf0", ax - .5, ay - w / 2, 1, h + w / 2);
+  };
+  const ameias = (ax, ay, w) => { for (let q = ax; q + 5 <= ax + w; q += 9) pintar(g, parede, q, ay - 5, 5, 5); pintar(g, friso, ax, ay, w, 2); };
+  g.fillStyle = "rgba(0,0,0,.18)"; g.beginPath(); g.ellipse(cx + 12, base, larg / 2 + 14, 11, 0, 0, Math.PI * 2); g.fill();
+  // Alas de telhado vermelho que vão pra trás, com os pátios no meio.
+  [[x + 2, -1], [x + larg - 42, 1]].forEach(([ax, lado]) => {
+    poli("#8d4c36", [[ax + 20, pe - 112], [ax + 40, pe - 106], [ax + 40, pe - 74], [ax + 20, pe - 80]]);
+    poli("#b9674a", [[ax, pe - 106], [ax + 20, pe - 112], [ax + 20, pe - 74], [ax, pe - 68]]);
+  });
+  // Alas laterais, mais baixas e recuadas, três andares.
+  [x, x + larg - 50].forEach(ax => {
+    poli(TELHA, [[ax - 2, pe - 70], [ax + 8, pe - 84], [ax + 46, pe - 84], [ax + 52, pe - 70]]);
+    poli(parede, [[ax, pe - 70], [ax + 50, pe - 70], [ax + 50, pe - 3], [ax, pe - 3]]);
+    ameias(ax, pe - 70, 50);
+    [10, 25, 40].forEach(d => { ogiva(ax + d, pe - 59, 8, 9); ogiva(ax + d, pe - 39, 8, 9); pintar(g, vidro, ax + d - 4, pe - 22, 8, 12); });
+    pintar(g, friso, ax, pe - 45, 50, 2); pintar(g, friso, ax, pe - 26, 50, 2);
+  });
+  // Corpo central que avança: degraus de volumes até o coroamento do relógio.
+  poli(sombra, [[cx + 46, pe], [cx + 55, pe - 8], [cx + 55, pe - 116], [cx + 46, pe - 108]]);
+  poli(parede, [[cx - 46, pe - 108], [cx + 46, pe - 108], [cx + 46, pe], [cx - 46, pe]]);
+  ameias(cx - 46, pe - 108, 92);
+  poli(sombra, [[cx + 30, pe - 110], [cx + 37, pe - 116], [cx + 37, pe - 158], [cx + 30, pe - 152]]);
+  poli(parede, [[cx - 30, pe - 152], [cx + 30, pe - 152], [cx + 30, pe - 110], [cx - 30, pe - 110]]);
+  ameias(cx - 30, pe - 152, 60);
+  bola(g, friso, cx, pe - 141, 7); bola(g, "#fff", cx, pe - 141, 5.5); pintar(g, "#333", cx - .5, pe - 145, 1, 4.5); pintar(g, "#333", cx, pe - 141.5, 3.5, 1); // relógio
+  ogiva(cx, pe - 122, 22, 9); [-22, 22].forEach(d => ogiva(cx + d, pe - 124, 7, 11));
+  [-46, -30, 26, 42].forEach(d => { // contrafortes com pináculos
+    const h = Math.abs(d + 2) > 36 ? 108 : 152;
+    pintar(g, sombra, cx + d, pe - h, 4, h);
+    poli(friso, [[cx + d - 1, pe - h - 4], [cx + d + 2, pe - h - 13], [cx + d + 5, pe - h - 4]]);
+  });
+  [-13, 0, 13].forEach(d => { pintar(g, "#fffaf0", cx + d - 6, pe - 101, 12, 24); pintar(g, vidro, cx + d - 4.5, pe - 99.5, 9, 21); }); // janelões
+  [-12, 0, 12].forEach(d => ogiva(cx + d, pe - 60, 8, 12));
+  [-37, 37].forEach(d => { ogiva(cx + d, pe - 92, 8, 16); ogiva(cx + d, pe - 60, 8, 12); pintar(g, vidro, cx + d - 5, pe - 32, 10, 18); });
+  [pe - 73, pe - 42].forEach(y => pintar(g, friso, cx - 46, y, 92, 3));
+  // Portal em arco, lanternas, escadaria e o busto do Dr. Arnaldo.
+  bola(g, friso, cx, pe - 25, 18); pintar(g, friso, cx - 18, pe - 25, 36, 19);
+  bola(g, "#3c3029", cx, pe - 25, 14); pintar(g, "#3c3029", cx - 14, pe - 25, 28, 19); pintar(g, friso, cx - .5, pe - 36, 1, 30);
+  [-23, 23].forEach(d => { pintar(g, "#4a4438", cx + d - 2, pe - 27, 4, 8); bola(g, "#ffd873", cx + d, pe - 23, 2); });
+  [0, 1, 2, 3].forEach(n => pintar(g, n % 2 ? "#b9785f" : "#cf8d70", cx - 20 - n * 4, pe - 6 + n * 3, 40 + n * 8, 3));
+  pintar(g, "#a5694f", cx - 27, base - 12, 10, 12); bola(g, "#4f5f4a", cx - 22, base - 17, 5); pintar(g, "#4f5f4a", cx - 27, base - 15, 10, 4);
   g.font = "bold 10px sans-serif"; g.textAlign = "center";
-  pintar(g, "#2f7d4f", cx - 36, frente - 9, 72, 15); g.fillStyle = "#fff"; g.fillText("MEDICINA USP", cx, frente + 2);
-  [-22, 0, 22].forEach(d => arco(cx + d, frente + 19, 10, 14));
-  pintar(g, "#6b442c", cx - 11, base - 27, 22, 27); bola(g, "#6b442c", cx, base - 27, 11);
-  [-27, -18, 15, 24].forEach(d => pintar(g, "#d8c79c", cx + d, base - 36, 4, 36));
-  pintar(g, "#cbbf9f", cx - 32, base - 4, 64, 4); pintar(g, "#b8ab89", cx - 38, base, 76, 3);
+  caixa(g, cx - 39, pe - 174, 78, 16, 4, "#2f7d4f"); g.fillStyle = "#fff"; g.fillText("MEDICINA USP", cx, pe - 162);
 }
 
 // Praças e o campo da Atlética: chão, não prédio.
@@ -977,8 +1042,7 @@ function areaVerde(g, p, e) {
     pintar(g, "#d9cdb0", x + 8, y + 12, w - 16, h - 12);
     for (let jx = x + 18; jx < x + w - 24; jx += 30) pintar(g, "#4f6474", jx, y + 30, 16, 9);
     g.font = "bold 10px sans-serif"; g.textAlign = "center";
-    const l = g.measureText(e.nome).width + 10;
-    caixa(g, x + w / 2 - l / 2, y + 10, l, 16, 4, "#54646d"); g.fillStyle = "#fff"; g.fillText(e.nome, x + w / 2, y + 22);
+    caixa(g, x + 8, y + 12, 34, 16, 4, "#54646d"); g.fillStyle = "#fff"; g.fillText("SVO", x + 25, y + 24);
     return;
   }
   if (e.tipo === "campo") {
@@ -1033,7 +1097,15 @@ function enfeitarCidade(g) {
     [[5, 12], [10, 12]].forEach(([y, x]) => {
       for (let i = 0; i < 5; i++) { pintar(g, "#b9ad92", x * T + 6, y * T + 3 + i * 8, T - 12, 3); pintar(g, "#f1e9d5", x * T + 6, y * T + 6 + i * 8, T - 12, 3); }
     });
-    [8, 14].forEach(y => { pintar(g, "#a98b66", T, y * T + 1, 15 * T, 4); pintar(g, "rgba(0,0,0,.12)", T, y * T - 4, 15 * T, 5); });
+    // Cada patamar acaba numa beirada com guarda-corpo; o de trás fica na sombra, lá embaixo.
+    [5, 8, 13].forEach(n => {
+      const y = n * T, sombraBaixo = g.createLinearGradient(0, y - 26, 0, y);
+      sombraBaixo.addColorStop(0, "rgba(40,35,20,0)"); sombraBaixo.addColorStop(1, "rgba(40,35,20,.34)");
+      g.fillStyle = sombraBaixo; g.fillRect(T, y - 26, 15 * T, 26);
+      pintar(g, "#c9b48c", T, y, 15 * T, 5); pintar(g, "#f6ecd2", T, y, 15 * T, 2);
+      for (let px = T + 4; px < 16 * T; px += 14) pintar(g, "#6f6a5c", px, y - 6, 2, 8);
+      pintar(g, "#8a8475", T, y - 7, 15 * T, 2);
+    });
     // Rua entre a Enfermagem e o InRad.
     pintar(g, "#83888c", 10 * T + 5, 5 * T, T - 10, 4 * T);
     // R. Teodoro Sampaio subindo em diagonal do metrô até o lado do ICr.
