@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lilita+One&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap');
 
 :root {
   --bg: #eef3f1;
@@ -264,42 +264,61 @@ footer.note { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--b
 .campanha-vitoria .bubble::after { display: none; }
 
 /* ---------------- Tela inicial (home) ---------------- */
-.home-scene { padding: 52px 36px 34px; text-align: center; border-radius: 14px; border-top: 4px solid var(--accent); background: var(--surface); }
-.home-selo { font: 600 11.5px "IBM Plex Sans", sans-serif; letter-spacing: .18em; text-transform: uppercase; color: var(--accent-ink); margin: 0 0 14px; }
-.home-title { font: 500 46px/1.1 "IBM Plex Serif", Georgia, serif; letter-spacing: -.02em; margin: 0 0 12px; color: var(--ink); }
-.home-subtitle { font: 400 15.5px/1.55 "IBM Plex Sans", sans-serif; color: var(--ink-muted); max-width: 40ch; margin: 0 auto 34px; }
-.home-modos { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; text-align: left; }
-.home-modo { display: flex; flex-direction: column; gap: 8px; padding: 22px; border-radius: 12px; border: 1px solid var(--border-strong); background: var(--surface); color: var(--ink); font-family: "IBM Plex Sans", sans-serif; text-align: left; transition: border-color .15s, box-shadow .15s, transform .15s; }
-.home-modo:hover { border-color: var(--accent); box-shadow: 0 12px 26px rgba(10, 20, 18, .10); transform: translateY(-2px); }
-.home-modo-icone { width: 42px; height: 42px; border-radius: 10px; background: var(--accent-soft); display: flex; align-items: center; justify-content: center; margin-bottom: 6px; }
-.home-modo svg { width: 22px; height: 22px; fill: none; stroke: var(--accent-ink); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
-.home-modo strong { font-size: 18px; font-weight: 600; }
-.home-modo-texto { font-size: 13.5px; line-height: 1.5; color: var(--ink-muted); flex: 1; }
-.home-modo-rodape { display: flex; justify-content: space-between; align-items: center; margin-top: 10px; padding-top: 12px; border-top: 1px solid var(--border); font-size: 12.5px; font-weight: 600; color: var(--accent-ink); }
-.home-modo-rodape i { font-style: normal; font-size: 17px; }
-.home-nav { display: flex; justify-content: center; flex-wrap: wrap; gap: 4px 30px; margin: 30px 0 28px; }
-.home-nav button { background: none; border: 0; border-bottom: 1px solid transparent; padding: 4px 0; font: 600 14px "IBM Plex Sans", sans-serif; color: var(--ink-muted); }
-.home-nav button:hover { color: var(--accent-ink); border-bottom-color: var(--accent); }
-.home-guia { display: flex; align-items: center; justify-content: center; gap: 12px; padding-top: 22px; border-top: 1px solid var(--border); }
-.home-guia img { width: 46px; height: 46px; object-fit: contain; }
-.home-guia p { margin: 0; font: 400 13px "IBM Plex Sans", sans-serif; color: var(--ink-muted); }
-@media (max-width: 560px) { .home-scene { padding: 36px 18px 26px; } .home-title { font-size: 36px; } }
+.home-scene { border-radius: 18px; overflow: hidden; background: linear-gradient(#17325c, #17325c) top / 100% 130px no-repeat, var(--surface); text-align: center; padding-bottom: 22px; }
+.capa-topo { padding: 20px 16px 14px; }
+.home-selo { display: inline-block; font: 700 11.5px "IBM Plex Sans", sans-serif; letter-spacing: .2em; color: #17325c; background: #ffd54a; border-radius: 99px; padding: 4px 14px; margin: 0 0 6px; }
+.home-title { font: 400 clamp(40px, 9vw, 68px)/1 "Lilita One", "IBM Plex Sans", sans-serif; color: #fff7e6; margin: 0; text-shadow: 0 5px 0 #0b1d3a; letter-spacing: .01em; }
+.home-title span { color: #ff8a5c; }
+.capa-cena { position: relative; }
+.capa-cena canvas { display: block; width: 100%; height: auto; }
+.capa-guia { position: absolute; left: 14px; bottom: 10px; display: flex; align-items: flex-end; gap: 10px; }
+.capa-guia img { width: clamp(92px, 24vw, 176px); height: auto; border-radius: 50%; border: 6px solid #ffd54a; box-shadow: 0 8px 0 rgba(0,0,0,.25); background: #fff; }
+.capa-fala { position: absolute; left: 58%; bottom: calc(100% + 6px); width: clamp(140px, 28vw, 210px); margin: 0; padding: 10px 14px; background: #fff; color: #17325c; border: 3px solid #17325c; border-radius: 16px 16px 16px 3px; font: 600 clamp(12px, 2.6vw, 14px)/1.35 "IBM Plex Sans", sans-serif; text-align: left; }
+.home-modos { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; padding: 22px 20px 0; text-align: left; }
+.home-modo { display: flex; align-items: center; gap: 16px; padding: 18px; border: 0; border-radius: 16px; color: #fff; font-family: "IBM Plex Sans", sans-serif; text-align: left; box-shadow: 0 7px 0 var(--sombra); transition: transform .1s, box-shadow .1s; background: var(--cor); }
+.home-modo:hover { transform: translateY(-2px); box-shadow: 0 9px 0 var(--sombra); }
+.home-modo:active { transform: translateY(5px); box-shadow: 0 2px 0 var(--sombra); }
+.home-modo.laranja { --cor: #e0602f; --sombra: #9c3a16; }
+.home-modo.azul { --cor: #2466c9; --sombra: #143c7d; }
+.home-modo-icone { flex: none; width: 58px; height: 58px; border-radius: 14px; background: rgba(255,255,255,.2); display: flex; align-items: center; justify-content: center; }
+.home-modo svg { width: 34px; height: 34px; fill: none; stroke: #fff; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.home-modo-textos { display: flex; flex-direction: column; gap: 3px; }
+.home-modo strong { font: 400 23px/1.15 "Lilita One", "IBM Plex Sans", sans-serif; }
+.home-modo-textos span { font-size: 13px; line-height: 1.4; }
+.home-modo em { font-style: normal; font-size: 12px; font-weight: 700; color: #fff1a8; }
+.home-nav { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; padding: 22px 20px 0; }
+.home-nav button { border: 0; border-radius: 12px; padding: 12px 6px; font: 400 clamp(14px, 3.6vw, 17px) "Lilita One", "IBM Plex Sans", sans-serif; box-shadow: 0 5px 0 var(--sombra); background: var(--cor); color: var(--letra, #fff); }
+.home-nav button:active { transform: translateY(4px); box-shadow: 0 1px 0 var(--sombra); }
+.home-nav .amarelo { --cor: #ffd54a; --sombra: #c29a12; --letra: #3d2f00; }
+.home-nav .roxo { --cor: #7a4fc4; --sombra: #4d2e86; }
+.home-nav .verde { --cor: #12906f; --sombra: #0a5c47; }
+@media (max-width: 560px) { .capa-fala { display: none; } }
 
 /* ---------------- Como jogar e cartões ---------------- */
 .como-secao { padding: 22px 0; border-top: 1px solid var(--border); font: 400 14.5px/1.6 "IBM Plex Sans", sans-serif; color: var(--ink-muted); }
-.como-secao h2 { font: 500 20px "IBM Plex Serif", Georgia, serif; color: var(--ink); margin: 0 0 12px; }
+.como-secao h2 { display: inline-block; font: 400 19px "Lilita One", "IBM Plex Sans", sans-serif; color: #fff; background: #2466c9; border-radius: 10px; padding: 5px 14px; margin: 0 0 14px; }
+.como-secao:nth-of-type(6n+2) h2 { background: #e0602f; }
+.como-secao:nth-of-type(6n+3) h2 { background: #12906f; }
+.como-secao:nth-of-type(6n+4) h2 { background: #7a4fc4; }
+.como-secao:nth-of-type(6n+5) h2 { background: #c2410c; }
+.como-secao:nth-of-type(6n) h2 { background: #0f6e8c; }
 .como-secao strong { color: var(--ink); }
 .como-etapas { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 8px; list-style: none; padding: 0; margin: 0 0 14px; counter-reset: etapa; }
 .como-etapas li { counter-increment: etapa; display: flex; align-items: center; gap: 10px; border: 1px solid var(--border); border-radius: 8px; padding: 9px 12px; color: var(--ink); }
 .como-etapas li::before { content: counter(etapa); font: 600 12px "IBM Plex Mono", monospace; color: var(--accent-ink); }
-.cartao { border: 1px solid var(--border); border-radius: 12px; padding: 22px; margin-bottom: 18px; }
-.cartao h2 { font: 500 22px "IBM Plex Serif", Georgia, serif; margin: 0 0 12px; }
+.cartao { border: 2px solid var(--border); border-top: 8px solid #e0602f; border-radius: 16px; padding: 22px; margin-bottom: 18px; }
+.cartao:nth-of-type(2) { border-top-color: #2466c9; }
+.cartao:nth-of-type(3) { border-top-color: #7a4fc4; }
+.cartao h2 { font: 400 24px "Lilita One", "IBM Plex Sans", sans-serif; margin: 0 0 12px; }
 .progresso { height: 6px; border-radius: 99px; background: var(--surface-2); border: 1px solid var(--border); overflow: hidden; margin-bottom: 16px; }
-.progresso i { display: block; height: 100%; background: var(--accent); }
+.progresso i { display: block; height: 100%; background: linear-gradient(90deg, #ffd54a, #e0602f); }
 .numeros { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 16px; }
 .numeros div { background: var(--surface-2); border-radius: 8px; padding: 12px; font-family: "IBM Plex Sans", sans-serif; }
 .numeros strong { display: block; font-size: 22px; font-weight: 600; }
-.numeros span { font-size: 12px; color: var(--ink-muted); }
+.numeros span { font-size: 12px; }
+.numeros div { color: #fff; background: #e0602f; }
+.numeros div:nth-child(2) { background: #2466c9; }
+.numeros div:nth-child(3) { background: #12906f; }
 .vazio { font: 400 13.5px "IBM Plex Sans", sans-serif; color: var(--ink-muted); background: var(--surface-2); border-radius: 8px; padding: 14px; margin: 0; }
 
 /* ---------------- Ranking ---------------- */
