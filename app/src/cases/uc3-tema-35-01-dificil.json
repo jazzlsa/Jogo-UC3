@@ -102,7 +102,7 @@
       "texto": "Avaliação hemodinâmica (perfusão, pressão arterial)",
       "custo": 3,
       "relevante": true,
-      "resposta": "Hipotensão confirmada, extremidades quentes, tempo de enchimento capilar normal."
+      "resposta": "PA de 82/40 mmHg, extremidades quentes, tempo de enchimento capilar de 2 segundos."
     },
     {
       "texto": "Palpação de linfonodos cervicais",

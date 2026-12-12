@@ -160,25 +160,25 @@
       "texto": "Radiografia de tórax",
       "custo": 10,
       "relevante": true,
-      "resposta": "Área radiotransparente extensa sem trama vascular na base direita, achado que pode ser confundido com pneumotórax na radiografia simples."
+      "resposta": "Área radiotransparente extensa sem trama vascular na base direita."
     },
     {
       "texto": "Tomografia de tórax",
       "custo": 18,
       "relevante": true,
-      "resposta": "Espaço aéreo com parede fina bem definida (não a linha pleural fina do pneumotórax), comprimindo o parênquima adjacente."
+      "resposta": "Espaço aéreo de parede fina bem definida, comprimindo o parênquima adjacente."
     },
     {
       "texto": "Hemograma completo e PCR",
       "custo": 8,
       "relevante": false,
-      "resposta": "Sem leucocitose ou elevação de PCR, contra causa infecciosa."
+      "resposta": "Leucócitos 8.200/mm³ e PCR de 3 mg/L. Valores de referência: leucócitos 4.000–11.000/mm³; PCR < 5 mg/L."
     },
     {
       "texto": "Espirometria",
       "custo": 10,
       "relevante": true,
-      "resposta": "Padrão obstrutivo com VEF1/CVF reduzido."
+      "resposta": "VEF1/CVF de 0,58 e VEF1 de 45% do previsto. Valores de referência: VEF1/CVF ≥ 0,70; VEF1 ≥ 80% do previsto."
     }
   ],
   "condutas": [

@@ -160,19 +160,19 @@
       "texto": "Cultura do material do abscesso/pneumonia",
       "custo": 10,
       "relevante": true,
-      "resposta": "Crescimento de organismo catalase-positivo, padrão clássico de suscetibilidade nessa doença."
+      "resposta": "Crescimento de organismo catalase-positivo."
     },
     {
       "texto": "Radiografia/tomografia de tórax",
       "custo": 14,
       "relevante": true,
-      "resposta": "Consolidação em base direita com áreas."
+      "resposta": "Consolidação em base direita com áreas hipotransparentes internas."
     },
     {
       "texto": "Dosagem de imunoglobulinas séricas",
       "custo": 10,
       "relevante": false,
-      "resposta": "Dentro da normalidade, o defeito aqui não é de produção de anticorpos."
+      "resposta": "IgG, IgA e IgM dentro dos valores de referência para a idade."
     }
   ],
   "condutas": [

@@ -166,7 +166,7 @@
       "texto": "Hemograma completo",
       "custo": 8,
       "relevante": false,
-      "resposta": "Sem leucocitose, sem sinal de processo infeccioso/inflamatório agudo."
+      "resposta": "Leucócitos de 7.400/mm³. Valores de referência: leucócitos 4.000–11.000/mm³."
     },
     {
       "texto": "Tomografia de abdome com contraste",

@@ -61,10 +61,10 @@
       "resposta": "Não, não tenho azia. A dor só vem depois que eu como coisa gordurosa."
     },
     {
-      "texto": "A dor aparece ou piora depois de comer coisa gordurosa?",
+      "texto": "Alguma vez a dor durou muitas horas seguidas ou a senhora precisou ir ao pronto-socorro por causa dela?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Piora, sim. De meia hora a uma hora depois de comer frituras ou feijoada, começa a dor."
+      "resposta": "Não, passa sozinha em umas duas horas. Nunca precisei ir ao pronto-socorro por causa disso."
     },
     {
       "texto": "Teve febre, calafrio, ou a pele e o olho ficaram amarelados?",

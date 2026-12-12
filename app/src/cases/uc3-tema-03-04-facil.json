@@ -67,10 +67,10 @@
       "resposta": "Faz umas 3 semanas, junto com suor à noite e 5 quilos a menos."
     },
     {
-      "texto": "No catarro tem sangue?",
+      "texto": "Já teve essa tosse antes, ou já fez algum teste para tuberculose?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Tem. O catarro vem grosso, meio amarelo, com risquinhos de sangue vermelho faz 2 semanas."
+      "resposta": "Nunca tive tosse assim, e nunca fiz teste nenhum para isso."
     },
     {
       "texto": "Tem azia ou refluxo?",
