@@ -1025,7 +1025,6 @@ function comoJogarHTML() {
       <p>Dá para voltar e reler o que já descobriu. As hipóteses travam quando você avança para os exames. A barra de pontos de investigação é um orçamento: cada pergunta, manobra ou exame consome uma parte, e ela <strong>não vira nota</strong>.</p>
       <p>Quando travar, peça uma dica ao professor Burns. Dá para ligar e desligar o som.</p>`)}
     ${secao("O relógio", `<p>No mapa e no desafio, cada caso tem <strong>15 minutos de consulta</strong>, o tempo que o SUS usa para marcar a agenda. O relógio corre 3 vezes mais rápido, então são 5 minutos de verdade, e continua contando se você sair. Jogando por casos, não há relógio.</p>`)}
-    ${secao("Sua conta", `<p>Crie uma conta só com apelido e senha, na tela inicial, para continuar de onde parou em qualquer aparelho. Sem conta, o progresso fica apenas neste navegador.</p>`)}
     ${secao("A nota", `<table class="result-table">
         <tr><td>Hipótese certa entre as três escolhidas</td><td>+${PONTOS_HIPOTESE_LISTADA}</td></tr>
         <tr><td>Hipótese certa em 1º lugar</td><td>+${PONTOS_HIPOTESE_PRIMEIRO_LUGAR}</td></tr>
@@ -1039,8 +1038,9 @@ function comoJogarHTML() {
       <p>Ande com as setas, WASD ou tocando no mapa, e entre nos prédios para atender. Para ir das Clínicas à Cidade Universitária, ou do HU ao ICB, vá até a placa do ônibus 701U-10. O mapa mostra onde estão os pacientes que faltam.</p>`)}
     ${secao("Jogar por casos", `<p>Escolha um caso por prova, tema ou área, e refaça os que errou.</p>
       <p>No <strong>Desafio</strong> são ${DESAFIO_TAMANHO} casos sorteados, e a média é a sua nota. Passa com ${NOTA_MINIMA_APROVACAO}. Com nota entre ${NOTA_MINIMA_PARA_RECUPERACAO} e ${NOTA_MINIMA_APROVACAO} há recuperação: ${RECUPERACAO_TAMANHO} casos difíceis, acertando ao menos ${RECUPERACAO_MINIMO_ACERTOS} diagnósticos.</p>`)}
-    ${secao("Ranking e pesquisa", `<p>O <strong>ranking</strong> mostra sua evolução no mapa e seus desafios. Entrar no ranking entre alunos é opcional, com um apelido.</p>
-      <p>A área de <strong>pesquisa</strong> é só para quem assinou o TCLE e recebeu um código de participante.</p>`)}
+    ${secao("Ranking", `<p>O <strong>ranking</strong> mostra sua evolução no mapa e nos desafios. Aparecer no ranking entre alunos é uma escolha sua: você entra com um apelido e pode sair quando quiser, em <strong>Sair do ranking e apagar meus dados</strong>.</p>`)}
+    ${secao("Conta", `<p>A conta é opcional. Ela guarda seu lugar no ranking e o seu progresso, para você continuar em outro aparelho. Dá para jogar sem conta, e você pode apagar a sua a qualquer momento, na própria tela da conta.</p>`)}
+    ${secao("Pesquisa", `<p>A conta e o ranking <strong>não têm nada a ver com a pesquisa</strong>. A participação na pesquisa será pelo ambiente da faculdade, só para quem assinar o TCLE e receber um código de participante. O login daqui não é usado nela, e você pode sair da pesquisa a qualquer momento.</p>`)}
     ${secao("Erro ou sugestão", `<p>Pelo botão no canto da tela você avisa um erro ou sugere uma melhoria, sobre um caso ou sobre o mapa, e pode anexar imagem ou PDF.</p>`)}`;
 }
 
