@@ -31,9 +31,10 @@ const ENFERMARIA = sala("#...m.m.m.m...#", "#.........mmm.#");
 // Duas regiões ligadas só pelo ônibus. Prédios: retângulo em quadrados
 // (x, y, w, h) e coluna da porta, que fica na última linha do retângulo.
 const PREDIOS = [
-  // Cidade Universitária: a rua no meio, HU de um lado e ICB do outro.
-  { zona: "butanta", porta: "U", x: 2, y: 3, w: 4, h: 3, dx: 3 },
-  { zona: "butanta", porta: "I", x: 8, y: 3, w: 4, h: 3, dx: 10 },
+  // Cidade Universitária: Av. Prof. Lineu Prestes no meio. ICB II de um lado;
+  // o HU do outro, mais adiante, sem ponto na porta.
+  { zona: "butanta", porta: "U", x: 2, y: 9, w: 4, h: 3, dx: 4, cima: true },
+  { zona: "butanta", porta: "I", x: 6, y: 2, w: 6, h: 3, dx: 8 },
   // Clínicas, vista de quem olha a Medicina a partir da Av. Dr. Arnaldo (leste
   // à esquerda). Na frente: InCor, ICESP, FMUSP e ICr. Do outro lado da
   // R. Dr. Enéas: Instituto Central, IPq e IOT.
@@ -46,27 +47,30 @@ const PREDIOS = [
   { zona: "pinheiros", porta: "T", x: 12, y: 2, w: 3, h: 3, dx: 13 }, // IOT
 ];
 const RIO = { butanta: [14, 15], pinheiros: [] }; // o rio fica na saída da Cidade Universitária; Clínicas é bem depois
-const PONTO = { butanta: { x: 9, y: 9 }, pinheiros: { x: 12, y: 9 } }; // parada do 701U-10
-
-// Quadrados da rua cobertos pelo ônibus parado em cada ponto: [x0, x1, y0, y1].
-const ONIBUS_PARADO = { butanta: [9, 11, 10, 10], pinheiros: [12, 14, 10, 10] };
-
-function noOnibus(x, y) {
-  const faixa = ONIBUS_PARADO[lugar];
-  return !!faixa && x >= faixa[0] && x <= faixa[1] && y >= faixa[2] && y <= faixa[3];
-}
+const ALTURA = { butanta: 13, pinheiros: 14 };
+const RUA = { butanta: [6, 7], pinheiros: [10, 11] }; // as duas pistas de cada avenida
+// O 701U-10 não fica parado: o aluno vai até a placa (EMBARQUE), ele chega pela
+// "pista", leva até o outro lado, para (CHEGADA) e vai embora.
+const EMBARQUE = {
+  pinheiros: { x: 12, y: 12, pista: 11, esquerda: true }, // do outro lado da Dr. Arnaldo
+  butanta: { x: 11, y: 5, pista: 6, esquerda: false },    // lado do ICB II
+};
+const CHEGADA = {
+  butanta: { x: 8, y: 8, pista: 7, esquerda: true },      // em frente ao ICB II, atravessando a rua
+  pinheiros: { x: 12, y: 9, pista: 10, esquerda: true },  // na ponta da Medicina
+};
 
 // A porta fica na última linha do prédio; com "cima", na primeira.
 function linhaDaPorta(p) { return p.cima ? p.y : p.y + p.h - 1; }
 
 function montarRegiao(zona) {
-  const g = Array.from({ length: 12 }, (_, y) => Array.from({ length: 17 }, (_, x) =>
-    x === 0 || x === 16 || y === 0 || y === 11 ? "#" : RIO[zona].includes(x) && y !== 10 ? "~" : "."));
+  const g = Array.from({ length: ALTURA[zona] }, (_, y) => Array.from({ length: 17 }, (_, x) =>
+    x === 0 || x === 16 || y === 0 || y === ALTURA[zona] - 1 ? "#" : RIO[zona].includes(x) && !RUA[zona].includes(y) ? "~" : "."));
   PREDIOS.filter(p => p.zona === zona).forEach(p => {
     for (let y = p.y; y < p.y + p.h; y++) for (let x = p.x; x < p.x + p.w; x++) g[y][x] = "#";
     g[linhaDaPorta(p)][p.dx] = p.porta;
   });
-  g[PONTO[zona].y][PONTO[zona].x] = "O";
+  g[EMBARQUE[zona].y][EMBARQUE[zona].x] = "O";
   return g.map(l => l.join(""));
 }
 
@@ -74,7 +78,7 @@ const LUGARES = {
   butanta: { nome: "Cidade Universitária", mapa: montarRegiao("butanta"), zona: true },
   pinheiros: { nome: "Clínicas · Av. Dr. Arnaldo", mapa: montarRegiao("pinheiros"), zona: true },
   icb: {
-    nome: "ICB · Cidade Universitária", sigla: "ICB", porta: "I", mapa: LABORATORIO, tipo: "bancada",
+    nome: "ICB II · Cidade Universitária", sigla: "ICB", porta: "I", mapa: LABORATORIO, tipo: "bancada",
     areas: [], // só casos de microbiologia, marcados com "lugar": "icb" no cases/index.json
     fala: "No ICB você aprende quem são os bichos e como o corpo briga com eles. Escolha uma bancada.",
   },
@@ -130,7 +134,9 @@ let veioDoMapa = false;
 // O jogo começa na porta da Faculdade de Medicina.
 let lugar = "pinheiros";
 let jogador = { x: 10, y: 9 };
-let viagem = null; // animação do ônibus em andamento
+let viagem = null; // ônibus chegando ou em viagem: o jogador não anda
+let onibus = null; // ônibus desenhado no mapa: { zona, x, y, esquerda, pista, levando }
+let partida = null;
 let caminho = [];
 let passoTimer = null;
 let leitos = []; // casos do lugar atual, na ordem 1, 2, 3
@@ -166,8 +172,8 @@ function conferirPorta() {
     lugar = predio.zona;
     const p = posicaoDe(porta);
     jogador = { x: p.x, y: p.y + (predio.cima ? -1 : 1) };
-  } else if (c === "O" || noOnibus(jogador.x, jogador.y)) {
-    pegarOnibus();
+  } else if (c === "O") {
+    chamarOnibus();
     return true;
   } else {
     const destino = Object.keys(LUGARES).find(k => LUGARES[k].porta === c);
@@ -317,9 +323,9 @@ function renderMapa() {
       <div class="scene">
         <div class="actions menu-topo"><button class="btn ghost" data-voltar-home>← Sair do mapa</button> <button class="btn ghost" data-voz>${vozLigada() ? "🔊 Voz ligada" : "🔇 Voz desligada"}</button></div>
         <p class="stage-hint"><strong>${avisoFase()}</strong></p>
-        <p class="stage-hint">${LUGARES[lugar].zona ? "Ande com as setas ou WASD, ou toque no mapa. Entre pela porta, ou vá até o ponto pra pegar o 701U-10." : "Chegue ao lado de um caso pra atender. Pra sair, use a porta."}</p>
+        <p class="stage-hint">${LUGARES[lugar].zona ? "Ande com as setas ou WASD, ou toque no mapa. Entre pela porta. Pra pegar o 701U-10, vá até a placa do ponto e espere: " + (lugar === "butanta" ? "o da volta fica na porta do ICB II." : "o da Cidade Universitária fica do outro lado da avenida.") : "Chegue ao lado de um caso pra atender. Pra sair, use a porta."}</p>
         <canvas data-mapa width="${m[0].length * TILE * NITIDEZ}" height="${m.length * TILE * NITIDEZ}" style="width:100%;height:auto;border-radius:8px;touch-action:manipulation;cursor:pointer"></canvas>
-        ${LUGARES[lugar].zona ? `<div class="actions"><button class="btn primary" data-onibus>🚌 Pegar o 701U-10 para ${lugar === "butanta" ? "as Clínicas" : "a Cidade Universitária"}</button></div>` : ""}
+        ${LUGARES[lugar].zona ? '<div class="actions"><button class="btn primary" data-onibus hidden>⏩ Pular</button></div>' : ""}
         <div data-painel aria-live="polite" style="position:fixed;left:8px;right:8px;margin:0 auto;max-width:520px;max-height:55vh;overflow:auto;z-index:20;border-radius:12px;box-shadow:0 8px 30px rgba(0,0,0,.3);background:var(--surface,#fff)" hidden></div>
       </div>
     </div>`;
@@ -342,13 +348,14 @@ function wireMapa() {
     if (viagem) return;
     const predio = LUGARES[lugar].zona && PREDIOS.find(p => p.zona === lugar && x >= p.x && x < p.x + p.w && y >= p.y && y < p.y + p.h);
     const alvo = predio ? { x: predio.dx, y: linhaDaPorta(predio) } : { x, y };
-    const p = PONTO[lugar];
-    const noPonto = p && ((x === p.x && y >= p.y - 1) || noOnibus(x, y));
-    if (noPonto && !predio) andarAte(p.x, p.y);
+    const p = LUGARES[lugar].zona && EMBARQUE[lugar];
+    const naPlaca = p && x === p.x && (y === p.y || y === p.y - 1);
+    if (naPlaca && jogador.x === p.x && jogador.y === p.y) chamarOnibus();
+    else if (naPlaca) andarAte(p.x, p.y);
     else andarAte(alvo.x, alvo.y);
   });
   const embarcar = document.querySelector("[data-onibus]");
-  if (embarcar) embarcar.addEventListener("click", () => { if (viagem) pularViagem(); else pegarOnibus(); });
+  if (embarcar) embarcar.addEventListener("click", () => { if (viagem) pularViagem(); });
   desenharMapa();
   atualizarPainel();
   carregarLeitos().catch(e => console.error("Falha ao carregar os leitos", e));
@@ -368,8 +375,8 @@ function andarAte(x, y) {
       const n = { x: p.x + dx, y: p.y + dy };
       const k = `${n.x},${n.y}`;
       if (!livre(n.x, n.y) || vistos.has(k)) continue;
-      // Só passa pelo ponto ou pelo ônibus quem tocou neles: atravessar a rua não embarca.
-      const embarque = mapaAtual()[n.y][n.x] === "O" || noOnibus(n.x, n.y);
+      // Só passa pelo ponto quem tocou nele.
+      const embarque = mapaAtual()[n.y][n.x] === "O";
       if (embarque && mapaAtual()[y]?.[x] !== "O") continue;
       vistos.add(k);
       filaBusca.push({ ...n, rota: [...p.rota, n] });
@@ -489,7 +496,7 @@ function desenharMapa() {
       });
     }
     if (c === "~") ret(x * TILE, y * TILE, TILE, TILE, degrade(g, x * TILE, 0, x * TILE + TILE, 0, x === RIO[lugar]?.[0] ? ["#6fb0cf", "#98d0e6"] : ["#98d0e6", "#6fb0cf"]));
-    if (fora && (x === 0 || x === 16 || y === 0 || y === 11)) { // mata em volta da cidade
+    if (fora && (x === 0 || x === 16 || y === 0 || y === ALTURA[lugar] - 1)) { // mata em volta da cidade
       bola(g, "#5f9c63", x * TILE + 12, y * TILE + 24, 15); bola(g, "#6cab6d", x * TILE + 28, y * TILE + 16, 15); bola(g, "#8cc586", x * TILE + 25, y * TILE + 12, 6);
     }
     if (!fora && c === "S") { ret(x * TILE + 6, y * TILE + 4, TILE - 12, TILE - 4, "#a9825a"); circulo(x * TILE + TILE - 13, y * TILE + 22, 3, "#f1d9a0"); }
@@ -498,8 +505,8 @@ function desenharMapa() {
   if (fora) enfeitarCidade(g); else enfeitarSala(g);
 
   if (fora) {
-    PREDIOS.filter(p => p.zona === lugar).forEach(p => desenharFachada(g, p.porta, p.x * TILE, p.y * TILE, p.w * TILE, p.h * TILE, (p.dx - p.x + .5) * TILE));
-    const arvores = lugar === "butanta" ? [[1, 2], [5, 1], [6, 4], [1, 7], [2, 9], [10, 8], [12, 7], [12, 1], [9, 1], [13, 3]] : [[11, 2], [11, 3], [15, 2], [15, 3], [15, 4]];
+    PREDIOS.filter(p => p.zona === lugar).forEach(p => desenharFachada(g, p.porta, p.x * TILE, p.y * TILE, p.w * TILE, p.h * TILE, (p.dx - p.x + .5) * TILE, p.cima));
+    const arvores = lugar === "butanta" ? [[1, 2], [2, 3], [4, 2], [3, 4], [13, 2], [12, 3], [1, 11], [7, 10], [9, 11], [12, 10], [11, 11]] : [[11, 2], [11, 3], [15, 2], [15, 3], [15, 4]];
     arvores.forEach(([x, y]) => arvore(g, (x + .5) * TILE, (y + .5) * TILE));
     const pendentes = casosPendentes();
     PREDIOS.filter(p => p.zona === lugar).forEach(p => {
@@ -514,7 +521,7 @@ function desenharMapa() {
     // Nome do rio em pé, pra caber dentro da água.
     if (RIO[lugar].length) {
     g.save();
-    g.translate((RIO[lugar][0] + 1) * TILE, 6 * TILE);
+    g.translate((RIO[lugar][0] + 1) * TILE, 3.4 * TILE);
     g.rotate(-Math.PI / 2);
     g.fillStyle = "#14506a"; g.font = "bold 14px sans-serif"; g.textAlign = "center";
     g.fillText("RIO PINHEIROS", 0, 5);
@@ -540,7 +547,12 @@ function desenharMapa() {
     pintar(g, "#fff", px + TILE - 4, py - 2, 2.5, 6); pintar(g, "#fff", px + TILE - 4, py + 5, 2.5, 2.5);
   });
 
-  desenharJogador(g, jogador.x * TILE + TILE / 2, jogador.y * TILE);
+  const noMapa = fora && onibus && onibus.zona === lugar;
+  const atras = noMapa && onibus.pista < jogador.y; // ônibus passando por trás do jogador
+  const onibusAgora = () => desenharOnibus(g, onibus.x, onibus.y, onibus.esquerda);
+  if (atras) onibusAgora();
+  if (!(noMapa && onibus.levando)) desenharJogador(g, jogador.x * TILE + TILE / 2, jogador.y * TILE);
+  if (noMapa && !atras) onibusAgora();
 }
 
 function degrade(g, x1, y1, x2, y2, cores) {
@@ -692,7 +704,7 @@ function arvore(g, x, y) {
     .forEach(([cor, dx, dy, r]) => bola(g, cor, x + dx, y + dy, r));
 }
 
-function desenharFachada(g, qual, x, y, w, h, px) {
+function desenharFachada(g, qual, x, y, w, h, px, cima) {
   const bloco = (bx, by, bw, bh, cor, borda) => {
     g.fillStyle = cor; g.fillRect(x + bx, y + by, bw, bh);
     g.fillStyle = degrade(g, 0, y + by, 0, y + by + bh, ["rgba(255,255,255,.22)", "rgba(255,255,255,0)", "rgba(60,40,20,.16)"]);
@@ -717,6 +729,12 @@ function desenharFachada(g, qual, x, y, w, h, px) {
   };
   const porta = arco => {
     const pw = 26, ph = 32;
+    if (cima) { // entrada virada pra rua de cima
+      g.fillStyle = "#7a4f33"; g.fillRect(x + px - pw / 2, y + 8, pw, ph);
+      g.fillStyle = "#f1d9a0"; g.fillRect(x + px + 5, y + 24, 3, 3);
+      bloco(px - 24, 2, 48, 8, "#8f3f2a");
+      return;
+    }
     g.fillStyle = "#7a4f33"; g.beginPath();
     if (arco) { g.arc(x + px, y + h - ph + pw / 2, pw / 2, Math.PI, 0); g.lineTo(x + px + pw / 2, y + h); g.lineTo(x + px - pw / 2, y + h); }
     else g.rect(x + px - pw / 2, y + h - ph, pw, ph);
@@ -756,16 +774,14 @@ function desenharFachada(g, qual, x, y, w, h, px) {
     bloco(w * .06, 0, 30, h - 40, "#c9b38c");
     g.fillStyle = "#c9b38c"; g.beginPath(); g.arc(x + w * .06 + 15, y + 1, 15, Math.PI, 0); g.fill();
     bloco(0, h - 40, w, 14, "#c2ac85");
-    g.fillStyle = "#7a4f33"; g.fillRect(x + px - 13, y + 8, 26, 32); // entrada no alto, virada pra R. Dr. Enéas
-    g.fillStyle = "#f1d9a0"; g.fillRect(x + px + 5, y + 24, 3, 3);
-    bloco(px - 24, 2, 48, 8, "#8f2f2a");
+    porta(false);
     placa("InCor", w * .72, h - 29, "#fff", "#8f2f2a");
     g.fillStyle = "#d3453f"; g.font = "16px sans-serif"; g.textAlign = "center"; g.fillText("♥", x + w * .88, y + h - 8);
   } else if (qual === "U") { // HU: bloco horizontal claro com faixas cor de tijolo
     bloco(0, 10, w, h - 10, "#e9e4d6");
     bloco(w * .62, 0, w * .26, 12, "#b9654a");
     [18, 46].forEach(t => { bloco(0, t - 6, w, 6, "#b9654a"); grade(10, t + 4, 7, 1, (w - 20) / 7, 0, 13, 14); });
-    bloco(px - 30, h - 42, 60, 9, "#b9654a");
+    if (!cima) bloco(px - 30, h - 42, 60, 9, "#b9654a");
     porta(false);
     placa("HU · USP", w * .3, 14, "#fff", "#8f3f2a");
   } else if ("EQRT".includes(qual)) { // institutos do HC
@@ -788,7 +804,7 @@ function desenharFachada(g, qual, x, y, w, h, px) {
     });
     bloco(px - 34, h - 44, 68, 9, "#2f7d4f");
     porta(false);
-    placa("ICB · USP", w / 2, 17, "#1d4b3a", "#f4f5f2");
+    placa("ICB II · USP", w / 2, 17, "#1d4b3a", "#f4f5f2");
   }
 }
 
@@ -806,32 +822,34 @@ function enfeitarCidade(g) {
   const T = TILE;
   const calcada = (x1, y1, x2, y2) => pintar(g, "#e6dcc3", x1 * T + 6, y1 * T + 6, (x2 - x1 + 1) * T - 12, (y2 - y1 + 1) * T - 12);
   const avenida = () => {
-    pintar(g, "#6f7478", T, 10 * T, 15 * T, T);
-    for (let x = 1; x < 16; x++) pintar(g, "#f2e7a8", x * T + 8, 10.5 * T - 2, 22, 4);
+    const topo = RUA[lugar][0] * T;
+    pintar(g, "#6f7478", T, topo, 15 * T, 2 * T);
+    for (let x = 1; x < 16; x++) pintar(g, "#f2e7a8", x * T + 8, topo + T - 2, 22, 4);
   };
+  const faixaDePedestre = x => { for (let i = 0; i < 4; i++) pintar(g, "#fff", x * T + 5 + i * 9, RUA[lugar][0] * T + 4, 5, 2 * T - 8); };
+  const nome = (t, x, y) => { g.fillStyle = "#fff"; g.font = "bold 11px sans-serif"; g.textAlign = "center"; g.fillText(t, x * T, y * T); };
   if (lugar === "butanta") {
-    calcada(3, 6, 10, 6); calcada(8, 6, 8, 9);
-    avenida();
-    pintar(g, "#6f7478", 7 * T, T, T, 9 * T);
-    for (let y = 1; y < 10; y++) pintar(g, "#f2e7a8", 7.5 * T - 2, y * T + 8, 4, 22);
-    for (let i = 0; i < 5; i++) pintar(g, "#fff", 7 * T + 4 + i * 7, 6 * T + 4, 4, T - 8);
+    calcada(1, 5, 13, 5); calcada(1, 8, 13, 8);
+    avenida(); faixaDePedestre(8);
+    nome("AV. PROF. LINEU PRESTES", 3.6, 6.6);
     // Ponte sobre o Rio Pinheiros.
-    [10 * T - 5, 11 * T - 1].forEach(py => {
+    [6 * T - 5, 8 * T - 1].forEach(py => {
       pintar(g, "#c9ced2", 14 * T - 6, py, 2 * T + 12, 6);
       for (let i = 0; i < 6; i++) pintar(g, "#8d959c", 14 * T + i * 15, py - 3, 3, 9);
     });
-    caixa(g, 11.8 * T, 8.9 * T, 90, 24, 5, "#1f5fbf");
-    g.fillStyle = "#fff"; g.font = "bold 12px sans-serif"; g.textAlign = "center"; g.fillText("CLÍNICAS →", 11.8 * T + 45, 8.9 * T + 16);
+    caixa(g, 11.6 * T, 8.7 * T, 90, 24, 5, "#1f5fbf");
+    nome("CLÍNICAS →", 11.6 + 45 / T, 8.7 + 16 / T);
   } else {
-    calcada(7, 6, 7, 9); calcada(1, 9, 15, 9); calcada(11, 1, 11, 4);
+    calcada(7, 6, 7, 9); calcada(1, 9, 15, 9); calcada(11, 1, 11, 4); calcada(1, 12, 15, 12);
     // R. Dr. Enéas entre a Medicina e o HC; Av. Dr. Arnaldo na porta da Medicina.
     pintar(g, "#83888c", T, 5 * T + 4, 15 * T, T - 8);
     for (let x = 1; x < 16; x++) pintar(g, "#f2e7a8", x * T + 10, 5.5 * T - 1, 18, 3);
     for (let i = 0; i < 4; i++) pintar(g, "#fff", 7 * T + 5 + i * 9, 5 * T + 6, 5, T - 12);
-    avenida();
-    g.fillStyle = "#fff"; g.font = "bold 11px sans-serif"; g.textAlign = "center";
-    g.fillText("R. DR. ENÉAS", 11.5 * T, 5.5 * T - 4);
-    g.fillText("AV. DR. ARNALDO", 4 * T, 10.5 * T - 6);
+    avenida(); faixaDePedestre(10);
+    nome("R. DR. ENÉAS", 11.5, 5.5 - 4 / T);
+    nome("AV. DR. ARNALDO", 4, 10.6);
+    pintar(g, "#cfc8b8", T, 13 * T + 4, 15 * T, T - 8);
+    g.fillStyle = "#4a453c"; g.font = "bold 13px sans-serif"; g.textAlign = "center"; g.fillText("CEMITÉRIO DO ARAÇÁ", 8.5 * T, 13.65 * T);
   }
   // Ondas no rio.
   g.strokeStyle = "rgba(255,255,255,.7)"; g.lineWidth = 2;
@@ -840,7 +858,7 @@ function enfeitarCidade(g) {
     const x = (RIO[lugar][0] + (i % 2 ? 1.1 : .3)) * T;
     g.beginPath(); g.arc(x, y * T, 6, 0, Math.PI); g.arc(x + 12, y * T, 6, Math.PI, 0, true); g.stroke();
   });
-  const flores = lugar === "butanta" ? [[1.5, 4.4], [4.5, 8.3], [11, 9.2], [12.5, 8.5], [4.4, 1.5]] : [[7.4, 6.4], [7.3, 8.2], [11.4, 4.4], [15.3, 1.4]];
+  const flores = lugar === "butanta" ? [[1.4, 4.3], [4.5, 1.6], [12.4, 9.4], [7.3, 11.3]] : [[7.4, 6.4], [7.3, 8.2], [11.4, 4.4], [15.3, 1.4]];
   flores.forEach(([x, y], i) => {
     const cor = ["#e8708a", "#f2c14e", "#ffffff"][i % 3];
     [[0, 0], [9, 5], [-7, 7]].forEach(([dx, dy]) => { bola(g, cor, x * T + dx, y * T + dy, 3.5); bola(g, "#8a5a3b", x * T + dx, y * T + dy, 1.2); });
@@ -860,11 +878,17 @@ function desenharOnibus(g, x, y, esquerda) {
 }
 
 function desenharPonto(g) {
-  const px = PONTO[lugar].x * TILE, py = PONTO[lugar].y * TILE;
-  pintar(g, "#55606a", px + 18, py - 8, 4, 44);
-  caixa(g, px + 4, py - 22, 32, 18, 4, "#1f5fbf");
-  g.fillStyle = "#fff"; g.font = "bold 11px sans-serif"; g.textAlign = "center"; g.fillText("🚌", px + 20, py - 9);
-  desenharOnibus(g, px - 2, py + 28, true);
+  [EMBARQUE[lugar], CHEGADA[lugar]].forEach(p => {
+    const px = p.x * TILE, py = p.y * TILE;
+    pintar(g, "#55606a", px + 18, py - 4, 4, 36);
+    caixa(g, px + 4, py - 16, 32, 18, 4, "#1f5fbf");
+    g.fillStyle = "#fff"; g.font = "bold 11px sans-serif"; g.textAlign = "center"; g.fillText("🚌", px + 20, py - 3);
+  });
+}
+
+// Posição do ônibus parado num ponto, com a porta da frente na placa.
+function onibusNoPonto(zona, p) {
+  return { zona, x: p.x * TILE - (p.esquerda ? 2 : 78), y: p.pista * TILE - 8, esquerda: p.esquerda, pista: p.pista };
 }
 
 /* Viagem entre as duas regiões. A paisagem é uma faixa comprida (campus, ponte
@@ -955,7 +979,7 @@ function marco(g, tipo, x) {
 function desenharViagem(g, destino, avanco, t) {
   const { paradas, rio, marcos, titulo } = VIAGENS[destino];
   const total = paradas.length - 1;
-  const volta = destino === "pinheiros"; // na volta o ônibus anda para a esquerda
+  const volta = destino === "butanta"; // pra Cidade Universitária ele anda para a esquerda; pra FM, para a direita
   const xDaParada = i => 340 + (volta ? total - i : i) * ENTRE_PARADAS;
   const fim = total * ENTRE_PARADAS + 680;
   const cam = (volta ? 1 - avanco : avanco) * total * ENTRE_PARADAS;
@@ -1029,35 +1053,73 @@ function desenharViagem(g, destino, avanco, t) {
 
 let pularViagem = null; // encerra a viagem em andamento
 
-function pegarOnibus() {
-  const destino = lugar === "butanta" ? "pinheiros" : "butanta";
+/* Espera no ponto, o ônibus encosta, leva até a outra região e vai embora. */
+function chamarOnibus() {
+  if (viagem) return;
+  const origem = lugar, destino = origem === "butanta" ? "pinheiros" : "butanta";
   const g = document.querySelector("[data-mapa]").getContext("2d");
-  const inicio = Date.now(), duracao = (VIAGENS[destino].paradas.length - 1) * MS_POR_PARADA;
+  const duracao = (VIAGENS[destino].paradas.length - 1) * MS_POR_PARADA;
+  const parado = onibusNoPonto(origem, EMBARQUE[origem]);
+  const deFora = parado.esquerda ? 17 * TILE : -112;
+  const ESPERA = 1200, ENCOSTA = 1800, SOBE = 600;
+  let inicio = Date.now(), naEstrada = 0;
   caminho = [];
   clearInterval(passoTimer);
+  clearInterval(partida);
+  onibus = null;
   calar();
+  desenharMapa();
   const painel = document.querySelector("[data-painel]");
   if (painel) painel.hidden = true;
   const botao = document.querySelector("[data-onibus]");
-  if (botao) botao.textContent = "⏩ Pular viagem";
-  falar(destino === "pinheiros" ? "Setecentos e um U, atravessando o Rio Pinheiros para as Clínicas." : "Setecentos e um U, voltando para a Cidade Universitária.", "F");
+  if (botao) botao.hidden = false;
   const chegar = () => {
     clearInterval(viagem);
     viagem = null;
     pularViagem = null;
+    onibus = null;
     if (state.screen !== "mapa") return;
     lugar = destino;
-    // Desce ao lado da placa, sem ficar em cima dela.
-    jogador = { x: PONTO[destino].x - 1, y: PONTO[destino].y };
+    jogador = { x: CHEGADA[destino].x - 1, y: CHEGADA[destino].y }; // desce ao lado da placa
     leitos = [];
+    onibus = onibusNoPonto(destino, CHEGADA[destino]);
     render();
+    irEmbora();
   };
   pularViagem = chegar;
   viagem = setInterval(() => {
+    if (state.screen !== "mapa") return chegar();
     const t = Date.now() - inicio;
-    if (state.screen !== "mapa" || t >= duracao + 700) return chegar(); // 0,7 s parado no destino
+    if (t < ESPERA + ENCOSTA + SOBE) {
+      if (t >= ESPERA) {
+        const falta = 1 - Math.min(1, (t - ESPERA) / ENCOSTA);
+        onibus = { ...parado, x: parado.x + (deFora - parado.x) * falta * falta, levando: t > ESPERA + ENCOSTA + 200 };
+        desenharMapa();
+      }
+      return;
+    }
+    if (!naEstrada) {
+      naEstrada = Date.now();
+      g.canvas.height = 480 * NITIDEZ; // a paisagem da viagem é mais baixa que os mapas
+      falar(destino === "pinheiros" ? "Setecentos e um U, atravessando o Rio Pinheiros para as Clínicas." : "Setecentos e um U, para a Cidade Universitária.", "F");
+    }
+    const e = Date.now() - naEstrada;
+    if (e >= duracao + 700) return chegar(); // 0,7 s parado no destino
     g.setTransform(NITIDEZ, 0, 0, NITIDEZ, 0, 0);
-    desenharViagem(g, destino, Math.min(1, t / duracao), t);
+    desenharViagem(g, destino, Math.min(1, e / duracao), e);
+  }, 40);
+}
+
+function irEmbora() {
+  clearInterval(partida);
+  const inicio = Date.now(), x0 = onibus.x, sentido = onibus.esquerda ? -1 : 1;
+  partida = setInterval(() => {
+    const t = Date.now() - inicio - 700; // um instante parado enquanto o aluno desce
+    if (state.screen !== "mapa" || !onibus) { clearInterval(partida); onibus = null; return; }
+    if (t < 0) return;
+    onibus.x = x0 + sentido * 0.00016 * t * t;
+    if (onibus.x < -130 || onibus.x > 17 * TILE + 20) { clearInterval(partida); onibus = null; }
+    desenharMapa();
   }, 40);
 }
 
