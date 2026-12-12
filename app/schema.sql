@@ -43,7 +43,8 @@ CREATE TABLE IF NOT EXISTS placar (
   chave TEXT PRIMARY KEY,
   apelido TEXT NOT NULL,
   apelido_min TEXT NOT NULL UNIQUE,
-  atualizado_em TEXT NOT NULL
+  atualizado_em TEXT NOT NULL,
+  avatar TEXT -- boneco escolhido, ex.: 0-1-2-0-0-0-0-0-0
 );
 CREATE TABLE IF NOT EXISTS placar_casos (
   chave TEXT NOT NULL,

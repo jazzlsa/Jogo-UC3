@@ -1,7 +1,7 @@
 // Ranking opcional entre alunos. Não tem relação com o modo pesquisa: não usa
 // código de participante, só um apelido escolhido por quem quis entrar.
-//   GET  /api/placar  -> {total, top:[{apelido, vencidos, casos, media}]}
-//   POST {segredo, apelido}            -> entra (ou troca o apelido)
+//   GET  /api/placar  -> {total, top:[{apelido, avatar, vencidos, casos, media}]}
+//   POST {segredo, apelido, avatar}    -> entra (ou troca o apelido e o boneco)
 //   POST {segredo, apagar:true}        -> sai e apaga tudo
 //   POST {segredo, caso, anamnese, exameFisico, exames, hipoteses, diagnostico, conduta}
 //        -> o SERVIDOR calcula a nota do caso com o gabarito (mesma fórmula do
@@ -79,7 +79,7 @@ export async function onRequestOptions() {
 
 export async function onRequestGet({ env }) {
   const { results } = await env.DB.prepare(
-    `SELECT p.apelido AS apelido,
+    `SELECT p.apelido AS apelido, p.avatar AS avatar,
             COALESCE(SUM(CASE WHEN c.nota >= ? THEN 1 ELSE 0 END), 0) AS vencidos,
             COUNT(c.arquivo) AS casos,
             COALESCE(ROUND(AVG(c.nota), 1), 0) AS media
@@ -135,12 +135,19 @@ export async function onRequestPost({ request, env }) {
   const limpo = semAcento(apelido).replace(/[^a-z0-9]/g, "");
   if (PROIBIDAS.some(p => limpo.includes(p))) return resposta(400, { erro: "Escolha outro apelido." });
 
-  const min = apelido.toLowerCase();
+  // Único sem contar acento, maiúscula, espaço ou pontuação: "Jéssica" = "jes sica".
+  const min = semAcento(apelido).replace(/[^\p{L}\p{N}]/gu, "");
+  const avatar = /^\d(-\d){8}$/.test(d.avatar) ? d.avatar : null;
   const dono = await env.DB.prepare("SELECT chave FROM placar WHERE apelido_min = ?").bind(min).first();
   if (dono && dono.chave !== chave) return resposta(409, { erro: "Esse apelido já está em uso. Escolha outro." });
-  await env.DB.prepare(
-    `INSERT INTO placar (chave, apelido, apelido_min, atualizado_em) VALUES (?, ?, ?, ?)
-     ON CONFLICT(chave) DO UPDATE SET apelido = excluded.apelido, apelido_min = excluded.apelido_min, atualizado_em = excluded.atualizado_em`
-  ).bind(chave, apelido, min, new Date().toISOString()).run();
+  try {
+    await env.DB.prepare(
+      `INSERT INTO placar (chave, apelido, apelido_min, atualizado_em, avatar) VALUES (?, ?, ?, ?, ?)
+       ON CONFLICT(chave) DO UPDATE SET apelido = excluded.apelido, apelido_min = excluded.apelido_min, avatar = excluded.avatar`
+    ).bind(chave, apelido, min, new Date().toISOString(), avatar).run();
+  } catch (e) {
+    // duas pessoas pedindo o mesmo apelido ao mesmo tempo
+    return resposta(409, { erro: "Esse apelido já está em uso. Escolha outro." });
+  }
   return resposta(200, { ok: true });
 }

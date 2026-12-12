@@ -416,7 +416,7 @@ function renderMapa() {
         <span class="window-title">${LUGARES[lugar].nome} · ${tituloCarreira()}</span>
       </div>
       <div class="scene">
-        <div class="actions menu-topo"><button class="btn ghost" data-voltar-home>← Sair do mapa</button> <button class="btn ghost" data-voz>${vozLigada() ? "Voz ligada" : "Voz desligada"}</button></div>
+        <div class="actions menu-topo"><button class="btn ghost" data-voltar-home>← Sair do mapa</button> <button class="btn ghost" data-ir-avatar>Meu boneco</button> <button class="btn ghost" data-voz>${vozLigada() ? "Voz ligada" : "Voz desligada"}</button></div>
         <p class="stage-hint"><strong>${avisoFase()}</strong></p>
         <p class="stage-hint">${LUGARES[lugar].zona ? "Ande com as setas ou WASD, ou toque no mapa. Entre pela porta. Pra pegar o 701U-10, vá até a placa do ponto e espere. " + ({ pinheiros: "O da Cidade Universitária fica do outro lado da avenida.", butanta: "Na porta do ICB II ele vai pro HU; do outro lado da rua, pras Clínicas.", huRua: "Na porta do HU ele vai pro ICB II ou pras Clínicas." }[lugar]) : "Chegue ao lado de um caso pra atender. Pra sair, use a porta."}</p>
         ${avisoPacientes()}
@@ -431,6 +431,7 @@ function wireMapa() {
   veioDoMapa = true;
   caminho = [];
   document.querySelector("[data-voltar-home]").addEventListener("click", () => { calar(); voltarHome(); });
+  document.querySelector("[data-ir-avatar]").addEventListener("click", () => { calar(); state = { screen: "avatar", volta: "mapa" }; render(); });
   const voz = document.querySelector("[data-voz]");
   voz.addEventListener("click", () => {
     gravarJSONLocal(VOZ_KEY, !vozLigada());
@@ -797,7 +798,7 @@ function sprite(g, linhas, x, y, p, trocas) {
 
 function desenharJogador(g, x, y) {
   sombra(g, x, y + 38, 14);
-  sprite(g, ESTUDANTE, x - 12, y + 2, 2);
+  desenharAvatar(g, x - 12, y + 2, 2, lerAvatar());
 }
 
 function placaSala(g, nome) {
