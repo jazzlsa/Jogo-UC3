@@ -9,5 +9,5 @@
    distribuídos depois do TCLE assinado. */
 window.UC3_CONFIG = {
   pesquisaApi: "https://grand-round-uc3.pages.dev/api/registro",
-  versao: "0.9.14",
+  versao: "0.9.15",
 };

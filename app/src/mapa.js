@@ -39,7 +39,7 @@ const PREDIOS = [
   // R. Dr. Enéas: Instituto Central, IPq e IOT.
   { zona: "pinheiros", porta: "F", x: 8, y: 6, w: 5, h: 3, dx: 10 },
   { zona: "pinheiros", porta: "H", x: 1, y: 2, w: 7, h: 3, dx: 4 },
-  { zona: "pinheiros", porta: "C", x: 1, y: 6, w: 3, h: 3, dx: 2 },
+  { zona: "pinheiros", porta: "C", x: 1, y: 6, w: 3, h: 3, dx: 2, cima: true }, // entrada pela R. Dr. Enéas
   { zona: "pinheiros", porta: "Q", x: 8, y: 2, w: 3, h: 3, dx: 9 },   // IPq
   { zona: "pinheiros", porta: "E", x: 4, y: 6, w: 3, h: 3, dx: 5 },   // ICESP
   { zona: "pinheiros", porta: "R", x: 13, y: 6, w: 3, h: 3, dx: 14 }, // ICr
@@ -56,12 +56,15 @@ function noOnibus(x, y) {
   return !!faixa && x >= faixa[0] && x <= faixa[1] && y >= faixa[2] && y <= faixa[3];
 }
 
+// A porta fica na última linha do prédio; com "cima", na primeira.
+function linhaDaPorta(p) { return p.cima ? p.y : p.y + p.h - 1; }
+
 function montarRegiao(zona) {
   const g = Array.from({ length: 12 }, (_, y) => Array.from({ length: 17 }, (_, x) =>
     x === 0 || x === 16 || y === 0 || y === 11 ? "#" : RIO[zona].includes(x) && y !== 10 ? "~" : "."));
   PREDIOS.filter(p => p.zona === zona).forEach(p => {
     for (let y = p.y; y < p.y + p.h; y++) for (let x = p.x; x < p.x + p.w; x++) g[y][x] = "#";
-    g[p.y + p.h - 1][p.dx] = p.porta;
+    g[linhaDaPorta(p)][p.dx] = p.porta;
   });
   g[PONTO[zona].y][PONTO[zona].x] = "O";
   return g.map(l => l.join(""));
@@ -159,9 +162,10 @@ function conferirPorta() {
   const c = mapaAtual()[jogador.y][jogador.x];
   if (c === "S") {
     const porta = LUGARES[lugar].porta;
-    lugar = PREDIOS.find(p => p.porta === porta).zona;
+    const predio = PREDIOS.find(p => p.porta === porta);
+    lugar = predio.zona;
     const p = posicaoDe(porta);
-    jogador = { x: p.x, y: p.y + 1 };
+    jogador = { x: p.x, y: p.y + (predio.cima ? -1 : 1) };
   } else if (c === "O" || noOnibus(jogador.x, jogador.y)) {
     pegarOnibus();
     return true;
@@ -337,7 +341,7 @@ function wireMapa() {
     const y = Math.floor((e.clientY - r.top) / r.height * mapaAtual().length);
     if (viagem) return;
     const predio = LUGARES[lugar].zona && PREDIOS.find(p => p.zona === lugar && x >= p.x && x < p.x + p.w && y >= p.y && y < p.y + p.h);
-    const alvo = predio ? { x: predio.dx, y: predio.y + predio.h - 1 } : { x, y };
+    const alvo = predio ? { x: predio.dx, y: linhaDaPorta(predio) } : { x, y };
     const p = PONTO[lugar];
     const noPonto = p && ((x === p.x && y >= p.y - 1) || noOnibus(x, y));
     if (noPonto && !predio) andarAte(p.x, p.y);
@@ -752,7 +756,9 @@ function desenharFachada(g, qual, x, y, w, h, px) {
     bloco(w * .06, 0, 30, h - 40, "#c9b38c");
     g.fillStyle = "#c9b38c"; g.beginPath(); g.arc(x + w * .06 + 15, y + 1, 15, Math.PI, 0); g.fill();
     bloco(0, h - 40, w, 14, "#c2ac85");
-    porta(false);
+    g.fillStyle = "#7a4f33"; g.fillRect(x + px - 13, y + 8, 26, 32); // entrada no alto, virada pra R. Dr. Enéas
+    g.fillStyle = "#f1d9a0"; g.fillRect(x + px + 5, y + 24, 3, 3);
+    bloco(px - 24, 2, 48, 8, "#8f2f2a");
     placa("InCor", w * .72, h - 29, "#fff", "#8f2f2a");
     g.fillStyle = "#d3453f"; g.font = "16px sans-serif"; g.textAlign = "center"; g.fillText("♥", x + w * .88, y + h - 8);
   } else if (qual === "U") { // HU: bloco horizontal claro com faixas cor de tijolo
