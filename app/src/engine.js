@@ -964,11 +964,18 @@ function renderListaAgrupada(tab) {
       (grupos[k] = grupos[k] || []).push(c);
     });
   }
+  const numeroDoTema = c => +(/^Tema (\d+)/.exec(c.tema) || [0, 999])[1];
+  const ordem = { facil: 0, medio: 1, dificil: 2 };
+  Object.values(grupos).forEach(g => g.sort((a, b) => numeroDoTema(a) - numeroDoTema(b) || ordem[a.dificuldade] - ordem[b.dificuldade]));
+  const comCaso = new Set(casesIndex.map(numeroDoTema));
+  const semCaso = Array.from({ length: Math.max(...comCaso) }, (_, i) => i + 1).filter(n => !comCaso.has(n));
+  const cobertura = chave === "prova" ? `<p class="stage-hint">Temas com caso: ${comCaso.size} de ${Math.max(...comCaso)}${semCaso.length ? ` (ainda sem caso: ${semCaso.join(", ")})` : ""}.</p>` : "";
   const chaves = Object.keys(grupos).sort();
   return `
     <p class="stage-kicker">Escolha um caso</p>
     <h1 class="stage-title">Casos clínicos disponíveis</h1>
     <p class="stage-hint">Cada caso é independente, com seu próprio orçamento de pontos de investigação.</p>
+    ${cobertura}
     ${nErrados > 0 ? `<div class="actions"><button class="btn ghost" data-so-errados>${soErrados ? "Ver todos os casos" : `Refazer os que errei (${nErrados})`}</button></div>` : ""}
     ${chaves.map(k => `
       <p class="group-title">${k}</p>

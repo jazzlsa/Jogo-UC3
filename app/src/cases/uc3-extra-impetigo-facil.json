@@ -1,9 +1,9 @@
 {
   "id": "uc3-extra-impetigo-facil",
-  "tema": "Caso extra · Bacteriologia: Staphylococcus aureus",
+  "tema": "Tema 35 · Patogenicidade Bacteriana",
   "materia_relacionada": "Este caso ilustra o impetigo, infecção superficial da pele causada por Staphylococcus aureus ou Streptococcus pyogenes. O S. aureus é um coco Gram-positivo que se agrupa em cachos, é catalase positivo e coagulase positivo, o que o distingue dos estreptococos (catalase negativos). A lesão típica é a crosta cor de mel ao redor do nariz e da boca, e a transmissão é por contato direto, comum em creches e escolas. Como é superficial e limitada, costuma ser tratada com antibiótico tópico.",
   "area": "Infectologia",
-  "prova": "Todas",
+  "prova": "P2",
   "dificuldade": "facil",
   "pi_inicial": 100,
   "paciente": {

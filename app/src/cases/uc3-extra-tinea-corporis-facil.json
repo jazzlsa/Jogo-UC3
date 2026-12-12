@@ -1,9 +1,9 @@
 {
   "id": "uc3-extra-tinea-corporis-facil",
-  "tema": "Caso extra · Micologia: dermatófitos",
+  "tema": "Tema 44 · Micoses Superficiais e Cutâneas",
   "materia_relacionada": "Este caso ilustra a dermatofitose da pele glabra (tinha do corpo), causada por dermatófitos, fungos filamentosos que se alimentam de queratina e por isso ficam restritos à camada córnea da pele, aos pelos e às unhas. No exame direto com KOH aparecem hifas hialinas septadas e ramificadas, e em cultura (ágar Sabouraud) formam colônias algodonosas. A lesão típica cresce em anel, com borda ativa e centro mais claro, porque o fungo avança para fora enquanto a parte central se resolve. Zoofílicos como Microsporum canis vêm de cães e gatos.",
   "area": "Infectologia",
-  "prova": "Todas",
+  "prova": "P3",
   "dificuldade": "facil",
   "pi_inicial": 100,
   "paciente": {

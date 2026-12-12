@@ -1,9 +1,9 @@
 {
   "id": "uc3-extra-embolia-pulmonar-tvp-medio",
-  "tema": "Caso extra · Patologia: distúrbios hemodinâmicos (trombose e embolia)",
+  "tema": "Tema 69 · Distúrbios da Coagulação e Obstrução Vascular",
   "materia_relacionada": "Este caso ilustra a tríade de Virchow, que reúne os três fatores da trombose: lesão endotelial, estase ou fluxo anormal e hipercoagulabilidade. Um trombo formado em veias profundas dos membros inferiores pode se desprender e viajar até as artérias pulmonares, causando embolia pulmonar, com obstrução do fluxo e aumento da carga no ventrículo direito. O quadro típico é dispneia súbita e dor pleurítica depois de imobilização prolongada, e a angiotomografia confirma o êmbolo.",
   "area": "Patologia geral",
-  "prova": "Todas",
+  "prova": "P4",
   "dificuldade": "medio",
   "pi_inicial": 100,
   "paciente": {

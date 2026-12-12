@@ -1,9 +1,9 @@
 {
   "id": "uc3-extra-insuficiencia-cardiaca-medio",
-  "tema": "Caso extra · Insuficiência cardíaca crônica",
+  "tema": "Tema 23 · Distúrbios de Pressão e Volume nos Tecidos",
   "materia_relacionada": "Este caso ilustra a insuficiência cardíaca com fração de ejeção reduzida: o ventrículo esquerdo dilatado contrai mal, o débito cai e o sangue represa para trás, causando congestão pulmonar (dispneia, ortopneia, estertores) e sistêmica (turgência jugular, edema). O tratamento que muda a sobrevida não é o diurético, e sim o bloqueio dos sistemas neuro-hormonais ativados: inibidor da enzima conversora (ou sacubitril/valsartana), betabloqueador e antagonista da aldosterona. O NT-proBNP, liberado pelo miocárdio distendido, ajuda a separar dispneia cardíaca de pulmonar.",
   "area": "Cardiologia",
-  "prova": "Todas",
+  "prova": "P2",
   "dificuldade": "medio",
   "pi_inicial": 100,
   "paciente": {

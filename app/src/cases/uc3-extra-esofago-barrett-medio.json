@@ -1,9 +1,9 @@
 {
   "id": "uc3-extra-esofago-barrett-medio",
-  "tema": "Caso extra · Patologia: adaptação celular (metaplasia)",
+  "tema": "Tema 11 · Adaptação e Acúmulo Celular",
   "materia_relacionada": "Este caso ilustra a metaplasia, substituição reversível de um tipo de epitélio maduro por outro, como adaptação a uma agressão crônica. No esôfago de Barrett, o epitélio escamoso estratificado é trocado por epitélio colunar com células caliciformes (metaplasia intestinal) pela exposição repetida ao refluxo ácido. A metaplasia não é câncer, mas é o terreno onde pode surgir displasia e adenocarcinoma, por isso exige vigilância endoscópica com biópsias.",
   "area": "Patologia geral",
-  "prova": "Todas",
+  "prova": "P1",
   "dificuldade": "medio",
   "pi_inicial": 100,
   "paciente": {

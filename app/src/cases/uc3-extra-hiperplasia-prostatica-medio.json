@@ -1,9 +1,9 @@
 {
   "id": "uc3-extra-hiperplasia-prostatica-medio",
-  "tema": "Caso extra · Patologia: adaptação celular (hiperplasia)",
+  "tema": "Tema 11 · Adaptação e Acúmulo Celular",
   "materia_relacionada": "Este caso ilustra a hiperplasia, aumento do número de células de um órgão em resposta a um estímulo hormonal ou de crescimento, mantendo o controle do crescimento. Na hiperplasia prostática benigna, a di-hidrotestosterona estimula a proliferação do estroma e das glândulas da zona de transição, que comprime a uretra e causa sintomas urinários. A hiperplasia é reversível se o estímulo cessa e difere da neoplasia, em que o crescimento é autônomo e não regride.",
   "area": "Patologia geral",
-  "prova": "Todas",
+  "prova": "P1",
   "dificuldade": "medio",
   "pi_inicial": 100,
   "paciente": {

@@ -1,9 +1,9 @@
 {
   "id": "uc3-extra-pe-diabetico-gangrena-medio",
-  "tema": "Caso extra · Patologia: lesão e morte celular (necrose)",
+  "tema": "Tema 09 · Fundamentos da patologia celular",
   "materia_relacionada": "Este caso ilustra a necrose, morte celular patológica com extravasamento do conteúdo celular e reação inflamatória. A necrose de coagulação é típica da isquemia, e a gangrena é a necrose de uma extremidade que pode ser seca, quando há isquemia sem infecção (tecido escuro, ressecado e mumificado), ou úmida, quando bactérias se somam e causam liquefação e odor fétido. No pé diabético, a aterosclerose e a neuropatia se associam: a isquemia mata o tecido e a perda de sensibilidade esconde a lesão.",
   "area": "Patologia geral",
-  "prova": "Todas",
+  "prova": "P1",
   "dificuldade": "medio",
   "pi_inicial": 100,
   "paciente": {

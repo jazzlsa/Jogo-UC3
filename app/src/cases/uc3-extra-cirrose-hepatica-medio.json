@@ -1,9 +1,9 @@
 {
   "id": "uc3-extra-cirrose-hepatica-medio",
-  "tema": "Caso extra · Insuficiência hepática crônica",
+  "tema": "Tema 65 · Reparo Tecidual e Cicatrização de Feridas",
   "materia_relacionada": "Este caso ilustra a cirrose hepática, estágio final de uma agressão crônica ao fígado (aqui o álcool): a fibrose destrói a arquitetura do órgão, cria nódulos de regeneração e aumenta a resistência ao fluxo da veia porta. Dois mecanismos dominam o quadro: a hipertensão portal (ascite, esplenomegalia, varizes esofágicas) e a falência da função sintética (albumina baixa, INR alto, icterícia, estigmas como aranhas vasculares). A ascite da cirrose tem gradiente soro-ascite de albumina (GASA) maior ou igual a 1,1 g/dL, o que a separa da ascite por doença peritoneal.",
   "area": "Gastroenterologia",
-  "prova": "Todas",
+  "prova": "P3",
   "dificuldade": "medio",
   "pi_inicial": 100,
   "paciente": {

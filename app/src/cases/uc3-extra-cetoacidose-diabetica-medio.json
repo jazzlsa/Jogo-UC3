@@ -1,9 +1,9 @@
 {
   "id": "uc3-extra-cetoacidose-diabetica-medio",
-  "tema": "Caso extra · Descompensação metabólica no diabetes",
+  "tema": "Tema 21 · Diabetes Mellitus: Tipo 1 e Tipo 2",
   "materia_relacionada": "Este caso ilustra a cetoacidose diabética, a falência metabólica do diabetes tipo 1: sem insulina, a glicose não entra nas células, o fígado converte gordura em corpos cetônicos e o sangue acidifica, com respiração rápida e profunda (Kussmaul) para compensar. A diurese osmótica causa desidratação grave, e o potássio total do corpo fica baixo mesmo que o valor sérico pareça normal, porque a acidose empurra o potássio para fora das células. Por isso a ordem do tratamento importa: primeiro volume, depois insulina, com o potássio sempre dosado antes.",
   "area": "Endocrinologia",
-  "prova": "Todas",
+  "prova": "P1",
   "dificuldade": "medio",
   "pi_inicial": 100,
   "paciente": {

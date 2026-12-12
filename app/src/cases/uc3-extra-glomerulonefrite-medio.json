@@ -1,9 +1,9 @@
 {
   "id": "uc3-extra-glomerulonefrite-medio",
-  "tema": "Caso extra · Glomerulopatias e síndrome nefrítica",
+  "tema": "Tema 64 · Reações de Hipersensibilidade",
   "materia_relacionada": "Este caso ilustra a síndrome nefrítica: lesão inflamatória dos glomérulos com hematúria, hipertensão, edema e queda da filtração. Na forma pós-estreptocócica, imunocomplexos formados depois de uma infecção por estreptococo beta-hemolítico do grupo A se depositam sob o epitélio da membrana basal glomerular e ativam o complemento pela via alternativa, por isso o C3 cai e volta ao normal em cerca de 8 semanas. É a doença que separa a síndrome nefrítica (urina escura, pressão alta, pouca proteinúria) da nefrótica (proteinúria maciça, edema e urina espumosa).",
   "area": "Nefrologia/Urologia",
-  "prova": "Todas",
+  "prova": "P3",
   "dificuldade": "medio",
   "pi_inicial": 100,
   "paciente": {

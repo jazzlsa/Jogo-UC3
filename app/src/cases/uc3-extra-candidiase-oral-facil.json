@@ -1,9 +1,9 @@
 {
   "id": "uc3-extra-candidiase-oral-facil",
-  "tema": "Caso extra · Micologia: leveduras",
+  "tema": "Tema 43 · Características Gerais dos Fungos",
   "materia_relacionada": "Este caso ilustra a candidíase oral, causada por leveduras do gênero Candida (em geral Candida albicans), fungos comensais da boca que passam a causar doença quando a microbiota ou a defesa local se altera. No exame direto com KOH, a levedura aparece como blastoconídios e pseudo-hifas, e em cultura forma colônias cremosas no ágar Sabouraud, com teste do tubo germinativo positivo para C. albicans. Os fatores de risco clássicos são corticoide inalatório, antibiótico recente, diabetes, prótese dentária e imunossupressão.",
   "area": "Infectologia",
-  "prova": "Todas",
+  "prova": "P3",
   "dificuldade": "facil",
   "pi_inicial": 100,
   "paciente": {

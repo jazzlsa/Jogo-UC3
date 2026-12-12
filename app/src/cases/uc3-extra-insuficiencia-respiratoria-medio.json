@@ -1,9 +1,9 @@
 {
   "id": "uc3-extra-insuficiencia-respiratoria-medio",
-  "tema": "Caso extra · Insuficiência respiratória aguda",
+  "tema": "Tema 19 · Correlação Radiológica e Patológica em Doenças Respiratórias",
   "materia_relacionada": "Este caso ilustra a insuficiência respiratória aguda hipercápnica: no DPOC agudizado, o pulmão hiperinsuflado e a musculatura fatigada não conseguem ventilar o suficiente, o CO₂ se acumula e o pH cai, o que explica a sonolência. A gasometria separa os tipos de insuficiência respiratória: hipoxêmica (PaO₂ baixa com CO₂ normal ou baixo) e hipercápnica (PaCO₂ acima de 45 com acidose). No paciente retentor de CO₂, oxigênio em excesso pode piorar a hipercapnia, por isso a meta de saturação é de 88 a 92%, e a ventilação não invasiva reduz intubação e mortalidade.",
   "area": "Pneumologia",
-  "prova": "Todas",
+  "prova": "P1",
   "dificuldade": "medio",
   "pi_inicial": 100,
   "paciente": {

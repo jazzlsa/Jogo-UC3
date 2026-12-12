@@ -1,9 +1,9 @@
 {
   "id": "uc3-extra-faringite-estreptococica-facil",
-  "tema": "Caso extra · Bacteriologia: cocos Gram-positivos",
+  "tema": "Tema 40 · Identificação de Bactérias",
   "materia_relacionada": "Este caso ilustra a faringoamigdalite por Streptococcus pyogenes (estreptococo beta-hemolítico do grupo A), um coco Gram-positivo que cresce em cadeias, tem beta-hemólise completa em ágar-sangue e é catalase negativo, o que o separa dos estafilococos. O diagnóstico clínico usa os critérios de Centor (febre, exsudato amigdaliano, linfonodos cervicais dolorosos e ausência de tosse), e o teste rápido de antígeno confirma. O tratamento com penicilina visa prevenir a febre reumática, não a cura da dor, que passa sozinha.",
   "area": "Infectologia",
-  "prova": "Todas",
+  "prova": "P2",
   "dificuldade": "facil",
   "pi_inicial": 100,
   "paciente": {

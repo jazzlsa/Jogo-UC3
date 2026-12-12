@@ -1,9 +1,9 @@
 {
   "id": "uc3-extra-herpes-zoster-facil",
-  "tema": "Caso extra · Virologia: herpesvírus",
+  "tema": "Tema 59 · Patogênese Viral",
   "materia_relacionada": "Este caso ilustra o herpes-zóster, reativação do vírus varicela-zóster (VZV), um herpesvírus que fica latente nos gânglios sensitivos depois da varicela. Com a queda da imunidade celular do idoso, o vírus se reativa e percorre o nervo até a pele, produzindo vesículas agrupadas em um único dermátomo, que não cruza a linha média, precedidas por dor em queimação. O citodiagnóstico de Tzanck mostra células gigantes multinucleadas, mas o PCR do líquido vesicular é mais sensível e específico.",
   "area": "Infectologia",
-  "prova": "Todas",
+  "prova": "P3",
   "dificuldade": "facil",
   "pi_inicial": 100,
   "paciente": {

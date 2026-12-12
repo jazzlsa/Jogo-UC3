@@ -1,9 +1,9 @@
 {
   "id": "uc3-extra-itu-escherichia-coli-facil",
-  "tema": "Caso extra · Bacteriologia: bacilos Gram-negativos",
+  "tema": "Tema 40 · Identificação de Bactérias",
   "materia_relacionada": "Este caso ilustra a cistite aguda não complicada, cujo agente mais comum é a Escherichia coli, um bacilo Gram-negativo da microbiota intestinal que chega à bexiga pela uretra curta da mulher. Em meios seletivos como o ágar MacConkey, a E. coli forma colônias rosadas porque fermenta a lactose, e o teste do indol é positivo. A urocultura com 100.000 UFC/mL ou mais confirma, mas em cistite típica o tratamento empírico com fosfomicina ou nitrofurantoína, que se concentram na urina, já é suficiente.",
   "area": "Infectologia",
-  "prova": "Todas",
+  "prova": "P2",
   "dificuldade": "facil",
   "pi_inicial": 100,
   "paciente": {
