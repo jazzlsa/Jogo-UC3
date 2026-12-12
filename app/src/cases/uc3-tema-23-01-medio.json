@@ -127,7 +127,7 @@
       "resposta": "Murmúrio vesicular presente, sem estertores."
     },
     {
-      "texto": "Inspeção de pele e abdome em busca de estigmas de hepatopatia (aranhas vasculares, ascite)",
+      "texto": "Inspeção de pele e abdome em busca de estigmas de hepatopatia",
       "custo": 3,
       "relevante": true,
       "resposta": "Sem aranhas vasculares, sem ascite visível, abdome apenas discretamente distendido."

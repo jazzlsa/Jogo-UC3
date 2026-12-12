@@ -99,19 +99,19 @@
   ],
   "exameFisico": [
     {
-      "texto": "Avaliação de linfonodos (tamanho, sinais de supuração)",
+      "texto": "Avaliação de linfonodos",
       "custo": 3,
       "relevante": true,
       "resposta": "Linfonodomegalia cervical com sinais de supuração crônica."
     },
     {
-      "texto": "Inspeção de pele e dentição (fácies grosseira, dentes retidos)",
+      "texto": "Inspeção de pele e dentição",
       "custo": 3,
       "relevante": false,
       "resposta": "Fácies e dentição normais para a idade."
     },
     {
-      "texto": "Palpação abdominal (hepatoesplenomegalia)",
+      "texto": "Palpação abdominal",
       "custo": 3,
       "relevante": true,
       "resposta": "Hepatomegalia discreta à palpação."
@@ -161,7 +161,7 @@
   ],
   "exames": [
     {
-      "texto": "Teste de explosão respiratória do neutrófilo (dihidrorodamina, DHR)",
+      "texto": "Teste de explosão respiratória do neutrófilo",
       "custo": 18,
       "relevante": true,
       "resposta": "Neutrófilos de 4.200/mm³. Valores de referência: 1.800–7.500/mm³."

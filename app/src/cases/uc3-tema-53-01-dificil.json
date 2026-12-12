@@ -105,7 +105,7 @@
   ],
   "exameFisico": [
     {
-      "texto": "Palpação de cadeias linfonodais (cervical, axilar, inguinal)",
+      "texto": "Palpação de cadeias linfonodais",
       "custo": 3,
       "relevante": true,
       "resposta": "Linfonodomegalia em múltiplas cadeias, algumas com aspecto amolecido e sinais de fistulização discreta."
@@ -177,13 +177,13 @@
       "resposta": "Linfonodomegalias conglomeradas e necróticas em múltiplas cadeias (mediastinais, hilares, axilares, retroperitoneais, intracavitárias), comprimindo estruturas adjacentes."
     },
     {
-      "texto": "Revisão do histopatológico do linfonodo (biópsia)",
+      "texto": "Revisão do histopatológico do linfonodo",
       "custo": 18,
       "relevante": true,
       "resposta": "Granuloma com necrose caseosa central, paliçada de macrófagos epitelioides, células gigantes multinucleadas e numerosas leveduras de tamanho bastante variável, algumas com múltiplos brotamentos de base estreita."
     },
     {
-      "texto": "Coloração especial de prata (Grocott-Gomori) na lâmina",
+      "texto": "Coloração especial de prata na lâmina",
       "custo": 12,
       "relevante": true,
       "resposta": "Leveduras arredondadas com múltiplos brotamentos ao redor de uma célula central, em disposição radiada."

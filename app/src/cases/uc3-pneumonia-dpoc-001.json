@@ -151,7 +151,7 @@
   ],
   "exames": [
     {
-      "texto": "Radiografia de tórax (PA e Perfil)",
+      "texto": "Radiografia de tórax",
       "custo": 10,
       "relevante": true,
       "resposta": "Sinais de hiperinsuflação pulmonar (retificação diafragmática) associados a opacidade/consolidação alveolar em lobo médio direito apagando o bordo cardíaco direito (sinal da silhueta).",
@@ -179,7 +179,7 @@
       "resposta": "pH 7,33, PaCO₂ 50 mmHg, PaO₂ 55 mmHg, HCO₃⁻ 26 mEq/L, SatO₂ 88%. Valores de referência: pH arterial 7,35–7,45; Bicarbonato 22–26 mEq/L; PaCO₂ 35–45 mmHg; PaO₂ 80–100 mmHg; Saturação de O₂ 95–100%."
     },
     {
-      "texto": "Dosagem de enzimas cardíacas (Troponina I)",
+      "texto": "Dosagem de enzimas cardíacas",
       "custo": 10,
       "relevante": false,
       "resposta": "Troponina I negativa / dentro da faixa da normalidade."

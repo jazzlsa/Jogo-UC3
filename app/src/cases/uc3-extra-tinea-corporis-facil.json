@@ -93,7 +93,7 @@
   ],
   "exameFisico": [
     {
-      "texto": "Inspeção da lesão (forma, borda e centro)",
+      "texto": "Inspeção da lesão",
       "custo": 3,
       "relevante": true,
       "resposta": "Placa anular de 4 cm, com borda elevada, eritematosa e com pequenas vesículas, e centro mais claro e descamativo."

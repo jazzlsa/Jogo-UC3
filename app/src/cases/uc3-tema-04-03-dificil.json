@@ -99,7 +99,7 @@
       "resposta": "Abdome em tábua, extremamente doloroso à palpação superficial e profunda, com sinal de Blumberg positivo em todo o abdome."
     },
     {
-      "texto": "Pesquisa do sinal de Jobert (percussão da loja hepática)",
+      "texto": "Pesquisa do sinal de Jobert",
       "custo": 3,
       "relevante": true,
       "resposta": "Timpanismo na região da loja hepática, onde normalmente deveria haver macicez."
@@ -155,7 +155,7 @@
   ],
   "exames": [
     {
-      "texto": "Radiografia de tórax em ortostatismo (em pé)",
+      "texto": "Radiografia de tórax em ortostatismo",
       "custo": 10,
       "relevante": true,
       "resposta": "Presença de uma fina linha de gás (crescente gasoso) logo abaixo da cúpula diafragmática direita, separando o fígado do diafragma.",
@@ -167,7 +167,7 @@
       ]
     },
     {
-      "texto": "Radiografia de abdome em decúbito lateral esquerdo com raios horizontais (Laurell)",
+      "texto": "Radiografia de abdome em decúbito lateral esquerdo com raios horizontais",
       "custo": 10,
       "relevante": true,
       "resposta": "Ar livre acumulado entre a parede abdominal lateral direita e o fígado. Esta incidência seria a escolha se o paciente estivesse incapaz de ficar de pé."

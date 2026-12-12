@@ -93,7 +93,7 @@
   ],
   "exameFisico": [
     {
-      "texto": "Exame do abdome (semiologia de ascite: macicez móvel e piparote)",
+      "texto": "Exame do abdome",
       "custo": 3,
       "relevante": true,
       "resposta": "Abdome globoso, com macicez móvel nos flancos, piparote positivo e circulação colateral na parede."
@@ -111,7 +111,7 @@
       "resposta": "Icterícia leve de escleras e palidez discreta."
     },
     {
-      "texto": "Pesquisa de asterixis (flapping)",
+      "texto": "Pesquisa de asterixis",
       "custo": 3,
       "relevante": true,
       "resposta": "Asterixis discreta ao estender os braços com as mãos em dorsiflexão."

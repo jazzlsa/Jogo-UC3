@@ -93,7 +93,7 @@
   ],
   "exameFisico": [
     {
-      "texto": "Teste de elevação da perna reta (Lasègue)",
+      "texto": "Teste de elevação da perna reta",
       "custo": 3,
       "relevante": true,
       "resposta": "Positivo à direita, reproduz a dor irradiada antes dos 60 graus."

@@ -103,25 +103,25 @@
       "resposta": "Estertores crepitantes localizados em base pulmonar direita."
     },
     {
-      "texto": "Avaliação neurológica focal (força, sensibilidade, pares cranianos)",
+      "texto": "Avaliação neurológica focal",
       "custo": 3,
       "relevante": true,
       "resposta": "Sem déficit motor ou sensitivo focal, apenas confusão mental (desorientação no tempo e espaço)."
     },
     {
-      "texto": "Sinais de irritação meníngea (rigidez de nuca)",
+      "texto": "Sinais de irritação meníngea",
       "custo": 3,
       "relevante": false,
       "resposta": "Sem rigidez de nuca, sinais meníngeos ausentes."
     },
     {
-      "texto": "Avaliação de hidratação (turgor de pele, mucosas)",
+      "texto": "Avaliação de hidratação",
       "custo": 3,
       "relevante": true,
       "resposta": "Mucosas discretamente secas, turgor de pele reduzido."
     },
     {
-      "texto": "Avaliação de lesões de pele por pressão (escaras)",
+      "texto": "Avaliação de lesões de pele por pressão",
       "custo": 3,
       "relevante": false,
       "resposta": "Sem lesões cutâneas por pressão."

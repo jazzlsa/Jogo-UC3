@@ -99,7 +99,7 @@
       "resposta": "PA de 138/92 mmHg, acima do percentil 95 para idade e estatura."
     },
     {
-      "texto": "Inspeção de edema (pálpebras, face e membros inferiores)",
+      "texto": "Inspeção de edema",
       "custo": 3,
       "relevante": true,
       "resposta": "Edema periorbitário bilateral e edema discreto de tornozelos, com cacifo leve."
@@ -157,7 +157,7 @@
       "resposta": "Hematúria com hemácias dismórficas e cilindros hemáticos, proteinúria leve (1+) e sem leucocitúria significativa."
     },
     {
-      "texto": "Dosagem de complemento sérico (C3 e CH50)",
+      "texto": "Dosagem de complemento sérico",
       "custo": 8,
       "relevante": true,
       "resposta": "C3 baixo e CH50 reduzido, com C4 normal."

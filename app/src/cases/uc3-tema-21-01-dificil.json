@@ -157,7 +157,7 @@
       "resposta": "Peptídeo C baixo."
     },
     {
-      "texto": "Anticorpo anti-GAD65 (antidescarboxilase do ácido glutâmico)",
+      "texto": "Anticorpo anti-GAD65",
       "custo": 14,
       "relevante": true,
       "resposta": "Positivo em título elevado."

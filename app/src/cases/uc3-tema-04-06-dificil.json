@@ -149,7 +149,7 @@
   ],
   "exames": [
     {
-      "texto": "Radiografia de abdome simples (em pé e deitado)",
+      "texto": "Radiografia de abdome simples",
       "custo": 15,
       "relevante": true,
       "resposta": "Presença de uma grande alça colônica muito distendida, em formato de U invertido, assemelhando-se a um grão de café gigante, subindo da pelve até o epigástrio, sem ar no reto."

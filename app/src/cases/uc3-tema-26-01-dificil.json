@@ -111,7 +111,7 @@
       "resposta": "Pele sem petéquias ou púrpura."
     },
     {
-      "texto": "Avaliação de nervos cranianos e coordenação (sinais de rombencefalite)",
+      "texto": "Avaliação de nervos cranianos e coordenação",
       "custo": 3,
       "relevante": true,
       "resposta": "Discreta paresia facial central e leve incoordenação."
@@ -161,13 +161,13 @@
   ],
   "exames": [
     {
-      "texto": "Tomografia de crânio antes da punção lombar (avaliar hipertensão intracraniana)",
+      "texto": "Tomografia de crânio antes da punção lombar",
       "custo": 12,
       "relevante": true,
       "resposta": "Sem sinais de hipertensão intracraniana ou lesão com efeito de massa, libera a punção lombar com segurança."
     },
     {
-      "texto": "Punção lombar com bacterioscopia (Gram) do líquor",
+      "texto": "Punção lombar com bacterioscopia do líquor",
       "custo": 16,
       "relevante": true,
       "resposta": "Bacilos Gram-positivos, isolados ou em pequenas cadeias."

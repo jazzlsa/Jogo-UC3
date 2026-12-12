@@ -93,7 +93,7 @@
   ],
   "exameFisico": [
     {
-      "texto": "Inspeção da pele (extensão e características do eczema)",
+      "texto": "Inspeção da pele",
       "custo": 3,
       "relevante": true,
       "resposta": "Eczema extenso, avermelhado e descamativo, cobrindo grande parte do tronco e membros."
@@ -161,7 +161,7 @@
       "resposta": "Enteropatia autoimune com infiltrado linfocitário e atrofia vilositária, sem relação com a retirada de glúten."
     },
     {
-      "texto": "Painel de autoanticorpos (anti-ilhota, antitireoidianos, entre outros)",
+      "texto": "Painel de autoanticorpos",
       "custo": 14,
       "relevante": true,
       "resposta": "Múltiplos autoanticorpos positivos."

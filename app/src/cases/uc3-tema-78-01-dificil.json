@@ -44,7 +44,7 @@
     }
   ],
   "burns": {
-    "abertura": "Repare na velocidade de crescimento e no estado de defesa do paciente. Isso não é comum na maioria dos tumores sólidos.",
+    "abertura": "Antes de dar nome à massa, pense em há quanto tempo ela existe e em como está o menino como um todo.",
     "piBaixo": "Cuidado com a cota de investigação, doutor(a). Vai com calma nos pedidos.",
     "fechamento": "Um vírus que a maioria de nós carrega sem problema nenhum ajudou a preparar o terreno. Só faltava um segundo evento genético pra tudo crescer fora de controle, rápido assim. É exatamente isso que o Prof. Boccardo mostra.",
     "dicas": [
@@ -99,7 +99,7 @@
   ],
   "exameFisico": [
     {
-      "texto": "Palpação abdominal (tamanho, consistência, mobilidade da massa)",
+      "texto": "Palpação abdominal",
       "custo": 3,
       "relevante": true,
       "resposta": "Massa abdominal volumosa, firme, pouco móvel, ocupando quase todo o abdome."

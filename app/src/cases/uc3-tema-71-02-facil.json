@@ -1,0 +1,193 @@
+{
+  "id": "uc3-tema-71-02-facil",
+  "tema": "Tema 71 · Grand Round: Dor Torácica em Idosos",
+  "materia_relacionada": "Este caso trabalha a dor torácica no idoso: primeiro se afastam as causas graves, com eletrocardiograma e troponina, e só então se aceita uma causa da parede torácica.",
+  "area": "Cardiologia",
+  "prova": "Todas",
+  "dificuldade": "facil",
+  "pi_inicial": 100,
+  "paciente": {
+    "idade": 67,
+    "sexo": "F"
+  },
+  "queixa_principal": "“Doutor, estou com uma dor no peito há três dias e fiquei com medo de ser o coração.”",
+  "sinais_vitais": [
+    {
+      "l": "PA",
+      "v": "118/74",
+      "u": "mmHg",
+      "flag": false
+    },
+    {
+      "l": "FC",
+      "v": "80",
+      "u": "bpm",
+      "flag": false
+    },
+    {
+      "l": "Tax",
+      "v": "36.6",
+      "u": "°C",
+      "flag": false
+    },
+    {
+      "l": "FR",
+      "v": "16",
+      "u": "irpm",
+      "flag": false
+    },
+    {
+      "l": "SpO₂",
+      "v": "98",
+      "u": "%",
+      "flag": false
+    }
+  ],
+  "burns": {
+    "abertura": "Dor no peito sempre merece cuidado. O que faz essa dor aparecer e sumir?",
+    "piBaixo": "Seus pontos estão acabando. Em caso comum, história e exame bem feitos resolvem quase tudo.",
+    "fechamento": "Dor que se reproduz com o dedo tranquiliza, mas só depois do eletro.",
+    "dicas": [
+      "Aperte onde dói.",
+      "Antes de chamar de parede, afaste o coração.",
+      "Pense no que ela fez no fim de semana."
+    ]
+  },
+  "anamnese": [
+    {
+      "texto": "A dor piora quando aperta o lugar ou mexe o tronco?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Piora muito se aperto ali ou se viro na cama."
+    },
+    {
+      "texto": "Fez algum esforço diferente?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Passei o sábado lavando vidros e arrastando móveis."
+    },
+    {
+      "texto": "Vem com suor frio, falta de ar ou enjoo?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Não, nada disso."
+    },
+    {
+      "texto": "Tem pressão alta, diabetes ou fuma?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Pressão alta, controlada."
+    },
+    {
+      "texto": "Tem queimação depois de comer?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não."
+    },
+    {
+      "texto": "Teve febre ou tosse?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não."
+    }
+  ],
+  "exameFisico": [
+    {
+      "texto": "Palpação da parede do tórax",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Dor bem localizada nas junções das costelas com o esterno, igual à queixa."
+    },
+    {
+      "texto": "Ausculta cardíaca",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Ritmo regular, sem sopros ou atrito."
+    },
+    {
+      "texto": "Ausculta pulmonar",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Murmúrio presente e simétrico."
+    },
+    {
+      "texto": "Inspeção da pele do tórax",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Sem manchas ou bolhas."
+    }
+  ],
+  "hipoteses": [
+    {
+      "texto": "Costocondrite",
+      "correta": true
+    },
+    {
+      "texto": "Infarto agudo do miocárdio",
+      "correta": false
+    },
+    {
+      "texto": "Embolia pulmonar",
+      "correta": false
+    },
+    {
+      "texto": "Herpes-zóster",
+      "correta": false
+    },
+    {
+      "texto": "Refluxo gastroesofágico",
+      "correta": false
+    }
+  ],
+  "exames": [
+    {
+      "texto": "Eletrocardiograma",
+      "custo": 5,
+      "relevante": true,
+      "resposta": "Ritmo sinusal, sem alterações do segmento ST."
+    },
+    {
+      "texto": "Troponina",
+      "custo": 5,
+      "relevante": true,
+      "resposta": "Menor que 3 ng/L em duas dosagens. Valor de referência: menor que 14 ng/L."
+    },
+    {
+      "texto": "Radiografia de tórax",
+      "custo": 5,
+      "relevante": false,
+      "resposta": "Sem alterações."
+    },
+    {
+      "texto": "D-dímero",
+      "custo": 5,
+      "relevante": false,
+      "resposta": "0,3 mg/L. Valor de referência: menor que 0,67 para a idade."
+    },
+    {
+      "texto": "Tomografia de tórax",
+      "custo": 5,
+      "relevante": false,
+      "resposta": "Sem alterações."
+    }
+  ],
+  "condutas": [
+    {
+      "texto": "Analgesia, repouso relativo e sinais de alarme",
+      "correta": true
+    },
+    {
+      "texto": "Cateterismo de urgência e anticoagulação plena por seis meses",
+      "correta": false
+    },
+    {
+      "texto": "Antiviral por sete dias e isolamento de contato em casa",
+      "correta": false
+    },
+    {
+      "texto": "Alta sem exames, afirmando que na idade dela essa dor é normal",
+      "correta": false
+    }
+  ],
+  "explicacao": "Dor reproduzida pela palpação após esforço, com eletrocardiograma e troponina normais, é costocondrite. Analgesia e orientação sobre sinais de alarme bastam."
+}

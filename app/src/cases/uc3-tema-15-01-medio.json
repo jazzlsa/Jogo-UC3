@@ -99,19 +99,19 @@
   ],
   "exameFisico": [
     {
-      "texto": "Avaliação do afeto (embotamento, incongruência entre fala e expressão)",
+      "texto": "Avaliação do afeto",
       "custo": 3,
       "relevante": true,
       "resposta": "Afeto embotado, pouca expressão facial mesmo ao relatar o conteúdo persecutório."
     },
     {
-      "texto": "Avaliação do curso do pensamento (associações frouxas, fala desorganizada)",
+      "texto": "Avaliação do curso do pensamento",
       "custo": 3,
       "relevante": true,
       "resposta": "Discurso com associações frouxas em alguns momentos, mas ainda compreensível."
     },
     {
-      "texto": "Exame neurológico focal (força, sensibilidade, coordenação)",
+      "texto": "Exame neurológico focal",
       "custo": 3,
       "relevante": false,
       "resposta": "Exame neurológico sem déficits focais."

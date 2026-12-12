@@ -111,7 +111,7 @@
       "resposta": "Afeto marcadamente embotado, quase nenhuma variação de expressão durante toda a entrevista."
     },
     {
-      "texto": "Avaliação da quantidade e fluência da fala (alogia)",
+      "texto": "Avaliação da quantidade e fluência da fala",
       "custo": 3,
       "relevante": true,
       "resposta": "Respostas monossilábicas, respostas curtas, longas pausas antes de responder."
@@ -123,7 +123,7 @@
       "resposta": "Tireoide normal à palpação."
     },
     {
-      "texto": "Exame neurológico focal (força, sensibilidade, marcha)",
+      "texto": "Exame neurológico focal",
       "custo": 3,
       "relevante": false,
       "resposta": "Exame neurológico sem déficits focais."
@@ -181,7 +181,7 @@
       "resposta": "Sem atrofia cortical ou lesões estruturais significativas para a idade."
     },
     {
-      "texto": "Avaliação cognitiva breve (rastreio de demência)",
+      "texto": "Avaliação cognitiva breve",
       "custo": 8,
       "relevante": false,
       "resposta": "Sem déficit cognitivo importante além da lentidão de resposta já observada na entrevista."

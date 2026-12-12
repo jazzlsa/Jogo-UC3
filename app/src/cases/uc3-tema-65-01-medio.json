@@ -44,7 +44,7 @@
     }
   ],
   "burns": {
-    "abertura": "Antes de pensar em exames de coagulação, investigue a história nutricional e social do paciente.",
+    "abertura": "Ouça a história de vida inteira antes de pensar em exames.",
     "piBaixo": "Cuidado com a cota de investigação, doutor(a). Vai com calma nos pedidos.",
     "fechamento": "O colágeno dele estava sendo fabricado, só que sem as amarras certas pra ficar firme. Faltava uma peça bem pequena nesse processo todo. É exatamente isso que eu falo nas minhas aulas de patologia.",
     "dicas": [
@@ -169,7 +169,7 @@
       "resposta": "Contagem de plaquetas normal."
     },
     {
-      "texto": "Coagulograma (TP e TTPA)",
+      "texto": "Coagulograma",
       "custo": 8,
       "relevante": true,
       "resposta": "Tempos de coagulação normais."

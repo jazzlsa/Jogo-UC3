@@ -105,13 +105,13 @@
   ],
   "exameFisico": [
     {
-      "texto": "Tempo de isquemia fria do enxerto (armazenamento entre a retirada e o transplante)",
+      "texto": "Tempo de isquemia fria do enxerto",
       "custo": 3,
       "relevante": false,
       "resposta": "Dentro do tempo recomendado, sem prolongamento que justificasse necrose tubular por isquemia."
     },
     {
-      "texto": "Inspeção do aspecto do enxerto (cor, turgor)",
+      "texto": "Inspeção do aspecto do enxerto",
       "custo": 3,
       "relevante": true,
       "resposta": "Enxerto com aspecto cianótico e moteado, sem o turgor esperado de um rim bem perfundido."
@@ -123,7 +123,7 @@
       "resposta": "Ausência completa de débito urinário desde a reperfusão."
     },
     {
-      "texto": "Palpação da região do enxerto (dor, tensão)",
+      "texto": "Palpação da região do enxerto",
       "custo": 3,
       "relevante": false,
       "resposta": "Discreta tensão local, sem sinais de sangramento ativo evidente."

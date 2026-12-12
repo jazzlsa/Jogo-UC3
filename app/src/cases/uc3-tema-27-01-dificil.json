@@ -111,7 +111,7 @@
       "resposta": "Sem sopro novo à ausculta."
     },
     {
-      "texto": "Avaliação de foco urinário (punho-percussão lombar)",
+      "texto": "Avaliação de foco urinário",
       "custo": 3,
       "relevante": false,
       "resposta": "Punho-percussão lombar negativa bilateralmente."
@@ -133,7 +133,7 @@
       "correta": true
     },
     {
-      "texto": "Bacteremia transitória sem foco definido",
+      "texto": "Infecção apenas da pele na saída do cateter",
       "correta": false
     },
     {
@@ -141,27 +141,27 @@
       "correta": false
     },
     {
-      "texto": "Infecção do trato urinário associada a sonda",
+      "texto": "Trombose infectada da veia onde está o cateter",
       "correta": false
     },
     {
-      "texto": "Pneumonia hospitalar",
+      "texto": "Febre causada pela própria quimioterapia",
       "correta": false
     },
     {
-      "texto": "Febre neutropênica sem foco definido",
+      "texto": "Infecção fúngica invasiva pela quimioterapia",
       "correta": false
     }
   ],
   "exames": [
     {
-      "texto": "Hemoculturas pareadas (colhidas ao mesmo tempo, uma periférica e outra pelo cateter, comparando o tempo até positivar)",
+      "texto": "Hemoculturas de duas amostras de sangue",
       "custo": 16,
       "relevante": true,
-      "resposta": "Hemocultura colhida pelo cateter positivou cerca de duas horas antes da periférica."
+      "resposta": "Duas amostras colhidas no mesmo momento, uma da veia do braço e outra pelo cateter: a do cateter ficou positiva cerca de duas horas antes."
     },
     {
-      "texto": "Ecocardiograma (transtorácico ou transesofágico)",
+      "texto": "Ecocardiograma",
       "custo": 16,
       "relevante": true,
       "resposta": "Sem vegetações valvares."

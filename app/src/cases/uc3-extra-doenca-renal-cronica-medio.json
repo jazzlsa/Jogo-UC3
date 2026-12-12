@@ -93,7 +93,7 @@
   ],
   "exameFisico": [
     {
-      "texto": "Avaliação do estado de volume (edema, jugulares, pressão)",
+      "texto": "Avaliação do estado de volume",
       "custo": 3,
       "relevante": true,
       "resposta": "Edema de 2+/4+ em pernas, jugulares discretamente ingurgitadas e pressão elevada."

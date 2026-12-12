@@ -44,7 +44,7 @@
     }
   ],
   "burns": {
-    "abertura": "Não caia na armadilha de atribuir tudo à ansiedade. Todo sintoma novo em quem tem fator de risco precisa ser valorizado.",
+    "abertura": "Caracterize bem a queixa antes de decidir o quanto ela preocupa.",
     "piBaixo": "Cuidado com a cota de investigação, doutor(a). Vai com calma nos pedidos.",
     "fechamento": "Ela quase não foi investigada porque achavam, ela e todo mundo, que era só ansiedade de senhora idosa. O coração dela discordava.",
     "dicas": [
@@ -123,7 +123,7 @@
       "resposta": "Pulsos periféricos presentes e simétricos."
     },
     {
-      "texto": "Avaliação do joelho (sinais de artrose)",
+      "texto": "Avaliação do joelho",
       "custo": 3,
       "relevante": false,
       "resposta": "Sinais de osteoartrose bilateral conhecida, sem relação com a queixa atual."

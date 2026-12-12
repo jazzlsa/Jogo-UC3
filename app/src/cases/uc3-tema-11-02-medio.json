@@ -109,19 +109,19 @@
         "src": "assets/ausculta-pulmao-normal.mp3",
         "legenda": "Pulmão normal (gravação de exemplo, não é deste paciente; trecho e volume ajustados). Fraiwan et al., CC BY 4.0, Mendeley Data."
       },
-      "texto": "Ausculta pulmonar (sinais de broncoaspiração)",
+      "texto": "Ausculta pulmonar",
       "custo": 3,
       "relevante": false,
       "resposta": "Ausculta pulmonar limpa, sem ruídos adventícios."
     },
     {
-      "texto": "Palpação abdominal (massas, dor, visceromegalias)",
+      "texto": "Palpação abdominal",
       "custo": 3,
       "relevante": false,
       "resposta": "Abdome flácido, indolor, sem massas ou visceromegalias."
     },
     {
-      "texto": "Palpação de linfonodo supraclavicular esquerdo (sinal de Virchow)",
+      "texto": "Palpação de linfonodo supraclavicular esquerdo",
       "custo": 3,
       "relevante": true,
       "resposta": "Sem linfonodomegalia palpável na região."

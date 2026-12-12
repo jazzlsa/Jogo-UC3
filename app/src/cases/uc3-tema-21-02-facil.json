@@ -1,0 +1,193 @@
+{
+  "id": "uc3-tema-21-02-facil",
+  "tema": "Tema 21 · Diabetes Mellitus: Tipo 1 e Tipo 2",
+  "materia_relacionada": "Este caso trabalha o diabetes tipo 2: a resistência à insulina, ligada ao excesso de gordura abdominal, exige cada vez mais da célula beta, que deixa de compensar.",
+  "area": "Endocrinologia",
+  "prova": "Todas",
+  "dificuldade": "facil",
+  "pi_inicial": 100,
+  "paciente": {
+    "idade": 52,
+    "sexo": "F"
+  },
+  "queixa_principal": "“Doutor, ando com muita sede e levanto várias vezes à noite para urinar.”",
+  "sinais_vitais": [
+    {
+      "l": "PA",
+      "v": "142/90",
+      "u": "mmHg",
+      "flag": true
+    },
+    {
+      "l": "FC",
+      "v": "80",
+      "u": "bpm",
+      "flag": false
+    },
+    {
+      "l": "Tax",
+      "v": "36.6",
+      "u": "°C",
+      "flag": false
+    },
+    {
+      "l": "FR",
+      "v": "16",
+      "u": "irpm",
+      "flag": false
+    },
+    {
+      "l": "SpO₂",
+      "v": "98",
+      "u": "%",
+      "flag": false
+    }
+  ],
+  "burns": {
+    "abertura": "Sede e urina demais têm poucas explicações comuns. Como separá-las?",
+    "piBaixo": "Seus pontos estão acabando. Em caso comum, história e exame bem feitos resolvem quase tudo.",
+    "fechamento": "Resistência à insulina primeiro, falha da célula beta depois. O tratamento acompanha essa história.",
+    "dicas": [
+      "Olhe o peso, a cintura e a pele das dobras.",
+      "Dois exames de sangue confirmam.",
+      "Pense se há sinais de falta de insulina."
+    ]
+  },
+  "anamnese": [
+    {
+      "texto": "Perdeu ou ganhou peso nos últimos tempos?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Ganhei uns oito quilos em dois anos."
+    },
+    {
+      "texto": "Alguém da família tem açúcar no sangue?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Meu pai e minha irmã têm."
+    },
+    {
+      "texto": "A visão fica embaçada ou demora a cicatrizar machucado?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "A vista embaça às vezes e um corte no pé demorou a fechar."
+    },
+    {
+      "texto": "Toma algum remédio todo dia?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Nenhum."
+    },
+    {
+      "texto": "Teve ardência para urinar?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não."
+    },
+    {
+      "texto": "Sente falta de ar?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não."
+    }
+  ],
+  "exameFisico": [
+    {
+      "texto": "Medida de peso, altura e cintura",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Índice de massa corporal 31 e cintura de 102 cm."
+    },
+    {
+      "texto": "Inspeção do pescoço e axilas",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Pele escurecida e aveludada nas dobras."
+    },
+    {
+      "texto": "Exame dos pés",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Pele íntegra, sensibilidade preservada."
+    },
+    {
+      "texto": "Palpação da tireoide",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Sem nódulos."
+    }
+  ],
+  "hipoteses": [
+    {
+      "texto": "Diabetes mellitus tipo 2",
+      "correta": true
+    },
+    {
+      "texto": "Diabetes mellitus tipo 1",
+      "correta": false
+    },
+    {
+      "texto": "Diabetes insípido",
+      "correta": false
+    },
+    {
+      "texto": "Infecção urinária",
+      "correta": false
+    },
+    {
+      "texto": "Hipertireoidismo",
+      "correta": false
+    }
+  ],
+  "exames": [
+    {
+      "texto": "Glicemia de jejum",
+      "custo": 5,
+      "relevante": true,
+      "resposta": "186 mg/dL. Valor de referência: menor que 100 mg/dL."
+    },
+    {
+      "texto": "Hemoglobina glicada",
+      "custo": 5,
+      "relevante": true,
+      "resposta": "8,4%. Valor de referência: menor que 5,7%."
+    },
+    {
+      "texto": "Creatinina e albumina na urina",
+      "custo": 5,
+      "relevante": true,
+      "resposta": "Creatinina 0,8 mg/dL e albuminúria 18 mg/g. Valores de referência: creatinina 0,6–1,1 mg/dL; albuminúria menor que 30 mg/g."
+    },
+    {
+      "texto": "Anticorpo anti-GAD",
+      "custo": 5,
+      "relevante": false,
+      "resposta": "Não reagente."
+    },
+    {
+      "texto": "TSH",
+      "custo": 5,
+      "relevante": false,
+      "resposta": "2,1 mUI/L. Valor de referência: 0,4–4,5."
+    }
+  ],
+  "condutas": [
+    {
+      "texto": "Mudança de hábitos, metformina e acompanhamento",
+      "correta": true
+    },
+    {
+      "texto": "Insulina em bomba desde o primeiro dia, com internação hospitalar",
+      "correta": false
+    },
+    {
+      "texto": "Restringir a água e repetir os exames apenas daqui a um ano",
+      "correta": false
+    },
+    {
+      "texto": "Antibiótico por sete dias e aumentar a ingestão de líquidos",
+      "correta": false
+    }
+  ],
+  "explicacao": "Sede e urina em excesso, obesidade abdominal, acantose, história familiar, glicemia de jejum e glicada elevadas sem autoanticorpos definem diabetes tipo 2. Começa-se com mudança de hábitos e metformina."
+}

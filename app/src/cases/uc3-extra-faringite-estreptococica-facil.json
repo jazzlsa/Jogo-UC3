@@ -93,7 +93,7 @@
   ],
   "exameFisico": [
     {
-      "texto": "Oroscopia (amígdalas, palato e orofaringe)",
+      "texto": "Oroscopia",
       "custo": 3,
       "relevante": true,
       "resposta": "Amígdalas aumentadas e hiperemiadas, com exsudato esbranquiçado dos dois lados e petéquias no palato mole."
@@ -179,7 +179,7 @@
       "resposta": "Leucócitos de 14.200/mm³ com 78% de neutrófilos. Valores de referência: Leucócitos 4.000–11.000/mm³."
     },
     {
-      "texto": "Pesquisa de anticorpos heterófilos (Monospot)",
+      "texto": "Pesquisa de anticorpos heterófilos",
       "custo": 6,
       "relevante": false,
       "resposta": "Negativa."

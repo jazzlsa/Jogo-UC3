@@ -149,7 +149,7 @@
   ],
   "exames": [
     {
-      "texto": "Radiografia de tórax (PA e Perfil)",
+      "texto": "Radiografia de tórax",
       "custo": 10,
       "relevante": true,
       "resposta": "Infiltrado nodular com área cavitária no segmento apical do lobo superior direito.",
@@ -183,7 +183,7 @@
       "resposta": "Bacilos corados em vermelho brilhante sobre fundo azul."
     },
     {
-      "texto": "Imuno-histoquímica para Citoceratinas (AE1/AE3)",
+      "texto": "Imuno-histoquímica para Citoceratinas",
       "custo": 12,
       "relevante": false,
       "resposta": "Negativa no componente granulomatoso e na área de necrose."

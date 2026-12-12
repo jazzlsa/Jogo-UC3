@@ -93,13 +93,13 @@
   ],
   "exameFisico": [
     {
-      "texto": "Comparação entre temperatura e frequência cardíaca (sinal de Faget)",
+      "texto": "Comparação entre temperatura e frequência cardíaca",
       "custo": 3,
       "relevante": true,
       "resposta": "Frequência cardíaca desproporcionalmente baixa para o grau de febre (bradicardia relativa)."
     },
     {
-      "texto": "Inspeção do tronco em busca de manchas rosadas (roséolas)",
+      "texto": "Inspeção do tronco em busca de manchas rosadas",
       "custo": 3,
       "relevante": true,
       "resposta": "Pequenas manchas rosadas esparsas no abdome."
@@ -151,13 +151,13 @@
   ],
   "exames": [
     {
-      "texto": "Hemocultura com identificação bioquímica (ágar tríplice açúcar-ferro)",
+      "texto": "Hemocultura com identificação bioquímica",
       "custo": 16,
       "relevante": true,
       "resposta": "Crescimento de bacilo Gram-negativo; no ágar TSI, fundo amarelo (fermenta glicose), ápice vermelho (não fermenta lactose/sacarose) e enegrecimento por produção de H2S."
     },
     {
-      "texto": "Mielocultura (cultura de medula óssea)",
+      "texto": "Mielocultura",
       "custo": 16,
       "relevante": true,
       "resposta": "Positiva para o mesmo organismo, com sensibilidade maior que a hemocultura nesse estágio da doença."

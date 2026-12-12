@@ -93,7 +93,7 @@
       "resposta": "Coloração normal, sem cianose, apesar do mal-estar relatado."
     },
     {
-      "texto": "Avaliação neurológica breve (orientação, coordenação)",
+      "texto": "Avaliação neurológica breve",
       "custo": 3,
       "relevante": true,
       "resposta": "Discreta lentidão de raciocínio e leve incoordenação, sem déficit focal."
@@ -109,7 +109,7 @@
       "resposta": "Ausculta pulmonar normal."
     },
     {
-      "texto": "Sinais de irritação meníngea (rigidez de nuca)",
+      "texto": "Sinais de irritação meníngea",
       "custo": 3,
       "relevante": false,
       "resposta": "Sem rigidez de nuca ou outros sinais meníngeos."
@@ -143,7 +143,7 @@
   ],
   "exames": [
     {
-      "texto": "Gasometria arterial com cooximetria (dosagem de carboxi-hemoglobina)",
+      "texto": "Gasometria arterial com cooximetria",
       "custo": 16,
       "relevante": true,
       "resposta": "Carboxi-hemoglobina 18%. Valores de referência: Carboxi-hemoglobina < 2% (não fumante)."

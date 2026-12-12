@@ -44,7 +44,7 @@
     }
   ],
   "burns": {
-    "abertura": "Pense em qual processo faz um tecido morrer e em como a infecção piora o quadro.",
+    "abertura": "Antes de tratar a ferida, entenda por que ela chegou a esse ponto.",
     "piBaixo": "Seus pontos estão acabando. Aqui o pulso do pé e o exame da lesão contam muito mais do que exames de imagem de rotina.",
     "fechamento": "A necrose avisa que o fluxo de sangue falhou, e a infecção sobre tecido morto pode ameaçar a vida. Tempo importa.",
     "dicas": [
@@ -111,7 +111,7 @@
       "resposta": "Pulsos ausentes no pé direito, com pé frio e enchimento capilar lento."
     },
     {
-      "texto": "Testes de sensibilidade (monofilamento e vibração)",
+      "texto": "Testes de sensibilidade",
       "custo": 3,
       "relevante": true,
       "resposta": "Sensibilidade protetora ausente nos dois pés."

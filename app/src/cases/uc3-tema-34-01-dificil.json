@@ -44,7 +44,7 @@
     }
   ],
   "burns": {
-    "abertura": "Antes de pensar só em uma mutação nova, pense no contexto de exposição do paciente.",
+    "abertura": "Junte a história de saúde recente com o que o laboratório mostrar.",
     "piBaixo": "Cuidado com a cota de investigação, doutor(a). Vai com calma nos pedidos.",
     "fechamento": "A bactéria dela não precisou inventar nada sozinha. Só pegou emprestado o que já estava pronto, vindo de outra vizinha de quarto. É exatamente isso que a Profa. Elisabete Vicente mostra.",
     "dicas": [
@@ -99,7 +99,7 @@
       "resposta": "Punho-percussão lombar positiva à direita."
     },
     {
-      "texto": "Avaliação de sinais de sepse (perfusão, hipotensão)",
+      "texto": "Avaliação de sinais de sepse",
       "custo": 3,
       "relevante": true,
       "resposta": "Perfusão periférica preservada, sem sinais de sepse grave no momento."
@@ -167,7 +167,7 @@
       "resposta": "Aumento do halo de inibição entre os discos de cefalosporina e de clavulanato."
     },
     {
-      "texto": "Teste rápido para carbapenemase (Carba NP ou similar)",
+      "texto": "Teste rápido para carbapenemase",
       "custo": 12,
       "relevante": true,
       "resposta": "Teste negativo."

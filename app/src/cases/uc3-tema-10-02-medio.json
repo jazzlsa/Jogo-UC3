@@ -105,7 +105,7 @@
       "resposta": "Bócio difuso, sem nódulos, com frêmito à palpação."
     },
     {
-      "texto": "Exame ocular (exoftalmia, retração palpebral)",
+      "texto": "Exame ocular",
       "custo": 3,
       "relevante": true,
       "resposta": "Exoftalmia bilateral discreta."
@@ -163,7 +163,7 @@
       "resposta": "TSH suprimido, T4 livre e T3 muito elevados."
     },
     {
-      "texto": "Escala de Burch-Wartofsky (critério clínico)",
+      "texto": "Escala de Burch-Wartofsky",
       "custo": 4,
       "relevante": true,
       "resposta": "Pontuação de 55 pontos."

@@ -87,7 +87,7 @@
   ],
   "exameFisico": [
     {
-      "texto": "Palpação do hipocôndrio direito durante inspiração profunda (Sinal de Murphy)",
+      "texto": "Palpação do hipocôndrio direito durante inspiração profunda",
       "custo": 3,
       "relevante": true,
       "resposta": "Murphy negativo, apresenta dor moderada à palpação do hipocôndrio direito, mas sem interrupção súbita da inspiração."
@@ -99,7 +99,7 @@
       "resposta": "Paciente anictérica, com mucosas coradas e úmidas."
     },
     {
-      "texto": "Pesquisa de descompressão brusca dolorosa abdominal (Sinal de Blumberg)",
+      "texto": "Pesquisa de descompressão brusca dolorosa abdominal",
       "custo": 3,
       "relevante": false,
       "resposta": "Descompressão brusca negativa em todos os quadrantes, sem sinais de irritação peritoneal."
@@ -157,7 +157,7 @@
       "resposta": "Ausência de alterações significativas."
     },
     {
-      "texto": "Radiografia simples de abdome (Raio-X)",
+      "texto": "Radiografia simples de abdome",
       "custo": 8,
       "relevante": false,
       "resposta": "Sem pneumoperitônio ou calcificações radiopacas evidentes em hipocôndrio direito."

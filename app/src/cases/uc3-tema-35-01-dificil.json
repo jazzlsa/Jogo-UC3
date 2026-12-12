@@ -87,19 +87,19 @@
   ],
   "exameFisico": [
     {
-      "texto": "Inspeção da pele (padrão e distribuição do rash)",
+      "texto": "Inspeção da pele",
       "custo": 3,
       "relevante": true,
       "resposta": "Eritema macular difuso por todo o corpo, lembrando queimadura solar."
     },
     {
-      "texto": "Avaliação de mucosas (conjuntival, oral)",
+      "texto": "Avaliação de mucosas",
       "custo": 3,
       "relevante": true,
       "resposta": "Hiperemia conjuntival bilateral e hiperemia de mucosa oral."
     },
     {
-      "texto": "Avaliação hemodinâmica (perfusão, pressão arterial)",
+      "texto": "Avaliação hemodinâmica",
       "custo": 3,
       "relevante": true,
       "resposta": "PA de 82/40 mmHg, extremidades quentes, tempo de enchimento capilar de 2 segundos."

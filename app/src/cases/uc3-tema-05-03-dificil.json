@@ -93,7 +93,7 @@
       "resposta": "Grande equimose em flanco direito, dor importante à palpação profunda, sem massas pulsáteis."
     },
     {
-      "texto": "Sinal de Giordano (punho-percussão lombar)",
+      "texto": "Sinal de Giordano",
       "custo": 3,
       "relevante": true,
       "resposta": "Grito de dor à percussão do lado direito. Negativo à esquerda."
@@ -153,7 +153,7 @@
       "resposta": "Laceração renal direita profunda atingindo a medular. Coleção líquida peri-renal com densidade de 10 Unidades Hounsfield."
     },
     {
-      "texto": "TC de abdome e pelve com contraste (Fases arterial e portal)",
+      "texto": "TC de abdome e pelve com contraste",
       "custo": 15,
       "relevante": true,
       "resposta": "Laceração renal estendendo-se ao sistema coletor. Sem evidência de extravasamento ativo de contraste nas fases precoces. Coleção peri-renal sem realce significativo nessas fases."

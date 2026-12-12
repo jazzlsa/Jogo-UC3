@@ -155,7 +155,7 @@
   ],
   "exames": [
     {
-      "texto": "Anticorpo antimembrana basal glomerular (anti-MBG) sérico",
+      "texto": "Anticorpo antimembrana basal glomerular sérico",
       "custo": 16,
       "relevante": true,
       "resposta": "Positivo em título elevado."
@@ -167,7 +167,7 @@
       "resposta": "Depósito linear contínuo de IgG ao longo da membrana basal glomerular, diferente do padrão granular de doenças por imunocomplexo."
     },
     {
-      "texto": "ANCA (anticorpo anticitoplasma de neutrófilo)",
+      "texto": "ANCA",
       "custo": 12,
       "relevante": true,
       "resposta": "Negativo, tornando granulomatose com poliangiite menos provável."

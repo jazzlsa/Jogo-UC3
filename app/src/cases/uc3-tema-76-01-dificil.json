@@ -93,13 +93,13 @@
   ],
   "exameFisico": [
     {
-      "texto": "Fundo de olho sob boa iluminação (avaliação de leucocoria)",
+      "texto": "Fundo de olho sob boa iluminação",
       "custo": 3,
       "relevante": true,
       "resposta": "Reflexo pupilar esbranquiçado presente nos dois olhos."
     },
     {
-      "texto": "Avaliação de alinhamento ocular (estrabismo)",
+      "texto": "Avaliação de alinhamento ocular",
       "custo": 3,
       "relevante": true,
       "resposta": "Estrabismo convergente do olho direito."

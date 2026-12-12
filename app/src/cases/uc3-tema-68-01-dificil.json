@@ -165,12 +165,6 @@
       "custo": 14,
       "relevante": true,
       "resposta": "Alterações difusas de substância branca com atrofia progressiva."
-    },
-    {
-      "texto": "Biópsia cerebral",
-      "custo": 18,
-      "relevante": false,
-      "resposta": "Não realizada; o diagnóstico já ficou estabelecido pela combinação clínica, eletroencefalográfica e sorológica liquórica."
     }
   ],
   "condutas": [

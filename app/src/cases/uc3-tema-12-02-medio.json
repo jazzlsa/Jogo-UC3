@@ -87,7 +87,7 @@
   ],
   "exameFisico": [
     {
-      "texto": "Avaliação da marcha e equilíbrio (teste de Romberg)",
+      "texto": "Avaliação da marcha e equilíbrio",
       "custo": 3,
       "relevante": true,
       "resposta": "Marcha atáxica, desvia pra um lado ao caminhar; Romberg alterado."

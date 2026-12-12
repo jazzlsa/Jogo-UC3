@@ -1,0 +1,193 @@
+{
+  "id": "uc3-tema-04-07-facil",
+  "tema": "Tema 04 · Princípios da radiografia convencional e ultrassonografia",
+  "materia_relacionada": "Este caso trabalha a radiografia convencional: o osso, denso, absorve muito raio-X e aparece claro. O traço de fratura deixa o feixe passar e aparece como linha escura, e duas incidências mostram o desvio.",
+  "area": "Ortopedia",
+  "prova": "Todas",
+  "dificuldade": "facil",
+  "pi_inicial": 100,
+  "paciente": {
+    "idade": 58,
+    "sexo": "F"
+  },
+  "queixa_principal": "“Doutor, caí em cima da mão e o punho inchou e dói muito.”",
+  "sinais_vitais": [
+    {
+      "l": "PA",
+      "v": "138/86",
+      "u": "mmHg",
+      "flag": true
+    },
+    {
+      "l": "FC",
+      "v": "94",
+      "u": "bpm",
+      "flag": true
+    },
+    {
+      "l": "Tax",
+      "v": "36.6",
+      "u": "°C",
+      "flag": false
+    },
+    {
+      "l": "FR",
+      "v": "16",
+      "u": "irpm",
+      "flag": false
+    },
+    {
+      "l": "SpO₂",
+      "v": "98",
+      "u": "%",
+      "flag": false
+    }
+  ],
+  "burns": {
+    "abertura": "Depois de uma queda, escolha o exame mais simples que responda à sua pergunta.",
+    "piBaixo": "Seus pontos estão acabando. Em caso comum, história e exame bem feitos resolvem quase tudo.",
+    "fechamento": "Uma incidência só esconde o desvio. Peça sempre duas.",
+    "dicas": [
+      "Pense no osso que mais quebra ao cair sobre a mão.",
+      "Duas incidências, sempre.",
+      "Fratura por queda da própria altura levanta outra pergunta."
+    ]
+  },
+  "anamnese": [
+    {
+      "texto": "Como foi a queda?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Escorreguei no banheiro e apoiei a mão aberta."
+    },
+    {
+      "texto": "Sente formigamento ou dormência nos dedos?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Não, sinto tudo."
+    },
+    {
+      "texto": "Já teve fratura ou tem osso fraco?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Nunca fiz exame de osso, e parei de menstruar há dez anos."
+    },
+    {
+      "texto": "Bateu a cabeça ou desmaiou?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Não."
+    },
+    {
+      "texto": "Tem febre?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não."
+    },
+    {
+      "texto": "Tem dor no outro punho?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não."
+    }
+  ],
+  "exameFisico": [
+    {
+      "texto": "Inspeção do punho",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Inchaço e deformidade, com o dorso elevado."
+    },
+    {
+      "texto": "Pulso e sensibilidade da mão",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Pulso cheio, dedos corados e sensibilidade preservada."
+    },
+    {
+      "texto": "Palpação óssea",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Dor forte na ponta do rádio."
+    },
+    {
+      "texto": "Exame do cotovelo",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Sem dor, movimenta normalmente."
+    }
+  ],
+  "hipoteses": [
+    {
+      "texto": "Fratura do rádio distal",
+      "correta": true
+    },
+    {
+      "texto": "Entorse do punho",
+      "correta": false
+    },
+    {
+      "texto": "Fratura do escafoide sem desvio",
+      "correta": false
+    },
+    {
+      "texto": "Luxação do cotovelo",
+      "correta": false
+    },
+    {
+      "texto": "Crise de gota",
+      "correta": false
+    }
+  ],
+  "exames": [
+    {
+      "texto": "Radiografia do punho em duas incidências",
+      "custo": 5,
+      "relevante": true,
+      "resposta": "Traço de fratura no rádio, a 2 cm da articulação, com o fragmento deslocado para o dorso."
+    },
+    {
+      "texto": "Tomografia do punho",
+      "custo": 5,
+      "relevante": false,
+      "resposta": "Fratura do rádio sem traços dentro da articulação."
+    },
+    {
+      "texto": "Ultrassonografia do punho",
+      "custo": 5,
+      "relevante": false,
+      "resposta": "Coleção em torno do osso, com tendões íntegros."
+    },
+    {
+      "texto": "Ácido úrico",
+      "custo": 5,
+      "relevante": false,
+      "resposta": "4,8 mg/dL. Valor de referência: 2,4–6,0."
+    },
+    {
+      "texto": "Hemograma",
+      "custo": 5,
+      "relevante": false,
+      "resposta": "Sem alterações. Hemoglobina 13 g/dL, referência 12–16."
+    }
+  ],
+  "condutas": [
+    {
+      "texto": "Reduzir, imobilizar e investigar osteoporose",
+      "correta": true
+    },
+    {
+      "texto": "Enfaixar com atadura elástica e liberar sem controle radiológico",
+      "correta": false
+    },
+    {
+      "texto": "Puncionar a articulação e iniciar antibiótico por via venosa",
+      "correta": false
+    },
+    {
+      "texto": "Imobilizar o cotovelo e receitar apenas pomada anti-inflamatória",
+      "correta": false
+    }
+  ],
+  "explicacao": "Queda sobre a mão espalmada em mulher após a menopausa, com deformidade e fratura do rádio na radiografia, é fratura do rádio distal. Reduz-se, imobiliza-se e investiga-se osteoporose."
+}

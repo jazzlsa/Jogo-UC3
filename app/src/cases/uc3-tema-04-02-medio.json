@@ -93,7 +93,7 @@
   ],
   "exameFisico": [
     {
-      "texto": "Sinal de Murphy (interrupção da inspiração à palpação do hipocôndrio direito)",
+      "texto": "Sinal de Murphy",
       "custo": 3,
       "relevante": true,
       "resposta": "Positivo, paciente interrompe a inspiração por dor à palpação profunda em hipocôndrio direito."
@@ -111,7 +111,7 @@
       "resposta": "Ausente, escleróticas anictéricas, o que torna coledocolitíase associada menos provável."
     },
     {
-      "texto": "Sinal de Giordano (punho-percussão lombar)",
+      "texto": "Sinal de Giordano",
       "custo": 3,
       "relevante": false,
       "resposta": "Negativo bilateralmente."

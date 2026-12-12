@@ -105,7 +105,7 @@
       "resposta": "Placa acinzentada, espessa, bem aderida à mucosa amigdaliana e à parede posterior da faringe, sangrando discretamente à manipulação."
     },
     {
-      "texto": "Avaliação do pescoço (edema, linfonodomegalia)",
+      "texto": "Avaliação do pescoço",
       "custo": 3,
       "relevante": true,
       "resposta": "Edema cervical importante, com aumento de linfonodos, dando aspecto de \"pescoço de touro\"."
@@ -157,13 +157,13 @@
   ],
   "exames": [
     {
-      "texto": "Cultura de swab de orofaringe em meio seletivo (telurito/Loeffler)",
+      "texto": "Cultura de swab de orofaringe em meio seletivo",
       "custo": 14,
       "relevante": true,
       "resposta": "Crescimento de colônias."
     },
     {
-      "texto": "Teste de toxigenicidade (Elek ou PCR para o gene da toxina)",
+      "texto": "Teste de toxigenicidade",
       "custo": 14,
       "relevante": true,
       "resposta": "Teste positivo, com gene da toxina detectado."

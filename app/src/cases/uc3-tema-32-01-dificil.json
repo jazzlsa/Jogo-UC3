@@ -93,7 +93,7 @@
   ],
   "exameFisico": [
     {
-      "texto": "Inspeção e palpação da lesão (flutuação, calor, eritema)",
+      "texto": "Inspeção e palpação da lesão",
       "custo": 3,
       "relevante": true,
       "resposta": "Lesão nodular, dolorosa, com flutuação central e eritema ao redor."
@@ -151,7 +151,7 @@
       "resposta": "Crescimento de Staphylococcus aureus resistente à oxacilina (MRSA), resistente à eritromicina e aparentemente sensível à clindamicina."
     },
     {
-      "texto": "Teste de zona D (D-test) para resistência induzível à clindamicina",
+      "texto": "Teste de zona D para resistência induzível à clindamicina",
       "custo": 12,
       "relevante": true,
       "resposta": "Achatamento do halo da clindamicina junto ao disco de eritromicina."

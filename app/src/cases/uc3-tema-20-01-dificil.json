@@ -163,13 +163,13 @@
   ],
   "exames": [
     {
-      "texto": "Imunofenotipagem de linfócitos (contagem de células T, B e subpopulações CD4/CD8)",
+      "texto": "Imunofenotipagem de linfócitos",
       "custo": 16,
       "relevante": true,
       "resposta": "Linfócitos T e B presentes em número normal, mas CD4 marcadamente reduzido; CD8 relativamente preservado."
     },
     {
-      "texto": "Expressão de HLA-DR (MHC de classe II) em monócitos e linfócitos B por citometria",
+      "texto": "Expressão de HLA-DR em monócitos e linfócitos B por citometria",
       "custo": 18,
       "relevante": true,
       "resposta": "Expressão de HLA-DR ausente ou muito reduzida nas células apresentadoras de antígeno."

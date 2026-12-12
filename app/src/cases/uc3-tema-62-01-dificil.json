@@ -99,7 +99,7 @@
   ],
   "exameFisico": [
     {
-      "texto": "Avaliação de pulsos em quatro membros (assimetria)",
+      "texto": "Avaliação de pulsos em quatro membros",
       "custo": 3,
       "relevante": true,
       "resposta": "Pulsos simétricos e presentes nos quatro membros."
@@ -115,7 +115,7 @@
       "resposta": "Sem atrito pericárdico à ausculta."
     },
     {
-      "texto": "Avaliação de sinais de baixo débito (perfusão, sudorese)",
+      "texto": "Avaliação de sinais de baixo débito",
       "custo": 3,
       "relevante": true,
       "resposta": "Sudorese fria discreta, perfusão periférica ainda preservada."

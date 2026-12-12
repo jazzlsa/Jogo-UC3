@@ -105,7 +105,7 @@
   ],
   "exameFisico": [
     {
-      "texto": "Avaliação de assimetria e dor na panturrilha (sinal de Homans)",
+      "texto": "Avaliação de assimetria e dor na panturrilha",
       "custo": 3,
       "relevante": true,
       "resposta": "Panturrilha direita mais inchada que a esquerda, dolorida à palpação."
@@ -121,7 +121,7 @@
       "resposta": "Ausculta pulmonar praticamente normal, sem estertores ou sibilos localizados."
     },
     {
-      "texto": "Avaliação de pulsos em quatro membros (assimetria)",
+      "texto": "Avaliação de pulsos em quatro membros",
       "custo": 3,
       "relevante": false,
       "resposta": "Pulsos simétricos e presentes nos quatro membros."

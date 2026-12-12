@@ -117,7 +117,7 @@
       "resposta": "Icterícia presente, com padrão colestático."
     },
     {
-      "texto": "Teste de emissões otoacústicas (triagem auditiva)",
+      "texto": "Teste de emissões otoacústicas",
       "custo": 3,
       "relevante": true,
       "resposta": "Ausência de emissões em ambas as orelhas."
@@ -179,7 +179,7 @@
       "resposta": "Positivo, em amostra colhida na segunda semana de vida."
     },
     {
-      "texto": "Sorologia materna para CMV (IgG e avidez)",
+      "texto": "Sorologia materna para CMV",
       "custo": 10,
       "relevante": true,
       "resposta": "IgG positivo com avidez baixa."

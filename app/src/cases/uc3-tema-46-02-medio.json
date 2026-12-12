@@ -1,0 +1,193 @@
+{
+  "id": "uc3-tema-46-02-medio",
+  "tema": "Tema 46 · Regulação da Expressão Gênica em Eucariotos",
+  "materia_relacionada": "Este caso trabalha a expressão gênica: uma troca de um aminoácido na globina beta faz a hemoglobina S se agrupar quando perde oxigênio. A hemoglobina fetal, de outro gene, protege, e a hidroxiureia aumenta sua expressão.",
+  "area": "Hematologia",
+  "prova": "Todas",
+  "dificuldade": "medio",
+  "pi_inicial": 100,
+  "paciente": {
+    "idade": 9,
+    "sexo": "F"
+  },
+  "queixa_principal": "“Doutor, minha filha chora de dor nas pernas e nas costas desde a madrugada.”",
+  "sinais_vitais": [
+    {
+      "l": "PA",
+      "v": "96/60",
+      "u": "mmHg",
+      "flag": false
+    },
+    {
+      "l": "FC",
+      "v": "112",
+      "u": "bpm",
+      "flag": true
+    },
+    {
+      "l": "Tax",
+      "v": "37.4",
+      "u": "°C",
+      "flag": true
+    },
+    {
+      "l": "FR",
+      "v": "22",
+      "u": "irpm",
+      "flag": false
+    },
+    {
+      "l": "SpO₂",
+      "v": "98",
+      "u": "%",
+      "flag": false
+    }
+  ],
+  "burns": {
+    "abertura": "Dor óssea em criança que se repete pede história desde o nascimento.",
+    "piBaixo": "Seus pontos estão acabando. Em caso comum, história e exame bem feitos resolvem quase tudo.",
+    "fechamento": "Um gene, uma troca, uma hemoglobina que entope. E outro gene que pode ajudar.",
+    "dicas": [
+      "Volte ao teste do pezinho.",
+      "Olhe a cor dos olhos e a contagem de reticulócitos.",
+      "Frio e pouca água pioram."
+    ]
+  },
+  "anamnese": [
+    {
+      "texto": "Já teve crises de dor assim?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Várias, desde pequena. Uma vez os dedos das mãos incharam."
+    },
+    {
+      "texto": "O teste do pezinho mostrou alguma coisa?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Falaram de uma alteração no sangue, mas mudamos de cidade e não acompanhamos."
+    },
+    {
+      "texto": "Passou frio, bebeu pouca água ou teve infecção?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Brincou na piscina gelada ontem e quase não bebeu água."
+    },
+    {
+      "texto": "Sente dor no peito ou falta de ar?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Não."
+    },
+    {
+      "texto": "Caiu ou bateu a perna?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não."
+    },
+    {
+      "texto": "Tem coceira?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não."
+    }
+  ],
+  "exameFisico": [
+    {
+      "texto": "Inspeção das mucosas e olhos",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Mucosas descoradas e olhos amarelados."
+    },
+    {
+      "texto": "Exame das pernas e articulações",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Dor à palpação dos ossos, sem vermelhidão nem inchaço nas juntas."
+    },
+    {
+      "texto": "Ausculta pulmonar",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Murmúrio presente e simétrico."
+    },
+    {
+      "texto": "Palpação do abdome",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Baço não palpável."
+    }
+  ],
+  "hipoteses": [
+    {
+      "texto": "Crise de dor da anemia falciforme",
+      "correta": true
+    },
+    {
+      "texto": "Artrite séptica",
+      "correta": false
+    },
+    {
+      "texto": "Leucemia aguda",
+      "correta": false
+    },
+    {
+      "texto": "Febre reumática com artrite migratória",
+      "correta": false
+    },
+    {
+      "texto": "Dor do crescimento",
+      "correta": false
+    }
+  ],
+  "exames": [
+    {
+      "texto": "Hemograma com reticulócitos",
+      "custo": 5,
+      "relevante": true,
+      "resposta": "Hemoglobina 7,8 g/dL, reticulócitos 9%. Valores de referência: hemoglobina 11,5–15,5 g/dL; reticulócitos 0,5–2%."
+    },
+    {
+      "texto": "Eletroforese de hemoglobina",
+      "custo": 5,
+      "relevante": true,
+      "resposta": "Hemoglobina S 88%, hemoglobina F 9%, hemoglobina A ausente."
+    },
+    {
+      "texto": "Bilirrubinas",
+      "custo": 5,
+      "relevante": false,
+      "resposta": "Indireta 2,6 mg/dL. Valor de referência: até 0,8."
+    },
+    {
+      "texto": "Radiografia das pernas",
+      "custo": 5,
+      "relevante": false,
+      "resposta": "Sem fraturas ou lesões."
+    },
+    {
+      "texto": "Antiestreptolisina O",
+      "custo": 5,
+      "relevante": false,
+      "resposta": "120 UI/mL. Valor de referência: até 200."
+    }
+  ],
+  "condutas": [
+    {
+      "texto": "Analgesia, hidratação, calor e acompanhamento",
+      "correta": true
+    },
+    {
+      "texto": "Compressa de gelo, restrição de líquidos e alta sem analgésico",
+      "correta": false
+    },
+    {
+      "texto": "Puncionar a medula e iniciar quimioterapia no mesmo dia",
+      "correta": false
+    },
+    {
+      "texto": "Penicilina benzatina a cada três semanas como único tratamento",
+      "correta": false
+    }
+  ],
+  "explicacao": "Crises de dor desde pequena, anemia com reticulócitos altos, icterícia e hemoglobina S predominante definem anemia falciforme em crise. Trata-se com analgesia, hidratação e acompanhamento."
+}

@@ -99,7 +99,7 @@
   ],
   "exameFisico": [
     {
-      "texto": "Avaliação do desenvolvimento mamário (estágio de Tanner)",
+      "texto": "Avaliação do desenvolvimento mamário",
       "custo": 3,
       "relevante": false,
       "resposta": "Mamas bem desenvolvidas, estágio avançado de Tanner."
@@ -111,7 +111,7 @@
       "resposta": "Pelos pubianos e axilares escassos, bem abaixo do esperado para o desenvolvimento mamário observado."
     },
     {
-      "texto": "Exame ginecológico externo (genitália externa e comprimento vaginal)",
+      "texto": "Exame ginecológico externo",
       "custo": 3,
       "relevante": true,
       "resposta": "Genitália externa de aparência feminina típica, mas vagina em fundo cego, mais curta que o esperado."

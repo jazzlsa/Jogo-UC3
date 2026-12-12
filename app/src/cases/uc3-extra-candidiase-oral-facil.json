@@ -44,7 +44,7 @@
     }
   ],
   "burns": {
-    "abertura": "Antes de falar de fungo, pense em por que a defesa da boca mudou justamente agora.",
+    "abertura": "Pergunte o que mudou na vida e nos remédios antes de a queixa aparecer.",
     "piBaixo": "Seus pontos estão acabando. Aqui a história dos medicamentos e um exame simples da lesão valem mais do que exames caros.",
     "fechamento": "Fungos que vivem na boca de todo mundo só viram doença quando algo abre espaço para eles. Descobrir o que abriu esse espaço é parte do tratamento.",
     "dicas": [
@@ -93,7 +93,7 @@
   ],
   "exameFisico": [
     {
-      "texto": "Oroscopia (língua, mucosa jugal e palato)",
+      "texto": "Oroscopia",
       "custo": 3,
       "relevante": true,
       "resposta": "Placas brancas cremosas na língua e na mucosa jugal, com mucosa avermelhada ao redor."

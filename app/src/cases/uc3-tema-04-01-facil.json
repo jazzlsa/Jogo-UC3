@@ -99,7 +99,7 @@
       "resposta": "Discreto desconforto à palpação, sem dor intensa nem defesa."
     },
     {
-      "texto": "Sinal de Murphy (interrupção da inspiração à palpação do hipocôndrio direito)",
+      "texto": "Sinal de Murphy",
       "custo": 3,
       "relevante": true,
       "resposta": "Negativo, sem interrupção da inspiração."
@@ -111,7 +111,7 @@
       "resposta": "Ruídos hidroaéreos normais."
     },
     {
-      "texto": "Sinal de Blumberg (descompressão brusca)",
+      "texto": "Sinal de Blumberg",
       "custo": 3,
       "relevante": false,
       "resposta": "Negativo, sem sinais de irritação peritoneal."

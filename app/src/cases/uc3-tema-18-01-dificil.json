@@ -173,7 +173,7 @@
       "resposta": "Ausência de sombra tímica visível."
     },
     {
-      "texto": "Imunofenotipagem de linfócitos (contagem de células T, B e NK)",
+      "texto": "Imunofenotipagem de linfócitos",
       "custo": 16,
       "relevante": true,
       "resposta": "Linfócitos T ausentes, linfócitos B ausentes, células NK presentes em número normal (padrão T-B-NK+)."

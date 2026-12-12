@@ -93,13 +93,13 @@
   ],
   "exameFisico": [
     {
-      "texto": "Palpação abdominal e pélvica (mobilidade e consistência da massa)",
+      "texto": "Palpação abdominal e pélvica",
       "custo": 3,
       "relevante": true,
       "resposta": "Massa pélvica irregular, de consistência endurecida, pouco móvel."
     },
     {
-      "texto": "Avaliação de ascite (macicez móvel)",
+      "texto": "Avaliação de ascite",
       "custo": 3,
       "relevante": true,
       "resposta": "Macicez móvel presente."
@@ -161,7 +161,7 @@
       "resposta": "Muito elevado."
     },
     {
-      "texto": "Citologia do líquido ascítico (paracentese)",
+      "texto": "Citologia do líquido ascítico",
       "custo": 14,
       "relevante": true,
       "resposta": "Presença de células malignas no líquido ascítico."

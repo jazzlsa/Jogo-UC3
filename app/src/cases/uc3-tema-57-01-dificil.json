@@ -111,7 +111,7 @@
       "resposta": "Hipersalivação importante, dificuldade de deglutir a própria saliva."
     },
     {
-      "texto": "Avaliação de rigidez muscular e trismo (mandíbula travada)",
+      "texto": "Avaliação de rigidez muscular e trismo",
       "custo": 3,
       "relevante": true,
       "resposta": "Sem trismo ou rigidez muscular generalizada, diferente do que se esperaria em tétano."
@@ -157,7 +157,7 @@
   ],
   "exames": [
     {
-      "texto": "Pesquisa de corpúsculos de Negri/imunofluorescência direta em biópsia de pele da nuca (folículo piloso)",
+      "texto": "Pesquisa de corpúsculos de Negri/imunofluorescência direta em biópsia de pele da nuca",
       "custo": 16,
       "relevante": true,
       "resposta": "Positiva para antígeno do vírus da raiva."
@@ -169,7 +169,7 @@
       "resposta": "Positivo para RNA do vírus da raiva."
     },
     {
-      "texto": "Sorologia para raiva (anticorpos)",
+      "texto": "Sorologia para raiva",
       "custo": 12,
       "relevante": true,
       "resposta": "Ainda não reagente nessa fase, já que a resposta imune humoral costuma ser tardia ou insuficiente na raiva."

@@ -155,7 +155,7 @@
   ],
   "exames": [
     {
-      "texto": "Coagulograma (TP e TTPA)",
+      "texto": "Coagulograma",
       "custo": 12,
       "relevante": true,
       "resposta": "TP e TTPA prolongados, diferente do padrão normal esperado na PTT."

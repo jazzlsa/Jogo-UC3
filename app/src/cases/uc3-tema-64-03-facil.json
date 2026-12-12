@@ -1,0 +1,193 @@
+{
+  "id": "uc3-tema-64-03-facil",
+  "tema": "Tema 64 · Reações de Hipersensibilidade",
+  "materia_relacionada": "Este caso trabalha a hipersensibilidade do tipo IV, mediada por linfócitos T: o níquel se liga a proteínas da pele, sensibiliza e, nas novas exposições, a reação aparece um a três dias depois.",
+  "area": "Dermatologia",
+  "prova": "Todas",
+  "dificuldade": "facil",
+  "pi_inicial": 100,
+  "paciente": {
+    "idade": 34,
+    "sexo": "F"
+  },
+  "queixa_principal": "“Doutor, apareceu uma vermelhidão que coça muito embaixo do umbigo.”",
+  "sinais_vitais": [
+    {
+      "l": "PA",
+      "v": "118/74",
+      "u": "mmHg",
+      "flag": false
+    },
+    {
+      "l": "FC",
+      "v": "80",
+      "u": "bpm",
+      "flag": false
+    },
+    {
+      "l": "Tax",
+      "v": "36.6",
+      "u": "°C",
+      "flag": false
+    },
+    {
+      "l": "FR",
+      "v": "16",
+      "u": "irpm",
+      "flag": false
+    },
+    {
+      "l": "SpO₂",
+      "v": "98",
+      "u": "%",
+      "flag": false
+    }
+  ],
+  "burns": {
+    "abertura": "O lugar e o formato da lesão são perguntas. O que encosta ali?",
+    "piBaixo": "Seus pontos estão acabando. Em caso comum, história e exame bem feitos resolvem quase tudo.",
+    "fechamento": "Reação tardia e no formato do que encosta: é o linfócito T trabalhando.",
+    "dicas": [
+      "Compare o lugar da lesão com o que a paciente veste.",
+      "Pergunte sobre reações antigas a metais.",
+      "Existe um teste aplicado na pele que se lê dias depois."
+    ]
+  },
+  "anamnese": [
+    {
+      "texto": "O que costuma encostar nesse lugar?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "O botão de metal da calça jeans. Uso quase todo dia."
+    },
+    {
+      "texto": "Já teve reação com brinco ou bijuteria?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Sim, brinco barato sempre inflama minha orelha."
+    },
+    {
+      "texto": "Passou alguma coisa no local?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Passei um hidratante, não mudou nada."
+    },
+    {
+      "texto": "Há quanto tempo está assim?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Umas três semanas, vai e volta."
+    },
+    {
+      "texto": "Teve febre?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não."
+    },
+    {
+      "texto": "Alguém em casa tem coceira parecida?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Ninguém."
+    }
+  ],
+  "exameFisico": [
+    {
+      "texto": "Inspeção da lesão",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Placa vermelha, com pequenas bolhas e descamação, bem no ponto onde fica o botão."
+    },
+    {
+      "texto": "Inspeção do restante da pele",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Lóbulos das orelhas com descamação leve."
+    },
+    {
+      "texto": "Inspeção entre os dedos das mãos",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Sem lesões."
+    },
+    {
+      "texto": "Palpação dos gânglios",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Sem aumento."
+    }
+  ],
+  "hipoteses": [
+    {
+      "texto": "Dermatite de contato alérgica",
+      "correta": true
+    },
+    {
+      "texto": "Tinha do corpo",
+      "correta": false
+    },
+    {
+      "texto": "Escabiose",
+      "correta": false
+    },
+    {
+      "texto": "Psoríase",
+      "correta": false
+    },
+    {
+      "texto": "Herpes simples com infecção bacteriana",
+      "correta": false
+    }
+  ],
+  "exames": [
+    {
+      "texto": "Teste de contato nas costas",
+      "custo": 5,
+      "relevante": true,
+      "resposta": "Após 72 horas, vermelhidão e bolhas apenas no ponto do sulfato de níquel."
+    },
+    {
+      "texto": "Raspado da lesão para fungos",
+      "custo": 5,
+      "relevante": false,
+      "resposta": "Sem fungos."
+    },
+    {
+      "texto": "Dosagem de IgE total",
+      "custo": 5,
+      "relevante": false,
+      "resposta": "90 kU/L. Valor de referência: até 100 kU/L."
+    },
+    {
+      "texto": "Biópsia de pele",
+      "custo": 5,
+      "relevante": false,
+      "resposta": "Edema entre as células da epiderme, com linfócitos."
+    },
+    {
+      "texto": "Hemograma",
+      "custo": 5,
+      "relevante": false,
+      "resposta": "Sem alterações. Leucócitos 7.000/mm³, referência 4.000–11.000."
+    }
+  ],
+  "condutas": [
+    {
+      "texto": "Afastar o metal e usar corticoide tópico",
+      "correta": true
+    },
+    {
+      "texto": "Antifúngico em creme por um mês, sem mudar a roupa que usa",
+      "correta": false
+    },
+    {
+      "texto": "Permetrina para a paciente e para todas as pessoas da casa",
+      "correta": false
+    },
+    {
+      "texto": "Antibiótico por via oral por dez dias e compressas quentes",
+      "correta": false
+    }
+  ],
+  "explicacao": "Placa pruriginosa no ponto do botão metálico, história de reação a bijuteria e teste de contato positivo para níquel definem dermatite de contato alérgica. O tratamento é afastar o metal e usar corticoide tópico."
+}

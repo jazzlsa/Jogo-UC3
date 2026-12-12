@@ -123,7 +123,7 @@
       "resposta": "Sensibilidade preservada em todos os membros, inclusive na perna afetada."
     },
     {
-      "texto": "Avaliação de função bulbar (deglutição, fala)",
+      "texto": "Avaliação de função bulbar",
       "custo": 3,
       "relevante": false,
       "resposta": "Sem comprometimento bulbar, deglutição e fala normais."
@@ -167,7 +167,7 @@
   ],
   "exames": [
     {
-      "texto": "Confirmação detalhada do status vacinal (número de doses e datas)",
+      "texto": "Confirmação detalhada do status vacinal",
       "custo": 8,
       "relevante": true,
       "resposta": "Recebeu apenas as doses iniciais, sem os reforços subsequentes."

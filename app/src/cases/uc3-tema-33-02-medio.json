@@ -1,0 +1,193 @@
+{
+  "id": "uc3-tema-33-02-medio",
+  "tema": "Tema 33 · Integração Metabólica: Estados Absortivo e Pós-Absortivo",
+  "materia_relacionada": "Este caso trabalha a integração metabólica: a insulina injetada continua baixando a glicose mesmo em jejum, e o exercício aumenta o consumo pelo músculo. O cérebro, que depende de glicose, falha primeiro.",
+  "area": "Endocrinologia",
+  "prova": "Todas",
+  "dificuldade": "medio",
+  "pi_inicial": 100,
+  "paciente": {
+    "idade": 61,
+    "sexo": "M"
+  },
+  "queixa_principal": "“Doutor, meu marido ficou suando frio, tremendo e falando coisas sem sentido.”",
+  "sinais_vitais": [
+    {
+      "l": "PA",
+      "v": "118/74",
+      "u": "mmHg",
+      "flag": false
+    },
+    {
+      "l": "FC",
+      "v": "108",
+      "u": "bpm",
+      "flag": true
+    },
+    {
+      "l": "Tax",
+      "v": "36.6",
+      "u": "°C",
+      "flag": false
+    },
+    {
+      "l": "FR",
+      "v": "16",
+      "u": "irpm",
+      "flag": false
+    },
+    {
+      "l": "SpO₂",
+      "v": "98",
+      "u": "%",
+      "flag": false
+    }
+  ],
+  "burns": {
+    "abertura": "Alteração súbita do comportamento tem causas que se resolvem em minutos. Qual você checa primeiro?",
+    "piBaixo": "Seus pontos estão acabando. Em caso comum, história e exame bem feitos resolvem quase tudo.",
+    "fechamento": "Em jejum, o fígado segura a glicose. Com insulina sobrando, ele não consegue.",
+    "dicas": [
+      "Pense no que ele aplicou e no que deixou de fazer.",
+      "Um exame de ponta de dedo responde.",
+      "O cérebro depende de um combustível específico."
+    ]
+  },
+  "anamnese": [
+    {
+      "texto": "Ele tem diabetes e usa o quê?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Tem, sim. Usa insulina duas vezes por dia."
+    },
+    {
+      "texto": "Ele comeu hoje depois da injeção?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Aplicou a insulina e saiu sem tomar café."
+    },
+    {
+      "texto": "Fez mais esforço que o normal?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Capinou o quintal a manhã inteira."
+    },
+    {
+      "texto": "Bebeu álcool?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Não."
+    },
+    {
+      "texto": "Bateu a cabeça?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não."
+    },
+    {
+      "texto": "Teve febre nos últimos dias?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não."
+    }
+  ],
+  "exameFisico": [
+    {
+      "texto": "Inspeção geral e da pele",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Pele fria e suada, com tremor nas mãos."
+    },
+    {
+      "texto": "Avaliação do nível de consciência",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Confuso, abre os olhos ao chamado e obedece com demora."
+    },
+    {
+      "texto": "Exame neurológico",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Sem perda de força de um lado."
+    },
+    {
+      "texto": "Ausculta cardíaca",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Ritmo regular e acelerado, sem sopros."
+    }
+  ],
+  "hipoteses": [
+    {
+      "texto": "Hipoglicemia por insulina",
+      "correta": true
+    },
+    {
+      "texto": "Acidente vascular cerebral",
+      "correta": false
+    },
+    {
+      "texto": "Cetoacidose diabética",
+      "correta": false
+    },
+    {
+      "texto": "Crise epiléptica",
+      "correta": false
+    },
+    {
+      "texto": "Infarto do miocárdio",
+      "correta": false
+    }
+  ],
+  "exames": [
+    {
+      "texto": "Glicemia capilar",
+      "custo": 5,
+      "relevante": true,
+      "resposta": "38 mg/dL. Valor de referência: 70–99 mg/dL em jejum."
+    },
+    {
+      "texto": "Eletrocardiograma",
+      "custo": 5,
+      "relevante": true,
+      "resposta": "Taquicardia sinusal."
+    },
+    {
+      "texto": "Tomografia de crânio",
+      "custo": 5,
+      "relevante": false,
+      "resposta": "Sem sangramento nem áreas de isquemia."
+    },
+    {
+      "texto": "Cetonas no sangue",
+      "custo": 5,
+      "relevante": false,
+      "resposta": "0,2 mmol/L. Valor de referência: menor que 0,6."
+    },
+    {
+      "texto": "Gasometria arterial",
+      "custo": 5,
+      "relevante": false,
+      "resposta": "pH 7,39. Valor de referência: 7,35–7,45."
+    }
+  ],
+  "condutas": [
+    {
+      "texto": "Glicose imediata, alimentar e rever a insulina",
+      "correta": true
+    },
+    {
+      "texto": "Aplicar mais insulina e hidratar com soro fisiológico",
+      "correta": false
+    },
+    {
+      "texto": "Aguardar a tomografia antes de oferecer qualquer tratamento",
+      "correta": false
+    },
+    {
+      "texto": "Dar um calmante e observar em casa até a confusão passar",
+      "correta": false
+    }
+  ],
+  "explicacao": "Confusão, suor e tremor em diabético que usou insulina, não comeu e se exercitou indicam hipoglicemia, confirmada pela glicemia capilar. Trata-se com glicose imediata e revisão do esquema."
+}

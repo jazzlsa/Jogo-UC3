@@ -151,7 +151,7 @@
   ],
   "exames": [
     {
-      "texto": "Teste de explosão respiratória (burst oxidativo) por citometria de fluxo (DHR)",
+      "texto": "Teste de explosão respiratória por citometria de fluxo (DHR)",
       "custo": 14,
       "relevante": true,
       "resposta": "Ausência de produção de espécies reativas de oxigênio pelos neutrófilos após estímulo."

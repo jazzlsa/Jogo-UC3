@@ -1,0 +1,193 @@
+{
+  "id": "uc3-tema-57-02-facil",
+  "tema": "Tema 57 · Princípios Gerais dos Vírus",
+  "materia_relacionada": "Este caso trabalha os princípios gerais dos vírus: o vírus da dengue, de RNA e transmitido pelo Aedes, produz a proteína NS1, detectável nos primeiros dias, antes dos anticorpos.",
+  "area": "Infectologia",
+  "prova": "Todas",
+  "dificuldade": "facil",
+  "pi_inicial": 100,
+  "paciente": {
+    "idade": 31,
+    "sexo": "M"
+  },
+  "queixa_principal": "“Doutor, desde ontem estou com febre alta, dor atrás dos olhos e o corpo todo quebrado.”",
+  "sinais_vitais": [
+    {
+      "l": "PA",
+      "v": "118/74",
+      "u": "mmHg",
+      "flag": false
+    },
+    {
+      "l": "FC",
+      "v": "96",
+      "u": "bpm",
+      "flag": true
+    },
+    {
+      "l": "Tax",
+      "v": "38.9",
+      "u": "°C",
+      "flag": true
+    },
+    {
+      "l": "FR",
+      "v": "16",
+      "u": "irpm",
+      "flag": false
+    },
+    {
+      "l": "SpO₂",
+      "v": "98",
+      "u": "%",
+      "flag": false
+    }
+  ],
+  "burns": {
+    "abertura": "Febre com dor no corpo é comum. O que no contexto e no exame muda a sua conduta?",
+    "piBaixo": "Seus pontos estão acabando. Em caso comum, história e exame bem feitos resolvem quase tudo.",
+    "fechamento": "Nos primeiros dias, procure o vírus. Depois, procure o anticorpo.",
+    "dicas": [
+      "Pense no que circula no bairro.",
+      "Um teste simples no braço ajuda a classificar.",
+      "Alguns analgésicos aumentam o risco de sangrar."
+    ]
+  },
+  "anamnese": [
+    {
+      "texto": "Tem gente doente assim perto de casa ou do trabalho?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Dois vizinhos ficaram iguais, e tem muito mosquito na rua."
+    },
+    {
+      "texto": "Teve sangramento, dor forte na barriga ou vômito que não para?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Não, nada disso."
+    },
+    {
+      "texto": "Apareceram manchas na pele?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Hoje notei umas manchinhas no peito."
+    },
+    {
+      "texto": "Tomou algum remédio?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Só dipirona."
+    },
+    {
+      "texto": "Tem dor para urinar?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não."
+    },
+    {
+      "texto": "Teve tosse com catarro?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não."
+    }
+  ],
+  "exameFisico": [
+    {
+      "texto": "Prova do laço",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "14 pontinhos vermelhos no quadrado marcado no antebraço."
+    },
+    {
+      "texto": "Palpação do abdome",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Indolor, sem aumento do fígado."
+    },
+    {
+      "texto": "Inspeção da pele",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Manchas avermelhadas finas no tronco."
+    },
+    {
+      "texto": "Inspeção da garganta",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Sem placas."
+    }
+  ],
+  "hipoteses": [
+    {
+      "texto": "Dengue sem sinais de alarme",
+      "correta": true
+    },
+    {
+      "texto": "Febre chikungunya em fase de dor articular",
+      "correta": false
+    },
+    {
+      "texto": "Influenza",
+      "correta": false
+    },
+    {
+      "texto": "Sarampo",
+      "correta": false
+    },
+    {
+      "texto": "Infecção urinária",
+      "correta": false
+    }
+  ],
+  "exames": [
+    {
+      "texto": "Antígeno NS1 para dengue",
+      "custo": 5,
+      "relevante": true,
+      "resposta": "Reagente."
+    },
+    {
+      "texto": "Hemograma",
+      "custo": 5,
+      "relevante": true,
+      "resposta": "Hematócrito 43%, plaquetas 142.000/mm³, leucócitos 3.200/mm³. Valores de referência: hematócrito 40–50%; plaquetas 150.000–450.000/mm³; leucócitos 4.000–11.000/mm³."
+    },
+    {
+      "texto": "Teste rápido para influenza",
+      "custo": 5,
+      "relevante": false,
+      "resposta": "Negativo."
+    },
+    {
+      "texto": "Raio-X de tórax",
+      "custo": 5,
+      "relevante": false,
+      "resposta": "Sem alterações."
+    },
+    {
+      "texto": "Urina tipo 1",
+      "custo": 5,
+      "relevante": false,
+      "resposta": "Sem alterações."
+    }
+  ],
+  "condutas": [
+    {
+      "texto": "Hidratação, analgésico sem anti-inflamatório e retorno",
+      "correta": true
+    },
+    {
+      "texto": "Anti-inflamatório a cada oito horas e repouso, sem necessidade de retorno",
+      "correta": false
+    },
+    {
+      "texto": "Antibiótico de largo espectro e internação em terapia intensiva",
+      "correta": false
+    },
+    {
+      "texto": "Transfusão de plaquetas e corticoide em dose alta por cinco dias",
+      "correta": false
+    }
+  ],
+  "explicacao": "Febre alta, dor retro-orbitária, mialgia, manchas e casos na vizinhança, com NS1 reagente, são dengue. Sem sinais de alarme, trata-se com hidratação, analgésico e retorno, evitando anti-inflamatórios."
+}

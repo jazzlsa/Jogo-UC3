@@ -155,7 +155,7 @@
   ],
   "exames": [
     {
-      "texto": "Radiografia simples de tórax (PA e perfil)",
+      "texto": "Radiografia simples de tórax",
       "custo": 8,
       "relevante": true,
       "resposta": "Lâmina de ar no espaço pleural direito com hipertransparência periférica, ausência de trama vascular e colapso parcial do pulmão direito.",

@@ -115,7 +115,7 @@
       "resposta": "Ausculta sem sopros."
     },
     {
-      "texto": "Palpação de tireoide (bócio, nódulos)?",
+      "texto": "Palpação de tireoide?",
       "custo": 3,
       "relevante": false,
       "resposta": "Tireoide normal à palpação."

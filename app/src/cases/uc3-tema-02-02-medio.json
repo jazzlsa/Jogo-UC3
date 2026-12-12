@@ -93,13 +93,13 @@
   ],
   "exameFisico": [
     {
-      "texto": "Punho-percussão lombar (Sinal de Giordano)",
+      "texto": "Punho-percussão lombar",
       "custo": 3,
       "relevante": true,
       "resposta": "Positivo à esquerda, dor intensa ao toque na região lombar esquerda. Negativo à direita."
     },
     {
-      "texto": "Palpação abdominal e pesquisa de descompressão brusca (Blumberg)",
+      "texto": "Palpação abdominal e pesquisa de descompressão brusca",
       "custo": 3,
       "relevante": false,
       "resposta": "Abdome plano, flácido, sem dor à palpação profunda difusa e descompressão brusca negativa (sem sinais de peritonite)."
@@ -111,7 +111,7 @@
       "resposta": "Negativo no hipocôndrio direito."
     },
     {
-      "texto": "Ausculta abdominal (ruídos hidroaéreos)",
+      "texto": "Ausculta abdominal",
       "custo": 3,
       "relevante": false,
       "resposta": "Ruídos hidroaéreos presentes e normoativos em todos os quadrantes."

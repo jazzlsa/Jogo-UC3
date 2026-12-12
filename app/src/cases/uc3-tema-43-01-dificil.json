@@ -167,7 +167,7 @@
       "resposta": "Pressão de abertura muito elevada (32 cmH2O)."
     },
     {
-      "texto": "Pesquisa direta com tinta da China (nanquim) no líquor",
+      "texto": "Pesquisa direta com tinta da China no líquor",
       "custo": 12,
       "relevante": true,
       "resposta": "Visualização de estruturas leveduriformes envoltas por halo capsular espesso, característico.",
@@ -185,7 +185,7 @@
       "resposta": "Fortemente reagente."
     },
     {
-      "texto": "Tomografia de crânio (antes da punção)",
+      "texto": "Tomografia de crânio",
       "custo": 14,
       "relevante": true,
       "resposta": "Sem lesões focais com efeito de massa, achado que difere do padrão de lesões múltiplas com realce em anel esperado na neurotoxoplasmose."

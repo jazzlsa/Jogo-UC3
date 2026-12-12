@@ -123,7 +123,7 @@
       "resposta": "Ausência de tofos ou depósitos."
     },
     {
-      "texto": "Avaliação de sinais de trombose venosa (empastamento de panturrilha, sinal de Homans)",
+      "texto": "Avaliação de sinais de trombose venosa",
       "custo": 3,
       "relevante": true,
       "resposta": "Panturrilha livre, sem empastamento, sinal de Homans negativo."
@@ -163,7 +163,7 @@
   ],
   "exames": [
     {
-      "texto": "Artrocentese com análise do líquido sinovial (celularidade, Gram, cultura)",
+      "texto": "Artrocentese com análise do líquido sinovial",
       "custo": 18,
       "relevante": true,
       "resposta": "Leucocitose importante no líquido, predomínio neutrofílico, Gram com cocos Gram-positivos, cultura positiva.",

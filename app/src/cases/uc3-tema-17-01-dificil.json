@@ -155,7 +155,7 @@
   ],
   "exames": [
     {
-      "texto": "Dosagem sérica de imunoglobulinas (IgA, IgG, IgM)",
+      "texto": "Dosagem sérica de imunoglobulinas",
       "custo": 12,
       "relevante": true,
       "resposta": "IgA sérica muito baixa/indetectável, com IgG e IgM dentro da normalidade."
@@ -173,7 +173,7 @@
       "resposta": "Não reagente."
     },
     {
-      "texto": "Teste do suor (cloro)",
+      "texto": "Teste do suor",
       "custo": 8,
       "relevante": false,
       "resposta": "Dentro da normalidade."

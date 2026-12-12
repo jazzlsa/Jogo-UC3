@@ -44,7 +44,7 @@
     }
   ],
   "burns": {
-    "abertura": "Tratar quem passou por uma situação extrema também tem seus perigos, e eles são bem específicos. Pense na fisiologia.",
+    "abertura": "Compare como o paciente chegou com como ele está agora, e o que mudou entre um momento e outro.",
     "piBaixo": "Cuidado com a cota de investigação, doutor(a). Vai com calma nos pedidos.",
     "fechamento": "A comida que deveria estar salvando ela quase virou o problema, porque trouxe de volta um hormônio que redistribuiu tudo de uma vez.",
     "dicas": [
@@ -105,7 +105,7 @@
       "resposta": "Fraqueza muscular generalizada, mais evidente proximalmente."
     },
     {
-      "texto": "Avaliação de sinais de sobrecarga de volume (edema, estertores)",
+      "texto": "Avaliação de sinais de sobrecarga de volume",
       "custo": 3,
       "relevante": true,
       "resposta": "Discreto edema de membros inferiores, sem estertores pulmonares importantes."

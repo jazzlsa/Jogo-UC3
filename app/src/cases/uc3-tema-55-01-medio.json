@@ -171,12 +171,6 @@
       "resposta": "Poucos cocos Gram-positivos, sem neutrófilos."
     },
     {
-      "texto": "Biópsia do couro cabeludo",
-      "custo": 10,
-      "relevante": false,
-      "resposta": "Não realizada: a família prefere evitar procedimento sem necessidade."
-    },
-    {
       "texto": "Hemograma completo",
       "custo": 4,
       "relevante": false,

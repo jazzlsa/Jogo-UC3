@@ -99,19 +99,19 @@
       "resposta": "Dor intensa à palpação profunda em fossa ilíaca esquerda com empastamento local."
     },
     {
-      "texto": "Pesquisa de descompressão brusca na fossa ilíaca esquerda (Sinal de Blumberg à esquerda)",
+      "texto": "Pesquisa de descompressão brusca na fossa ilíaca esquerda",
       "custo": 3,
       "relevante": true,
       "resposta": "Positivo, dor aguda à descompressão súbita no quadrante inferior esquerdo."
     },
     {
-      "texto": "Punho-percussão lombar bilateral (Sinal de Giordano)",
+      "texto": "Punho-percussão lombar bilateral",
       "custo": 3,
       "relevante": false,
       "resposta": "Negativo bilateralmente."
     },
     {
-      "texto": "Palpação do hipocôndrio direito (Sinal de Murphy)",
+      "texto": "Palpação do hipocôndrio direito",
       "custo": 3,
       "relevante": false,
       "resposta": "Negativo, sem dor ou interrupção inspiratória."
@@ -171,7 +171,7 @@
       "resposta": "Leucócitos 14.800/mm³, com 9% de bastões. Valores de referência: Leucócitos 4.000–11.000/mm³; Bastões até 5%."
     },
     {
-      "texto": "Radiografia simples de abdome (rotina de abdome agudo)",
+      "texto": "Radiografia simples de abdome",
       "custo": 10,
       "relevante": false,
       "resposta": "Ausência de pneumoperitônio abaixo das cúpulas diafragmáticas; distribuição inespecífica de gás intestinal."

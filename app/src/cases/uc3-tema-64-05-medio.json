@@ -1,0 +1,193 @@
+{
+  "id": "uc3-tema-64-05-medio",
+  "tema": "Tema 64 · Reações de Hipersensibilidade",
+  "materia_relacionada": "Este caso trabalha a hipersensibilidade do tipo I nas vias aéreas: mastócitos e eosinófilos causam broncoespasmo, edema e muco. A obstrução que melhora com broncodilatador é a marca da asma.",
+  "area": "Pneumologia",
+  "prova": "Todas",
+  "dificuldade": "medio",
+  "pi_inicial": 100,
+  "paciente": {
+    "idade": 14,
+    "sexo": "M"
+  },
+  "queixa_principal": "“Doutor, estou com o peito chiando e não consigo puxar o ar direito desde ontem à noite.”",
+  "sinais_vitais": [
+    {
+      "l": "PA",
+      "v": "118/74",
+      "u": "mmHg",
+      "flag": false
+    },
+    {
+      "l": "FC",
+      "v": "110",
+      "u": "bpm",
+      "flag": true
+    },
+    {
+      "l": "Tax",
+      "v": "36.6",
+      "u": "°C",
+      "flag": false
+    },
+    {
+      "l": "FR",
+      "v": "26",
+      "u": "irpm",
+      "flag": true
+    },
+    {
+      "l": "SpO₂",
+      "v": "94",
+      "u": "%",
+      "flag": true
+    }
+  ],
+  "burns": {
+    "abertura": "Primeiro veja quanto ele está sofrendo para respirar. Depois pergunte o que se repete.",
+    "piBaixo": "Seus pontos estão acabando. Em caso comum, história e exame bem feitos resolvem quase tudo.",
+    "fechamento": "A bombinha azul alivia a crise. O que evita a próxima é tratar a inflamação.",
+    "dicas": [
+      "Ouça o pulmão na saída do ar.",
+      "Meça antes e depois da bombinha.",
+      "Pense no que falta para evitar a próxima crise."
+    ]
+  },
+  "anamnese": [
+    {
+      "texto": "Já teve crises assim? Quando costumam vir?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Várias, mais de noite e quando jogo bola no frio."
+    },
+    {
+      "texto": "Usa alguma bombinha?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Uso a azul quando aperta. Acabou faz um mês."
+    },
+    {
+      "texto": "Teve gripe ou mexeu com poeira?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Peguei um resfriado há três dias."
+    },
+    {
+      "texto": "Já foi internado ou foi para a UTI por isso?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Nunca."
+    },
+    {
+      "texto": "Engasgou com alguma coisa?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não."
+    },
+    {
+      "texto": "Tem dor para engolir?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não."
+    }
+  ],
+  "exameFisico": [
+    {
+      "texto": "Ausculta pulmonar",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Chiados na saída do ar nos dois pulmões."
+    },
+    {
+      "texto": "Avaliação do esforço para respirar",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Fala frases completas e usa pouco os músculos do pescoço."
+    },
+    {
+      "texto": "Inspeção da garganta",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Sem placas."
+    },
+    {
+      "texto": "Ausculta cardíaca",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Ritmo regular, sem sopros."
+    }
+  ],
+  "hipoteses": [
+    {
+      "texto": "Crise de asma",
+      "correta": true
+    },
+    {
+      "texto": "Pneumonia bacteriana",
+      "correta": false
+    },
+    {
+      "texto": "Corpo estranho no brônquio",
+      "correta": false
+    },
+    {
+      "texto": "Laringite viral",
+      "correta": false
+    },
+    {
+      "texto": "Insuficiência cardíaca",
+      "correta": false
+    }
+  ],
+  "exames": [
+    {
+      "texto": "Pico de fluxo antes e depois da bombinha",
+      "custo": 5,
+      "relevante": true,
+      "resposta": "250 L/min antes e 370 L/min depois. Valor previsto para a altura: 420 L/min."
+    },
+    {
+      "texto": "Radiografia de tórax",
+      "custo": 5,
+      "relevante": false,
+      "resposta": "Pulmões um pouco hiperinsuflados, sem consolidação."
+    },
+    {
+      "texto": "Hemograma",
+      "custo": 5,
+      "relevante": false,
+      "resposta": "Eosinófilos 700/mm³. Valor de referência: até 500."
+    },
+    {
+      "texto": "Gasometria arterial",
+      "custo": 5,
+      "relevante": false,
+      "resposta": "pH 7,43, PaCO₂ 34 mmHg. Valores de referência: pH 7,35–7,45; PaCO₂ 35–45."
+    },
+    {
+      "texto": "IgE total",
+      "custo": 5,
+      "relevante": false,
+      "resposta": "620 kU/L. Valor de referência: até 200 nesta idade."
+    }
+  ],
+  "condutas": [
+    {
+      "texto": "Broncodilatador, corticoide oral e plano de controle",
+      "correta": true
+    },
+    {
+      "texto": "Antibiótico por dez dias e xarope para tosse, sem broncodilatador",
+      "correta": false
+    },
+    {
+      "texto": "Calmante para reduzir a falta de ar e observação em casa",
+      "correta": false
+    },
+    {
+      "texto": "Intubação imediata e internação em terapia intensiva",
+      "correta": false
+    }
+  ],
+  "explicacao": "Chiado recorrente, pior à noite e no frio, desencadeado por resfriado, com pico de fluxo que melhora após broncodilatador, é crise de asma. Trata-se com broncodilatador, corticoide e plano de controle com corticoide inalatório."
+}

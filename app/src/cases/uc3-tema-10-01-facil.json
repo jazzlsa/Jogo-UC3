@@ -111,7 +111,7 @@
       "resposta": "Pele seca e áspera, cabelo fino e quebradiço."
     },
     {
-      "texto": "Avaliação do reflexo aquileu (fase de relaxamento)",
+      "texto": "Avaliação do reflexo aquileu",
       "custo": 3,
       "relevante": true,
       "resposta": "Reflexo aquileu com fase de relaxamento lentificada, achado clássico de hipotireoidismo."
@@ -167,7 +167,7 @@
       "resposta": "TSH muito elevado com T4 livre baixo."
     },
     {
-      "texto": "Anti-TPO (anticorpo antiperoxidase tireoidiana)",
+      "texto": "Anti-TPO",
       "custo": 10,
       "relevante": true,
       "resposta": "Fortemente positivo."

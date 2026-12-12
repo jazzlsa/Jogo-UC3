@@ -1,0 +1,193 @@
+{
+  "id": "uc3-tema-25-02-facil",
+  "tema": "Tema 25 · Integração Metabólica: Especialização por Órgãos e Tecidos",
+  "materia_relacionada": "Este caso trabalha a especialização dos órgãos: o ferro é absorvido no intestino, estocado no fígado como ferritina e usado pela medula para fazer hemoglobina.",
+  "area": "Hematologia",
+  "prova": "Todas",
+  "dificuldade": "facil",
+  "pi_inicial": 100,
+  "paciente": {
+    "idade": 29,
+    "sexo": "F"
+  },
+  "queixa_principal": "“Doutor, estou muito cansada, sem fôlego para subir escada e com o cabelo caindo.”",
+  "sinais_vitais": [
+    {
+      "l": "PA",
+      "v": "118/74",
+      "u": "mmHg",
+      "flag": false
+    },
+    {
+      "l": "FC",
+      "v": "96",
+      "u": "bpm",
+      "flag": true
+    },
+    {
+      "l": "Tax",
+      "v": "36.6",
+      "u": "°C",
+      "flag": false
+    },
+    {
+      "l": "FR",
+      "v": "16",
+      "u": "irpm",
+      "flag": false
+    },
+    {
+      "l": "SpO₂",
+      "v": "98",
+      "u": "%",
+      "flag": false
+    }
+  ],
+  "burns": {
+    "abertura": "Cansaço é vago. O que o sangue precisa para carregar oxigênio?",
+    "piBaixo": "Seus pontos estão acabando. Em caso comum, história e exame bem feitos resolvem quase tudo.",
+    "fechamento": "Quando o estoque acaba, a medula fabrica hemácias pequenas e pálidas.",
+    "dicas": [
+      "Some o que entra e o que se perde.",
+      "Olhe o tamanho das hemácias.",
+      "Um exame mostra o estoque."
+    ]
+  },
+  "anamnese": [
+    {
+      "texto": "Como é a sua menstruação?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Muito forte, dura oito dias."
+    },
+    {
+      "texto": "Como é a sua alimentação?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Quase não como carne há um ano."
+    },
+    {
+      "texto": "Sente vontade de mastigar gelo ou outra coisa estranha?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Mastigo gelo o dia inteiro."
+    },
+    {
+      "texto": "Notou sangue nas fezes ou fezes pretas?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Não."
+    },
+    {
+      "texto": "Teve febre?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não."
+    },
+    {
+      "texto": "Sente dor no peito?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não."
+    }
+  ],
+  "exameFisico": [
+    {
+      "texto": "Inspeção das mucosas e unhas",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Mucosas descoradas e unhas finas, quebradiças."
+    },
+    {
+      "texto": "Ausculta cardíaca",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Sopro suave na sístole, ritmo regular."
+    },
+    {
+      "texto": "Palpação do abdome",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Sem aumento de fígado ou baço."
+    },
+    {
+      "texto": "Palpação dos gânglios",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Sem aumento."
+    }
+  ],
+  "hipoteses": [
+    {
+      "texto": "Anemia por falta de ferro",
+      "correta": true
+    },
+    {
+      "texto": "Anemia por falta de vitamina B12",
+      "correta": false
+    },
+    {
+      "texto": "Hipotireoidismo",
+      "correta": false
+    },
+    {
+      "texto": "Talassemia menor",
+      "correta": false
+    },
+    {
+      "texto": "Depressão",
+      "correta": false
+    }
+  ],
+  "exames": [
+    {
+      "texto": "Hemograma",
+      "custo": 5,
+      "relevante": true,
+      "resposta": "Hemoglobina 9,1 g/dL, VCM 71 fL, RDW 17%. Valores de referência: hemoglobina 12–16 g/dL; VCM 80–100 fL; RDW 11,5–14,5%."
+    },
+    {
+      "texto": "Ferritina",
+      "custo": 5,
+      "relevante": true,
+      "resposta": "6 ng/mL. Valor de referência: 15–150 ng/mL."
+    },
+    {
+      "texto": "Vitamina B12",
+      "custo": 5,
+      "relevante": false,
+      "resposta": "420 pg/mL. Valor de referência: 200–900."
+    },
+    {
+      "texto": "TSH",
+      "custo": 5,
+      "relevante": false,
+      "resposta": "2,0 mUI/L. Valor de referência: 0,4–4,5."
+    },
+    {
+      "texto": "Eletroforese de hemoglobina",
+      "custo": 5,
+      "relevante": false,
+      "resposta": "Hemoglobina A2 de 2,4%. Valor de referência: até 3,5%."
+    }
+  ],
+  "condutas": [
+    {
+      "texto": "Repor ferro e tratar a perda menstrual",
+      "correta": true
+    },
+    {
+      "texto": "Transfundir duas bolsas de sangue no mesmo dia",
+      "correta": false
+    },
+    {
+      "texto": "Aplicar vitamina B12 no músculo uma vez por mês",
+      "correta": false
+    },
+    {
+      "texto": "Receitar antidepressivo e reavaliar em seis meses",
+      "correta": false
+    }
+  ],
+  "explicacao": "Cansaço, vontade de mastigar gelo, menstruação intensa e pouca carne, com hemácias pequenas e ferritina baixa, definem anemia ferropriva. Repõe-se ferro e trata-se a causa da perda."
+}

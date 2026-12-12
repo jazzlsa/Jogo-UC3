@@ -1,0 +1,193 @@
+{
+  "id": "uc3-tema-64-04-medio",
+  "tema": "Tema 64 · Reações de Hipersensibilidade",
+  "materia_relacionada": "Este caso trabalha a hipersensibilidade do tipo I na pele: a desgranulação de mastócitos gera placas fugazes. O mesmo mecanismo, quando generalizado, causa anafilaxia, em que a adrenalina é o tratamento.",
+  "area": "Imunologia",
+  "prova": "Todas",
+  "dificuldade": "medio",
+  "pi_inicial": 100,
+  "paciente": {
+    "idade": 19,
+    "sexo": "M"
+  },
+  "queixa_principal": "“Doutor, meu corpo encheu de placas vermelhas que coçam demais, faz uma hora.”",
+  "sinais_vitais": [
+    {
+      "l": "PA",
+      "v": "118/74",
+      "u": "mmHg",
+      "flag": false
+    },
+    {
+      "l": "FC",
+      "v": "102",
+      "u": "bpm",
+      "flag": true
+    },
+    {
+      "l": "Tax",
+      "v": "36.6",
+      "u": "°C",
+      "flag": false
+    },
+    {
+      "l": "FR",
+      "v": "16",
+      "u": "irpm",
+      "flag": false
+    },
+    {
+      "l": "SpO₂",
+      "v": "98",
+      "u": "%",
+      "flag": false
+    }
+  ],
+  "burns": {
+    "abertura": "Antes de tudo, decida se há risco agora. Depois procure o gatilho.",
+    "piBaixo": "Seus pontos estão acabando. Em caso comum, história e exame bem feitos resolvem quase tudo.",
+    "fechamento": "Na alergia, a primeira pergunta é sempre se há risco de anafilaxia.",
+    "dicas": [
+      "Procure sinais de gravidade na via aérea e na pressão.",
+      "Olhe o intervalo entre a refeição e as placas.",
+      "A confirmação pode esperar a crise passar."
+    ]
+  },
+  "anamnese": [
+    {
+      "texto": "Sentiu falta de ar, rouquidão ou aperto na garganta?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Não, a respiração e a voz estão normais."
+    },
+    {
+      "texto": "O que comeu ou tomou antes de começar?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Comi camarão no almoço, uns vinte minutos antes."
+    },
+    {
+      "texto": "Já aconteceu antes?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Uma vez, mais fraco, depois de comer frutos do mar."
+    },
+    {
+      "texto": "Teve tontura ou desmaio?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Não."
+    },
+    {
+      "texto": "Fez exercício hoje?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não."
+    },
+    {
+      "texto": "Tem dor de cabeça?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não."
+    }
+  ],
+  "exameFisico": [
+    {
+      "texto": "Inspeção da pele",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Placas elevadas e avermelhadas em tronco e braços, que mudam de lugar."
+    },
+    {
+      "texto": "Inspeção de lábios, língua e garganta",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Sem inchaço."
+    },
+    {
+      "texto": "Ausculta pulmonar",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Sem chiado."
+    },
+    {
+      "texto": "Palpação do abdome",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Indolor."
+    }
+  ],
+  "hipoteses": [
+    {
+      "texto": "Urticária aguda alérgica",
+      "correta": true
+    },
+    {
+      "texto": "Anafilaxia com choque",
+      "correta": false
+    },
+    {
+      "texto": "Dermatite de contato",
+      "correta": false
+    },
+    {
+      "texto": "Eritema multiforme",
+      "correta": false
+    },
+    {
+      "texto": "Escarlatina",
+      "correta": false
+    }
+  ],
+  "exames": [
+    {
+      "texto": "IgE específica para camarão, a colher depois",
+      "custo": 5,
+      "relevante": true,
+      "resposta": "24 kU/L. Valor de referência: menor que 0,35 kU/L."
+    },
+    {
+      "texto": "Hemograma",
+      "custo": 5,
+      "relevante": false,
+      "resposta": "Leucócitos 8.200/mm³, referência 4.000–11.000."
+    },
+    {
+      "texto": "Gasometria arterial",
+      "custo": 5,
+      "relevante": false,
+      "resposta": "pH 7,41 e PaO₂ 95 mmHg. Valores de referência: pH 7,35–7,45; PaO₂ 80–100 mmHg."
+    },
+    {
+      "texto": "Biópsia de pele",
+      "custo": 5,
+      "relevante": false,
+      "resposta": "Edema na derme com poucas células."
+    },
+    {
+      "texto": "Raio-X de tórax",
+      "custo": 5,
+      "relevante": false,
+      "resposta": "Pulmões sem alterações."
+    }
+  ],
+  "condutas": [
+    {
+      "texto": "Anti-histamínico, observar e evitar o alimento",
+      "correta": true
+    },
+    {
+      "texto": "Adrenalina na veia em dose alta e internação em terapia intensiva",
+      "correta": false
+    },
+    {
+      "texto": "Antibiótico por sete dias e creme de corticoide no corpo todo",
+      "correta": false
+    },
+    {
+      "texto": "Liberar para casa sem orientação, pois as placas somem sozinhas",
+      "correta": false
+    }
+  ],
+  "explicacao": "Placas pruriginosas e fugazes minutos depois de comer camarão, sem acometimento respiratório nem queda de pressão, são urticária aguda alérgica. Trata-se com anti-histamínico, observação e orientação para evitar o alimento."
+}

@@ -155,7 +155,7 @@
   ],
   "exames": [
     {
-      "texto": "Citodiagnóstico de Tzanck (raspado da base da vesícula)",
+      "texto": "Citodiagnóstico de Tzanck",
       "custo": 6,
       "relevante": true,
       "resposta": "Células gigantes multinucleadas com núcleos em vidro fosco."

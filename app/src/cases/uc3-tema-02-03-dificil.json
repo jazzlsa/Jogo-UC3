@@ -151,7 +151,7 @@
   ],
   "exames": [
     {
-      "texto": "Angiotomografia (Angio-TC) de abdome com contraste arterial",
+      "texto": "Angiotomografia de abdome com contraste arterial",
       "custo": 14,
       "relevante": true,
       "resposta": "Defeito de enchimento (trombo/êmbolo) na origem da Artéria Mesentérica Superior (AMS), com afilamento vascular distal, espessamento de parede de alças delgadas e discreta pneumatose intestinal."
@@ -169,7 +169,7 @@
       "resposta": "Exame extremamente limitado devido ao excesso de gás nas alças de delgado. Não permitiu visualização dos vasos mesentéricos nem do pâncreas."
     },
     {
-      "texto": "Radiografia simples de abdome (rotina de abdome agudo)",
+      "texto": "Radiografia simples de abdome",
       "custo": 8,
       "relevante": false,
       "resposta": "Distensão discreta de alças de delgado com níveis hidroaéreos inespecíficos; sem ar livre subdiafragmático (sem pneumoperitônio)."

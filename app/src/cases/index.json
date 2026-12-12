@@ -1059,5 +1059,122 @@
     "arquivo": "uc3-tema-55-01-medio.json",
     "lugar": "icb",
     "pediatrico": true
+  },
+  {
+    "id": "uc3-tema-64-02-facil",
+    "tema": "Tema 64 · Reações de Hipersensibilidade",
+    "dificuldade": "facil",
+    "area": "Imunologia",
+    "prova": "Todas",
+    "arquivo": "uc3-tema-64-02-facil.json"
+  },
+  {
+    "id": "uc3-tema-64-03-facil",
+    "tema": "Tema 64 · Reações de Hipersensibilidade",
+    "dificuldade": "facil",
+    "area": "Dermatologia",
+    "prova": "Todas",
+    "arquivo": "uc3-tema-64-03-facil.json"
+  },
+  {
+    "id": "uc3-tema-64-04-medio",
+    "tema": "Tema 64 · Reações de Hipersensibilidade",
+    "dificuldade": "medio",
+    "area": "Imunologia",
+    "prova": "Todas",
+    "arquivo": "uc3-tema-64-04-medio.json"
+  },
+  {
+    "id": "uc3-tema-21-02-facil",
+    "tema": "Tema 21 · Diabetes Mellitus: Tipo 1 e Tipo 2",
+    "dificuldade": "facil",
+    "area": "Endocrinologia",
+    "prova": "Todas",
+    "arquivo": "uc3-tema-21-02-facil.json"
+  },
+  {
+    "id": "uc3-tema-33-02-medio",
+    "tema": "Tema 33 · Integração Metabólica: Estados Absortivo e Pós-Absortivo",
+    "dificuldade": "medio",
+    "area": "Endocrinologia",
+    "prova": "Todas",
+    "arquivo": "uc3-tema-33-02-medio.json"
+  },
+  {
+    "id": "uc3-tema-25-02-facil",
+    "tema": "Tema 25 · Integração Metabólica: Especialização por Órgãos e Tecidos",
+    "dificuldade": "facil",
+    "area": "Hematologia",
+    "prova": "Todas",
+    "arquivo": "uc3-tema-25-02-facil.json"
+  },
+  {
+    "id": "uc3-tema-57-02-facil",
+    "tema": "Tema 57 · Princípios Gerais dos Vírus",
+    "dificuldade": "facil",
+    "area": "Infectologia",
+    "prova": "Todas",
+    "arquivo": "uc3-tema-57-02-facil.json",
+    "lugar": "icb"
+  },
+  {
+    "id": "uc3-tema-58-02-facil",
+    "tema": "Tema 58 · Replicação Viral",
+    "dificuldade": "facil",
+    "area": "Pediatria",
+    "prova": "Todas",
+    "arquivo": "uc3-tema-58-02-facil.json",
+    "lugar": "icb",
+    "pediatrico": true
+  },
+  {
+    "id": "uc3-tema-04-07-facil",
+    "tema": "Tema 04 · Princípios da radiografia convencional e ultrassonografia",
+    "dificuldade": "facil",
+    "area": "Ortopedia",
+    "prova": "Todas",
+    "arquivo": "uc3-tema-04-07-facil.json"
+  },
+  {
+    "id": "uc3-tema-46-02-medio",
+    "tema": "Tema 46 · Regulação da Expressão Gênica em Eucariotos",
+    "dificuldade": "medio",
+    "area": "Hematologia",
+    "prova": "Todas",
+    "arquivo": "uc3-tema-46-02-medio.json",
+    "pediatrico": true
+  },
+  {
+    "id": "uc3-tema-52-02-facil",
+    "tema": "Tema 52 · Regulação da Expressão Gênica em Eucariotos 2",
+    "dificuldade": "facil",
+    "area": "Pediatria",
+    "prova": "Todas",
+    "arquivo": "uc3-tema-52-02-facil.json",
+    "pediatrico": true
+  },
+  {
+    "id": "uc3-tema-71-02-facil",
+    "tema": "Tema 71 · Grand Round: Dor Torácica em Idosos",
+    "dificuldade": "facil",
+    "area": "Cardiologia",
+    "prova": "Todas",
+    "arquivo": "uc3-tema-71-02-facil.json"
+  },
+  {
+    "id": "uc3-tema-53-02-facil",
+    "tema": "Tema 53 · Grand Round: Diagnóstico Diferencial de Linfonodomegalia",
+    "dificuldade": "facil",
+    "area": "Infectologia",
+    "prova": "Todas",
+    "arquivo": "uc3-tema-53-02-facil.json"
+  },
+  {
+    "id": "uc3-tema-64-05-medio",
+    "tema": "Tema 64 · Reações de Hipersensibilidade",
+    "dificuldade": "medio",
+    "area": "Pneumologia",
+    "prova": "Todas",
+    "arquivo": "uc3-tema-64-05-medio.json"
   }
 ]

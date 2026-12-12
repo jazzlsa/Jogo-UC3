@@ -99,7 +99,7 @@
       "resposta": "Massa palpável, bem delimitada, discretamente dolorosa, sem sinais de flutuação."
     },
     {
-      "texto": "Sinal de Blumberg (descompressão brusca) generalizado",
+      "texto": "Sinal de Blumberg generalizado",
       "custo": 3,
       "relevante": true,
       "resposta": "Negativo, sem sinais de irritação peritoneal difusa."
@@ -159,12 +159,6 @@
       "custo": 8,
       "relevante": true,
       "resposta": "Leucocitose discreta residual e PCR elevada, mas em tendência de queda."
-    },
-    {
-      "texto": "Colonoscopia",
-      "custo": 16,
-      "relevante": false,
-      "resposta": "Não realizada nesse momento agudo, programada para depois da resolução do quadro inflamatório."
     }
   ],
   "condutas": [

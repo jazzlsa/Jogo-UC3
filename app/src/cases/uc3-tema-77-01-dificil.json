@@ -99,7 +99,7 @@
   ],
   "exameFisico": [
     {
-      "texto": "Avaliação de ascite (macicez móvel)",
+      "texto": "Avaliação de ascite",
       "custo": 3,
       "relevante": true,
       "resposta": "Ascite volumosa, de instalação recente e rápida."
@@ -111,7 +111,7 @@
       "resposta": "Hepatomegalia irregular, de superfície nodular."
     },
     {
-      "texto": "Avaliação de icterícia e estigmas de hepatopatia crônica (aranhas vasculares, eritema palmar)",
+      "texto": "Avaliação de icterícia e estigmas de hepatopatia crônica",
       "custo": 3,
       "relevante": true,
       "resposta": "Icterícia presente, mas sem estigmas clássicos de hepatopatia crônica de longa data, como se o fígado tivesse adoecido rápido demais pra desenvolvê-los."

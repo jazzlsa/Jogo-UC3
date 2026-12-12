@@ -99,7 +99,7 @@
   ],
   "exameFisico": [
     {
-      "texto": "Avaliação de características faciais (formato do rosto, orelhas)",
+      "texto": "Avaliação de características faciais",
       "custo": 3,
       "relevante": true,
       "resposta": "Face alongada e orelhas grandes e proeminentes."
@@ -117,7 +117,7 @@
       "resposta": "Macroorquidismo bilateral."
     },
     {
-      "texto": "Avaliação de traços faciais de síndrome de Down (fenda palpebral oblíqua, prega palmar única)",
+      "texto": "Avaliação de traços faciais de síndrome de Down",
       "custo": 3,
       "relevante": false,
       "resposta": "Ausentes."
@@ -175,7 +175,7 @@
       "resposta": "46,XY, sem trissomias ou cromossomo X extra."
     },
     {
-      "texto": "Teste genético para deleção 15q11-q13 (síndrome de Prader-Willi)",
+      "texto": "Teste genético para deleção 15q11-q13",
       "custo": 14,
       "relevante": false,
       "resposta": "Negativo."

@@ -93,7 +93,7 @@
   ],
   "exameFisico": [
     {
-      "texto": "Constatação do óbito (pulso, bulhas e respiração)",
+      "texto": "Constatação do óbito",
       "custo": 3,
       "relevante": true,
       "resposta": "Ausência de pulso central, de bulhas cardíacas e de movimentos respiratórios, com monitor em assistolia."

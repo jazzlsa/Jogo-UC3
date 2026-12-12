@@ -105,7 +105,7 @@
       "resposta": "Presença de fezes melênicas (escurecidas e pegajosas) no dedo de luva, sem lesões anorretais."
     },
     {
-      "texto": "Pesquisa de linfonodo supraclavicular esquerdo (Virchow)",
+      "texto": "Pesquisa de linfonodo supraclavicular esquerdo",
       "custo": 3,
       "relevante": false,
       "resposta": "Ausência de linfadenopatia supraclavicular ou axilar."
@@ -147,7 +147,7 @@
       "resposta": "Lesão expansiva submucosa em corpo gástrico com ulceração central apical. Biópsias profundas realizadas."
     },
     {
-      "texto": "Exame Histopatológico convencional (Coloração por Hematoxilina-Eosina)",
+      "texto": "Exame Histopatológico convencional",
       "custo": 10,
       "relevante": true,
       "resposta": "Neoplasia mesenquimal composta por proliferação de células fusiformes arranjadas em feixes interlaciados. Impossível diferenciar etiologia apenas pelo HE.",
@@ -159,7 +159,7 @@
       ]
     },
     {
-      "texto": "Imunohistoquímica (Painel: CD117/c-KIT, DOG-1, S100, Desmina)",
+      "texto": "Imunohistoquímica",
       "custo": 15,
       "relevante": true,
       "resposta": "Positividade difusa e intensa para CD117 (c-KIT) e DOG-1; negatividade para S100 e Desmina."
@@ -171,7 +171,7 @@
       "resposta": "Massa exofítica bem delimitada de 5,8 cm originada da parede gástrica, sem linfadenopatias regionais ou implantes peritoneais."
     },
     {
-      "texto": "Dosagem de Marcadores Tumorais Séricos (CEA e CA 19-9)",
+      "texto": "Dosagem de Marcadores Tumorais Séricos",
       "custo": 10,
       "relevante": false,
       "resposta": "CEA e CA 19-9 dentro dos limites da normalidade."

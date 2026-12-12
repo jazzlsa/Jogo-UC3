@@ -93,13 +93,13 @@
   ],
   "exameFisico": [
     {
-      "texto": "Punho-percussão lombar (sinal de Giordano)",
+      "texto": "Punho-percussão lombar",
       "custo": 3,
       "relevante": true,
       "resposta": "Sem dor à punho-percussão dos dois lados."
     },
     {
-      "texto": "Palpação do abdome inferior (região suprapúbica)",
+      "texto": "Palpação do abdome inferior",
       "custo": 3,
       "relevante": true,
       "resposta": "Dor leve à palpação suprapúbica, sem massas."
@@ -173,7 +173,7 @@
       ]
     },
     {
-      "texto": "Teste de gravidez (β-hCG)",
+      "texto": "Teste de gravidez",
       "custo": 4,
       "relevante": true,
       "resposta": "Negativo."

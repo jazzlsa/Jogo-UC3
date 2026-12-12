@@ -111,7 +111,7 @@
       "resposta": "Sensibilidade tátil e dolorosa preservadas, normais na área da lesão."
     },
     {
-      "texto": "Palpação de nervos periféricos (ulnar, fibular)",
+      "texto": "Palpação de nervos periféricos",
       "custo": 3,
       "relevante": true,
       "resposta": "Nervos periféricos sem espessamento palpável."
@@ -173,12 +173,6 @@
       "custo": 8,
       "relevante": true,
       "resposta": "Sensibilidade preservada em todas as modalidades testadas, sem áreas de anestesia."
-    },
-    {
-      "texto": "Biópsia de pele",
-      "custo": 14,
-      "relevante": false,
-      "resposta": "Não realizada nesta etapa."
     }
   ],
   "condutas": [

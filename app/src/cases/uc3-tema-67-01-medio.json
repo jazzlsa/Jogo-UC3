@@ -161,7 +161,7 @@
   ],
   "exames": [
     {
-      "texto": "Anticorpo antitransglutaminase tecidual IgA (anti-tTG)",
+      "texto": "Anticorpo antitransglutaminase tecidual IgA",
       "custo": 12,
       "relevante": true,
       "resposta": "Fortemente positivo."

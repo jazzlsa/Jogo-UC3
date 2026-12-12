@@ -93,7 +93,7 @@
   ],
   "exameFisico": [
     {
-      "texto": "Avaliação de sinais de irritação peritoneal (Blumberg, defesa muscular)",
+      "texto": "Avaliação de sinais de irritação peritoneal",
       "custo": 3,
       "relevante": true,
       "resposta": "Abdome difusamente sensível à palpação, mas sem defesa muscular ou sinais claros de irritação peritoneal."

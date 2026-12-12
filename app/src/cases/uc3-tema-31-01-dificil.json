@@ -163,7 +163,7 @@
       "resposta": "Marcadamente reduzida/ausente."
     },
     {
-      "texto": "Dosagem das frações terminais do complemento (C5 a C9)",
+      "texto": "Dosagem das frações terminais do complemento",
       "custo": 16,
       "relevante": true,
       "resposta": "Componentes terminais ausentes ou muito reduzidos."
@@ -175,7 +175,7 @@
       "resposta": "Dentro da normalidade."
     },
     {
-      "texto": "Esfregaço de sangue periférico (corpos de Howell-Jolly)",
+      "texto": "Esfregaço de sangue periférico",
       "custo": 8,
       "relevante": true,
       "resposta": "Corpos de Howell-Jolly ausentes."

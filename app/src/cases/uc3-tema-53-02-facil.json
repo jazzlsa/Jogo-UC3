@@ -1,0 +1,193 @@
+{
+  "id": "uc3-tema-53-02-facil",
+  "tema": "Tema 53 · Grand Round: Diagnóstico Diferencial de Linfonodomegalia",
+  "materia_relacionada": "Este caso trabalha o diagnóstico diferencial de linfonodomegalia: o vírus Epstein-Barr infecta linfócitos B, e os linfócitos atípicos do sangue são linfócitos T reagindo a eles.",
+  "area": "Infectologia",
+  "prova": "Todas",
+  "dificuldade": "facil",
+  "pi_inicial": 100,
+  "paciente": {
+    "idade": 18,
+    "sexo": "F"
+  },
+  "queixa_principal": "“Doutor, estou com ínguas no pescoço, dor de garganta e um cansaço enorme há uma semana.”",
+  "sinais_vitais": [
+    {
+      "l": "PA",
+      "v": "118/74",
+      "u": "mmHg",
+      "flag": false
+    },
+    {
+      "l": "FC",
+      "v": "94",
+      "u": "bpm",
+      "flag": true
+    },
+    {
+      "l": "Tax",
+      "v": "38.2",
+      "u": "°C",
+      "flag": true
+    },
+    {
+      "l": "FR",
+      "v": "16",
+      "u": "irpm",
+      "flag": false
+    },
+    {
+      "l": "SpO₂",
+      "v": "98",
+      "u": "%",
+      "flag": false
+    }
+  ],
+  "burns": {
+    "abertura": "Íngua com febre tem causas comuns. Quais sinais fazem você pensar em cada uma?",
+    "piBaixo": "Seus pontos estão acabando. Em caso comum, história e exame bem feitos resolvem quase tudo.",
+    "fechamento": "Gânglio doloroso, baço e linfócito atípico: pense no vírus antes da biópsia.",
+    "dicas": [
+      "Olhe o baço e o tipo de linfócito.",
+      "Note o que surgiu depois do antibiótico.",
+      "A sorologia fecha."
+    ]
+  },
+  "anamnese": [
+    {
+      "texto": "Teve contato próximo ou beijo com alguém doente?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Meu namorado teve algo parecido no mês passado."
+    },
+    {
+      "texto": "Tomou antibiótico? Apareceu alguma mancha?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Tomei amoxicilina há dois dias e hoje surgiram manchas vermelhas."
+    },
+    {
+      "texto": "Perdeu peso ou tem suor de noite que molha a roupa?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Não."
+    },
+    {
+      "texto": "As ínguas doem?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Doem e são molinhas."
+    },
+    {
+      "texto": "Tem gato em casa que arranha?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não."
+    },
+    {
+      "texto": "Sente ardência para urinar?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não."
+    }
+  ],
+  "exameFisico": [
+    {
+      "texto": "Palpação dos gânglios",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Vários, dos dois lados atrás do pescoço, móveis e doloridos."
+    },
+    {
+      "texto": "Inspeção da garganta",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Amígdalas grandes, com placas esbranquiçadas."
+    },
+    {
+      "texto": "Palpação do abdome",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Ponta do baço palpável."
+    },
+    {
+      "texto": "Ausculta pulmonar",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Sem alterações."
+    }
+  ],
+  "hipoteses": [
+    {
+      "texto": "Mononucleose infecciosa",
+      "correta": true
+    },
+    {
+      "texto": "Amigdalite estreptocócica",
+      "correta": false
+    },
+    {
+      "texto": "Linfoma de Hodgkin",
+      "correta": false
+    },
+    {
+      "texto": "Toxoplasmose",
+      "correta": false
+    },
+    {
+      "texto": "Tuberculose ganglionar",
+      "correta": false
+    }
+  ],
+  "exames": [
+    {
+      "texto": "Hemograma",
+      "custo": 5,
+      "relevante": true,
+      "resposta": "Leucócitos 13.000/mm³, linfócitos 62%, com 15% de linfócitos atípicos. Valores de referência: leucócitos 4.000–11.000; linfócitos 20–40%."
+    },
+    {
+      "texto": "Sorologia para vírus Epstein-Barr",
+      "custo": 5,
+      "relevante": true,
+      "resposta": "IgM anticapsídeo reagente."
+    },
+    {
+      "texto": "Teste rápido para estreptococo",
+      "custo": 5,
+      "relevante": false,
+      "resposta": "Negativo."
+    },
+    {
+      "texto": "TGO e TGP",
+      "custo": 5,
+      "relevante": false,
+      "resposta": "96 e 120 U/L. Valor de referência: até 40 U/L."
+    },
+    {
+      "texto": "Biópsia de linfonodo",
+      "custo": 5,
+      "relevante": false,
+      "resposta": "Hiperplasia reacional."
+    }
+  ],
+  "condutas": [
+    {
+      "texto": "Suspender o antibiótico, repousar e evitar esportes de contato",
+      "correta": true
+    },
+    {
+      "texto": "Trocar por outro antibiótico mais forte e manter as atividades físicas",
+      "correta": false
+    },
+    {
+      "texto": "Iniciar quimioterapia depois de uma tomografia do corpo todo",
+      "correta": false
+    },
+    {
+      "texto": "Esquema para tuberculose por seis meses, com retorno mensal",
+      "correta": false
+    }
+  ],
+  "explicacao": "Febre, faringite, gânglios cervicais posteriores, baço palpável, linfócitos atípicos e IgM para Epstein-Barr definem mononucleose. As manchas após amoxicilina são típicas. Evitam-se esportes de contato pelo risco de ruptura do baço."
+}

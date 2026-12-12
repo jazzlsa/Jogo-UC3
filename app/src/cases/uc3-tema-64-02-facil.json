@@ -1,0 +1,193 @@
+{
+  "id": "uc3-tema-64-02-facil",
+  "tema": "Tema 64 · Reações de Hipersensibilidade",
+  "materia_relacionada": "Este caso trabalha a hipersensibilidade do tipo I: o alérgeno se liga à IgE presa nos mastócitos, que liberam histamina na hora, causando espirro, coceira e coriza; horas depois, os eosinófilos mantêm a inflamação.",
+  "area": "Imunologia",
+  "prova": "Todas",
+  "dificuldade": "facil",
+  "pi_inicial": 100,
+  "paciente": {
+    "idade": 23,
+    "sexo": "F"
+  },
+  "queixa_principal": "“Doutor, vivo com o nariz entupido e espirrando, principalmente de manhã.”",
+  "sinais_vitais": [
+    {
+      "l": "PA",
+      "v": "118/74",
+      "u": "mmHg",
+      "flag": false
+    },
+    {
+      "l": "FC",
+      "v": "80",
+      "u": "bpm",
+      "flag": false
+    },
+    {
+      "l": "Tax",
+      "v": "36.6",
+      "u": "°C",
+      "flag": false
+    },
+    {
+      "l": "FR",
+      "v": "16",
+      "u": "irpm",
+      "flag": false
+    },
+    {
+      "l": "SpO₂",
+      "v": "98",
+      "u": "%",
+      "flag": false
+    }
+  ],
+  "burns": {
+    "abertura": "Repare em quando as crises aparecem e no que existe à volta nesses momentos.",
+    "piBaixo": "Seus pontos estão acabando. Em caso comum, história e exame bem feitos resolvem quase tudo.",
+    "fechamento": "IgE, mastócito e histamina: entendendo isso, você entende a crise e o remédio.",
+    "dicas": [
+      "Veja o que desencadeia as crises.",
+      "Olhe a cor da mucosa do nariz.",
+      "Há um teste na pele que mostra a sensibilização."
+    ]
+  },
+  "anamnese": [
+    {
+      "texto": "Coça o nariz, os olhos ou o céu da boca?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Coça muito o nariz e os olhos ficam lacrimejando."
+    },
+    {
+      "texto": "Piora em algum lugar ou com alguma coisa?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Piora quando arrumo o armário, mexo em cobertor guardado ou tem poeira."
+    },
+    {
+      "texto": "Alguém na família tem asma ou alergia?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Minha mãe tem asma desde criança."
+    },
+    {
+      "texto": "Usa algum remédio pingado no nariz?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Só soro de vez em quando."
+    },
+    {
+      "texto": "Teve febre ou dor no rosto?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não, nada de febre nem dor."
+    },
+    {
+      "texto": "Tem dor nas juntas?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não."
+    }
+  ],
+  "exameFisico": [
+    {
+      "texto": "Inspeção do nariz por dentro",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Mucosa pálida e inchada, com secreção clara e fina."
+    },
+    {
+      "texto": "Inspeção dos olhos",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Olhos levemente vermelhos, com lacrimejamento."
+    },
+    {
+      "texto": "Palpação dos seios da face",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Indolor."
+    },
+    {
+      "texto": "Ausculta pulmonar",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Murmúrio presente, sem chiado."
+    }
+  ],
+  "hipoteses": [
+    {
+      "texto": "Rinite alérgica",
+      "correta": true
+    },
+    {
+      "texto": "Sinusite bacteriana aguda",
+      "correta": false
+    },
+    {
+      "texto": "Resfriado comum por vírus",
+      "correta": false
+    },
+    {
+      "texto": "Rinite causada por descongestionante nasal",
+      "correta": false
+    },
+    {
+      "texto": "Desvio de septo nasal",
+      "correta": false
+    }
+  ],
+  "exames": [
+    {
+      "texto": "Teste cutâneo de alergia",
+      "custo": 5,
+      "relevante": true,
+      "resposta": "Em 15 minutos, pápula de 7 mm no ponto do ácaro. Valor de referência: positivo com 3 mm ou mais."
+    },
+    {
+      "texto": "IgE específica no sangue para ácaro",
+      "custo": 5,
+      "relevante": true,
+      "resposta": "18 kU/L. Valor de referência: menor que 0,35 kU/L."
+    },
+    {
+      "texto": "Tomografia dos seios da face",
+      "custo": 5,
+      "relevante": false,
+      "resposta": "Seios aerados, sem líquido."
+    },
+    {
+      "texto": "Hemograma",
+      "custo": 5,
+      "relevante": false,
+      "resposta": "Eosinófilos de 620/mm³. Valor de referência: até 500/mm³."
+    },
+    {
+      "texto": "Cultura da secreção nasal",
+      "custo": 5,
+      "relevante": false,
+      "resposta": "Flora habitual."
+    }
+  ],
+  "condutas": [
+    {
+      "texto": "Corticoide nasal, anti-histamínico e controle da poeira",
+      "correta": true
+    },
+    {
+      "texto": "Antibiótico por dez dias e inalação com vapor três vezes ao dia",
+      "correta": false
+    },
+    {
+      "texto": "Descongestionante nasal todos os dias, por tempo indeterminado",
+      "correta": false
+    },
+    {
+      "texto": "Cirurgia do septo nasal, sem necessidade de tratamento com remédios",
+      "correta": false
+    }
+  ],
+  "explicacao": "Espirros, coceira e coriza clara desencadeados por poeira, mucosa nasal pálida, história familiar de alergia e sensibilização ao ácaro definem rinite alérgica. O tratamento é corticoide nasal, anti-histamínico e redução do contato com o ácaro."
+}

@@ -127,7 +127,7 @@
       "resposta": "Ausentes."
     },
     {
-      "texto": "Palpação abdominal (hepatoesplenomegalia)",
+      "texto": "Palpação abdominal",
       "custo": 3,
       "relevante": false,
       "resposta": "Sem hepatoesplenomegalia."
@@ -161,7 +161,7 @@
   ],
   "exames": [
     {
-      "texto": "Dosagem sérica de imunoglobulinas (IgM, IgG, IgA)",
+      "texto": "Dosagem sérica de imunoglobulinas",
       "custo": 14,
       "relevante": true,
       "resposta": "IgM normal a elevada; IgG e IgA muito baixos."

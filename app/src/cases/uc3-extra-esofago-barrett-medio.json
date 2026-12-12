@@ -44,7 +44,7 @@
     }
   ],
   "burns": {
-    "abertura": "Um tecido agredido por muito tempo pode se transformar em outro. Descubra o que há no esôfago.",
+    "abertura": "Há quanto tempo essa queixa existe? Comece por aí e veja o que o exame precisa mostrar.",
     "piBaixo": "Seus pontos estão acabando. Neste caso o exame que responde é um só, e ele permite ver e colher material.",
     "fechamento": "Uma adaptação do tecido ao ácido protege no curto prazo, mas aumenta o risco de câncer no longo prazo. O seguimento depende do que a biópsia mostrar.",
     "dicas": [
@@ -99,7 +99,7 @@
       "resposta": "Índice de massa corporal de 31 kg/m², com obesidade abdominal."
     },
     {
-      "texto": "Palpação do abdome (epigástrio)",
+      "texto": "Palpação do abdome",
       "custo": 3,
       "relevante": true,
       "resposta": "Dor leve à palpação profunda do epigástrio, sem massas ou visceromegalias."

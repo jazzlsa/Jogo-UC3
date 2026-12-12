@@ -111,7 +111,7 @@
       "resposta": "Paresia grau 4/5 para dorsiflexão e extensão do hálux à direita; reflexo patelar direito hipoativo."
     },
     {
-      "texto": "Pesquisa de sensibilidade perineal (região em sela)",
+      "texto": "Pesquisa de sensibilidade perineal",
       "custo": 3,
       "relevante": true,
       "resposta": "Hipoestesia tátil e dolorosa na região perineal e dermatomo de L4/L5 à direita."
@@ -165,19 +165,19 @@
       "resposta": "Pequeno erosamento subcondral nos platôs de L3-L4, mas sem adequada caracterização do canal epidural ou partes moles."
     },
     {
-      "texto": "Radiografia simples de coluna lombossacra (AP e Perfil)",
+      "texto": "Radiografia simples de coluna lombossacra",
       "custo": 8,
       "relevante": false,
       "resposta": "Discreta redução do espaço intervertebral L3-L4, sem lesões líticas ou blásticas grosseiras."
     },
     {
-      "texto": "Hemograma e Prova de Fase Aguda (PCR e VHS)",
+      "texto": "Hemograma e Prova de Fase Aguda",
       "custo": 8,
       "relevante": true,
       "resposta": "Leucócitos 15.800/mm³ com 7% de bastões. PCR: 148 mg/L (VR < 5). VHS: 92 mm/h."
     },
     {
-      "texto": "Hemoculturas (2 pares de sítios distintos)",
+      "texto": "Hemoculturas",
       "custo": 10,
       "relevante": true,
       "resposta": "Coletadas e enviadas ao laboratório (resultado prévio positivo para Cocos Gram-positivos em grumos)."

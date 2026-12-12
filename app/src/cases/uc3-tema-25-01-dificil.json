@@ -93,19 +93,19 @@
       "resposta": "Sudorese fria importante e tremor fino nas mãos."
     },
     {
-      "texto": "Avaliação de estigmas de etilismo crônico (telangiectasias, hepatomegalia)",
+      "texto": "Avaliação de estigmas de etilismo crônico",
       "custo": 3,
       "relevante": true,
       "resposta": "Telangiectasias faciais e hepatomegalia discreta à palpação."
     },
     {
-      "texto": "Inspeção de pele em busca de hiperpigmentação (sinal de Addison)",
+      "texto": "Inspeção de pele em busca de hiperpigmentação",
       "custo": 3,
       "relevante": false,
       "resposta": "Sem hiperpigmentação cutânea."
     },
     {
-      "texto": "Avaliação de sinais de choque séptico (perfusão, hipotensão importante)",
+      "texto": "Avaliação de sinais de choque séptico",
       "custo": 3,
       "relevante": false,
       "resposta": "Perfusão periférica preservada, sem sinais de choque."

@@ -111,7 +111,7 @@
       "resposta": "Discreto edema de membros inferiores e estase jugular leve."
     },
     {
-      "texto": "Aferição de pressão arterial deitado e em pé (hipotensão ortostática)",
+      "texto": "Aferição de pressão arterial deitado e em pé",
       "custo": 3,
       "relevante": true,
       "resposta": "Queda significativa da pressão arterial ao ficar em pé."
@@ -157,7 +157,7 @@
   ],
   "exames": [
     {
-      "texto": "Biópsia (nervo, gordura abdominal ou coração) com coloração de vermelho Congo",
+      "texto": "Biópsia com coloração de vermelho Congo",
       "custo": 16,
       "relevante": true,
       "resposta": "Depósitos amiloides com birrefringência verde-maçã sob luz polarizada.",

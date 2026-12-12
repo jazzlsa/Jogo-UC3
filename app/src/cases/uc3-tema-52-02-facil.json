@@ -1,0 +1,193 @@
+{
+  "id": "uc3-tema-52-02-facil",
+  "tema": "Tema 52 · Regulação da Expressão Gênica em Eucariotos 2",
+  "materia_relacionada": "Este caso trabalha a dose gênica: a terceira cópia do cromossomo 21 aumenta a expressão de muitos genes ao mesmo tempo, o que afeta coração, tônus, tireoide e desenvolvimento.",
+  "area": "Pediatria",
+  "prova": "Todas",
+  "dificuldade": "facil",
+  "pi_inicial": 100,
+  "paciente": {
+    "idade": 1,
+    "sexo": "M"
+  },
+  "queixa_principal": "“Doutor, trouxe meu bebê porque ele é molinho e demorou para firmar a cabeça.”",
+  "sinais_vitais": [
+    {
+      "l": "PA",
+      "v": "96/60",
+      "u": "mmHg",
+      "flag": false
+    },
+    {
+      "l": "FC",
+      "v": "100",
+      "u": "bpm",
+      "flag": false
+    },
+    {
+      "l": "Tax",
+      "v": "36.8",
+      "u": "°C",
+      "flag": false
+    },
+    {
+      "l": "FR",
+      "v": "22",
+      "u": "irpm",
+      "flag": false
+    },
+    {
+      "l": "SpO₂",
+      "v": "98",
+      "u": "%",
+      "flag": false
+    }
+  ],
+  "burns": {
+    "abertura": "Observe o bebê por inteiro antes de pensar em um órgão só.",
+    "piBaixo": "Seus pontos estão acabando. Em caso comum, história e exame bem feitos resolvem quase tudo.",
+    "fechamento": "Não é um gene defeituoso: é gene demais sendo lido.",
+    "dicas": [
+      "Junte a idade materna e o ultrassom.",
+      "Olhe as mãos e os olhos.",
+      "Um exame mostra os cromossomos."
+    ]
+  },
+  "anamnese": [
+    {
+      "texto": "Qual era a sua idade quando engravidou?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Eu tinha 41 anos."
+    },
+    {
+      "texto": "Fez exames durante a gravidez?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "O ultrassom falou de uma medida aumentada na nuca, e não fiz mais exames."
+    },
+    {
+      "texto": "Ele mama bem e ganha peso?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Mama devagar, mas ganha peso."
+    },
+    {
+      "texto": "Ele faz acompanhamento do coração?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Nunca fez exame do coração."
+    },
+    {
+      "texto": "Teve febre recente?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não."
+    },
+    {
+      "texto": "Tem alergia a algum alimento?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não."
+    }
+  ],
+  "exameFisico": [
+    {
+      "texto": "Inspeção da face e das mãos",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Olhos inclinados para cima, ponte nasal achatada e uma só prega na palma."
+    },
+    {
+      "texto": "Avaliação do tônus",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Tônus baixo, senta com apoio."
+    },
+    {
+      "texto": "Ausculta cardíaca",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Sopro na sístole."
+    },
+    {
+      "texto": "Palpação do abdome",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Sem alterações."
+    }
+  ],
+  "hipoteses": [
+    {
+      "texto": "Síndrome de Down",
+      "correta": true
+    },
+    {
+      "texto": "Hipotireoidismo congênito",
+      "correta": false
+    },
+    {
+      "texto": "Paralisia cerebral",
+      "correta": false
+    },
+    {
+      "texto": "Síndrome do X frágil",
+      "correta": false
+    },
+    {
+      "texto": "Atrofia muscular espinhal",
+      "correta": false
+    }
+  ],
+  "exames": [
+    {
+      "texto": "Cariótipo",
+      "custo": 5,
+      "relevante": true,
+      "resposta": "47,XY,+21."
+    },
+    {
+      "texto": "Ecocardiograma",
+      "custo": 5,
+      "relevante": true,
+      "resposta": "Comunicação entre os ventrículos de 4 mm."
+    },
+    {
+      "texto": "TSH e T4 livre",
+      "custo": 5,
+      "relevante": true,
+      "resposta": "TSH 3,8 mUI/L e T4 livre 1,2 ng/dL. Valores de referência: TSH 0,7–6,0; T4 livre 0,9–1,8."
+    },
+    {
+      "texto": "Creatinoquinase",
+      "custo": 5,
+      "relevante": false,
+      "resposta": "110 U/L. Valor de referência: até 200."
+    },
+    {
+      "texto": "Ressonância de crânio",
+      "custo": 5,
+      "relevante": false,
+      "resposta": "Sem lesões."
+    }
+  ],
+  "condutas": [
+    {
+      "texto": "Estimulação precoce e acompanhamento multiprofissional",
+      "correta": true
+    },
+    {
+      "texto": "Aguardar até os cinco anos para iniciar qualquer terapia",
+      "correta": false
+    },
+    {
+      "texto": "Repor hormônio da tireoide mesmo com exames normais",
+      "correta": false
+    },
+    {
+      "texto": "Indicar repouso e evitar estímulos para não cansar o bebê",
+      "correta": false
+    }
+  ],
+  "explicacao": "Hipotonia, traços faciais típicos, prega palmar única e cariótipo com três cromossomos 21 definem síndrome de Down. Indica-se estimulação precoce e rastreio de coração, tireoide, visão e audição."
+}

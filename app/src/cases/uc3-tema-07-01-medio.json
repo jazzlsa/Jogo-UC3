@@ -117,7 +117,7 @@
       "resposta": "Sem linfonodomegalias palpáveis."
     },
     {
-      "texto": "Sinais de irritação meníngea (rigidez de nuca, Kernig, Brudzinski)",
+      "texto": "Sinais de irritação meníngea",
       "custo": 3,
       "relevante": true,
       "resposta": "Rigidez de nuca discreta, sem Kernig ou Brudzinski francos."
@@ -171,7 +171,7 @@
       "resposta": "Sem alterações agudas, não é isso que está causando o quadro."
     },
     {
-      "texto": "Coagulograma (TP, TTPa, fibrinogênio, D-dímero)",
+      "texto": "Coagulograma",
       "custo": 10,
       "relevante": true,
       "resposta": "Alterado, com fibrinogênio baixo e D-dímero elevado."

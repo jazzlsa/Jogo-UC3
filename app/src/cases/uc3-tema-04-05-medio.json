@@ -155,7 +155,7 @@
   ],
   "exames": [
     {
-      "texto": "Radiografia de tórax (PA e Perfil)",
+      "texto": "Radiografia de tórax",
       "custo": 12,
       "relevante": true,
       "resposta": "Opacidade homogênea no lobo médio direito com broncogramas aéreos e apagamento da silhueta do bordo cardíaco direito.",

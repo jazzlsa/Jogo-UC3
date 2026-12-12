@@ -44,7 +44,7 @@
     }
   ],
   "burns": {
-    "abertura": "Pense em como a próstata pode crescer sem ser câncer.",
+    "abertura": "Organize as queixas antes de pensar em causas. Elas falam de qual função?",
     "piBaixo": "Seus pontos estão acabando. O toque retal e dois exames de sangue resolvem a maior parte da dúvida.",
     "fechamento": "Crescer não é o mesmo que virar câncer. O que separa hiperplasia de neoplasia é o controle do crescimento, e isso se vê no exame e na biópsia quando necessária.",
     "dicas": [
@@ -99,7 +99,7 @@
       "resposta": "Próstata aumentada de volume, de consistência fibroelástica, lisa, simétrica e sem nódulos."
     },
     {
-      "texto": "Palpação do hipogástrio (bexigoma)",
+      "texto": "Palpação do hipogástrio",
       "custo": 3,
       "relevante": true,
       "resposta": "Massa suprapúbica de 6 cm, mal definida, indolor, que sobe à compressão."

@@ -93,7 +93,7 @@
   ],
   "exameFisico": [
     {
-      "texto": "Avaliação de massa muscular e força (sarcopenia)",
+      "texto": "Avaliação de massa muscular e força",
       "custo": 3,
       "relevante": true,
       "resposta": "Perda evidente de massa muscular."
@@ -167,7 +167,7 @@
       "resposta": "PPD não reator e radiografia sem consolidações ou cavitações."
     },
     {
-      "texto": "PET-CT com FDG (análogo radioativo da glicose)",
+      "texto": "PET-CT com FDG",
       "custo": 20,
       "relevante": true,
       "resposta": "Área de hipermetabolismo intenso num nódulo pulmonar pequeno e discreto, além de captação aumentada em linfonodos mediastinais, achados não visíveis à palpação nem à radiografia simples."

@@ -111,7 +111,7 @@
       "resposta": "Hipotonia e letargia importantes para a idade."
     },
     {
-      "texto": "Palpação abdominal (hepatomegalia)",
+      "texto": "Palpação abdominal",
       "custo": 3,
       "relevante": true,
       "resposta": "Hepatomegalia discreta à palpação."
@@ -167,7 +167,7 @@
   ],
   "exames": [
     {
-      "texto": "Citologia de Tzanck (raspado da base da vesícula)",
+      "texto": "Citologia de Tzanck",
       "custo": 10,
       "relevante": true,
       "resposta": "Presença de células gigantes multinucleadas."

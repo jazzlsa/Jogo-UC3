@@ -99,7 +99,7 @@
   ],
   "exameFisico": [
     {
-      "texto": "Palpação da massa cervical (consistência, mobilidade, limites)",
+      "texto": "Palpação da massa cervical",
       "custo": 3,
       "relevante": true,
       "resposta": "Massa endurecida, fixa a planos profundos, com limites imprecisos, bem diferente de um bócio nodular simples."

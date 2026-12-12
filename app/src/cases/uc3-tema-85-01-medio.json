@@ -99,7 +99,7 @@
   ],
   "exameFisico": [
     {
-      "texto": "Inspeção da pele em áreas fotoexpostas (face, mãos, braços)",
+      "texto": "Inspeção da pele em áreas fotoexpostas",
       "custo": 3,
       "relevante": true,
       "resposta": "Múltiplas manchas hipercrômicas e hipocrômicas irregulares (aspecto de pele envelhecida precocemente), sardas atípicas numerosas para a idade."

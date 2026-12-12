@@ -155,7 +155,7 @@
   ],
   "exames": [
     {
-      "texto": "Ultrassom focado para trauma (protocolo FAST)",
+      "texto": "Ultrassom focado para trauma",
       "custo": 12,
       "relevante": true,
       "resposta": "Líquido anecogênico (escuro) visível no espaço esplenorrenal e no saco pélvico de Douglas."

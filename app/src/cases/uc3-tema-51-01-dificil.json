@@ -99,7 +99,7 @@
   ],
   "exameFisico": [
     {
-      "texto": "Avaliação de sinais de irritação peritoneal (Blumberg) em todo o abdome",
+      "texto": "Avaliação de sinais de irritação peritoneal em todo o abdome",
       "custo": 3,
       "relevante": true,
       "resposta": "Sinal de Blumberg positivo de forma difusa por todo o abdome, não localizado."
@@ -173,7 +173,7 @@
       "resposta": "Sem sinais de perfuração intestinal, apendicite ou outro foco cirúrgico."
     },
     {
-      "texto": "Complemento sérico (C3/C4)",
+      "texto": "Complemento sérico",
       "custo": 10,
       "relevante": true,
       "resposta": "Níveis reduzidos, também perdidos pela urina junto com a albumina."

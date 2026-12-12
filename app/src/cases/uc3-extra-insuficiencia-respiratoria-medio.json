@@ -93,7 +93,7 @@
   ],
   "exameFisico": [
     {
-      "texto": "Avaliação do esforço respiratório (musculatura acessória e tiragem)",
+      "texto": "Avaliação do esforço respiratório",
       "custo": 3,
       "relevante": true,
       "resposta": "Usa musculatura acessória, com tiragem intercostal e respiração com lábios semicerrados."

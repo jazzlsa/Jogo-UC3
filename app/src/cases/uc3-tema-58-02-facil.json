@@ -1,0 +1,193 @@
+{
+  "id": "uc3-tema-58-02-facil",
+  "tema": "Tema 58 · Replicação Viral",
+  "materia_relacionada": "Este caso trabalha a replicação viral: o vírus varicela-zóster, de DNA, replica na via respiratória, espalha-se pelo sangue em ondas, o que gera lesões em estágios diferentes, e depois fica latente nos gânglios.",
+  "area": "Pediatria",
+  "prova": "Todas",
+  "dificuldade": "facil",
+  "pi_inicial": 100,
+  "paciente": {
+    "idade": 5,
+    "sexo": "M"
+  },
+  "queixa_principal": "“Doutor, apareceram umas bolinhas no meu filho e ele não para de coçar.”",
+  "sinais_vitais": [
+    {
+      "l": "PA",
+      "v": "96/60",
+      "u": "mmHg",
+      "flag": false
+    },
+    {
+      "l": "FC",
+      "v": "100",
+      "u": "bpm",
+      "flag": false
+    },
+    {
+      "l": "Tax",
+      "v": "38.0",
+      "u": "°C",
+      "flag": true
+    },
+    {
+      "l": "FR",
+      "v": "22",
+      "u": "irpm",
+      "flag": false
+    },
+    {
+      "l": "SpO₂",
+      "v": "98",
+      "u": "%",
+      "flag": false
+    }
+  ],
+  "burns": {
+    "abertura": "Olhe com calma o estágio de cada lesão. Elas são todas iguais?",
+    "piBaixo": "Seus pontos estão acabando. Em caso comum, história e exame bem feitos resolvem quase tudo.",
+    "fechamento": "Ondas de viremia, ondas de lesões. E o vírus não vai embora: fica latente.",
+    "dicas": [
+      "Compare lesões diferentes entre si.",
+      "Veja a situação vacinal.",
+      "Um remédio comum para febre não pode aqui."
+    ]
+  },
+  "anamnese": [
+    {
+      "texto": "Onde começaram e como mudaram?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Começaram no tronco. Algumas viraram bolha com água e outras já estão com casquinha."
+    },
+    {
+      "texto": "Algum colega da escola teve igual?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Dois colegas da sala, há duas semanas."
+    },
+    {
+      "texto": "Ele tomou a vacina contra catapora?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Acho que não, o cartão está incompleto."
+    },
+    {
+      "texto": "Está bebendo líquido e brincando?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Sim, um pouco mais quietinho."
+    },
+    {
+      "texto": "Ele tem diarreia?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não."
+    },
+    {
+      "texto": "Coça o ouvido?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Não."
+    }
+  ],
+  "exameFisico": [
+    {
+      "texto": "Inspeção das lesões",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Manchas, bolhas e crostas ao mesmo tempo, mais no tronco e no couro cabeludo."
+    },
+    {
+      "texto": "Procurar sinais de infecção por cima das lesões",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Sem pus e sem área quente ou inchada."
+    },
+    {
+      "texto": "Palpação da nuca e pescoço",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Gânglios pequenos."
+    },
+    {
+      "texto": "Ausculta pulmonar",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Murmúrio presente, sem ruídos."
+    }
+  ],
+  "hipoteses": [
+    {
+      "texto": "Varicela",
+      "correta": true
+    },
+    {
+      "texto": "Impetigo bolhoso",
+      "correta": false
+    },
+    {
+      "texto": "Escabiose",
+      "correta": false
+    },
+    {
+      "texto": "Picadas de inseto",
+      "correta": false
+    },
+    {
+      "texto": "Síndrome mão-pé-boca",
+      "correta": false
+    }
+  ],
+  "exames": [
+    {
+      "texto": "PCR do líquido da bolha",
+      "custo": 5,
+      "relevante": true,
+      "resposta": "DNA do vírus varicela-zóster detectado."
+    },
+    {
+      "texto": "Coloração de Gram do líquido",
+      "custo": 5,
+      "relevante": false,
+      "resposta": "Raras células, sem bactérias."
+    },
+    {
+      "texto": "Hemograma",
+      "custo": 5,
+      "relevante": false,
+      "resposta": "Leucócitos 6.800/mm³. Valor de referência: 5.000–14.500/mm³ nesta idade."
+    },
+    {
+      "texto": "Proteína C reativa",
+      "custo": 5,
+      "relevante": false,
+      "resposta": "4 mg/L. Valor de referência: menor que 5 mg/L."
+    },
+    {
+      "texto": "Raio-X de tórax",
+      "custo": 5,
+      "relevante": false,
+      "resposta": "Sem alterações."
+    }
+  ],
+  "condutas": [
+    {
+      "texto": "Controlar a coceira e a febre e afastar da escola",
+      "correta": true
+    },
+    {
+      "texto": "Ácido acetilsalicílico para a febre e pomada de corticoide nas bolhas",
+      "correta": false
+    },
+    {
+      "texto": "Antibiótico por via venosa e internação em isolamento",
+      "correta": false
+    },
+    {
+      "texto": "Permetrina na criança e em todos os moradores da casa",
+      "correta": false
+    }
+  ],
+  "explicacao": "Lesões em vários estágios, começando no tronco, em criança não vacinada com contato na escola, são varicela. O cuidado é sintomático, sem ácido acetilsalicílico, com afastamento até todas virarem crosta."
+}
