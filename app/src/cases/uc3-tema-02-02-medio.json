@@ -101,7 +101,7 @@
     {
       "texto": "Palpação abdominal e pesquisa de descompressão brusca (Blumberg)",
       "custo": 3,
-      "relevante": true,
+      "relevante": false,
       "resposta": "Abdome plano, flácido, sem dor à palpação profunda difusa e descompressão brusca negativa (sem sinais de peritonite)."
     },
     {
