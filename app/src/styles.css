@@ -269,6 +269,7 @@ footer.note { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--b
 .home-selo { display: inline-block; font: 700 11.5px "IBM Plex Sans", sans-serif; letter-spacing: .2em; color: #17325c; background: #ffd54a; border-radius: 99px; padding: 4px 14px; margin: 0 0 6px; }
 .home-title { font: 400 clamp(40px, 9vw, 68px)/1 "Lilita One", "IBM Plex Sans", sans-serif; color: #fff7e6; margin: 0; text-shadow: 0 5px 0 #0b1d3a; letter-spacing: .01em; }
 .home-title span { color: #ff8a5c; }
+.home-title b { font-weight: 400; color: #ffd54a; }
 .capa-cena { position: relative; }
 .capa-cena canvas { display: block; width: 100%; height: auto; }
 .capa-guia { position: absolute; left: 14px; bottom: 10px; display: flex; align-items: flex-end; gap: 10px; }

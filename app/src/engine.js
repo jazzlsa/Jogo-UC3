@@ -518,7 +518,7 @@ function desenhar() {
     ultimaEtapaRolada = null;
     app.innerHTML = `
       <div class="game-window">
-        <div class="window-bar"><span class="window-title">Grand Round · Como jogar</span></div>
+        <div class="window-bar"><span class="window-title">Grand Round UC3 · Como jogar</span></div>
         <div class="scene">
           <div class="actions menu-topo"><button class="btn ghost" data-voltar-home>← Voltar</button></div>
           ${comoJogarHTML()}
@@ -534,7 +534,7 @@ function desenhar() {
     app.innerHTML = `
       <div class="game-window">
         <div class="window-bar">
-          <span class="window-title">Grand Round · Ranking</span>
+          <span class="window-title">Grand Round UC3 · Ranking</span>
         </div>
         <div class="scene"><div class="actions menu-topo"><button class="btn ghost" data-voltar-home>← Voltar</button></div>${renderRanking()}</div>
       </div>`;
@@ -548,7 +548,7 @@ function desenhar() {
     app.innerHTML = `
       <div class="game-window">
         <div class="window-bar">
-          <span class="window-title">Grand Round · Pesquisa</span>
+          <span class="window-title">Grand Round UC3 · Pesquisa</span>
         </div>
         <div class="scene">${renderPesquisa()}</div>
       </div>`;
@@ -570,7 +570,7 @@ function desenhar() {
     app.innerHTML = `
       <div class="game-window">
         <div class="window-bar">
-          <span class="window-title">Grand Round</span>
+          <span class="window-title">Grand Round UC3</span>
         </div>
         <div class="scene">
           <div class="actions menu-topo"><button class="btn ghost" data-voltar-home>← Voltar</button></div>
@@ -587,7 +587,7 @@ function desenhar() {
   app.innerHTML = `
     <div class="game-window">
       <div class="window-bar">
-        <span class="window-title">Grand Round${stage === "resultado" ? " · " + state.caso.tema : ""}</span>
+        <span class="window-title">Grand Round UC3${stage === "resultado" ? " · " + state.caso.tema : ""}</span>
         ${typeof falar === "function" ? `<button class="hint-btn" data-som style="margin:0 0 0 auto;flex:none">${vozLigada() ? "Som ligado" : "Som desligado"}</button>` : ""}
       </div>
       ${hudHTML(stage)}
@@ -633,8 +633,8 @@ function renderHome() {
   return `
     <div class="home-scene">
       <header class="capa-topo">
-        <p class="home-selo">UC3 · FMUSP</p>
-        <h1 class="home-title">Grand <span>Round</span></h1>
+        <p class="home-selo">FMUSP</p>
+        <h1 class="home-title">Grand <span>Round</span> <b>UC3</b></h1>
       </header>
       <div class="capa-cena">
         <canvas data-capa width="1520" height="760" role="img" aria-label="A Faculdade de Medicina vista da Avenida Doutor Arnaldo"></canvas>
