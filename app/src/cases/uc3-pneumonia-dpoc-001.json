@@ -44,7 +44,7 @@
     }
   ],
   "burns": {
-    "abertura": "Paciente idoso, DPOCista longo da vida. Chegou com catarro escuro, febre e piora acentuada da falta de ar. Antes de sair pedindo tomografia de alta resolução, escute o pulmão desse homem e peça o raio-X básico.",
+    "abertura": "Antes de sair pedindo exame sofisticado, comece pelo básico: escute esse paciente com atenção e escolha a imagem mais simples que responde à pergunta.",
     "piBaixo": "Sua cota de pontos de investigação está nas últimas, doutor(a)! Lembre-se de que no SUS ou no privado, pedir exame sem critério custa muito caro.",
     "fechamento": "Muito bem! O sinal da silhueta no raio-X e a leucocitose confirmaram a pneumonia lobar no paciente com DPOC. Entender o prejuízo do clearance mucociliar é fundamental para a prova.",
     "dicas": [
@@ -154,7 +154,17 @@
       "texto": "Radiografia de tórax (PA e Perfil)",
       "custo": 10,
       "relevante": true,
-      "resposta": "Sinais de hiperinsuflação pulmonar (retificação diafragmática) associados a opacidade/consolidação alveolar em lobo médio direito apagando o bordo cardíaco direito (sinal da silhueta)."
+      "resposta": "Sinais de hiperinsuflação pulmonar (retificação diafragmática) associados a opacidade/consolidação alveolar em lobo médio direito apagando o bordo cardíaco direito (sinal da silhueta).",
+      "imagem": [
+        {
+          "src": "assets/edisc-rx-dpoc-pa.jpg",
+          "legenda": "Radiografia de tórax em PA. Imagem de aula de outro paciente, não reproduz todos os achados descritos. e-Disciplinas USP (UC3 2024)."
+        },
+        {
+          "src": "assets/edisc-rx-dpoc-perfil.jpg",
+          "legenda": "Radiografia de tórax em perfil. Imagem de aula de outro paciente, não reproduz todos os achados descritos. e-Disciplinas USP (UC3 2024)."
+        }
+      ]
     },
     {
       "texto": "Hemograma completo",

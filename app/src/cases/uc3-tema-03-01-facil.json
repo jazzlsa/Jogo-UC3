@@ -44,7 +44,7 @@
     }
   ],
   "burns": {
-    "abertura": "Nódulo mamário no consultório. Lembre-se do raciocínio patológico: a imagem mostra a alteração morfológica, mas só o estudo histopatológico e a imuno-histoquímica revelam a patogênese e guiam a terapia.",
+    "abertura": "A imagem mostra a alteração morfológica, mas só o estudo do tecido revela o mecanismo da doença e guia a terapia. Pense em qual ferramenta do patologista você precisa.",
     "piBaixo": "Atenção com seus pontos de investigação. Na patologia, escolher a biópsia certa economiza tempo e recursos preciosos.",
     "fechamento": "Muito bem! O diagnóstico histopatológico associado à imuno-histoquímica não serve apenas para dar nome à doença, mas para quantificar marcadores biológicos e direcionar a terapia-alvo. É exatamente isso que o Prof. Ferraz da Silva mostra.",
     "dicas": [

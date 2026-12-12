@@ -44,7 +44,7 @@
     }
   ],
   "burns": {
-    "abertura": "Paciente jovem apresentando linfadenopatia cervical indolor e sintomas sistêmicos. Antes de prescrever tratamentos empíricos, precisamos da ferramenta diagnóstica adequada para caracterizar a lesão tecidual.",
+    "abertura": "Antes de tratar empiricamente, precisamos caracterizar o tecido. Pense em qual ferramenta diagnóstica responde melhor a esta pergunta.",
     "piBaixo": "Atenção ao saldo de pontos de investigação. Em patologia diagnóstica, solicitar exames ou painéis imuno-histoquímicos desordenadamente esgota seus recursos.",
     "fechamento": "Excelente raciocínio. A morfologia histológica aliada ao painel imuno-histoquímico preciso permitiu a caracterização exata da linhagem celular neoplásica. É exatamente isso que o Prof. Ferraz da Silva mostra.",
     "dicas": [

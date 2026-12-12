@@ -44,7 +44,7 @@
     }
   ],
   "burns": {
-    "abertura": "Paciente com quadro respiratório subagudo e hemoptoico. Para fechar a causa exata, a microscopia e as técnicas de coloração histoquímica do patologista serão fundamentais.",
+    "abertura": "Para fechar a causa exata, as técnicas do patologista serão fundamentais. Pense em qual coloração ou método responde à sua dúvida.",
     "piBaixo": "Sua cota de pontos está acabando. Selecione com cautela os exames histopatológicos e laboratoriais restantes.",
     "fechamento": "Excelente raciocínio. A identificação do agente etiológico por coloração especial confirmou o que a morfologia granulomatosa já sugeria. É exatamente isso que o Prof. Ferraz da Silva mostra.",
     "dicas": [

@@ -44,7 +44,7 @@
     }
   ],
   "burns": {
-    "abertura": "Menino de 2 anos, infecções sinopulmonares direto desde bebê, uma pneumonia grave no ano passado, e agora febre e tosse de novo. Presta atenção em que tipo exato foi aquela pneumonia grave.",
+    "abertura": "Preste atenção no tipo exato de infecção que o paciente já teve. Ele aponta para uma parte específica da defesa.",
     "piBaixo": "Cuidado com a cota de investigação, doutor(a). Vai com calma nos pedidos.",
     "fechamento": "Os linfócitos B dele estavam lá, prontinhos, do jeito certo em número. Só faltava alguém apertar o botão de trocar de anticorpo. É exatamente isso que o Prof. Barbuto mostra.",
     "dicas": [

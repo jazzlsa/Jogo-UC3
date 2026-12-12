@@ -44,7 +44,7 @@
     }
   ],
   "burns": {
-    "abertura": "Paciente com dor lombar intensa e febre. Cuidado para não pedir raio-X achando que vai resolver o problema de partes moles e canal vertebral. Escolha o método de imagem com critério clínico.",
+    "abertura": "Escolha o método de imagem com critério clínico: nem todo exame enxerga todas as estruturas. Pense no que você precisa ver antes de pedir.",
     "piBaixo": "Seu saldo de pontos de investigação está muito baixo e você ainda não escolheu a modalidade de imagem com maior resolução de tecidos moles.",
     "fechamento": "Perfeito! A Ressonância Magnética é o método soberano para tecidos moles, espaço discal e canal epidural. Raio-X e TC isolados no início poderiam ter comido bola. É exatamente isso que a Profa. Claudia Leite mostra.",
     "dicas": [

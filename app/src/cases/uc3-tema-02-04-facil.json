@@ -44,7 +44,7 @@
     }
   ],
   "burns": {
-    "abertura": "Jovem de 20 anos com dor torácica súbita e falta de ar. Antes de sair pedindo angiotomografia e exames caros, que tal fazer o básico da propedêutica e escolher a ferramenta de imagem certa?",
+    "abertura": "Antes de pedir exames caros, faça o básico da propedêutica e escolha a ferramenta de imagem certa para a pergunta que você tem.",
     "piBaixo": "Sua cota de investigação tá acabando. Lembre-se: o exame certo é o de menor custo que responde sua hipótese clínica.",
     "fechamento": "Perfeito! A radiografia simples de tórax confirmou o pneumotórax espontâneo. Rápido, barato e sem radiação excessiva. Essa é a essência do raciocínio radiológico. É exatamente isso que a Profa. Claudia Leite mostra.",
     "dicas": [

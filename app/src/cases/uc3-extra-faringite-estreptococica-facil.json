@@ -44,7 +44,7 @@
     }
   ],
   "burns": {
-    "abertura": "Dor de garganta com febre alta num jovem. A pergunta que decide o tratamento é quão provável é uma causa bacteriana, e a resposta está em poucos sinais clínicos.",
+    "abertura": "A pergunta que decide o tratamento é quão provável é uma causa bacteriana, e a resposta está em poucos sinais clínicos.",
     "piBaixo": "Seus pontos estão acabando. Num quadro simples como esse, o exame físico da garganta e um teste rápido resolvem quase tudo.",
     "fechamento": "A maioria das dores de garganta é viral, e antibiótico só vale quando a bactéria é provável. Por isso os critérios clínicos pesam tanto quanto o exame.",
     "dicas": [

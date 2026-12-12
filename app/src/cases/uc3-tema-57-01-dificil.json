@@ -44,7 +44,7 @@
     }
   ],
   "burns": {
-    "abertura": "Homem de 29 anos, agitação, hipersalivação e espasmo ao tentar beber água. Antes de pensar em abstinência ou convulsão, pergunta se ele teve contato com algum animal nas últimas semanas ou meses.",
+    "abertura": "Antes de pensar em causas mais comuns, investigue exposições recentes do paciente.",
     "piBaixo": "Cuidado com a cota de investigação, doutor(a). Vai com calma nos pedidos.",
     "fechamento": "O vírus já estava viajando dentro dele havia semanas, bem devagar, pelos próprios nervos, até chegar aonde realmente importava. É exatamente isso que o Prof. Boccardo mostra.",
     "dicas": [

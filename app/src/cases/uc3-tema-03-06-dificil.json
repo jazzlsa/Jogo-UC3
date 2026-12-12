@@ -44,7 +44,7 @@
     }
   ],
   "burns": {
-    "abertura": "Temos um paciente idoso com queixa respiratória arrastada e dor torácica. O segredo aqui não é apenas dar um diagnóstico genérico de câncer, mas sim usar as ferramentas certas para definir a linhagem exata da célula tumoral.",
+    "abertura": "O segredo não é só dizer que é câncer, mas usar as ferramentas certas para definir a linhagem da célula tumoral.",
     "piBaixo": "Seu orçamento de investigação está curto. Foque em exames que definem a imunofenotipagem, caso contrário ficaremos no escuro.",
     "fechamento": "Muito bem. A diferenciação entre adenocarcinoma e mesotelioma é um clássico desafio da patologia cirúrgica que só se resolve com um painel imuno-histoquímico bem direcionado. É exatamente isso que o Prof. Ferraz da Silva mostra.",
     "dicas": [

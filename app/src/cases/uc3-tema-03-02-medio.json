@@ -44,7 +44,7 @@
     }
   ],
   "burns": {
-    "abertura": "Massa gástrica submucosa com sangramento. A microscopia óptica comum vê células fusiformes, mas quem diferencia esse tumor e aponta a terapia-alvo é a patologia molecular e imunohistoquímica. Use seus pontos com sabedoria.",
+    "abertura": "Nem toda célula parecida é o mesmo tumor. Pense em qual ferramenta do patologista diferencia as possibilidades e use seus pontos com sabedoria.",
     "piBaixo": "Economize seus recursos! Patologia de precisão exige saber exatamente qual marcador pedir na imunohistoquímica, não sair solicitando o painel inteiro sem raciocínio.",
     "fechamento": "Excelente raciocínio. A hematoxilina-eosina mostrou tumor mesenquimal fusocelular, mas foi o marcador CD117 (c-KIT) na imunohistoquímica que carimbou o diagnóstico de GIST e abriu portas para o tratamento com inibidor de tirosina quinase. É exatamente isso que o Prof. Ferraz da Silva mostra.",
     "dicas": [

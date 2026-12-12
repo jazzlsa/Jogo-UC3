@@ -44,7 +44,7 @@
     }
   ],
   "burns": {
-    "abertura": "Paciente urrando de dor no flanco. Antes de ir radiando o coitado com qualquer tomografia, escute a história e faça o exame físico. A imagem serve para confirmar seu raciocínio, não para substituir seu cérebro!",
+    "abertura": "A imagem serve para confirmar seu raciocínio, não para substituir seu cérebro. Escute a história e examine antes de pedir qualquer tomografia.",
     "piBaixo": "Cuidado com seus pontos de investigação! Se continuar pedindo exames às cegas, seu orçamento zera antes de você achar a pedra no caminho.",
     "fechamento": "Muito bem! Você percebeu que a ultrassonografia tem limitação por gás intestinal no ureter médio e que a TC sem contraste é o método de escolha aqui. É exatamente isso que a Profa. Claudia Leite mostra.",
     "dicas": [

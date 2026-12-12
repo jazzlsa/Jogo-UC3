@@ -44,7 +44,7 @@
     }
   ],
   "burns": {
-    "abertura": "Este senhor de 62 anos chegou com uma dor epigástrica súbita e intensa que evoluiu para dor difusa. A barriga dele está dura como uma tábua. Precisamos agir rápido, mas com critério: vamos investigar antes de abrir o paciente.",
+    "abertura": "Precisamos agir rápido, mas com critério: vamos investigar antes de decidir a conduta.",
     "piBaixo": "Seu saldo de investigação está crítico. Lembre-se de que a física das imagens pode te dar a resposta sem precisar gastar recursos à toa.",
     "fechamento": "Excelente raciocínio. A interpretação correta das densidades radiológicas e o conhecimento das incidências adequadas nos salvaram de uma confusão diagnóstica ou de um atraso cirúrgico fatal. É exatamente isso que o Prof. Raphael Oliveira mostra.",
     "dicas": [

@@ -44,7 +44,7 @@
     }
   ],
   "burns": {
-    "abertura": "Bebê de 4 meses, infecções desde as primeiras semanas de vida, candidíase persistente, sem ganho de peso. Esse padrão pede investigação séria, não é só \"bebê fraquinho\".",
+    "abertura": "Esse padrão pede investigação séria. Organize o raciocínio pelo tipo de defesa que pode estar falhando.",
     "piBaixo": "Cuidado com a cota de investigação, doutor(a). Vai com calma nos pedidos.",
     "fechamento": "Não faltava só um tipo de defesa. Faltavam praticamente todas, exceto uma, e essa exceção é a pista que fecha o mecanismo.",
     "dicas": [

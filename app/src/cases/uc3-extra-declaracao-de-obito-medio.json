@@ -44,7 +44,7 @@
     }
   ],
   "burns": {
-    "abertura": "Um paciente faleceu e agora cabe a você escrever como ele morreu. A declaração de óbito é um documento legal e um dado de saúde pública, e quase todo mundo erra o mesmo ponto.",
+    "abertura": "A declaração de óbito é um documento legal e um dado de saúde pública, e quase todo mundo erra o mesmo ponto.",
     "piBaixo": "Seus pontos estão acabando. Aqui a investigação é sobre documentos e história, não sobre o paciente em si. Vá direto ao que diz a causa.",
     "fechamento": "O que entra na estatística é a doença que começou a cadeia, não a forma como a vida terminou. Toda morte termina em parada do coração, e por isso ela nunca é causa.",
     "dicas": [

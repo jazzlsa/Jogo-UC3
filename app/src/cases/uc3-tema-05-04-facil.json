@@ -44,7 +44,7 @@
     }
   ],
   "burns": {
-    "abertura": "Paciente de 35 anos com dor lombar súbita e excruciante. Ele não para quieto na maca. Vamos investigar com calma, sem gastar seus pontos de forma descuidada.",
+    "abertura": "Vamos investigar com calma, sem gastar seus pontos de forma descuidada.",
     "piBaixo": "Seus pontos de investigação estão acabando. Pense bem antes de pedir o próximo exame.",
     "fechamento": "Excelente condução. A tomografia sem contraste é de fato o padrão-ouro aqui. Vamos revisar a física por trás disso. É exatamente isso que o Prof. Mauricio Moreira da Silva Filho mostra.",
     "dicas": [

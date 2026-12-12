@@ -44,7 +44,7 @@
     }
   ],
   "burns": {
-    "abertura": "Falta de ar intensa, catarro amarelo e sonolência em quem já respira mal há anos. Respirar mal e respirar muito não são a mesma coisa. Pense no que a sonolência está dizendo.",
+    "abertura": "Respirar mal e respirar muito não são a mesma coisa. Pense no que cada achado está dizendo.",
     "piBaixo": "Seus pontos estão acabando e o paciente não pode esperar. Num quadro como esse, um exame de sangue arterial vale mais do que vários outros juntos.",
     "fechamento": "Um paciente que sempre retém gás carbônico não reage ao oxigênio como os outros. A saturação-alvo dele é menor, e o que mais ajuda é apoiar a ventilação.",
     "dicas": [
@@ -164,7 +164,13 @@
       "texto": "Radiografia de tórax",
       "custo": 6,
       "relevante": true,
-      "resposta": "Hiperinsuflação, retificação dos diafragmas e infiltrado no lobo inferior direito, sem pneumotórax."
+      "resposta": "Hiperinsuflação, retificação dos diafragmas e infiltrado no lobo inferior direito, sem pneumotórax.",
+      "imagem": [
+        {
+          "src": "assets/edisc-rx-dpoc-pa.jpg",
+          "legenda": "Radiografia de tórax em PA. Imagem de aula de outro paciente, não reproduz todos os achados descritos. e-Disciplinas USP (UC3 2024)."
+        }
+      ]
     },
     {
       "texto": "Hemograma e proteína C reativa",

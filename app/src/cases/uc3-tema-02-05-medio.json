@@ -44,7 +44,7 @@
     }
   ],
   "burns": {
-    "abertura": "Paciente de 56 anos com dor na fossa ilíaca esquerda e febre. Na radiologia, cada método tem sua indicação exata e suas limitações, como o gás intestinal. Vamos ver se você escolhe a ferramenta certa.",
+    "abertura": "Cada método de imagem tem sua indicação exata e suas limitações. Vamos ver se você escolhe a ferramenta certa para esta pergunta.",
     "piBaixo": "Cuidado com a cota de investigação! No SUS ou no privado, pedir exames sem critério esgota seus recursos e não traz a resposta que o paciente precisa.",
     "fechamento": "Excelente raciocínio! A Tomografia foi o exame preciso aqui, pois a ultrassonografia é limitada pelo gás das alças intestinais. Saber indicar o método correto economiza recursos e fecha o diagnóstico. É exatamente isso que a Profa. Claudia Leite mostra.",
     "dicas": [

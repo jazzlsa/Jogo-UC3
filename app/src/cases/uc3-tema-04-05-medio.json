@@ -44,7 +44,7 @@
     }
   ],
   "burns": {
-    "abertura": "Paciente jovem com dor torácica pleurítica e febre. Pense nos princípios físicos da imagem antes de pedir exames complexos.",
+    "abertura": "Pense nos princípios físicos de cada método de imagem antes de pedir exames complexos.",
     "piBaixo": "Cuidado com a cota de investigação. Use a radiografia simples com sabedoria anatômica.",
     "fechamento": "Excelente raciocínio. A perda da interface entre estruturas de mesma densidade radiológica confirma a consolidação no lobo correto. É exatamente isso que o Prof. Raphael Oliveira mostra.",
     "dicas": [

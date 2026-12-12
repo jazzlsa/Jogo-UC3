@@ -44,7 +44,7 @@
     }
   ],
   "burns": {
-    "abertura": "Paciente assintomático com achado incidental de gordura no fígado, ótima chance de revisar o conceito de lesão celular reversível antes de ela virar algo que não tem mais volta.",
+    "abertura": "Ótima chance de revisar o conceito de lesão celular reversível. Pense no que acontece na célula e até onde ela consegue voltar atrás.",
     "piBaixo": "Nem todo achado de exame precisa de investigação extensa, pensem no que realmente muda a conduta aqui.",
     "fechamento": "Esteatose é lesão reversível, o hepatócito acumula gordura, mas ainda está vivo e funcional. Param de beber e mudam a dieta, e essas células voltam ao normal. Isso não seria mais verdade se já fosse fibrose.",
     "dicas": [

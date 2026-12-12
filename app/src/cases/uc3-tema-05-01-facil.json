@@ -44,7 +44,7 @@
     }
   ],
   "burns": {
-    "abertura": "Homem de 24 anos, bateu a cabeça jogando bola, chegou conversando normalmente com você. Antes de decidir o que pedir, ouve a história direito primeiro.",
+    "abertura": "Antes de decidir o que pedir, ouça a história direito primeiro.",
     "piBaixo": "Cuidado com a cota de investigação, doutor(a). Exame de imagem custa caro em pontos de investigação, pondera bem antes de pedir.",
     "fechamento": "Escala de Glasgow 15, sem perda de consciência, sem vômito, sem uso de anticoagulante, esse paciente não precisa de TC. Saber quando NÃO pedir exame também é raciocínio clínico. É exatamente isso que o Prof. Mauricio Moreira da Silva Filho mostra.",
     "dicas": [

@@ -44,7 +44,7 @@
     }
   ],
   "burns": {
-    "abertura": "Homem de 54 anos com lesão cutânea pigmentada expansiva. Antes de correr para conclusões, avalie como a patologia utiliza do exame macroscópico até a caracterização tecidual para definir esta doença.",
+    "abertura": "Do exame macroscópico à caracterização do tecido, cada etapa da patologia acrescenta uma informação. Pense em qual delas você precisa agora.",
     "piBaixo": "Sua cota de pontos de investigação está caindo rapidamente. Seja criterioso na escolha dos exames complementares.",
     "fechamento": "Excelente raciocínio. A integração entre macroscopia, margens de ressecção, histopatologia e imunoperfil por anticorpos específicos é a essência do diagnóstico patológico. É exatamente isso que o Prof. Ferraz da Silva mostra.",
     "dicas": [

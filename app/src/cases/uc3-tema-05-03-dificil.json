@@ -44,7 +44,7 @@
     }
   ],
   "burns": {
-    "abertura": "Temos um trauma abdominal e lombar fechado aqui. O rapaz está estável, mas essa hematúria macroscópica preocupa. Vamos investigar com inteligência, sem desperdiçar recursos.",
+    "abertura": "Vamos investigar com inteligência, sem desperdiçar recursos. Escolha a imagem pela pergunta que você precisa responder.",
     "piBaixo": "Sua pontuação de investigação está baixa. Pense muito bem antes de pedir o próximo exame, cada escolha agora é crítica.",
     "fechamento": "Excelente raciocínio. Compreender as fases de contraste e a física da tomografia evitou uma cirurgia desnecessária e garantiu o tratamento correto. Muito bem. É exatamente isso que o Prof. Mauricio Moreira da Silva Filho mostra.",
     "dicas": [

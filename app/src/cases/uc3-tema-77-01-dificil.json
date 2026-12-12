@@ -44,7 +44,7 @@
     }
   ],
   "burns": {
-    "abertura": "Homem de 58 anos, ascite de instalação rápida, dor no hipocôndrio direito e icterícia, com 25 anos de trabalho numa fábrica de plástico. Antes de pensar só em cirrose alcoólica, pergunta bem com o que ele trabalhava naquela fábrica.",
+    "abertura": "Antes de pensar só na causa mais comum, investigue a ocupação e as exposições do paciente.",
     "piBaixo": "Cuidado com a cota de investigação, doutor(a). Vai com calma nos pedidos.",
     "fechamento": "Não foi o álcool nem um vírus que fizeram isso com o fígado dele. Foi o que ele respirou todos os dias, por décadas, dentro daquela fábrica. É exatamente isso que o Prof. Ferraz da Silva mostra.",
     "dicas": [
