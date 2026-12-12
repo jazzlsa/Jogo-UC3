@@ -65,3 +65,12 @@ CREATE TABLE IF NOT EXISTS erros (
   texto TEXT NOT NULL,
   resolvido INTEGER NOT NULL DEFAULT 0
 );
+
+-- Imagens e PDFs anexados a um relato (base64). Baixar com tools/baixar_anexos.js.
+CREATE TABLE IF NOT EXISTS erros_anexos (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  erro_id INTEGER NOT NULL,
+  nome TEXT,
+  tipo TEXT NOT NULL,
+  dados TEXT NOT NULL
+);

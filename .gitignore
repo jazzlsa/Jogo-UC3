@@ -44,3 +44,5 @@ codigos-*.sql
 # Lâminas das aulas: só locais até haver autorização para publicar
 app/src/assets/lamina-*
 app/src/assets/aula-*
+
+anexos-erros/

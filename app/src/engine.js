@@ -1464,7 +1464,38 @@ function avaliacaoResultActionsHTML() {
     </div>`;
 }
 
-/* Botão "Reportar erro": manda o texto, o caso e a tela para /api/erro. */
+/* Prepara um anexo do "Reportar erro". Imagem é reduzida e regravada em JPEG
+   (o que também tira os dados de câmera e local); PDF vai como está. */
+async function prepararAnexo(arquivo) {
+  const LIMITE = 1000000;
+  const base64 = blob => new Promise((ok, falha) => {
+    const l = new FileReader();
+    l.onload = () => ok(l.result.split(",")[1]);
+    l.onerror = falha;
+    l.readAsDataURL(blob);
+  });
+  if (arquivo.type === "application/pdf") {
+    if (arquivo.size > LIMITE) throw new Error(`${arquivo.name}: o PDF passa de 1 MB.`);
+    return { nome: arquivo.name, tipo: arquivo.type, dados: await base64(arquivo) };
+  }
+  let img;
+  try { img = await createImageBitmap(arquivo); } catch (e) { throw new Error(`${arquivo.name}: use uma imagem (JPG ou PNG) ou um PDF.`); }
+  for (const [lado, qualidade] of [[2000, .85], [1600, .75], [1100, .65]]) {
+    const escala = Math.min(1, lado / Math.max(img.width, img.height));
+    const c = document.createElement("canvas");
+    c.width = Math.round(img.width * escala);
+    c.height = Math.round(img.height * escala);
+    const g = c.getContext("2d");
+    g.fillStyle = "#fff";
+    g.fillRect(0, 0, c.width, c.height);
+    g.drawImage(img, 0, 0, c.width, c.height);
+    const blob = await new Promise(ok => c.toBlob(ok, "image/jpeg", qualidade));
+    if (blob.size <= LIMITE) return { nome: arquivo.name, tipo: "image/jpeg", dados: await base64(blob) };
+  }
+  throw new Error(`${arquivo.name}: a imagem é grande demais.`);
+}
+
+/* Botão "Reportar erro": manda o texto, o caso, a tela e os anexos para /api/erro. */
 (function botaoReportarErro() {
   const api = PESQUISA_API ? PESQUISA_API.replace(/\/registro$/, "/erro") : "";
   if (!api) return;
@@ -1486,6 +1517,9 @@ function avaliacaoResultActionsHTML() {
       <h3>Reportar erro</h3>
       <p class="report-sub">Descreva o que está errado. O caso e a tela em que você está seguem junto automaticamente.</p>
       <textarea maxlength="1500" placeholder="Ex.: a pergunta está em primeira pessoa; o resultado do exame entrega a resposta..."></textarea>
+      <label class="report-anexo">📎 Anexar imagem ou PDF (opcional, até 3)
+        <input type="file" accept="image/*,application/pdf" multiple></label>
+      <p class="report-sub">Não envie nada que identifique um paciente (nome, rosto, número de registro).</p>
       <p class="report-status"></p>
       <div class="report-actions"><button class="btn ghost" data-cancela>Cancelar</button><button class="btn" data-envia>Enviar</button></div>
     </div>`;
@@ -1495,15 +1529,22 @@ function avaliacaoResultActionsHTML() {
     m.querySelector("[data-cancela]").addEventListener("click", () => m.remove());
     m.querySelector("[data-envia]").addEventListener("click", async () => {
       if (ta.value.trim().length < 3) { st.textContent = "Escreva uma descrição curta."; return; }
+      const arquivos = [...m.querySelector("input[type=file]").files];
+      if (arquivos.length > 3) { st.textContent = "Escolha no máximo 3 arquivos."; return; }
+      const botao = m.querySelector("[data-envia]");
+      botao.disabled = true;
       st.textContent = "Enviando…";
+      let anexos;
+      try { anexos = await Promise.all(arquivos.map(prepararAnexo)); }
+      catch (e) { st.textContent = e.message; botao.disabled = false; return; }
       try {
         const r = await fetch(api, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({
-          texto: ta.value, casoId: state.caso ? state.caso.id : null, tela: state.screen || null,
+          texto: ta.value, anexos, casoId: state.caso ? state.caso.id : null, tela: state.screen || null,
           item: ultimoItem || null, versao: (window.UC3_CONFIG && window.UC3_CONFIG.versao) || null, plataforma: plataforma() }) });
         if (!r.ok) throw new Error(r.status);
         st.textContent = "Enviado, obrigado!";
         setTimeout(() => m.remove(), 1200);
-      } catch (e) { st.textContent = "Não consegui enviar agora. Tente de novo em instantes."; }
+      } catch (e) { st.textContent = "Não consegui enviar agora. Tente de novo em instantes."; botao.disabled = false; }
     });
   });
 })();
