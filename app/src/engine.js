@@ -293,7 +293,7 @@ async function selecionarCaso(arquivo, modoAvaliacao) {
   if (salvo && salvo.versao === VERSAO_JOGO) {
     state = { ...salvo, inicio: Date.now() - salvo.decorrido };
     ultimaEtapaRolada = null;
-    if (veioDoMapa || modoAvaliacao || state.cronometrado) ligarRelogio();
+    ligarRelogio();
     render();
     return;
   }
@@ -335,7 +335,7 @@ function novoJogo(caso, modoAvaliacao, arquivo) {
     inicio: Date.now(),
     registrado: false,
   };
-  if (veioDoMapa || modoAvaliacao) ligarRelogio();
+  ligarRelogio();
   render();
 }
 
@@ -897,21 +897,45 @@ async function enviarPlacar(apelidoNovo) {
   }
 }
 
-/* O jogo manda o que o aluno escolheu (textos), nunca a nota: o servidor corrige
-   com o gabarito. Só a primeira conclusão de cada caso conta. */
-function enviarCasoPlacar(arquivo, caso) {
-  const eu = placarLocal();
-  if (!eu || !placarURL()) return;
+/* Para o ranking vale a primeira vez que a pessoa fez cada caso, no mapa, por
+   tema ou no desafio, mesmo que ainda não tivesse entrado no ranking. O jogo
+   guarda o que foi escolhido nessa primeira vez (textos, nunca a nota: o
+   servidor corrige com o gabarito) e envia quando a pessoa está no ranking. */
+const PRIMEIRAS_KEY = "uc3-primeiras";
+let enviandoPrimeiras = false;
+
+function guardarPrimeira(arquivo, caso) {
+  const primeiras = lerJSONLocal(PRIMEIRAS_KEY, {});
+  if (primeiras[arquivo]) return;
   const txt = (lista, idx) => idx.map(i => lista[i].texto);
-  fetch(placarURL(), { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({
-    segredo: eu.segredo, caso: arquivo,
+  primeiras[arquivo] = { quando: Date.now(), escolhas: {
     anamnese: txt(caso.anamnese, state.anamnesePicked),
     exameFisico: txt(caso.exameFisico, state.examePicked),
     exames: txt(caso.exames, state.examesPicked),
     hipoteses: txt(caso.hipoteses, state.hipotesesPicked),
-    diagnostico: caso.hipoteses[state.diagnostico].texto,
-    conduta: caso.condutas[state.conduta].texto,
-  }) }).then(() => { placarCache = null; }).catch(() => { /* sem internet: este caso não entra no ranking */ });
+    // podem faltar quando o tempo acaba
+    diagnostico: caso.hipoteses[state.diagnostico]?.texto ?? null,
+    conduta: caso.condutas[state.conduta]?.texto ?? null,
+  } };
+  gravarJSONLocal(PRIMEIRAS_KEY, primeiras);
+}
+
+async function enviarPrimeiras() {
+  const eu = placarLocal();
+  if (!eu || !placarURL() || enviandoPrimeiras) return;
+  enviandoPrimeiras = true;
+  for (const [arquivo, p] of Object.entries(lerJSONLocal(PRIMEIRAS_KEY, {}))) {
+    if (p.enviado) continue;
+    try {
+      const res = await fetch(placarURL(), { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ segredo: eu.segredo, caso: arquivo, ...p.escolhas }) });
+      if (!res.ok && res.status !== 400) break;
+      const atual = lerJSONLocal(PRIMEIRAS_KEY, {});
+      atual[arquivo].enviado = true;
+      gravarJSONLocal(PRIMEIRAS_KEY, atual);
+      placarCache = null;
+    } catch (e) { break; /* sem internet: tenta de novo depois */ }
+  }
+  enviandoPrimeiras = false;
 }
 
 async function sairDoPlacar() {
@@ -921,6 +945,9 @@ async function sairDoPlacar() {
     const res = await fetch(placarURL(), { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ segredo: eu.segredo, apagar: true }) });
     if (!res.ok) throw new Error("falhou");
     try { localStorage.removeItem(PLACAR_KEY); } catch (e) { /* best-effort */ }
+    const primeiras = lerJSONLocal(PRIMEIRAS_KEY, {});
+    Object.values(primeiras).forEach(p => delete p.enviado);
+    gravarJSONLocal(PRIMEIRAS_KEY, primeiras);
     placarMsg = "Pronto: seu apelido e sua pontuação foram apagados do ranking.";
   } catch (e) {
     placarMsg = "Sem conexão: não consegui apagar agora. Tente de novo.";
@@ -942,7 +969,7 @@ async function carregarPlacar() {
 
 function placarHTML() {
   if (!placarURL()) return "";
-  if (!placarCache && !placarBuscando) carregarPlacar();
+  if (!placarCache && !placarBuscando) enviarPrimeiras().then(carregarPlacar);
   const eu = placarLocal();
   const msg = placarMsg ? `<p class="stage-hint">${placarMsg}</p>` : "";
   const lista = !placarCache ? `<p class="stage-hint">Carregando o ranking…</p>`
@@ -950,12 +977,12 @@ function placarHTML() {
     : !placarCache.top.length ? `<p class="stage-hint">Ninguém entrou ainda. Seja a primeira pessoa!</p>`
     : `<ol class="ranking-list">${placarCache.top.map((r, i) => `<li class="ranking-item${eu && r.apelido.toLowerCase() === eu.apelido.toLowerCase() ? " ranking-eu" : ""}"><span class="ranking-pos">${i + 1}º</span><img class="ranking-avatar" src="${retratoAvatar(r.avatar)}" alt=""><span class="ranking-pontos">${r.vencidos}</span><span class="ranking-meta">${escaparHTML(r.apelido)} · casos vencidos (nota 5 ou mais) de ${r.casos} · média ${r.media.toFixed(1)}</span></li>`).join("")}</ol>`;
   const entrada = eu ? `
-      <p class="stage-hint">Você está no ranking como <strong>${escaparHTML(eu.apelido)}</strong>. Os casos que você concluir a partir de agora entram na sua pontuação.</p>
+      <p class="stage-hint">Você está no ranking como <strong>${escaparHTML(eu.apelido)}</strong>. Vale a primeira vez que você fez cada caso; refazer melhora a sua nota, mas não muda o ranking.</p>
       <div class="avatar-mini"><img src="${retratoAvatar(textoAvatar(lerAvatar()))}" alt="Seu boneco"><button class="btn ghost" data-ir-avatar>Personalizar meu boneco</button></div>
       <div class="actions"><button class="btn ghost" data-placar-sair>Sair do ranking e apagar meus dados</button></div>` : `
       <div class="intro-panel">
         <p class="intro-panel-title">Quer entrar no ranking?</p>
-        <p>É opcional e <strong>não tem relação com a pesquisa</strong>. Vale só a brincadeira entre colegas. Cada apelido só pode ser de uma pessoa. Guardamos apenas o apelido que você escolher, o seu boneco e a nota de cada caso que você concluir depois de entrar (a nota é calculada pelo servidor, e só a primeira vez que você faz cada caso conta). Nada de nome, e-mail ou matrícula. Esses dados aparecem para todos que abrirem o ranking, e você pode sair e apagar tudo quando quiser. Não escolha um apelido que identifique você, se não quiser ser reconhecido.</p>
+        <p>É opcional e <strong>não tem relação com a pesquisa</strong>. Vale só a brincadeira entre colegas. Cada apelido só pode ser de uma pessoa. Guardamos apenas o apelido que você escolher, o seu boneco e a nota de cada caso (a nota é calculada pelo servidor e vale só a primeira vez que você fez cada caso, no mapa ou por tema, mesmo antes de entrar). Nada de nome, e-mail ou matrícula. Esses dados aparecem para todos que abrirem o ranking, e você pode sair e apagar tudo quando quiser. Não escolha um apelido que identifique você, se não quiser ser reconhecido.</p>
         <div class="avatar-mini"><img src="${retratoAvatar(textoAvatar(lerAvatar()))}" alt="Seu boneco"><button class="btn ghost" data-ir-avatar>Personalizar meu boneco</button></div>
         <input type="text" data-placar-apelido maxlength="20" placeholder="apelido (3 a 20 caracteres)" autocomplete="off">
         <label class="placar-aviso"><input type="checkbox" data-placar-aceite> Entendi que meu apelido e minha pontuação ficarão visíveis para todos.</label>
@@ -978,6 +1005,7 @@ function wirePlacar() {
     entrar.disabled = true;
     const r = await enviarPlacar(apelido);
     placarMsg = r.ok ? "Você entrou no ranking!" : r.erro;
+    if (r.ok) await enviarPrimeiras();
     placarCache = null;
     render();
   });
@@ -1053,7 +1081,7 @@ function comoJogarHTML() {
     ${secao("O atendimento", `<ol class="como-etapas"><li>Anamnese</li><li>Exame físico</li><li>Hipóteses</li><li>Exames complementares</li><li>Diagnóstico</li><li>Conduta</li></ol>
       <p>Dá para voltar e reler o que já descobriu. As hipóteses travam quando você avança para os exames. A barra de pontos de investigação é um orçamento: cada pergunta, manobra ou exame consome uma parte, e ela <strong>não vira nota</strong>.</p>
       <p>Quando travar, peça uma dica ao professor Burns. Dá para ligar e desligar o som.</p>`)}
-    ${secao("O relógio", `<p>No mapa e no desafio, cada caso tem <strong>15 minutos de consulta</strong>, o tempo que o SUS usa para marcar a agenda. O relógio corre 3 vezes mais rápido, então são 5 minutos de verdade, e continua contando se você sair. Jogando por casos, não há relógio.</p>`)}
+    ${secao("O relógio", `<p>Cada caso, no mapa, por tema ou no desafio, tem <strong>15 minutos de consulta</strong>, o tempo que o SUS usa para marcar a agenda. O relógio corre 3 vezes mais rápido, então são 5 minutos de verdade, e continua contando se você sair.</p>`)}
     ${secao("A nota", `<table class="result-table">
         <tr><td>Hipótese certa entre as três escolhidas</td><td>+${PONTOS_HIPOTESE_LISTADA}</td></tr>
         <tr><td>Hipótese certa em 1º lugar</td><td>+${PONTOS_HIPOTESE_PRIMEIRO_LUGAR}</td></tr>
@@ -1067,7 +1095,7 @@ function comoJogarHTML() {
       <p>Ande com as setas, WASD ou tocando no mapa, e entre nos prédios para atender. Para ir das Clínicas à Cidade Universitária, ou do HU ao ICB, vá até a placa do ônibus 701U-10. O mapa mostra onde estão os pacientes que faltam.</p>`)}
     ${secao("Jogar por casos", `<p>Escolha um caso por prova, tema ou área, e refaça os que errou.</p>
       <p>No <strong>Desafio</strong> são ${DESAFIO_TAMANHO} casos sorteados, e a média é a sua nota. Passa com ${NOTA_MINIMA_APROVACAO}. Com nota entre ${NOTA_MINIMA_PARA_RECUPERACAO} e ${NOTA_MINIMA_APROVACAO} há recuperação: ${RECUPERACAO_TAMANHO} casos difíceis, acertando ao menos ${RECUPERACAO_MINIMO_ACERTOS} diagnósticos.</p>`)}
-    ${secao("Ranking", `<p>O <strong>ranking</strong> mostra sua evolução no mapa e nos desafios. Aparecer no ranking entre alunos é uma escolha sua: você entra com um apelido (cada um só pode ser de uma pessoa) e o seu boneco, e pode sair quando quiser, em <strong>Sair do ranking e apagar meus dados</strong>.</p>`)}
+    ${secao("Ranking", `<p>O <strong>ranking</strong> mostra sua evolução no mapa e nos desafios. Aparecer no ranking entre alunos é uma escolha sua: você entra com um apelido (cada um só pode ser de uma pessoa) e o seu boneco, e pode sair quando quiser, em <strong>Sair do ranking e apagar meus dados</strong>. Para o ranking vale a <strong>primeira vez</strong> que você fez cada caso, no mapa, por tema ou no desafio, mesmo que tenha sido antes de entrar. Você pode refazer e melhorar a sua nota, mas isso não muda o ranking.</p>`)}
     ${secao("Meu boneco e modo noturno", `<p>Em <strong>Meu boneco</strong> você escolhe pele, cabelo, roupa, chapéu, óculos, adesivo e estetoscópio. O botão com a lua, no alto da tela, liga o modo noturno.</p>`)}
     ${secao("Conta", `<p>A conta é opcional e usa o login do Google, sem senha no jogo. Ela guarda seu lugar no ranking e o seu progresso, para você continuar em outro aparelho. Dá para jogar sem conta, e você pode apagar a sua a qualquer momento, na própria tela da conta.</p>`)}
     ${secao("Pesquisa", `<p>A conta e o ranking <strong>não têm nada a ver com a pesquisa</strong>. A participação na pesquisa será pelo ambiente da faculdade, só para quem assinar o TCLE e receber um código de participante. O login daqui não é usado nela, e você pode sair da pesquisa a qualquer momento.</p>`)}
@@ -1450,7 +1478,8 @@ function renderResultado() {
     gravarJSONLocal(FEITOS_KEY, feitos);
     state.registrado = true;
     desligarRelogios(chaveAndamento(state.arquivo, state.modoAvaliacao));
-    enviarCasoPlacar(state.arquivo, caso);
+    if (tentativa === 1) guardarPrimeira(state.arquivo, caso);
+    enviarPrimeiras();
     if (veioDoMapa && !state.modoAvaliacao) state.avisoFase = registrarNotaFase(state.arquivo, +notaDoTotal(total).toFixed(1));
     registrarPesquisa({
       tipo: "caso",

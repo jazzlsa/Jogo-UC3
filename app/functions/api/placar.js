@@ -54,9 +54,10 @@ function calcularNota(caso, d) {
   const fis = indices(caso.exameFisico, d.exameFisico);
   const exa = indices(caso.exames, d.exames);
   const hip = indices(caso.hipoteses, d.hipoteses);
-  const diag = caso.hipoteses.findIndex(h => h.texto === d.diagnostico);
-  const cond = caso.condutas.findIndex(c => c.texto === d.conduta);
-  if (!anam || !fis || !exa || !hip || hip.length < 1 || hip.length > 3 || diag < 0 || cond < 0) return null;
+  // Sem hipótese, diagnóstico ou conduta: o tempo da consulta acabou antes.
+  const diag = d.diagnostico == null ? -1 : caso.hipoteses.findIndex(h => h.texto === d.diagnostico);
+  const cond = d.conduta == null ? -1 : caso.condutas.findIndex(c => c.texto === d.conduta);
+  if (!anam || !fis || !exa || !hip || hip.length > 3 || (d.diagnostico != null && diag < 0) || (d.conduta != null && cond < 0)) return null;
 
   const certa = caso.hipoteses.findIndex(h => h.correta);
   const todos = [
@@ -69,7 +70,7 @@ function calcularNota(caso, d) {
   const irrelevantes = todos.filter(x => !x.it.relevante && x.esc).length;
   const efic = Math.max(0, Math.round(cobertura * P_EFIC - irrelevantes * (P_EFIC * 0.1)));
   const total = (hip.includes(certa) ? P_HIP : 0) + (hip[0] === certa ? P_HIP1 : 0) +
-    (diag === certa ? P_DIAG : 0) + (caso.condutas[cond].correta ? P_COND : 0) + efic;
+    (diag === certa ? P_DIAG : 0) + (caso.condutas[cond]?.correta ? P_COND : 0) + efic;
   return +(total / DIVISOR).toFixed(1);
 }
 
