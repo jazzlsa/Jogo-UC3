@@ -1507,16 +1507,16 @@ async function prepararAnexo(arquivo) {
   const btn = document.createElement("button");
   btn.className = "report-btn";
   btn.type = "button";
-  btn.textContent = "⚠ Reportar erro";
+  btn.textContent = "⚠ Erro ou sugestão";
   document.body.appendChild(btn);
   btn.addEventListener("click", () => {
     if (document.getElementById("report-modal")) return;
     const m = document.createElement("div");
     m.id = "report-modal";
     m.innerHTML = `<div class="report-card">
-      <h3>Reportar erro</h3>
-      <p class="report-sub">Descreva o que está errado. O caso e a tela em que você está seguem junto automaticamente.</p>
-      <textarea maxlength="1500" placeholder="Ex.: a pergunta está em primeira pessoa; o resultado do exame entrega a resposta..."></textarea>
+      <h3>Reportar erro ou dar sugestão</h3>
+      <p class="report-sub">Conte o que está errado ou o que você sugere (por exemplo, uma imagem de exame para este caso). O caso e a tela em que você está seguem junto automaticamente.</p>
+      <textarea maxlength="1500" placeholder="Ex.: o resultado do exame entrega a resposta; sugiro usar esta radiografia neste caso..."></textarea>
       <label class="report-anexo">📎 Anexar imagem ou PDF (opcional, até 3)
         <input type="file" accept="image/*,application/pdf" multiple></label>
       <p class="report-sub">Não envie nada que identifique um paciente (nome, rosto, número de registro).</p>
@@ -1528,7 +1528,7 @@ async function prepararAnexo(arquivo) {
     ta.focus();
     m.querySelector("[data-cancela]").addEventListener("click", () => m.remove());
     m.querySelector("[data-envia]").addEventListener("click", async () => {
-      if (ta.value.trim().length < 3) { st.textContent = "Escreva uma descrição curta."; return; }
+      if (ta.value.trim().length < 3) { st.textContent = "Escreva uma frase curta."; return; }
       const arquivos = [...m.querySelector("input[type=file]").files];
       if (arquivos.length > 3) { st.textContent = "Escolha no máximo 3 arquivos."; return; }
       const botao = m.querySelector("[data-envia]");
