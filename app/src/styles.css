@@ -376,13 +376,15 @@ footer.note { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--b
 [data-placar-apelido] { width: 100%; max-width: 320px; padding: 8px 10px; border: 1px solid var(--border-strong); border-radius: 6px; font: inherit; }
 
 /* Botão e janela de "Reportar erro" */
-.report-btn { position: fixed; right: 12px; bottom: 12px; z-index: 50; padding: 8px 12px; border-radius: 999px; border: 1px solid var(--accent); background: var(--surface); color: var(--accent-ink); font: inherit; font-size: 13px; cursor: pointer; opacity: .92; box-shadow: 0 2px 8px rgba(0,0,0,.25); }
+.report-btn { position: fixed; right: max(16px, calc(50% - 470px)); bottom: 22px; z-index: 50; padding: 12px 20px; border-radius: 999px; border: 2px solid #fff; background: #e8590c; color: #fff; font: inherit; font-size: 15px; font-weight: 700; cursor: pointer; box-shadow: 0 4px 14px rgba(232,89,12,.55); }
+.report-btn:hover { background: #cf4b05; }
 #report-modal { position: fixed; inset: 0; z-index: 100; background: rgba(0,0,0,.6); display: flex; align-items: center; justify-content: center; padding: 16px; }
 .report-card { background: var(--surface); color: inherit; border-radius: 14px; padding: 18px; width: 100%; max-width: 460px; border: 1px solid var(--accent); }
 .report-card h3 { margin: 0 0 6px; }
 .report-sub { margin: 0 0 10px; font-size: 14px; opacity: .8; }
 .report-card textarea { width: 100%; min-height: 120px; box-sizing: border-box; padding: 10px; border-radius: 10px; border: 1px solid var(--accent); background: var(--surface-2); color: inherit; font: inherit; resize: vertical; }
 .report-anexo { display: block; margin: 10px 0 6px; font-size: 14px; }
+.report-anexo input[type=text] { padding: 9px 10px; border-radius: 10px; border: 1px solid var(--accent); background: var(--surface-2); box-sizing: border-box; font-size: 15px; }
 .report-anexo input { display: block; width: 100%; margin-top: 6px; color: inherit; font: inherit; font-size: 13px; }
 .report-card { max-height: 100%; overflow: auto; }
 .report-status { min-height: 1.2em; margin: 8px 0; font-size: 14px; }
@@ -410,3 +412,7 @@ footer.note { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--b
 @media (prefers-reduced-motion: reduce) { .case-card.feito.ouro { animation: none; } }
 
 .conta-google { min-height: 44px; margin: 8px 0 16px; }
+
+/* Botão de entrar na tela inicial: cartão branco com o G do Google */
+.home-conta.google { display: flex; align-items: center; justify-content: center; gap: 12px; background: #fff; border: 2px solid #4285f4; color: #17325c; font-size: 16px; box-shadow: 0 4px 14px rgba(66,133,244,.35); cursor: pointer; }
+.home-conta.google svg { flex: none; width: 26px; height: 26px; }

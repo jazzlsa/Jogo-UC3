@@ -63,7 +63,8 @@ CREATE TABLE IF NOT EXISTS erros (
   versao TEXT,
   plataforma TEXT,
   texto TEXT NOT NULL,
-  resolvido INTEGER NOT NULL DEFAULT 0
+  resolvido INTEGER NOT NULL DEFAULT 0,
+  nome TEXT -- opcional, para quem quiser assinar
 );
 
 -- Imagens e PDFs anexados a um relato (base64). Baixar com tools/baixar_anexos.js.

@@ -1041,7 +1041,7 @@ function comoJogarHTML() {
     ${secao("Ranking", `<p>O <strong>ranking</strong> mostra sua evolução no mapa e nos desafios. Aparecer no ranking entre alunos é uma escolha sua: você entra com um apelido e pode sair quando quiser, em <strong>Sair do ranking e apagar meus dados</strong>.</p>`)}
     ${secao("Conta", `<p>A conta é opcional e usa o login do Google, sem senha no jogo. Ela guarda seu lugar no ranking e o seu progresso, para você continuar em outro aparelho. Dá para jogar sem conta, e você pode apagar a sua a qualquer momento, na própria tela da conta.</p>`)}
     ${secao("Pesquisa", `<p>A conta e o ranking <strong>não têm nada a ver com a pesquisa</strong>. A participação na pesquisa será pelo ambiente da faculdade, só para quem assinar o TCLE e receber um código de participante. O login daqui não é usado nela, e você pode sair da pesquisa a qualquer momento.</p>`)}
-    ${secao("Erro ou sugestão", `<p>Pelo botão no canto da tela você avisa um erro ou sugere uma melhoria, sobre um caso ou sobre o mapa, e pode anexar imagem ou PDF.</p>`)}`;
+    ${secao("Erro ou sugestão", `<p>Pelo botão laranja <strong>Erro ou sugestão</strong>, no rodapé da tela, você avisa um erro ou sugere uma melhoria, sobre um caso ou sobre o mapa, e pode anexar imagem ou PDF. Se quiser, assine com seu nome.</p>`)}`;
 }
 
 function renderMenu() {
@@ -1669,11 +1669,14 @@ async function prepararAnexo(arquivo) {
       <h3>Reportar erro ou dar sugestão</h3>
       <p class="report-sub">Conte o que está errado ou o que você sugere, sobre um caso ou sobre o mapa. A tela em que você está segue junto automaticamente.</p>
       <textarea maxlength="1500" placeholder="Ex.: o resultado do exame entrega a resposta; sugiro usar esta radiografia neste caso..."></textarea>
+      <label class="report-anexo">Seu nome (opcional)
+        <input type="text" maxlength="80" autocomplete="name" data-nome></label>
+      <p class="report-sub">Preencha se quiser se identificar. Um professor ou aluno pode assinar para sabermos que foi dele o PDF, a imagem ou a sugestão.</p>
       <label class="report-anexo">Anexar imagem ou PDF (opcional, até 3)
         <input type="file" accept="image/*,application/pdf" multiple></label>
       <p class="report-sub">Não envie nada que identifique um paciente (nome, rosto, número de registro).</p>
       <p class="report-status"></p>
-      <div class="report-actions"><button class="btn ghost" data-cancela>Cancelar</button><button class="btn" data-envia>Enviar</button></div>
+      <div class="report-actions"><button class="btn ghost" data-cancela>Cancelar</button><button class="btn primary" data-envia>Enviar</button></div>
     </div>`;
     document.body.appendChild(m);
     const ta = m.querySelector("textarea"), st = m.querySelector(".report-status");
@@ -1693,7 +1696,7 @@ async function prepararAnexo(arquivo) {
       catch (e) { st.textContent = e.message; botao.disabled = false; return; }
       try {
         const r = await fetch(api, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({
-          texto: ta.value, anexos, casoId: state.caso ? state.caso.id : null, tela: state.screen || null,
+          texto: ta.value, nome: m.querySelector("[data-nome]").value.trim(), anexos, casoId: state.caso ? state.caso.id : null, tela: state.screen || null,
           item: noMapa ? "Mapa: " + LUGARES[lugar].nome : ultimoItem || null, versao: (window.UC3_CONFIG && window.UC3_CONFIG.versao) || null, plataforma: plataforma() }) });
         if (!r.ok) throw new Error(r.status);
         st.textContent = "Enviado, obrigado!";
