@@ -1,0 +1,199 @@
+{
+  "id": "uc3-tema-36-01-medio",
+  "tema": "Tema 36 · Aula prática: identificação de bactérias e antibiograma",
+  "materia_relacionada": "Este caso aplica a prática de identificação e antibiograma: cocos Gram-positivos em cachos e catalase positiva indicam estafilococo; a coagulase negativa afasta o Staphylococcus aureus; e a resistência ao disco de novobiocina aponta o Staphylococcus saprophyticus, causa frequente de cistite em mulheres jovens. No antibiograma por disco-difusão em ágar Mueller-Hinton, mede-se o halo de inibição e compara-se com o ponto de corte de cada antibiótico: halo maior não quer dizer, sozinho, antibiótico melhor. Fonte: roteiro das aulas práticas de bacteriologia da UC3.",
+  "area": "Infectologia",
+  "prova": "Todas",
+  "dificuldade": "medio",
+  "pi_inicial": 100,
+  "paciente": {
+    "idade": 21,
+    "sexo": "F"
+  },
+  "queixa_principal": "“Doutor, desde anteontem vou ao banheiro toda hora e arde quando faço xixi.”",
+  "sinais_vitais": [
+    {
+      "l": "PA",
+      "v": "110/70",
+      "u": "mmHg",
+      "flag": false
+    },
+    {
+      "l": "FC",
+      "v": "80",
+      "u": "bpm",
+      "flag": false
+    },
+    {
+      "l": "Tax",
+      "v": "36.7",
+      "u": "°C",
+      "flag": false
+    },
+    {
+      "l": "FR",
+      "v": "16",
+      "u": "irpm",
+      "flag": false
+    },
+    {
+      "l": "SpO₂",
+      "v": "99",
+      "u": "%",
+      "flag": false
+    }
+  ],
+  "burns": {
+    "abertura": "Identificar uma bactéria é seguir um caminho, um teste de cada vez. Qual é a primeira bifurcação?",
+    "piBaixo": "Seus pontos estão acabando. Escolha os testes que separam os grupos, e não todos os que existem.",
+    "fechamento": "Gram, catalase, coagulase e um disco no lugar certo. Com poucos passos você chega ao nome e ao remédio.",
+    "dicas": [
+      "Veja se há sinais de que a infecção subiu para o rim.",
+      "A lâmina e a catalase dizem o grupo.",
+      "Entre os coagulase-negativos, um disco separa a espécie."
+    ]
+  },
+  "anamnese": [
+    {
+      "texto": "Teve febre ou dor nas costas?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Não, nem febre nem dor nas costas."
+    },
+    {
+      "texto": "Começou a ter relações há pouco tempo ou elas ficaram mais frequentes?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Sim, comecei a namorar mês passado."
+    },
+    {
+      "texto": "A menstruação está em dia? Pode estar grávida?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Menstruei há dez dias, tudo normal. Uso camisinha e pílula."
+    },
+    {
+      "texto": "Tem corrimento ou coceira nas partes íntimas?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Não."
+    },
+    {
+      "texto": "Usou algum antibiótico nos últimos três meses?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Não usei nenhum."
+    },
+    {
+      "texto": "Tem dor de cabeça com frequência?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "De vez em quando, nada demais."
+    }
+  ],
+  "exameFisico": [
+    {
+      "texto": "Palpação do baixo ventre",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Dor leve acima do púbis, sem massas."
+    },
+    {
+      "texto": "Punho-percussão lombar",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Sem dor dos dois lados."
+    },
+    {
+      "texto": "Inspeção da garganta",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Sem vermelhidão ou placas."
+    }
+  ],
+  "hipoteses": [
+    {
+      "texto": "Cistite por Staphylococcus saprophyticus",
+      "correta": true
+    },
+    {
+      "texto": "Cistite por Escherichia coli",
+      "correta": false
+    },
+    {
+      "texto": "Cistite por Staphylococcus aureus",
+      "correta": false
+    },
+    {
+      "texto": "Cistite por Proteus mirabilis",
+      "correta": false
+    },
+    {
+      "texto": "Vulvovaginite por Candida",
+      "correta": false
+    }
+  ],
+  "exames": [
+    {
+      "texto": "Exame de urina tipo 1",
+      "custo": 4,
+      "relevante": true,
+      "resposta": "Leucócitos de 60 por campo, nitrito negativo, cocos numerosos. Valores de referência: leucócitos até 5 por campo."
+    },
+    {
+      "texto": "Urocultura com coloração de Gram da colônia",
+      "custo": 6,
+      "relevante": true,
+      "resposta": "Colônias brancas e opacas, mais de 100.000 UFC/mL. Ao Gram, cocos roxos agrupados em cachos."
+    },
+    {
+      "texto": "Testes da catalase e da coagulase",
+      "custo": 4,
+      "relevante": true,
+      "resposta": "Catalase: formação de bolhas. Coagulase: o plasma permaneceu líquido."
+    },
+    {
+      "texto": "Disco de novobiocina",
+      "custo": 4,
+      "relevante": true,
+      "resposta": "Halo de 8 mm ao redor do disco. Valor de referência: sensível com halo de 16 mm ou mais."
+    },
+    {
+      "texto": "Antibiograma por disco-difusão",
+      "custo": 6,
+      "relevante": true,
+      "resposta": "Halos acima do ponto de corte para nitrofurantoína e sulfametoxazol-trimetoprima."
+    },
+    {
+      "texto": "Cultura em ágar Thayer-Martin",
+      "custo": 6,
+      "relevante": false,
+      "resposta": "Sem crescimento."
+    },
+    {
+      "texto": "Ultrassonografia de rins e vias urinárias",
+      "custo": 10,
+      "relevante": false,
+      "resposta": "Rins e bexiga sem alterações."
+    }
+  ],
+  "condutas": [
+    {
+      "texto": "Nitrofurantoína por cinco a sete dias e retorno se não melhorar",
+      "correta": true
+    },
+    {
+      "texto": "Internação para vancomicina venosa por catorze dias, pelo risco de o germe se espalhar pelo sangue",
+      "correta": false
+    },
+    {
+      "texto": "Fluconazol em dose única e creme vaginal, sem necessidade de qualquer antibiótico",
+      "correta": false
+    },
+    {
+      "texto": "Apenas aumentar a ingestão de líquidos e repetir a cultura de urina daqui a um mês",
+      "correta": false
+    }
+  ],
+  "explicacao": "Sintomas de cistite em mulher jovem, sem febre, com cocos Gram-positivos em cachos, catalase positiva, coagulase negativa e resistência à novobiocina identificam o Staphylococcus saprophyticus. O nitrito costuma ser negativo porque ele não reduz nitrato. O antibiograma mostra sensibilidade a drogas orais, que se concentram na urina."
+}

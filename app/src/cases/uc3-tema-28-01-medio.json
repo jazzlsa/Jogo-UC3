@@ -1,0 +1,199 @@
+{
+  "id": "uc3-tema-28-01-medio",
+  "tema": "Tema 28 · Aula prática: coloração de Gram e cultivo de bactérias",
+  "materia_relacionada": "Este caso aplica a prática de bacteriologia: na coloração de Gram, o cristal violeta e o lugol coram a parede, o álcool descora as bactérias Gram-negativas, que têm parede fina e membrana externa, e a safranina as deixa rosadas. Diplococos Gram-negativos dentro de neutrófilos na secreção uretral apontam para Neisseria gonorrhoeae, um germe exigente, que só cresce em meio enriquecido e seletivo, como o Thayer-Martin, em atmosfera com CO₂. Fonte: roteiro das aulas práticas de bacteriologia da UC3.",
+  "area": "Infectologia",
+  "prova": "Todas",
+  "dificuldade": "medio",
+  "pi_inicial": 100,
+  "paciente": {
+    "idade": 24,
+    "sexo": "M"
+  },
+  "queixa_principal": "“Doutor, está saindo uma secreção amarelada do pênis e arde muito para urinar.”",
+  "sinais_vitais": [
+    {
+      "l": "PA",
+      "v": "120/76",
+      "u": "mmHg",
+      "flag": false
+    },
+    {
+      "l": "FC",
+      "v": "78",
+      "u": "bpm",
+      "flag": false
+    },
+    {
+      "l": "Tax",
+      "v": "36.6",
+      "u": "°C",
+      "flag": false
+    },
+    {
+      "l": "FR",
+      "v": "15",
+      "u": "irpm",
+      "flag": false
+    },
+    {
+      "l": "SpO₂",
+      "v": "98",
+      "u": "%",
+      "flag": false
+    }
+  ],
+  "burns": {
+    "abertura": "Antes de escolher o remédio, pense em como enxergar o germe. O que a lâmina consegue dizer em poucos minutos?",
+    "piBaixo": "Seus pontos estão acabando. Uma boa lâmina e um meio de cultura bem escolhido valem mais que muitos exames.",
+    "fechamento": "Forma e cor na lâmina já estreitam muito as possibilidades. É o começo de toda identificação.",
+    "dicas": [
+      "Pense em quando isso começou e no que aconteceu antes.",
+      "A secreção pode ir direto para a lâmina.",
+      "Nem toda bactéria cresce em ágar comum. Escolha o meio."
+    ]
+  },
+  "anamnese": [
+    {
+      "texto": "Há quantos dias isso começou?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Começou há três dias e piora a cada dia."
+    },
+    {
+      "texto": "Teve relação sexual sem camisinha nas últimas semanas?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Tive, há uma semana, com uma pessoa que conheci numa festa. Sem camisinha."
+    },
+    {
+      "texto": "Algum parceiro ou parceira se queixou de corrimento ou dor?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Uma parceira comentou que estava com um corrimento diferente."
+    },
+    {
+      "texto": "Sente dor ou inchaço no saco, ou dor nas juntas?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Não, nem no saco nem nas juntas."
+    },
+    {
+      "texto": "Tem alergia a algum remédio?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Que eu saiba, não."
+    },
+    {
+      "texto": "Tem dor nas costas ou já teve pedra nos rins?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Nunca tive."
+    }
+  ],
+  "exameFisico": [
+    {
+      "texto": "Inspeção da uretra e da genitália",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Secreção amarelo-esverdeada, espessa, saindo pelo meato. Sem úlceras ou vesículas."
+    },
+    {
+      "texto": "Palpação dos testículos e epidídimos",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Indolores, sem aumento de volume."
+    },
+    {
+      "texto": "Palpação dos gânglios da virilha",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Gânglios pequenos, móveis e indolores."
+    },
+    {
+      "texto": "Punho-percussão lombar",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Sem dor dos dois lados."
+    }
+  ],
+  "hipoteses": [
+    {
+      "texto": "Uretrite gonocócica",
+      "correta": true
+    },
+    {
+      "texto": "Uretrite por Chlamydia trachomatis",
+      "correta": false
+    },
+    {
+      "texto": "Cistite por Escherichia coli",
+      "correta": false
+    },
+    {
+      "texto": "Herpes genital",
+      "correta": false
+    },
+    {
+      "texto": "Prostatite bacteriana aguda",
+      "correta": false
+    }
+  ],
+  "exames": [
+    {
+      "texto": "Coloração de Gram da secreção uretral",
+      "custo": 5,
+      "relevante": true,
+      "resposta": "Muitos neutrófilos, com diplococos rosados, em forma de grão de feijão, dentro do citoplasma de vários deles."
+    },
+    {
+      "texto": "Cultura em ágar Thayer-Martin com CO₂",
+      "custo": 8,
+      "relevante": true,
+      "resposta": "Após 48 horas, colônias pequenas, acinzentadas e brilhantes. Teste da oxidase positivo."
+    },
+    {
+      "texto": "Teste molecular (PCR) para clamídia",
+      "custo": 8,
+      "relevante": true,
+      "resposta": "Não detectado."
+    },
+    {
+      "texto": "Sorologias para HIV, sífilis e hepatites",
+      "custo": 5,
+      "relevante": true,
+      "resposta": "Todas não reagentes."
+    },
+    {
+      "texto": "Cultura em ágar manitol salgado",
+      "custo": 5,
+      "relevante": false,
+      "resposta": "Sem crescimento após 48 horas."
+    },
+    {
+      "texto": "Ultrassonografia de próstata",
+      "custo": 10,
+      "relevante": false,
+      "resposta": "Próstata de volume e ecotextura normais."
+    }
+  ],
+  "condutas": [
+    {
+      "texto": "Ceftriaxona intramuscular, tratar parcerias e orientar camisinha",
+      "correta": true
+    },
+    {
+      "texto": "Nitrofurantoína por cinco dias, sem necessidade de avisar ou tratar as parcerias sexuais",
+      "correta": false
+    },
+    {
+      "texto": "Aciclovir oral por dez dias e reavaliação apenas se surgirem feridas na genitália",
+      "correta": false
+    },
+    {
+      "texto": "Aguardar todos os resultados antes de tratar, orientando apenas higiene local e mais líquidos",
+      "correta": false
+    }
+  ],
+  "explicacao": "Secreção uretral purulenta poucos dias depois de relação sem camisinha, com diplococos Gram-negativos dentro de neutrófilos, é o quadro típico da uretrite por Neisseria gonorrhoeae. A cultura em Thayer-Martin, meio seletivo com antibióticos que seguram a microbiota, e a oxidase positiva confirmam. O tratamento é com ceftriaxona, incluindo as parcerias, e é preciso pesquisar outras infecções sexualmente transmissíveis."
+}

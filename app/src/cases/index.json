@@ -1031,5 +1031,33 @@
     "area": "Patologia geral",
     "prova": "Todas",
     "arquivo": "uc3-extra-pe-diabetico-gangrena-medio.json"
+  },
+  {
+    "id": "uc3-tema-28-01-medio",
+    "tema": "Tema 28 · Aula prática: coloração de Gram e cultivo de bactérias",
+    "dificuldade": "medio",
+    "area": "Infectologia",
+    "prova": "Todas",
+    "arquivo": "uc3-tema-28-01-medio.json",
+    "lugar": "icb"
+  },
+  {
+    "id": "uc3-tema-36-01-medio",
+    "tema": "Tema 36 · Aula prática: identificação de bactérias e antibiograma",
+    "dificuldade": "medio",
+    "area": "Infectologia",
+    "prova": "Todas",
+    "arquivo": "uc3-tema-36-01-medio.json",
+    "lugar": "icb"
+  },
+  {
+    "id": "uc3-tema-55-01-medio",
+    "tema": "Tema 55 · Aula prática: micologia",
+    "dificuldade": "medio",
+    "area": "Dermatologia",
+    "prova": "Todas",
+    "arquivo": "uc3-tema-55-01-medio.json",
+    "lugar": "icb",
+    "pediatrico": true
   }
 ]

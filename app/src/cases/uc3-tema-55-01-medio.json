@@ -1,0 +1,205 @@
+{
+  "id": "uc3-tema-55-01-medio",
+  "tema": "Tema 55 · Aula prática: micologia",
+  "materia_relacionada": "Este caso aplica a prática de micologia: no parasitismo do pelo do tipo ectothrix, conídios pequenos formam uma bainha em mosaico por fora do fio, que costuma fluorescer na lâmpada de Wood. O Microsporum canis forma colônia algodonosa branca, com o verso amarelo-ouro, e macroconídios em forma de fuso, com parede espessa e rugosa. É transmitido por cães e gatos. Fonte: aula prática de micologia da UC3 (ICB-USP).",
+  "area": "Dermatologia",
+  "prova": "Todas",
+  "dificuldade": "medio",
+  "pi_inicial": 100,
+  "paciente": {
+    "idade": 6,
+    "sexo": "M"
+  },
+  "queixa_principal": "“Doutor, meu filho está com uma falha no cabelo que foi aumentando.”",
+  "sinais_vitais": [
+    {
+      "l": "PA",
+      "v": "96/60",
+      "u": "mmHg",
+      "flag": false
+    },
+    {
+      "l": "FC",
+      "v": "96",
+      "u": "bpm",
+      "flag": false
+    },
+    {
+      "l": "Tax",
+      "v": "36.5",
+      "u": "°C",
+      "flag": false
+    },
+    {
+      "l": "FR",
+      "v": "22",
+      "u": "irpm",
+      "flag": false
+    },
+    {
+      "l": "SpO₂",
+      "v": "99",
+      "u": "%",
+      "flag": false
+    }
+  ],
+  "burns": {
+    "abertura": "Falha no cabelo tem várias causas. O que você precisa ver no fio e na pele para separá-las?",
+    "piBaixo": "Seus pontos estão acabando. O fio de cabelo certo, no exame certo, responde quase tudo.",
+    "fechamento": "No fungo, olhe o parasitismo no material e depois a colônia. Os dois juntos dão o nome.",
+    "dicas": [
+      "Pergunte sobre animais em casa.",
+      "Há um exame com luz especial que se faz no consultório.",
+      "O remédio passado por cima não chega dentro do folículo."
+    ]
+  },
+  "anamnese": [
+    {
+      "texto": "Vocês têm cachorro ou gato, ou a criança brinca com algum?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Pegamos um filhote de gato da rua há dois meses. Ele tem umas falhas no pelo."
+    },
+    {
+      "texto": "Coça ou descama no lugar?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Coça um pouco e solta uma casquinha branca."
+    },
+    {
+      "texto": "Alguém em casa ou na escola tem lesão parecida?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "A irmã começou com uma mancha redonda no braço."
+    },
+    {
+      "texto": "Ele tem o costume de puxar ou enrolar o cabelo?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Não, nunca vi ele fazer isso."
+    },
+    {
+      "texto": "Passaram alguma pomada?",
+      "custo": 2,
+      "relevante": true,
+      "resposta": "Passei uma pomada de corticoide que tinha em casa e aumentou."
+    },
+    {
+      "texto": "A vacinação está em dia?",
+      "custo": 2,
+      "relevante": false,
+      "resposta": "Está tudo em dia."
+    }
+  ],
+  "exameFisico": [
+    {
+      "texto": "Exame do couro cabeludo",
+      "custo": 3,
+      "relevante": true,
+      "resposta": "Placa redonda de 4 cm, com fios quebrados curtos e descamação fina. Sem pus."
+    },
+    {
+      "texto": "Lâmpada de Wood no local",
+      "custo": 4,
+      "relevante": true,
+      "resposta": "Fluorescência esverdeada nos fios da placa."
+    },
+    {
+      "texto": "Exame da pele do corpo",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Sem outras lesões."
+    },
+    {
+      "texto": "Palpação dos gânglios do pescoço",
+      "custo": 3,
+      "relevante": false,
+      "resposta": "Gânglios pequenos e indolores atrás do pescoço."
+    }
+  ],
+  "hipoteses": [
+    {
+      "texto": "Tinha do couro cabeludo por Microsporum canis",
+      "correta": true
+    },
+    {
+      "texto": "Alopecia areata",
+      "correta": false
+    },
+    {
+      "texto": "Tricotilomania (arrancar os fios)",
+      "correta": false
+    },
+    {
+      "texto": "Dermatite seborreica",
+      "correta": false
+    },
+    {
+      "texto": "Impetigo do couro cabeludo",
+      "correta": false
+    }
+  ],
+  "exames": [
+    {
+      "texto": "Exame direto dos fios com hidróxido de potássio (KOH)",
+      "custo": 5,
+      "relevante": true,
+      "resposta": "Muitos conídios pequenos e redondos, unidos em mosaico, por fora do fio.",
+      "imagem": [
+        {
+          "src": "assets/edisc-pelo-conidios.jpg",
+          "legenda": "Microscopia do pelo. Imagem de aula, não é deste paciente. e-Disciplinas USP (UC3, ICB)."
+        }
+      ]
+    },
+    {
+      "texto": "Cultura para fungos",
+      "custo": 8,
+      "relevante": true,
+      "resposta": "Após 10 dias, colônia algodonosa branca, com o verso amarelo-ouro. Na lâmina, macroconídios em fuso, de parede espessa e rugosa.",
+      "imagem": [
+        {
+          "src": "assets/edisc-colonia-bolor.jpg",
+          "legenda": "Cultura em placa. Imagem de aula, não é deste paciente. e-Disciplinas USP (UC3, ICB)."
+        }
+      ]
+    },
+    {
+      "texto": "Coloração de Gram da descamação",
+      "custo": 5,
+      "relevante": false,
+      "resposta": "Poucos cocos Gram-positivos, sem neutrófilos."
+    },
+    {
+      "texto": "Biópsia do couro cabeludo",
+      "custo": 10,
+      "relevante": false,
+      "resposta": "Não realizada: a família prefere evitar procedimento sem necessidade."
+    },
+    {
+      "texto": "Hemograma completo",
+      "custo": 4,
+      "relevante": false,
+      "resposta": "Leucócitos de 8.000/mm³. Valores de referência: 5.000–14.500/mm³ nesta idade."
+    }
+  ],
+  "condutas": [
+    {
+      "texto": "Antifúngico oral por semanas e tratar o gato",
+      "correta": true
+    },
+    {
+      "texto": "Somente creme antifúngico por sete dias, mantendo a pomada de corticoide no mesmo local",
+      "correta": false
+    },
+    {
+      "texto": "Antibiótico oral por dez dias e raspar toda a cabeça para retirar as crostas",
+      "correta": false
+    },
+    {
+      "texto": "Corticoide injetado na placa a cada mês, até o cabelo voltar a crescer",
+      "correta": false
+    }
+  ],
+  "explicacao": "Placa com fios quebrados e descamação em criança que convive com filhote de gato, com fluorescência na lâmpada de Wood e conídios por fora do fio (ectothrix), é tinha do couro cabeludo por Microsporum. A colônia branca de verso amarelo-ouro e os macroconídios em fuso definem M. canis. A infecção do fio exige antifúngico oral, como griseofulvina, e o animal precisa ser tratado para não haver reinfecção. O corticoide só piora."
+}
