@@ -180,7 +180,7 @@
       "texto": "Glicemia de jejum",
       "custo": 3,
       "relevante": false,
-      "resposta": "Glicemia de 90 mg/dL."
+      "resposta": "Glicemia de 90 mg/dL. Valores de referência: Glicemia de jejum 70–99 mg/dL."
     }
   ],
   "condutas": [

@@ -146,13 +146,13 @@
       "texto": "Gasometria arterial com cooximetria (dosagem de carboxi-hemoglobina)",
       "custo": 16,
       "relevante": true,
-      "resposta": "Carboxi-hemoglobina elevada (18%)."
+      "resposta": "Carboxi-hemoglobina 18%. Valores de referência: Carboxi-hemoglobina < 2% (não fumante)."
     },
     {
       "texto": "Comparação entre saturação medida no oxímetro de pulso e a calculada pela gasometria",
       "custo": 10,
       "relevante": true,
-      "resposta": "Oxímetro mostra 98%, mas a saturação real de oxi-hemoglobina calculada é bem menor, uma discrepância característica."
+      "resposta": "Oxímetro mostra 98%, mas a saturação real de oxi-hemoglobina calculada é bem menor. Valores de referência: Saturação de O₂ 95–100%."
     },
     {
       "texto": "Tomografia de crânio",

@@ -158,7 +158,7 @@
       "texto": "PSA total sérico",
       "custo": 6,
       "relevante": true,
-      "resposta": "PSA de 2,8 ng/mL."
+      "resposta": "PSA de 2,8 ng/mL. Valores de referência: PSA < 4,0 ng/mL."
     },
     {
       "texto": "Ultrassonografia de vias urinárias com resíduo pós-miccional",
@@ -176,7 +176,7 @@
       "texto": "Creatinina sérica",
       "custo": 4,
       "relevante": true,
-      "resposta": "Creatinina de 1,0 mg/dL."
+      "resposta": "Creatinina de 1,0 mg/dL. Valores de referência: Creatinina 0,6–1,2 mg/dL."
     },
     {
       "texto": "Cintilografia óssea",

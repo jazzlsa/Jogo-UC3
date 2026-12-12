@@ -164,7 +164,7 @@
       "texto": "Hemograma completo",
       "custo": 8,
       "relevante": false,
-      "resposta": "Leucócitos de 10500 sem desvio à esquerda, discreto aumento de hematócrito por desidratação."
+      "resposta": "Leucócitos de 10.500/mm³ sem desvio à esquerda, hematócrito de 52%. Valores de referência: Leucócitos 4.000–11.000/mm³; Hematócrito 36–46% (mulheres), 40–50% (homens)."
     },
     {
       "texto": "Tomografia computadorizada de abdome e pelve",

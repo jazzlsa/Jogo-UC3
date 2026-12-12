@@ -182,7 +182,7 @@
       "texto": "Contagem de CD4 e carga viral do HIV",
       "custo": 10,
       "relevante": true,
-      "resposta": "CD4 muito baixo (32 células) e carga viral elevada."
+      "resposta": "CD4 de 32 células/mm³ e carga viral de 280.000 cópias/mL. Valores de referência: CD4 500–1.500 células/mm³; carga viral indetectável (< 50 cópias/mL)."
     }
   ],
   "condutas": [

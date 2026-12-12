@@ -164,7 +164,7 @@
       "texto": "Dosagem de proteínas totais e albumina sérica",
       "custo": 8,
       "relevante": true,
-      "resposta": "Albumina sérica muito baixa (1.8 g/dL)."
+      "resposta": "Albumina sérica 1,8 g/dL. Valores de referência: Albumina 3,5–5,0 g/dL."
     },
     {
       "texto": "Tomografia de abdome",

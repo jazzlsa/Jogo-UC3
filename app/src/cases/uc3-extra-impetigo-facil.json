@@ -176,13 +176,13 @@
       "texto": "ASLO",
       "custo": 6,
       "relevante": false,
-      "resposta": "Título de 150 UI/mL."
+      "resposta": "Título de 150 UI/mL. Valores de referência: ASLO < 200 UI/mL."
     },
     {
       "texto": "Hemograma completo",
       "custo": 4,
       "relevante": false,
-      "resposta": "Leucócitos de 9.200/mm³."
+      "resposta": "Leucócitos de 9.200/mm³. Valores de referência: Leucócitos 4.000–11.000/mm³."
     },
     {
       "texto": "Urina tipo 1",

@@ -168,7 +168,7 @@
       "texto": "Hemograma completo",
       "custo": 8,
       "relevante": false,
-      "resposta": "Leucócitos 8.500/mm³ sem desvio à esquerda; hemoglobina e plaquetas normais."
+      "resposta": "Leucócitos 8.500/mm³ sem desvio à esquerda; hemoglobina e plaquetas normais. Valores de referência: Leucócitos 4.000–11.000/mm³; Hemoglobina 12–16 g/dL (mulheres), 13,5–17,5 g/dL (homens); Plaquetas 150.000–450.000/mm³."
     }
   ],
   "condutas": [

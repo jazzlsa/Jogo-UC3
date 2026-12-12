@@ -154,7 +154,7 @@
       "texto": "Albumina, bilirrubinas e coagulograma (INR)",
       "custo": 6,
       "relevante": true,
-      "resposta": "Albumina de 2,6 g/dL, bilirrubina total de 3,4 mg/dL e INR de 1,8."
+      "resposta": "Albumina de 2,6 g/dL, bilirrubina total de 3,4 mg/dL e INR de 1,8. Valores de referência: Albumina 3,5–5,0 g/dL; Bilirrubina total 0,2–1,2 mg/dL; INR 0,8–1,2."
     },
     {
       "texto": "Ultrassonografia de abdome",
@@ -172,13 +172,13 @@
       "texto": "Paracentese diagnóstica com análise do líquido ascítico",
       "custo": 8,
       "relevante": true,
-      "resposta": "Líquido citrino com GASA de 1,6 g/dL, proteína de 1,0 g/dL e 120 polimorfonucleares/mm³, sem sinal de infecção."
+      "resposta": "Líquido citrino com GASA de 1,6 g/dL, proteína de 1,0 g/dL e 120 polimorfonucleares/mm³. Valores de referência: polimorfonucleares < 250/mm³."
     },
     {
       "texto": "Hemograma com plaquetas",
       "custo": 3,
       "relevante": true,
-      "resposta": "Hemoglobina de 10,8 g/dL e plaquetas de 78.000/mm³."
+      "resposta": "Hemoglobina de 10,8 g/dL e plaquetas de 78.000/mm³. Valores de referência: Hemoglobina 12–16 g/dL (mulheres), 13,5–17,5 g/dL (homens); Plaquetas 150.000–450.000/mm³."
     },
     {
       "texto": "Tomografia de crânio sem contraste",

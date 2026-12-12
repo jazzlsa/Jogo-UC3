@@ -160,7 +160,7 @@
       "texto": "Fósforo sérico",
       "custo": 10,
       "relevante": true,
-      "resposta": "Fósforo sérico muito baixo (1.1 mg/dL)."
+      "resposta": "Fósforo sérico 1,1 mg/dL. Valores de referência: Fósforo 2,5–4,5 mg/dL."
     },
     {
       "texto": "Potássio e magnésio séricos",

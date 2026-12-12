@@ -170,13 +170,13 @@
       "texto": "Hemograma completo",
       "custo": 8,
       "relevante": true,
-      "resposta": "Leucocitose importante (16.800/mm³) com desvio à esquerda (10% de bastões)."
+      "resposta": "Leucócitos 16.800/mm³, com 10% de bastões. Valores de referência: Leucócitos 4.000–11.000/mm³; Bastões até 5%."
     },
     {
       "texto": "Gasometria arterial em ar ambiente",
       "custo": 10,
       "relevante": true,
-      "resposta": "pH 7.33, PaCO₂ 50 mmHg, PaO₂ 55 mmHg, HCO₃⁻ 26 mEq/L, SatO₂ 88% (hipoxemia moderada e retenção crônica agudizada de CO₂)."
+      "resposta": "pH 7,33, PaCO₂ 50 mmHg, PaO₂ 55 mmHg, HCO₃⁻ 26 mEq/L, SatO₂ 88%. Valores de referência: pH arterial 7,35–7,45; Bicarbonato 22–26 mEq/L; PaCO₂ 35–45 mmHg; PaO₂ 80–100 mmHg; Saturação de O₂ 95–100%."
     },
     {
       "texto": "Dosagem de enzimas cardíacas (Troponina I)",
@@ -188,7 +188,7 @@
       "texto": "Ecocardiograma transtorácico",
       "custo": 14,
       "relevante": false,
-      "resposta": "Fração de ejeção de 60%, sem alterações valvares nem déficits contráteis segmentares."
+      "resposta": "Fração de ejeção de 60%, sem alterações valvares nem déficits contráteis segmentares. Valores de referência: Fração de ejeção 55–70%."
     }
   ],
   "condutas": [

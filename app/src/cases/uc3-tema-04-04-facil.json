@@ -176,7 +176,7 @@
       "texto": "Hemograma completo e tipagem sanguínea",
       "custo": 8,
       "relevante": true,
-      "resposta": "Hemoglobina de 11.2 g/dL, caindo em relação ao basal esperado; tipagem O positivo."
+      "resposta": "Hemoglobina de 11,2 g/dL, caindo em relação ao basal esperado; tipagem O positivo. Valores de referência: Hemoglobina 12–16 g/dL (mulheres), 13,5–17,5 g/dL (homens)."
     }
   ],
   "condutas": [

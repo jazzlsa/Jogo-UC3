@@ -168,7 +168,7 @@
       "texto": "Hemograma completo",
       "custo": 8,
       "relevante": true,
-      "resposta": "Leucocitose de 14.800/mm³ com 9% de bastões (desvio à esquerda)."
+      "resposta": "Leucócitos 14.800/mm³, com 9% de bastões. Valores de referência: Leucócitos 4.000–11.000/mm³; Bastões até 5%."
     },
     {
       "texto": "Radiografia simples de abdome (rotina de abdome agudo)",
@@ -180,7 +180,7 @@
       "texto": "Urina tipo I (EAS)",
       "custo": 8,
       "relevante": false,
-      "resposta": "Leucócitos 3.000/mL, hemácias 2.000/mL, nitrito negativo, dentro da normalidade."
+      "resposta": "Leucócitos 3.000/mL, hemácias 2.000/mL, nitrito negativo. Valores de referência: Urina: leucócitos até 10.000/mL; hemácias até 3.000/mL."
     }
   ],
   "condutas": [

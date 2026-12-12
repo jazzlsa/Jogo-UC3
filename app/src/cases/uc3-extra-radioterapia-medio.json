@@ -150,7 +150,7 @@
       "texto": "PSA total",
       "custo": 4,
       "relevante": true,
-      "resposta": "PSA de 86 ng/mL, muito acima do esperado, apesar da hormonioterapia."
+      "resposta": "PSA de 86 ng/mL. Valores de referência: PSA < 4,0 ng/mL."
     },
     {
       "texto": "Cintilografia óssea",
@@ -174,7 +174,7 @@
       "texto": "Fosfatase alcalina e cálcio sérico",
       "custo": 3,
       "relevante": true,
-      "resposta": "Fosfatase alcalina de 540 U/L e cálcio de 9,6 mg/dL."
+      "resposta": "Fosfatase alcalina de 540 U/L e cálcio de 9,6 mg/dL. Valores de referência: Fosfatase alcalina 40–129 U/L; Cálcio 8,6–10,2 mg/dL."
     },
     {
       "texto": "Tomografia de crânio",

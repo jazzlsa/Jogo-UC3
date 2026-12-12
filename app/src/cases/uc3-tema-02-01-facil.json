@@ -166,7 +166,7 @@
       "texto": "Hemograma completo e Proteína C-Reativa (PCR)",
       "custo": 6,
       "relevante": true,
-      "resposta": "Leucócitos 6.800/mm³ sem desvio; PCR normal (sem sinais de processo inflamatório/infeccioso agudo)."
+      "resposta": "Leucócitos 6.800/mm³ sem desvio; PCR 3 mg/L. Valores de referência: Leucócitos 4.000–11.000/mm³; PCR < 5 mg/L."
     },
     {
       "texto": "Ressonância Magnética (RM) / Colangiorressonância",

@@ -160,7 +160,7 @@
       "texto": "Glicemia capilar",
       "custo": 4,
       "relevante": true,
-      "resposta": "92 mg/dL, dentro da normalidade."
+      "resposta": "92 mg/dL. Valores de referência: glicemia de jejum 70–99 mg/dL."
     },
     {
       "texto": "Eletrocardiograma",

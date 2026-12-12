@@ -164,13 +164,13 @@
       "texto": "Glicemia capilar e gasometria arterial",
       "custo": 6,
       "relevante": true,
-      "resposta": "Glicemia de 410 mg/dL, pH de 7,38 e bicarbonato de 22 mEq/L."
+      "resposta": "Glicemia de 410 mg/dL, pH de 7,38 e bicarbonato de 22 mEq/L. Valores de referência: Glicemia de jejum 70–99 mg/dL; pH arterial 7,35–7,45; Bicarbonato 22–26 mEq/L."
     },
     {
       "texto": "Hemograma e proteína C reativa",
       "custo": 6,
       "relevante": true,
-      "resposta": "Leucócitos de 19.800/mm³ com desvio à esquerda e PCR de 180 mg/L."
+      "resposta": "Leucócitos de 19.800/mm³ com desvio à esquerda e PCR de 180 mg/L. Valores de referência: Leucócitos 4.000–11.000/mm³; PCR < 5 mg/L."
     },
     {
       "texto": "Radiografia do pé direito",

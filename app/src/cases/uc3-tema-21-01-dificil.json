@@ -166,7 +166,7 @@
       "texto": "Glicemia de jejum e hemoglobina glicada",
       "custo": 8,
       "relevante": true,
-      "resposta": "Glicemia de jejum 268 mg/dL, HbA1c 9.8%."
+      "resposta": "Glicemia de jejum 268 mg/dL, HbA1c 9,8%. Valores de referência: Glicemia de jejum 70–99 mg/dL; HbA1c < 5,7%."
     },
     {
       "texto": "Cetonemia/cetonúria no momento da consulta",

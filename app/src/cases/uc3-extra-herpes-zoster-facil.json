@@ -176,7 +176,7 @@
       "texto": "Hemograma completo",
       "custo": 4,
       "relevante": false,
-      "resposta": "Leucócitos de 8.600/mm³ com linfócitos de 32%."
+      "resposta": "Leucócitos de 8.600/mm³ com linfócitos de 32%. Valores de referência: Leucócitos 4.000–11.000/mm³."
     },
     {
       "texto": "Cultura bacteriana do conteúdo das vesículas",

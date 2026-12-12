@@ -166,13 +166,13 @@
       "texto": "ASLO e anti-DNase B",
       "custo": 8,
       "relevante": true,
-      "resposta": "ASLO elevado (800 UI/mL) e anti-DNase B positivo, mostrando infecção estreptocócica recente."
+      "resposta": "ASLO 800 UI/mL e anti-DNase B positivo. Valores de referência: ASLO < 200 UI/mL."
     },
     {
       "texto": "Ureia e creatinina séricas",
       "custo": 4,
       "relevante": true,
-      "resposta": "Ureia de 58 mg/dL e creatinina de 1,1 mg/dL, discretamente acima do esperado para a idade."
+      "resposta": "Ureia de 58 mg/dL e creatinina de 1,1 mg/dL. Valores de referência: Creatinina 0,6–1,2 mg/dL; Ureia 15–40 mg/dL."
     },
     {
       "texto": "Biópsia renal percutânea",

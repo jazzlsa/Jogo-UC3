@@ -160,13 +160,13 @@
       "texto": "Ecocardiograma transtorácico",
       "custo": 12,
       "relevante": true,
-      "resposta": "Ventrículo esquerdo dilatado, hipocinesia difusa e fração de ejeção de 32%, sem valvopatia importante."
+      "resposta": "Ventrículo esquerdo dilatado, hipocinesia difusa e fração de ejeção de 32%, sem valvopatia importante. Valores de referência: Fração de ejeção 55–70%."
     },
     {
       "texto": "NT-proBNP",
       "custo": 8,
       "relevante": true,
-      "resposta": "NT-proBNP de 3.400 pg/mL, muito acima do esperado."
+      "resposta": "NT-proBNP de 3.400 pg/mL. Valores de referência: NT-proBNP < 125 pg/mL."
     },
     {
       "texto": "Radiografia de tórax (PA e perfil)",

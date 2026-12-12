@@ -160,7 +160,7 @@
       "texto": "Gasometria arterial e Lactato sérico",
       "custo": 8,
       "relevante": true,
-      "resposta": "Acidose metabólica (pH 7.28, HCO3 15 mEq/L) com Lactato sérico elevado em 4.9 mmol/L."
+      "resposta": "pH 7,28, HCO3 15 mEq/L, lactato sérico 4,9 mmol/L. Valores de referência: pH arterial 7,35–7,45; Bicarbonato 22–26 mEq/L; Lactato 0,5–2,0 mmol/L."
     },
     {
       "texto": "Ultrassonografia (USG) de abdome total",

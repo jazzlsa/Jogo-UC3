@@ -158,7 +158,7 @@
       "texto": "Urina tipo 1 (EAS) com sedimento",
       "custo": 4,
       "relevante": true,
-      "resposta": "Leucócitos de 85 por campo, nitrito positivo, bactérias numerosas e hemácias de 8 por campo, sem cilindros."
+      "resposta": "Leucócitos de 85 por campo, nitrito positivo, bactérias numerosas e hemácias de 8 por campo, sem cilindros. Valores de referência: Urina: leucócitos até 5 por campo; hemácias até 3 por campo."
     },
     {
       "texto": "Urocultura com antibiograma",
@@ -188,7 +188,7 @@
       "texto": "Hemograma completo",
       "custo": 4,
       "relevante": false,
-      "resposta": "Leucócitos de 8.900/mm³."
+      "resposta": "Leucócitos de 8.900/mm³. Valores de referência: Leucócitos 4.000–11.000/mm³."
     }
   ],
   "condutas": [

@@ -164,7 +164,7 @@
       "texto": "Contagem de plaquetas",
       "custo": 8,
       "relevante": true,
-      "resposta": "Plaquetopenia importante (32.000/mm³)."
+      "resposta": "Plaquetas 32.000/mm³. Valores de referência: Plaquetas 150.000–450.000/mm³."
     },
     {
       "texto": "Dosagem de fibrinogênio",

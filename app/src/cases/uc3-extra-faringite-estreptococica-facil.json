@@ -176,7 +176,7 @@
       "texto": "Hemograma completo",
       "custo": 4,
       "relevante": false,
-      "resposta": "Leucócitos de 14.200/mm³ com 78% de neutrófilos."
+      "resposta": "Leucócitos de 14.200/mm³ com 78% de neutrófilos. Valores de referência: Leucócitos 4.000–11.000/mm³."
     },
     {
       "texto": "Pesquisa de anticorpos heterófilos (Monospot)",

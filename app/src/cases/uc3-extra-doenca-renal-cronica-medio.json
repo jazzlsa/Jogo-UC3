@@ -158,13 +158,13 @@
       "texto": "Ureia e creatinina séricas",
       "custo": 4,
       "relevante": true,
-      "resposta": "Ureia de 190 mg/dL e creatinina de 8,4 mg/dL, com taxa de filtração glomerular estimada de 6 mL/min."
+      "resposta": "Ureia de 190 mg/dL e creatinina de 8,4 mg/dL, com taxa de filtração glomerular estimada de 6 mL/min. Valores de referência: Creatinina 0,6–1,2 mg/dL; Ureia 15–40 mg/dL."
     },
     {
       "texto": "Potássio e gasometria venosa",
       "custo": 6,
       "relevante": true,
-      "resposta": "Potássio de 6,2 mEq/L, pH de 7,25 e bicarbonato de 12 mEq/L."
+      "resposta": "Potássio de 6,2 mEq/L, pH de 7,25 e bicarbonato de 12 mEq/L. Valores de referência: Potássio 3,5–5,0 mEq/L; pH arterial 7,35–7,45; Bicarbonato 22–26 mEq/L."
     },
     {
       "texto": "Ultrassonografia de rins e vias urinárias",

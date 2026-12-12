@@ -142,7 +142,7 @@
       "texto": "Glicemia capilar imediata",
       "custo": 4,
       "relevante": true,
-      "resposta": "38 mg/dL, hipoglicemia importante."
+      "resposta": "38 mg/dL. Valores de referência: glicemia de jejum 70–99 mg/dL."
     },
     {
       "texto": "Insulina e peptídeo C séricos no momento da hipoglicemia",

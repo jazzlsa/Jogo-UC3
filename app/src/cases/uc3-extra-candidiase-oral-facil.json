@@ -172,7 +172,7 @@
       "texto": "Glicemia de jejum",
       "custo": 3,
       "relevante": true,
-      "resposta": "Glicemia de 98 mg/dL."
+      "resposta": "Glicemia de 98 mg/dL. Valores de referência: Glicemia de jejum 70–99 mg/dL."
     },
     {
       "texto": "Sorologia para HIV",

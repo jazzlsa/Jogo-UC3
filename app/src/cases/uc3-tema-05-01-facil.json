@@ -188,7 +188,7 @@
       "texto": "Hemograma completo",
       "custo": 8,
       "relevante": false,
-      "resposta": "Hemoglobina de 14,2 g/dL, leucócitos de 9.100/mm³ e plaquetas de 240.000/mm³."
+      "resposta": "Hemoglobina de 14,2 g/dL, leucócitos de 9.100/mm³ e plaquetas de 240.000/mm³. Valores de referência: Leucócitos 4.000–11.000/mm³; Hemoglobina 12–16 g/dL (mulheres), 13,5–17,5 g/dL (homens); Plaquetas 150.000–450.000/mm³."
     }
   ],
   "condutas": [
