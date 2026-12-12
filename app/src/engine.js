@@ -1515,7 +1515,7 @@ async function prepararAnexo(arquivo) {
     m.id = "report-modal";
     m.innerHTML = `<div class="report-card">
       <h3>Reportar erro ou dar sugestão</h3>
-      <p class="report-sub">Conte o que está errado ou o que você sugere (por exemplo, uma imagem de exame para este caso). O caso e a tela em que você está seguem junto automaticamente.</p>
+      <p class="report-sub">Conte o que está errado ou o que você sugere, sobre um caso ou sobre o mapa. A tela em que você está segue junto automaticamente.</p>
       <textarea maxlength="1500" placeholder="Ex.: o resultado do exame entrega a resposta; sugiro usar esta radiografia neste caso..."></textarea>
       <label class="report-anexo">📎 Anexar imagem ou PDF (opcional, até 3)
         <input type="file" accept="image/*,application/pdf" multiple></label>
@@ -1525,6 +1525,8 @@ async function prepararAnexo(arquivo) {
     </div>`;
     document.body.appendChild(m);
     const ta = m.querySelector("textarea"), st = m.querySelector(".report-status");
+    const noMapa = state.screen === "mapa";
+    if (noMapa) ta.placeholder = "Ex.: este prédio fica em outro lugar; seria legal colocar tal ponto de referência no mapa...";
     ta.focus();
     m.querySelector("[data-cancela]").addEventListener("click", () => m.remove());
     m.querySelector("[data-envia]").addEventListener("click", async () => {
@@ -1540,7 +1542,7 @@ async function prepararAnexo(arquivo) {
       try {
         const r = await fetch(api, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({
           texto: ta.value, anexos, casoId: state.caso ? state.caso.id : null, tela: state.screen || null,
-          item: ultimoItem || null, versao: (window.UC3_CONFIG && window.UC3_CONFIG.versao) || null, plataforma: plataforma() }) });
+          item: noMapa ? "Mapa: " + LUGARES[lugar].nome : ultimoItem || null, versao: (window.UC3_CONFIG && window.UC3_CONFIG.versao) || null, plataforma: plataforma() }) });
         if (!r.ok) throw new Error(r.status);
         st.textContent = "Enviado, obrigado!";
         setTimeout(() => m.remove(), 1200);
