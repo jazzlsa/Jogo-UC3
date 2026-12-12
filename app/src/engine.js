@@ -1464,4 +1464,48 @@ function avaliacaoResultActionsHTML() {
     </div>`;
 }
 
+/* Botão "Reportar erro": manda o texto, o caso e a tela para /api/erro. */
+(function botaoReportarErro() {
+  const api = PESQUISA_API ? PESQUISA_API.replace(/\/registro$/, "/erro") : "";
+  if (!api) return;
+  let ultimoItem = "";
+  document.addEventListener("click", ev => {
+    const el = ev.target.closest && ev.target.closest(".opt-btn");
+    if (el) ultimoItem = (el.innerText || "").replace(/\s+/g, " ").trim().slice(0, 280);
+  }, true);
+  const btn = document.createElement("button");
+  btn.className = "report-btn";
+  btn.type = "button";
+  btn.textContent = "⚠ Reportar erro";
+  document.body.appendChild(btn);
+  btn.addEventListener("click", () => {
+    if (document.getElementById("report-modal")) return;
+    const m = document.createElement("div");
+    m.id = "report-modal";
+    m.innerHTML = `<div class="report-card">
+      <h3>Reportar erro</h3>
+      <p class="report-sub">Descreva o que está errado. O caso e a tela em que você está seguem junto automaticamente.</p>
+      <textarea maxlength="1500" placeholder="Ex.: a pergunta está em primeira pessoa; o resultado do exame entrega a resposta..."></textarea>
+      <p class="report-status"></p>
+      <div class="report-actions"><button class="btn ghost" data-cancela>Cancelar</button><button class="btn" data-envia>Enviar</button></div>
+    </div>`;
+    document.body.appendChild(m);
+    const ta = m.querySelector("textarea"), st = m.querySelector(".report-status");
+    ta.focus();
+    m.querySelector("[data-cancela]").addEventListener("click", () => m.remove());
+    m.querySelector("[data-envia]").addEventListener("click", async () => {
+      if (ta.value.trim().length < 3) { st.textContent = "Escreva uma descrição curta."; return; }
+      st.textContent = "Enviando…";
+      try {
+        const r = await fetch(api, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({
+          texto: ta.value, casoId: state.caso ? state.caso.id : null, tela: state.screen || null,
+          item: ultimoItem || null, versao: (window.UC3_CONFIG && window.UC3_CONFIG.versao) || null, plataforma: plataforma() }) });
+        if (!r.ok) throw new Error(r.status);
+        st.textContent = "Enviado, obrigado!";
+        setTimeout(() => m.remove(), 1200);
+      } catch (e) { st.textContent = "Não consegui enviar agora. Tente de novo em instantes."; }
+    });
+  });
+})();
+
 boot();

@@ -52,3 +52,16 @@ CREATE TABLE IF NOT EXISTS placar_casos (
   ts TEXT NOT NULL,
   PRIMARY KEY (chave, arquivo)
 );
+
+-- Relatos de erro enviados pelo botão "Reportar erro" (functions/api/erro.js).
+CREATE TABLE IF NOT EXISTS erros (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  recebido_em TEXT NOT NULL,
+  caso_id TEXT,
+  tela TEXT,
+  item TEXT,
+  versao TEXT,
+  plataforma TEXT,
+  texto TEXT NOT NULL,
+  resolvido INTEGER NOT NULL DEFAULT 0
+);
