@@ -34,20 +34,22 @@ const PREDIOS = [
   // Cidade Universitária: a rua no meio, HU de um lado e ICB do outro.
   { zona: "butanta", porta: "U", x: 2, y: 3, w: 4, h: 3, dx: 3 },
   { zona: "butanta", porta: "I", x: 8, y: 3, w: 4, h: 3, dx: 10 },
-  // Clínicas: o ônibus passa na porta da Medicina; HC e InCor ficam atrás.
-  { zona: "pinheiros", porta: "F", x: 5, y: 6, w: 7, h: 3, dx: 8 },
-  { zona: "pinheiros", porta: "H", x: 4, y: 2, w: 4, h: 3, dx: 6 },
-  { zona: "pinheiros", porta: "C", x: 11, y: 2, w: 3, h: 3, dx: 12 },
-  { zona: "pinheiros", porta: "Q", x: 1, y: 2, w: 3, h: 3, dx: 2 },   // IPq
-  { zona: "pinheiros", porta: "E", x: 8, y: 2, w: 3, h: 3, dx: 9 },   // ICESP
-  { zona: "pinheiros", porta: "R", x: 1, y: 6, w: 3, h: 3, dx: 2 },   // ICr
-  { zona: "pinheiros", porta: "T", x: 13, y: 6, w: 3, h: 3, dx: 14 }, // IOT
+  // Clínicas, vista de quem olha a Medicina a partir da Av. Dr. Arnaldo (leste
+  // à esquerda). Na frente: InCor, ICESP, FMUSP e ICr. Do outro lado da
+  // R. Dr. Enéas: Instituto Central, IPq e IOT.
+  { zona: "pinheiros", porta: "F", x: 8, y: 6, w: 5, h: 3, dx: 10 },
+  { zona: "pinheiros", porta: "H", x: 1, y: 2, w: 7, h: 3, dx: 4 },
+  { zona: "pinheiros", porta: "C", x: 1, y: 6, w: 3, h: 3, dx: 2 },
+  { zona: "pinheiros", porta: "Q", x: 8, y: 2, w: 3, h: 3, dx: 9 },   // IPq
+  { zona: "pinheiros", porta: "E", x: 4, y: 6, w: 3, h: 3, dx: 5 },   // ICESP
+  { zona: "pinheiros", porta: "R", x: 13, y: 6, w: 3, h: 3, dx: 14 }, // ICr
+  { zona: "pinheiros", porta: "T", x: 12, y: 2, w: 3, h: 3, dx: 13 }, // IOT
 ];
 const RIO = { butanta: [14, 15], pinheiros: [] }; // o rio fica na saída da Cidade Universitária; Clínicas é bem depois
-const PONTO = { butanta: { x: 9, y: 9 }, pinheiros: { x: 1, y: 9 } }; // parada do 701U-10
+const PONTO = { butanta: { x: 9, y: 9 }, pinheiros: { x: 12, y: 9 } }; // parada do 701U-10
 
 // Quadrados da rua cobertos pelo ônibus parado em cada ponto: [x0, x1, y0, y1].
-const ONIBUS_PARADO = { butanta: [9, 11, 10, 10], pinheiros: [1, 3, 10, 10] };
+const ONIBUS_PARADO = { butanta: [9, 11, 10, 10], pinheiros: [12, 14, 10, 10] };
 
 function noOnibus(x, y) {
   const faixa = ONIBUS_PARADO[lugar];
@@ -124,7 +126,7 @@ const NOME_NIVEL = { facil: "fácil", medio: "médio", dificil: "difícil" };
 let veioDoMapa = false;
 // O jogo começa na porta da Faculdade de Medicina.
 let lugar = "pinheiros";
-let jogador = { x: 8, y: 9 };
+let jogador = { x: 10, y: 9 };
 let viagem = null; // animação do ônibus em andamento
 let caminho = [];
 let passoTimer = null;
@@ -338,7 +340,7 @@ function wireMapa() {
     const alvo = predio ? { x: predio.dx, y: predio.y + predio.h - 1 } : { x, y };
     const p = PONTO[lugar];
     const noPonto = p && ((x === p.x && y >= p.y - 1) || noOnibus(x, y));
-    if (noPonto) andarAte(p.x, p.y);
+    if (noPonto && !predio) andarAte(p.x, p.y);
     else andarAte(alvo.x, alvo.y);
   });
   const embarcar = document.querySelector("[data-onibus]");
@@ -493,7 +495,7 @@ function desenharMapa() {
 
   if (fora) {
     PREDIOS.filter(p => p.zona === lugar).forEach(p => desenharFachada(g, p.porta, p.x * TILE, p.y * TILE, p.w * TILE, p.h * TILE, (p.dx - p.x + .5) * TILE));
-    const arvores = lugar === "butanta" ? [[1, 2], [5, 1], [6, 4], [1, 7], [2, 9], [10, 8], [12, 7], [12, 1], [9, 1], [13, 3]] : [[15, 1], [15, 3], [14, 4], [4, 6], [4, 8], [12, 7], [12, 8]];
+    const arvores = lugar === "butanta" ? [[1, 2], [5, 1], [6, 4], [1, 7], [2, 9], [10, 8], [12, 7], [12, 1], [9, 1], [13, 3]] : [[11, 2], [11, 3], [15, 2], [15, 3], [15, 4]];
     arvores.forEach(([x, y]) => arvore(g, (x + .5) * TILE, (y + .5) * TILE));
     const pendentes = casosPendentes();
     PREDIOS.filter(p => p.zona === lugar).forEach(p => {
@@ -815,9 +817,15 @@ function enfeitarCidade(g) {
     caixa(g, 11.8 * T, 8.9 * T, 90, 24, 5, "#1f5fbf");
     g.fillStyle = "#fff"; g.font = "bold 12px sans-serif"; g.textAlign = "center"; g.fillText("CLÍNICAS →", 11.8 * T + 45, 8.9 * T + 16);
   } else {
-    calcada(2, 5, 13, 5); calcada(4, 5, 4, 9); calcada(2, 9, 13, 9); calcada(13, 5, 13, 9);
-    // Av. Dr. Arnaldo passando na porta da Medicina.
+    calcada(7, 6, 7, 9); calcada(1, 9, 15, 9); calcada(11, 1, 11, 4);
+    // R. Dr. Enéas entre a Medicina e o HC; Av. Dr. Arnaldo na porta da Medicina.
+    pintar(g, "#83888c", T, 5 * T + 4, 15 * T, T - 8);
+    for (let x = 1; x < 16; x++) pintar(g, "#f2e7a8", x * T + 10, 5.5 * T - 1, 18, 3);
+    for (let i = 0; i < 4; i++) pintar(g, "#fff", 7 * T + 5 + i * 9, 5 * T + 6, 5, T - 12);
     avenida();
+    g.fillStyle = "#fff"; g.font = "bold 11px sans-serif"; g.textAlign = "center";
+    g.fillText("R. DR. ENÉAS", 11.5 * T, 5.5 * T - 4);
+    g.fillText("AV. DR. ARNALDO", 4 * T, 10.5 * T - 6);
   }
   // Ondas no rio.
   g.strokeStyle = "rgba(255,255,255,.7)"; g.lineWidth = 2;
@@ -826,7 +834,7 @@ function enfeitarCidade(g) {
     const x = (RIO[lugar][0] + (i % 2 ? 1.1 : .3)) * T;
     g.beginPath(); g.arc(x, y * T, 6, 0, Math.PI); g.arc(x + 12, y * T, 6, Math.PI, 0, true); g.stroke();
   });
-  const flores = lugar === "butanta" ? [[1.5, 4.4], [4.5, 8.3], [11, 9.2], [12.5, 8.5], [4.4, 1.5]] : [[4.4, 7.3], [12.4, 6.4], [15.4, 4.6], [14.4, 2.5], [1.5, 5.3]];
+  const flores = lugar === "butanta" ? [[1.5, 4.4], [4.5, 8.3], [11, 9.2], [12.5, 8.5], [4.4, 1.5]] : [[7.4, 6.4], [7.3, 8.2], [11.4, 4.4], [15.3, 1.4]];
   flores.forEach(([x, y], i) => {
     const cor = ["#e8708a", "#f2c14e", "#ffffff"][i % 3];
     [[0, 0], [9, 5], [-7, 7]].forEach(([dx, dy]) => { bola(g, cor, x * T + dx, y * T + dy, 3.5); bola(g, "#8a5a3b", x * T + dx, y * T + dy, 1.2); });
@@ -850,7 +858,7 @@ function desenharPonto(g) {
   pintar(g, "#55606a", px + 18, py - 8, 4, 44);
   caixa(g, px + 4, py - 22, 32, 18, 4, "#1f5fbf");
   g.fillStyle = "#fff"; g.font = "bold 11px sans-serif"; g.textAlign = "center"; g.fillText("🚌", px + 20, py - 9);
-  desenharOnibus(g, px - 2, py + 28);
+  desenharOnibus(g, px - 2, py + 28, true);
 }
 
 /* Viagem entre as duas regiões. A paisagem é uma faixa comprida (campus, ponte
@@ -941,10 +949,11 @@ function marco(g, tipo, x) {
 function desenharViagem(g, destino, avanco, t) {
   const { paradas, rio, marcos, titulo } = VIAGENS[destino];
   const total = paradas.length - 1;
-  const xDaParada = i => 340 + i * ENTRE_PARADAS;
-  const fim = xDaParada(total) + 340;
-  const cam = avanco * total * ENTRE_PARADAS;
-  const inicioRio = xDaParada(rio) - 40, fimRio = inicioRio + 480;
+  const volta = destino === "pinheiros"; // na volta o ônibus anda para a esquerda
+  const xDaParada = i => 340 + (volta ? total - i : i) * ENTRE_PARADAS;
+  const fim = total * ENTRE_PARADAS + 680;
+  const cam = (volta ? 1 - avanco : avanco) * total * ENTRE_PARADAS;
+  const inicioRio = xDaParada(rio) + (volta ? -440 : -40), fimRio = inicioRio + 480;
   const naTela = (x, folga) => x > cam - folga && x < cam + 680 + folga;
 
   pintar(g, "#bfe3f2", 0, 0, 680, 480);
@@ -995,7 +1004,7 @@ function desenharViagem(g, destino, avanco, t) {
   g.save();
   g.translate(340 - 112, 280 + Math.sin(t / 90) * 2);
   g.scale(2, 2);
-  desenharOnibus(g, 0, 0);
+  desenharOnibus(g, 0, 0, volta);
   g.restore();
 
   // Painel do ônibus: parada atual e quanto falta.
@@ -1009,7 +1018,7 @@ function desenharViagem(g, destino, avanco, t) {
   g.fillStyle = "#cfe3dd"; g.font = "12px sans-serif";
   g.fillText(atual === 0 ? "embarcando" : atual === total ? "desça aqui" : "parada " + atual + " de " + total, 340, 86);
   pintar(g, "#7fa89c", 70, 99, 540, 3);
-  for (let i = 0; i <= total; i++) bola(g, i <= atual ? "#f2c14e" : "#7fa89c", 70 + i * 540 / total, 100, 4);
+  for (let i = 0; i <= total; i++) bola(g, i <= atual ? "#f2c14e" : "#7fa89c", 70 + (volta ? total - i : i) * 540 / total, 100, 4);
 }
 
 let pularViagem = null; // encerra a viagem em andamento
@@ -1033,7 +1042,7 @@ function pegarOnibus() {
     if (state.screen !== "mapa") return;
     lugar = destino;
     // Desce ao lado da placa, sem ficar em cima dela.
-    jogador = { x: PONTO[destino].x + (destino === "butanta" ? -1 : 1), y: PONTO[destino].y };
+    jogador = { x: PONTO[destino].x - 1, y: PONTO[destino].y };
     leitos = [];
     render();
   };
