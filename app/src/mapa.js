@@ -176,11 +176,12 @@ function conferirPorta() {
 }
 
 /* ---------------- Fases ----------------
-   Cada fase sorteia 3 casos (fácil, médio, difícil), espalhados pelo mapa.
+   Cada fase sorteia 3 casos (sem difícil nas primeiras fases), espalhados pelo mapa.
    Com média >= NOTA_MINIMA_APROVACAO eles saem do sorteio e vem a próxima fase;
    abaixo disso, a fase é sorteada de novo. Zera quem vence todos os casos.
    Vale só a primeira conclusão de cada caso na fase (rejogar não melhora). */
 const CAMPANHA_KEY = "uc3-campanha";
+const FASES_SEM_DIFICIL = 6;
 
 function localDoCaso(c) {
   // Casos de microbiologia (bactérias, vírus, fungos) ficam no ICB mesmo se o paciente for criança.
@@ -189,15 +190,24 @@ function localDoCaso(c) {
   return Object.keys(LUGARES).find(k => (LUGARES[k].areas || []).includes(c.area)) || "hc";
 }
 
-function sortearFase(vencidos) {
+/* Mistura de dificuldade por fase: o começo não tem caso difícil. */
+function niveisDaFase(fase) {
+  if (fase <= FASES_SEM_DIFICIL) return ["facil", "medio", "medio"];
+  if (fase <= 21) return ["facil", "medio", "dificil"];
+  return ["medio", "dificil", "dificil"];
+}
+
+function sortearFase(vencidos, fase) {
   const restantes = casesIndex.filter(c => !vencidos.includes(c.arquivo));
   const escolhidos = [];
-  NIVEIS.forEach(nivel => {
+  niveisDaFase(fase).forEach(nivel => {
     const doNivel = restantes.filter(c => c.dificuldade === nivel && !escolhidos.includes(c));
     if (doNivel.length) escolhidos.push(embaralhar(doNivel)[0]);
   });
-  // Acabaram os casos de um nível: completa com os que sobraram.
-  const sobra = embaralhar(restantes.filter(c => !escolhidos.includes(c)));
+  // Acabaram os casos de um nível: completa com os que sobraram, do mais fácil ao mais difícil.
+  const ordem = { facil: 0, medio: 1, dificil: 2 };
+  const sobra = embaralhar(restantes.filter(c => !escolhidos.includes(c)))
+    .sort((a, b) => ordem[a.dificuldade] - ordem[b.dificuldade]);
   return escolhidos.concat(sobra.slice(0, 3 - escolhidos.length)).map(c => c.arquivo);
 }
 
@@ -206,7 +216,7 @@ function lerCampanha() {
   // Caso que saiu do índice numa atualização não pode travar a fase.
   c.atual = c.atual.filter(a => casesIndex.some(x => x.arquivo === a));
   if (!c.atual.length && casesIndex.length) {
-    c.atual = sortearFase(c.vencidos);
+    c.atual = sortearFase(c.vencidos, c.fase);
     c.notas = {};
     gravarJSONLocal(CAMPANHA_KEY, c);
   }
@@ -229,7 +239,7 @@ function registrarNotaFase(arquivo, nota) {
   c.historico.push({ numero: c.numero, fase: c.fase, media: +media.toFixed(1), passou, data: Date.now() });
   const fase = c.fase;
   if (passou) { c.vencidos.push(...c.atual); c.fase++; }
-  c.atual = sortearFase(c.vencidos);
+  c.atual = sortearFase(c.vencidos, c.fase);
   c.notas = {};
   gravarJSONLocal(CAMPANHA_KEY, c);
   if (!passou) return `Fase ${fase}: média ${media.toFixed(1)}. Precisa de ${NOTA_MINIMA_APROVACAO} para avançar. Sorteamos novos casos.`;
