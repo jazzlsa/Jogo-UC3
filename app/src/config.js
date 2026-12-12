@@ -8,7 +8,8 @@
    Só quem digita um código de participante envia algo, e os códigos só são
    distribuídos depois do TCLE assinado. */
 window.UC3_CONFIG = {
+  googleClientId: "1034071660002-lrh4sn0vm7057f0ob0a9hiqv8ngcs2mt.apps.googleusercontent.com",
   contaApi: "https://grand-round-uc3.pages.dev/api/conta",
   pesquisaApi: "https://grand-round-uc3.pages.dev/api/registro",
-  versao: "0.9.40",
+  versao: "0.9.41",
 };

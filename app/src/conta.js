@@ -1,4 +1,4 @@
-/* Conta opcional (apelido + senha) para continuar de onde parou em outro
+/* Conta opcional (login do Google) para continuar de onde parou em outro
    aparelho. Não tem relação com a pesquisa: o código de participante e os
    registros do estudo nunca entram aqui. */
 const CONTA_KEY = "uc3-conta";
@@ -7,9 +7,8 @@ const CONTA_CHAVES = ["uc3-casos-feitos", "uc3-casos-andamento", "uc3-avaliacao-
 const CONTA_API = /^(localhost|127\.0\.0\.1)$/.test(location.hostname)
   ? "/api/conta" : (window.UC3_CONFIG && window.UC3_CONFIG.contaApi) || "";
 
-let contaModo = "entrar"; // entrar | criar | recuperar | apagar
+let contaApagando = false;
 let contaMsg = "";
-let contaCodigo = ""; // mostrado uma única vez
 let contaOcupada = false;
 
 const contaAtual = () => lerJSONLocal(CONTA_KEY, null);
@@ -114,59 +113,75 @@ function contaLinkHTML() {
   if (!CONTA_API) return "";
   const c = contaAtual();
   return `<button class="home-conta" data-ir-conta>${c
-    ? `Progresso salvo na conta <strong>${escaparHTML(c.apelido)}</strong>`
-    : "<strong>Entrar ou criar conta</strong> para continuar em outro aparelho"}</button>`;
+    ? "Progresso salvo na sua <strong>conta Google</strong>"
+    : "<strong>Entrar com Google</strong> para continuar em outro aparelho"}</button>`;
 }
 
 function contaHTML() {
-  const c = contaAtual();
   const msg = contaMsg ? `<p class="conta-msg">${escaparHTML(contaMsg)}</p>` : "";
-  const campo = (nome, rotulo, tipo, auto) =>
-    `<label>${rotulo}<input name="${nome}" type="${tipo}" autocomplete="${auto}" required maxlength="100"></label>`;
-  if (contaCodigo) return `
-    <h1 class="stage-title">Anote seu código de recuperação</h1>
-    <p class="stage-hint">É o único jeito de trocar a senha se você esquecer. Ele não aparece de novo.</p>
-    <p class="conta-codigo">${contaCodigo}</p>
-    <div class="actions"><button class="btn primary" data-anotei>Já anotei</button></div>`;
-  if (c && contaModo !== "apagar") return `
-    <h1 class="stage-title">Olá, ${escaparHTML(c.apelido)}</h1>
-    <p class="stage-hint">Seu progresso é salvo sozinho. Em outro aparelho, é só entrar com o mesmo apelido e senha.</p>
+  const aviso = `<p class="stage-hint">Guardamos só um número que identifica sua conta Google e o seu progresso, sem nome nem e-mail. <a href="privacidade.html">Privacidade</a></p>`;
+  if (!contaAtual()) return `
+    <h1 class="stage-title">Entrar</h1>
+    <p class="stage-hint">É opcional. O progresso deste aparelho é somado ao da sua conta.</p>
+    <div data-google class="conta-google"></div>
+    ${msg}${aviso}`;
+  if (contaApagando) return `
+    <h1 class="stage-title">Apagar minha conta</h1>
+    <p class="stage-hint">Apaga a conta e o progresso guardado nela. O que está neste aparelho continua aqui.</p>
+    ${msg}
+    <div class="actions"><button class="btn primary" data-conta-apagar>Apagar mesmo</button><button class="btn ghost" data-conta-cancelar>Cancelar</button></div>`;
+  return `
+    <h1 class="stage-title">Você está conectado</h1>
+    <p class="stage-hint">Seu progresso é salvo sozinho. Em outro aparelho, é só entrar com a mesma conta Google.</p>
     ${msg}
     <div class="actions">
       <button class="btn primary" data-conta-sair>Sair deste aparelho</button>
-      <button class="btn ghost" data-modo="apagar">Apagar minha conta</button>
-    </div>`;
-  const titulos = { entrar: "Entrar", criar: "Criar conta", recuperar: "Trocar a senha", apagar: "Apagar minha conta" };
-  return `
-    <h1 class="stage-title">${titulos[contaModo]}</h1>
-    <p class="stage-hint">${contaModo === "criar"
-      ? "Só apelido e senha, sem e-mail. Não use seu nome completo nem uma senha de outro site."
-      : contaModo === "apagar" ? "Apaga a conta e o progresso guardado nela. O que está neste aparelho continua aqui."
-      : "O progresso deste aparelho é somado ao da conta."}</p>
-    <form class="conta-form" data-conta-form>
-      ${contaModo === "apagar" ? "" : campo("apelido", "Apelido", "text", "username")}
-      ${contaModo === "recuperar" ? campo("codigo", "Código de recuperação", "text", "off") : ""}
-      ${campo("senha", contaModo === "recuperar" ? "Senha nova" : "Senha", "password", contaModo === "entrar" || contaModo === "apagar" ? "current-password" : "new-password")}
-      ${msg}
-      <button class="btn primary" type="submit">${contaModo === "recuperar" ? "Trocar e entrar" : titulos[contaModo]}</button>
-    </form>
-    <div class="actions">
-      ${contaModo === "apagar" ? `<button class="btn ghost" data-modo="entrar">Cancelar</button>` : `
-      ${contaModo !== "entrar" ? `<button class="btn ghost" data-modo="entrar">Já tenho conta</button>` : ""}
-      ${contaModo !== "criar" ? `<button class="btn ghost" data-modo="criar">Criar conta</button>` : ""}
-      ${contaModo === "entrar" ? `<button class="btn ghost" data-modo="recuperar">Esqueci a senha</button>` : ""}`}
-    </div>`;
+      <button class="btn ghost" data-conta-pedir-apagar>Apagar minha conta</button>
+    </div>${aviso}`;
+}
+
+async function entrarComGoogle(resposta) {
+  const r = await chamarConta({ acao: "google", credential: resposta.credential });
+  if (r.status !== 200) { contaMsg = r.erro || "Não deu certo. Tente de novo."; return render(); }
+  aplicarProgresso(juntarProgresso(fotoProgresso(), r.dados));
+  localStorage.setItem(CONTA_KEY, JSON.stringify({ token: r.token, rev: r.rev, ultimo: textoDados(r.dados) }));
+  contaMsg = "";
+  await salvarConta();
+  location.reload(); // o mapa relê o progresso do zero
+}
+
+// O script do Google só é carregado quando a pessoa abre a tela da conta.
+function mostrarBotaoGoogle(alvo) {
+  const desenharBotao = () => {
+    if (!alvo.isConnected) return;
+    google.accounts.id.initialize({ client_id: window.UC3_CONFIG.googleClientId, callback: entrarComGoogle });
+    google.accounts.id.renderButton(alvo, { theme: "filled_blue", size: "large", text: "signin_with", locale: "pt-BR" });
+  };
+  if (window.google && window.google.accounts) return desenharBotao();
+  const sc = document.createElement("script");
+  sc.src = "https://accounts.google.com/gsi/client";
+  sc.onload = desenharBotao;
+  sc.onerror = () => { alvo.textContent = "Não consegui carregar o login do Google. Verifique a internet."; };
+  document.head.appendChild(sc);
 }
 
 function wireConta() {
-  document.querySelectorAll("[data-modo]").forEach(b => b.addEventListener("click", () => {
-    contaModo = b.dataset.modo; contaMsg = ""; render();
-  }));
-  const anotei = document.querySelector("[data-anotei]");
-  if (anotei) anotei.addEventListener("click", () => { contaCodigo = ""; location.reload(); });
-  const sair = document.querySelector("[data-conta-sair]");
-  if (sair) sair.addEventListener("click", async () => {
-    sair.disabled = true;
+  const alvo = document.querySelector("[data-google]");
+  if (alvo) mostrarBotaoGoogle(alvo);
+  const clique = (sel, fn) => { const b = document.querySelector(sel); if (b) b.addEventListener("click", () => fn(b)); };
+  clique("[data-conta-pedir-apagar]", () => { contaApagando = true; contaMsg = ""; render(); });
+  clique("[data-conta-cancelar]", () => { contaApagando = false; contaMsg = ""; render(); });
+  clique("[data-conta-apagar]", async b => {
+    b.disabled = true;
+    const c = contaAtual();
+    const r = await chamarConta({ acao: "apagar", token: c && c.token });
+    if (r.status !== 200) { contaMsg = r.erro || "Não deu certo. Tente de novo."; return render(); }
+    contaApagando = false;
+    encerrarSessaoLocal("Conta apagada.");
+    render();
+  });
+  clique("[data-conta-sair]", async b => {
+    b.disabled = true;
     // Só limpa o aparelho depois de ter certeza de que está tudo guardado.
     if (!(await salvarConta()) && contaAtual()) { contaMsg = "Não consegui salvar agora. Tente sair de novo com internet."; return render(); }
     const c = contaAtual();
@@ -174,27 +189,5 @@ function wireConta() {
     localStorage.removeItem(CONTA_KEY);
     aplicarProgresso({});
     location.reload();
-  });
-  const form = document.querySelector("[data-conta-form]");
-  if (form) form.addEventListener("submit", async ev => {
-    ev.preventDefault();
-    const campos = Object.fromEntries(new FormData(form));
-    form.querySelector("[type=submit]").disabled = true;
-    const c = contaAtual();
-    const r = await chamarConta({ acao: contaModo, ...campos, token: c && c.token });
-    if (r.status !== 200) { contaMsg = r.erro || "Não deu certo. Tente de novo."; return render(); }
-    if (contaModo === "apagar") {
-      encerrarSessaoLocal("Conta apagada.");
-      contaModo = "entrar";
-      return render();
-    }
-    const junto = juntarProgresso(fotoProgresso(), r.dados);
-    aplicarProgresso(junto);
-    localStorage.setItem(CONTA_KEY, JSON.stringify({ apelido: r.apelido, token: r.token, rev: r.rev, ultimo: textoDados(r.dados) }));
-    contaMsg = "";
-    contaModo = "entrar";
-    await salvarConta();
-    if (r.codigo) { contaCodigo = r.codigo; return render(); }
-    location.reload(); // o mapa relê o progresso do zero
   });
 }

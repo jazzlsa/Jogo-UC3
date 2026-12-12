@@ -75,6 +75,6 @@ CREATE TABLE IF NOT EXISTS erros_anexos (
   dados TEXT NOT NULL
 );
 
--- Conta opcional (functions/api/conta.js): apelido e senha (só hash), sem e-mail.
+-- Conta opcional (functions/api/conta.js): login do Google, só o hash do identificador.
 CREATE TABLE IF NOT EXISTS contas (chave TEXT PRIMARY KEY, apelido TEXT NOT NULL, sal TEXT NOT NULL, hash TEXT NOT NULL, rec_hash TEXT NOT NULL, dados TEXT NOT NULL, rev INTEGER NOT NULL, falhas INTEGER NOT NULL, bloqueada_ate INTEGER NOT NULL, criado TEXT NOT NULL, atualizado TEXT NOT NULL);
 CREATE TABLE IF NOT EXISTS sessoes (token TEXT PRIMARY KEY, chave TEXT NOT NULL, criado TEXT NOT NULL);
