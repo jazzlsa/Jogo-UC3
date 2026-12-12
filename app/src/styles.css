@@ -283,6 +283,12 @@ footer.note { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--b
   max-width: 46ch; margin: 0 auto 20px;
 }
 .home-burns { width: 160px; height: 160px; object-fit: contain; margin: 0 auto 20px; display: block; filter: drop-shadow(0 10px 16px rgba(10,20,18,.22)); }
+.home-escolha { font-weight: 600; margin: 0 0 10px; }
+.home-modos { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-bottom: 18px; }
+.home-modo { flex: 1 1 220px; max-width: 300px; display: flex; flex-direction: column; gap: 6px; padding: 16px; border-radius: 10px; border: 2px solid var(--accent); background: var(--accent); color: var(--surface); font: inherit; cursor: pointer; }
+.home-modo:hover { background: var(--accent-ink); border-color: var(--accent-ink); }
+.home-modo strong { font-size: 18px; }
+.home-modo span { font-size: 13.5px; line-height: 1.4; }
 .home-actions { justify-content: center; flex-wrap: wrap; }
 .home-scene .intro-panel { text-align: left; margin-top: 26px; }
 

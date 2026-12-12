@@ -613,9 +613,18 @@ function renderHome() {
       <h1 class="home-title">GRAND ROUND<br><span>UC3</span></h1>
       <p class="home-subtitle">Raciocínio clínico e diagnóstico, pra quem estuda, já estudou, ou simplesmente ama Medicina.</p>
       <img class="home-burns" src="assets/burns.png" alt="Burns, o professor-guia">
+      <p class="home-escolha">Escolha como jogar</p>
+      <div class="home-modos">
+        <button class="home-modo" data-ir-mapa>
+          <strong>🗺️ Jogar no mapa</strong>
+          <span>Ande pelas Clínicas e pela Cidade Universitária e vença as ${totalFases()} fases até zerar.</span>
+        </button>
+        <button class="home-modo" data-ir-jogar>
+          <strong>📋 Jogar por casos</strong>
+          <span>Escolha os casos por prova ou área, ou faça um desafio sorteado.</span>
+        </button>
+      </div>
       <div class="actions home-actions">
-        <button class="btn primary" data-ir-jogar>Jogar</button>
-        <button class="btn ghost" data-ir-mapa>🗺️ Mapa</button>
         <button class="btn ghost" data-toggle-como-jogar>${state.mostrarComoJogar ? "Fechar" : "Como jogar"}</button>
         <button class="btn ghost" data-ir-ranking>🏆 Ranking</button>
         <button class="btn ghost" data-ir-pesquisa>🔬 Pesquisa${codigoPesquisa() ? ` · ${codigoPesquisa()}` : ""}</button>
