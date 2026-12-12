@@ -689,26 +689,6 @@ const CORES = {
   k: "#2a2320", h: "#4a2f22", s: "#c98e68", t: "#a97050", w: "#ffffff", c: "#cfd8dd",
   g: "#1f8a70", e: "#5b6b73", p: "#3d4f6b", o: "#26262e",
 };
-const ESTUDANTE = [
-  "...kkkkkk...",
-  "..khhhhhhk..",
-  ".khhhhhhhhk.",
-  ".khhsssshhk.",
-  ".khsssssshk.",
-  ".kskssskssk.",
-  ".kssssssssk.",
-  "..ksstsssk..",
-  "..kkesgekk..",
-  ".kwwegGewwk.",
-  "kwwwegGewwwk",
-  "kwcwwegwwcwk",
-  "kscwwwewwcsk",
-  ".kcwwwwwwck.",
-  "..kwwccwwk..",
-  "..kppkkppk..",
-  "..kppk.kpk..",
-  "..kook.kok..",
-].map(l => l.replace(/G/g, "g"));
 const CABECA = [
   ".hhhhh..",
   "hhhhhhh.",
@@ -798,7 +778,7 @@ function sprite(g, linhas, x, y, p, trocas) {
 
 function desenharJogador(g, x, y) {
   sombra(g, x, y + 38, 14);
-  desenharAvatar(g, x - 12, y + 2, 2, lerAvatar());
+  desenharAvatar(g, x - 16, y - 8, 2.7, lerAvatar());
 }
 
 function placaSala(g, nome) {

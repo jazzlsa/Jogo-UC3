@@ -421,7 +421,7 @@ footer.note { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--b
 .home-nav .rosa { --cor: #d6457f; --sombra: #93244f; }
 @media (max-width: 560px) { .home-nav { grid-template-columns: repeat(2, 1fr); } }
 .avatar-palco { position: sticky; top: 8px; z-index: 5; width: 132px; margin: 0 auto 12px; padding: 8px 10px; background: #bfe3f7; border: 4px solid #ffd54a; border-radius: 18px; }
-.avatar-palco img { display: block; width: 100%; height: auto; image-rendering: pixelated; }
+.avatar-palco img { display: block; width: 100%; height: auto; }
 .avatar-grupo { border: 0; padding: 0; margin: 0 0 14px; display: flex; flex-wrap: wrap; gap: 8px; }
 .avatar-grupo legend { font: 700 13px "IBM Plex Sans", sans-serif; margin-bottom: 6px; }
 .avatar-cor { width: 38px; height: 38px; border-radius: 50%; border: 3px solid var(--surface); background: var(--cor); box-shadow: 0 0 0 1px var(--border-strong); }
@@ -429,11 +429,15 @@ footer.note { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--b
 .avatar-cor[aria-pressed="true"] { box-shadow: 0 0 0 3px #d6457f; }
 .avatar-item[aria-pressed="true"] { border-color: #d6457f; background: #d6457f; color: #fff; }
 .avatar-mini { display: flex; align-items: center; gap: 12px; margin: 8px 0 12px; }
-.avatar-mini img { width: 56px; image-rendering: pixelated; background: #bfe3f7; border-radius: 10px; padding: 2px; }
-.ranking-avatar { width: 40px; height: 60px; flex: none; image-rendering: pixelated; background: #bfe3f7; border-radius: 8px; }
+.avatar-mini img { width: 56px; background: #bfe3f7; border-radius: 10px; padding: 2px; }
+.ranking-avatar { width: 40px; height: 60px; flex: none; background: #bfe3f7; border-radius: 8px; }
 
 /* Modo noturno */
 .tema-btn { position: fixed; top: 10px; right: 10px; z-index: 60; width: 42px; height: 42px; border-radius: 50%; border: 2px solid #fff; background: #17325c; display: flex; align-items: center; justify-content: center; box-shadow: 0 3px 10px rgba(0,0,0,.35); cursor: pointer; }
 .tema-btn svg { width: 22px; height: 22px; fill: none; stroke: #ffd54a; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 :root[data-theme="dark"] .capa-cena canvas { filter: brightness(.62) saturate(.85) hue-rotate(8deg); }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .capa-cena canvas { filter: brightness(.62) saturate(.85) hue-rotate(8deg); } }
+
+/* Nome do professor embaixo do retrato */
+.capa-nome { position: absolute; left: 50%; bottom: -12px; transform: translateX(-50%); white-space: nowrap; background: #17325c; color: #ffd54a; border: 3px solid #ffd54a; border-radius: 99px; padding: 2px 12px; font: 400 clamp(13px, 3vw, 16px) "Lilita One", "IBM Plex Sans", sans-serif; }
+.capa-retrato { position: relative; display: flex; }
