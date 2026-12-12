@@ -115,7 +115,7 @@ function contaLinkHTML() {
   const c = contaAtual();
   return `<button class="home-conta google" data-ir-conta>${LOGO_GOOGLE}<span>${c
     ? "Progresso salvo na sua <strong>conta Google</strong>"
-    : "<strong>Entrar com Google</strong> para continuar em outro aparelho"}</span></button>`;
+    : "<strong>Entrar com Google</strong> para salvar meu progresso"}</span></button>`;
 }
 
 function contaHTML() {
