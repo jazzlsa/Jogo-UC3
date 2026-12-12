@@ -112,7 +112,13 @@
       "texto": "Pesquisa de edema de membros inferiores",
       "custo": 3,
       "relevante": true,
-      "resposta": "Edema simétrico de 2+/4+, com cacifo, até a metade da perna."
+      "resposta": "Edema simétrico de 2+/4+, com cacifo, até a metade da perna.",
+      "imagem": [
+        {
+          "src": "assets/edisc-edema-mmii.jpg",
+          "legenda": "Membros inferiores. Imagem de aula de outro paciente. e-Disciplinas USP (UC3 2024)."
+        }
+      ]
     },
     {
       "texto": "Ausculta cardíaca",
