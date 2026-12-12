@@ -264,8 +264,8 @@ footer.note { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--b
 .campanha-vitoria .bubble::after { display: none; }
 
 /* ---------------- Tela inicial (home) ---------------- */
-.home-scene { border-radius: 18px; overflow: hidden; background: linear-gradient(#17325c, #17325c) top / 100% 130px no-repeat, var(--surface); text-align: center; padding-bottom: 22px; }
-.capa-topo { padding: 20px 16px 14px; }
+.home-scene { border-radius: 18px; overflow: hidden; background: var(--surface); text-align: center; padding-bottom: 22px; }
+.capa-topo { padding: 20px 16px 16px; background: #17325c; }
 .home-selo { display: inline-block; font: 700 11.5px "IBM Plex Sans", sans-serif; letter-spacing: .2em; color: #17325c; background: #ffd54a; border-radius: 99px; padding: 4px 14px; margin: 0 0 6px; }
 .home-title { font: 400 clamp(40px, 9vw, 68px)/1 "Lilita One", "IBM Plex Sans", sans-serif; color: #fff7e6; margin: 0; text-shadow: 0 5px 0 #0b1d3a; letter-spacing: .01em; }
 .home-title span { color: #ff8a5c; }
@@ -293,7 +293,12 @@ footer.note { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--b
 .home-nav .amarelo { --cor: #ffd54a; --sombra: #c29a12; --letra: #3d2f00; }
 .home-nav .roxo { --cor: #7a4fc4; --sombra: #4d2e86; }
 .home-nav .verde { --cor: #12906f; --sombra: #0a5c47; }
-@media (max-width: 560px) { .capa-fala { display: none; } }
+/* no celular o balão vai pra baixo da cena, pra não cobrir o prédio */
+@media (max-width: 560px) {
+  .capa-guia { position: static; display: flex; align-items: center; padding: 0 16px; margin-top: -28px; }
+  .capa-guia img { position: relative; }
+  .capa-fala { position: static; width: auto; flex: 1; margin-top: 30px; font-size: 14px; border-radius: 16px; }
+}
 
 /* ---------------- Como jogar e cartões ---------------- */
 .como-secao { padding: 22px 0; border-top: 1px solid var(--border); font: 400 14.5px/1.6 "IBM Plex Sans", sans-serif; color: var(--ink-muted); }

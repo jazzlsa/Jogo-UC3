@@ -640,7 +640,7 @@ function renderHome() {
         <canvas data-capa width="1520" height="760" role="img" aria-label="A Faculdade de Medicina vista da Avenida Doutor Arnaldo"></canvas>
         <div class="capa-guia">
           <img src="assets/burns.png" alt="Professor Burns">
-          <p class="capa-fala">Tem paciente esperando. Por onde você começa?</p>
+          <p class="capa-fala">Doutor(a), tem paciente te esperando. Por onde você começa?</p>
         </div>
       </div>
       <div class="home-modos">
