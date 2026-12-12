@@ -1065,7 +1065,7 @@ function renderMenu() {
 /* Casos com prova:"Todas" (tema que cai em qualquer prova da UC3) entram em
    TODOS os grupos de prova existentes, em vez de formarem um grupo "Todas"
    isolado — assim quem filtra por P1, por exemplo, não perde esses temas. */
-const faixaNota = n => n >= 8 ? "verde" : n >= 5 ? "amarelo" : "vermelho";
+const faixaNota = n => n >= 10 ? "ouro" : n >= 8 ? "verde" : n >= 5 ? "amarelo" : "vermelho";
 
 function renderListaAgrupada(tab) {
   const feitos = lerJSONLocal(FEITOS_KEY, {});
@@ -1105,7 +1105,7 @@ function renderListaAgrupada(tab) {
     <h1 class="stage-title">Casos clínicos disponíveis</h1>
     <p class="stage-hint">Cada caso é independente, com seu próprio orçamento de pontos de investigação.</p>
     ${cobertura}
-    <p class="stage-hint">Você já fez <strong>${casesIndex.filter(c => feitos[c.arquivo]).length} de ${casesIndex.length}</strong> casos. Verde: nota 8 ou mais. Amarelo: de 5 a 7,9. Vermelho: abaixo de 5. Todos podem ser refeitos.</p>
+    <p class="stage-hint">Você já fez <strong>${casesIndex.filter(c => feitos[c.arquivo]).length} de ${casesIndex.length}</strong> casos. Ouro: nota 10. Verde: de 8 a 9,9. Amarelo: de 5 a 7,9. Vermelho: abaixo de 5. Todos podem ser refeitos.</p>
     ${nErrados > 0 ? `<div class="actions"><button class="btn ghost" data-so-errados>${soErrados ? "Ver todos os casos" : `Refazer os que errei (${nErrados})`}</button></div>` : ""}
     ${chaves.map(k => `
       <p class="group-title">${k}</p>

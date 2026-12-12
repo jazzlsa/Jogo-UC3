@@ -10,5 +10,5 @@
 window.UC3_CONFIG = {
   contaApi: "https://grand-round-uc3.pages.dev/api/conta",
   pesquisaApi: "https://grand-round-uc3.pages.dev/api/registro",
-  versao: "0.9.39",
+  versao: "0.9.40",
 };
