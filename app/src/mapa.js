@@ -190,13 +190,11 @@ function localDoCaso(c) {
   return Object.keys(LUGARES).find(k => (LUGARES[k].areas || []).includes(c.area)) || "hc";
 }
 
-/* Campanha curta: 4 fases por prova. Cada fase sorteia dentro de um trecho dos
-   temas daquela prova, na ordem das aulas (fase 1 = primeiros temas da P1). */
-const FASES_POR_PROVA = 4;
-const TOTAL_FASES = 4 * FASES_POR_PROVA;
-
+/* A campanha passa por TODOS os casos, 3 por fase, na ordem das provas e dos
+   temas: primeiro os da P1, depois P2, P3 e P4. */
 function temaDoCaso(c) { const m = /^Tema (\d+)/.exec(c.tema); return m ? +m[1] : null; }
 function provaDoTema(n) { return n <= 22 ? 1 : n <= 42 ? 2 : n <= 68 ? 3 : 4; }
+function totalFases() { return Math.ceil(casesIndex.length / 3); }
 
 /* Mistura de dificuldade por fase: o começo não tem caso difícil. */
 function niveisDaFase(fase) {
@@ -204,27 +202,29 @@ function niveisDaFase(fase) {
   return ["facil", "medio", "dificil"];
 }
 
+/* Prova em que o aluno está: a primeira que ainda tem caso por vencer. */
+function provaAtual(vencidos) {
+  const falta = casesIndex.filter(c => temaDoCaso(c) && !vencidos.includes(c.arquivo));
+  return falta.length ? Math.min(...falta.map(c => provaDoTema(temaDoCaso(c)))) : 4;
+}
+
 function sortearFase(vencidos, fase) {
-  if (fase > TOTAL_FASES) return [];
-  const prova = Math.ceil(fase / FASES_POR_PROVA);
-  const trecho = (fase - 1) % FASES_POR_PROVA;
-  const daProva = casesIndex.filter(c => temaDoCaso(c) && provaDoTema(temaDoCaso(c)) === prova)
-    .sort((a, b) => temaDoCaso(a) - temaDoCaso(b));
-  const tam = daProva.length / FASES_POR_PROVA;
-  const doTrecho = daProva.slice(Math.round(trecho * tam), Math.round((trecho + 1) * tam));
-  // Os casos extras (sem número de tema) podem cair em qualquer fase.
-  const extras = casesIndex.filter(c => !temaDoCaso(c));
+  const prova = provaAtual(vencidos);
   const escolhidos = [];
   const livre = c => !vencidos.includes(c.arquivo) && !escolhidos.includes(c);
+  const daProva = casesIndex.filter(c => temaDoCaso(c) && provaDoTema(temaDoCaso(c)) === prova && livre(c))
+    .sort((a, b) => temaDoCaso(a) - temaDoCaso(b));
+  const janela = daProva.slice(0, 12); // primeiros temas que ainda faltam
+  const extras = casesIndex.filter(c => !temaDoCaso(c)); // sem número de tema: servem em qualquer fase
   const ordem = { facil: 0, medio: 1, dificil: 2 };
+  const maisFacil = lista => embaralhar(lista).sort((a, b) => ordem[a.dificuldade] - ordem[b.dificuldade])[0];
   niveisDaFase(fase).forEach(nivel => {
-    // Primeiro no trecho; depois nos extras; depois no resto da prova.
-    for (const grupo of [doTrecho, extras, daProva]) {
+    for (const grupo of [janela, daProva, extras]) {
       const doNivel = grupo.filter(c => c.dificuldade === nivel && livre(c));
       if (doNivel.length) { escolhidos.push(embaralhar(doNivel)[0]); return; }
     }
-    const outro = embaralhar(daProva.filter(livre)).sort((a, b) => ordem[a.dificuldade] - ordem[b.dificuldade])[0];
-    if (outro) escolhidos.push(outro);
+    const outro = [daProva, extras, casesIndex].map(g => g.filter(livre)).find(g => g.length);
+    if (outro) escolhidos.push(maisFacil(outro));
   });
   return escolhidos.map(c => c.arquivo);
 }
@@ -278,7 +278,7 @@ function casosPendentes() {
 function tituloCarreira() {
   const c = lerCampanha();
   if (!c.atual.length) return "jogo zerado 🏆";
-  return `P${Math.ceil(c.fase / FASES_POR_PROVA)} · Fase ${c.fase}/${TOTAL_FASES} · ${Object.keys(c.notas).length}/${c.atual.length} atendidos`;
+  return `P${provaAtual(c.vencidos)} · Fase ${c.fase}/${totalFases()} · ${Object.keys(c.notas).length}/${c.atual.length} atendidos`;
 }
 
 function avisoFase() {

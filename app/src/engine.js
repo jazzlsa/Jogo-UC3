@@ -841,8 +841,8 @@ function jornadaHTML() {
   const geral = h.length ? h.reduce((t, r) => t + r.media, 0) / h.length : 0;
   return `
     <p class="stage-kicker">Sua jornada no mapa</p>
-    <h1 class="stage-title">${c.atual.length ? `Fase ${c.fase} de ${TOTAL_FASES} · P${Math.ceil(c.fase / FASES_POR_PROVA)}` : "Jogo zerado 🏆"}</h1>
-    <p class="stage-hint">${c.vencidos.length} de ${TOTAL_FASES * 3} casos vencidos.${h.length ? ` Sua média geral: ${geral.toFixed(1)}. Melhor fase: ${melhor.toFixed(1)}.` : " Nenhuma fase concluída ainda."}</p>
+    <h1 class="stage-title">${c.atual.length ? `Fase ${c.fase} de ${totalFases()} · P${provaAtual(c.vencidos)}` : "Jogo zerado 🏆"}</h1>
+    <p class="stage-hint">${c.vencidos.length} de ${casesIndex.length} casos vencidos.${h.length ? ` Sua média geral: ${geral.toFixed(1)}. Melhor fase: ${melhor.toFixed(1)}.` : " Nenhuma fase concluída ainda."}</p>
     ${h.length ? `<ol class="ranking-list">${h.slice().reverse().slice(0, 20).map((r, i, l) => {
       const antes = l[i + 1];
       const dif = antes ? r.media - antes.media : 0;
