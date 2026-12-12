@@ -62,7 +62,7 @@ const PREDIOS = [
   area("pinheiros", 7, 10, 5, 2, "SVO · no porão da Medicina", "porao"),
   ref("pinheiros", 13, 11, 2, 2, "Oscar Freire", 30, "#f0e2cd", "#c2b299", "#a75f45", "#7a5a3a", "arco"),
   ref("pinheiros", 1, 6, 2, 2, "Conv. Rebouças", 30, "#d5dde2", "#a7b1b8", "#c2cbd1", "#3f5d7a", "fita"),
-  ref("pinheiros", 8, 6, 2, 2, "InRad", 44, "#e4e1d8", "#b3b0a5", "#c4c1b5", "#54646d"),
+  { zona: "pinheiros", porta: "D", x: 8, y: 6, w: 2, h: 2, dx: 8 },              // InRad
   ref("pinheiros", 11, 6, 2, 2, "Enfermagem", 30, "#efe0c8", "#c0b199", "#a75f45", "#7a3b2e", "arco"),
   area("pinheiros", 12, 1, 4, 3, "Atlética FMUSP · AAAOC", "campo"),
 ];
@@ -151,6 +151,11 @@ const LUGARES = {
     areas: ["Psiquiatria"],
     fala: "Psiquiatria. Aqui a anamnese é o exame mais importante.",
   },
+  inrad: {
+    nome: "InRad · Instituto de Radiologia", sigla: "InRad", porta: "D", mapa: ENFERMARIA, tipo: "leito",
+    areas: [], // recebe os casos dos temas de imagem (TEMAS_DE_IMAGEM)
+    fala: "Instituto de Radiologia. Olhe a imagem inteira antes de procurar o que você espera ver.",
+  },
   icr: {
     nome: "ICr · Instituto da Criança", sigla: "ICr", porta: "R", mapa: ENFERMARIA, tipo: "leito",
     areas: [], // recebe os pacientes pediátricos, de qualquer área
@@ -189,7 +194,7 @@ function posicaoDe(letra) {
 }
 
 function livre(x, y) {
-  return ".IFHCUQERTSOWX".includes(mapaAtual()[y]?.[x] || "#");
+  return ".IFHCUQERTDSOWX".includes(mapaAtual()[y]?.[x] || "#");
 }
 
 function vizinho(a, b) {
@@ -234,10 +239,14 @@ function conferirPorta() {
 const CAMPANHA_KEY = "uc3-campanha";
 const FASES_SEM_DIFICIL = 6;
 
+// Radiografia, ultrassom, tomografia, ressonância, contraste e radioterapia.
+const TEMAS_DE_IMAGEM = [2, 4, 5, 12, 56, 84];
+
 function localDoCaso(c) {
   // Casos de microbiologia (bactérias, vírus, fungos) ficam no ICB mesmo se o paciente for criança.
   if (c.lugar && LUGARES[c.lugar]) return c.lugar;
   if (c.pediatrico) return "icr";
+  if (TEMAS_DE_IMAGEM.includes(temaDoCaso(c))) return "inrad";
   return Object.keys(LUGARES).find(k => (LUGARES[k].areas || []).includes(c.area)) || "hc";
 }
 
@@ -917,6 +926,7 @@ const PREDIO_3D = {
   T: { nome: "IOT", alto: 56, parede: "#f4f4ee", lado: "#c2c6bc", telhado: "#cfd8cc", placa: "#2f7d6f", janelas: "fita" },
   Q: { nome: "IPq", alto: 46, parede: "#efe6cf", lado: "#c6bb9d", telhado: "#a75f45", placa: "#6b5b95", janelas: "arco" },
   I: { nome: "ICB II · USP", alto: 46, parede: "#c9ccc6", lado: "#989d97", telhado: "#b4b9b2", placa: "#2f7d4f", janelas: "fita" },
+  D: { nome: "InRad", alto: 48, parede: "#e4e1d8", lado: "#b3b0a5", telhado: "#c4c1b5", placa: "#54646d", janelas: "grade" },
   U: { nome: "HU · USP", alto: 26, parede: "#e9e4d6", lado: "#bdb6a4", telhado: "#b9654a", placa: "#8f3f2a", janelas: "grade" },
 };
 
@@ -1029,6 +1039,13 @@ function fachada(g, p, e, m) {
     for (let y = frente + 6; y + 8 < base - 16; y += 13) pintar(g, "#4f7590", x + 4, y, larg - 8, 8);
     pintar(g, "#8a8f88", x, base - 14, larg, 14);
     for (let jx = x + 6; jx < x + larg - 4; jx += 24) pintar(g, "#c9ccc6", jx, base - 14, 5, 14);
+  } else if (p.porta === "D") { // radiologia: o símbolo de radiação na fachada
+    janelas(g, e, x, larg, base, frente);
+    const sx = x + larg - 14, sy = base - 16;
+    bola(g, "#ffd84d", sx, sy, 9);
+    g.fillStyle = "#3a2d00";
+    for (let i = 0; i < 3; i++) { const a = -Math.PI / 2 + i * 2 * Math.PI / 3; g.beginPath(); g.moveTo(sx, sy); g.arc(sx, sy, 7.5, a - .5, a + .5); g.fill(); }
+    bola(g, "#ffd84d", sx, sy, 2.5); bola(g, "#3a2d00", sx, sy, 1.5);
   } else { // HU: blocos baixos e compridos, bege com faixas de tijolo
     for (let y = frente + 6; y + 10 < base - 4; y += 15) { pintar(g, "#b9654a", x, y - 3, larg, 3); janelas(g, { janelas: "grade" }, x, larg, y + 18, y - 6); }
   }
@@ -1110,7 +1127,7 @@ function areaVerde(g, p, e) {
   g.fillStyle = "#fff"; g.fillText(e.nome, x + w / 2, y + h - 10);
 }
 
-const PISOS = { icb: ["#e4f0e6", "#d7e8da"], fmusp: ["#e9d3ad", "#e1c89e"], hc: ["#eef5f8", "#e0edf3"], incor: ["#f7e9e6", "#f1ddd9"], hu: ["#f1f1e6", "#e6e8d8"], icesp: ["#f4eef0", "#eae1e4"], iot: ["#edf3ea", "#e0eadc"], ipq: ["#f0edf7", "#e5e0f0"], icr: ["#fdf4e0", "#f8ebce"] };
+const PISOS = { inrad: ["#eeeef2", "#e2e3ea"], icb: ["#e4f0e6", "#d7e8da"], fmusp: ["#e9d3ad", "#e1c89e"], hc: ["#eef5f8", "#e0edf3"], incor: ["#f7e9e6", "#f1ddd9"], hu: ["#f1f1e6", "#e6e8d8"], icesp: ["#f4eef0", "#eae1e4"], iot: ["#edf3ea", "#e0eadc"], ipq: ["#f0edf7", "#e5e0f0"], icr: ["#fdf4e0", "#f8ebce"] };
 
 function pintar(g, cor, x, y, w, h) {
   g.fillStyle = cor; g.fillRect(x, y, w, h);
