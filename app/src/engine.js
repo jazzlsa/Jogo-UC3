@@ -621,7 +621,7 @@ function renderHome() {
         <button class="btn ghost" data-ir-pesquisa>🔬 Pesquisa${codigoPesquisa() ? ` · ${codigoPesquisa()}` : ""}</button>
       </div>
       ${state.mostrarComoJogar ? comoJogarHTML() : ""}
-      <footer class="note">Feito por Jéssica · Turma 113B</footer>
+      <footer class="note">Jogo Clínico UC3 · Desenvolvido por Jéssica 113</footer>
     </div>`;
 }
 
@@ -1025,7 +1025,7 @@ function renderStage(stage) {
     case "intro": return `
       <p class="stage-kicker">Etapa 01 · Apresentação</p>
       <h1 class="stage-title">Paciente ${caso.paciente.idade > 1 ? `${caso.paciente.idade} anos` : caso.paciente.idade === 1 ? "1 ano" : "lactente"}, ${caso.paciente.sexo === "M" ? "masculino" : "feminino"}</h1>
-      <p class="stage-hint">Sem custo: é o que já chega pronto quando o paciente entra na sala.</p>
+      <p class="stage-hint">Sem custo: são os dados da triagem, que já chegam prontos quando o paciente entra na sala. Cada exame ou pergunta que você pedir depois gasta PI (pontos de investigação), o seu orçamento para investigar o caso. Esses dados iniciais não gastam PI.</p>
       <blockquote class="q">${caso.queixa_principal}</blockquote>
       ${vitalsHTML()}
       <div class="actions">${voltarBtn}<button class="btn primary" data-next>Iniciar anamnese</button></div>`;
