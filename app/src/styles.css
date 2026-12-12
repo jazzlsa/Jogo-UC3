@@ -396,7 +396,10 @@ footer.note { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--b
 .conta-msg { color: #b9482f; font-weight: 600; font-size: 14px; }
 .conta-codigo { font: 600 22px "IBM Plex Mono", monospace; letter-spacing: 1px; background: #fff3c4; color: #17325c; padding: 16px; border-radius: 12px; text-align: center; user-select: all; }
 
-/* Caso já feito (no mapa ou pela lista) */
-.case-card.feito { position: relative; background: #ffe9a3; border-color: #c8960c; padding-right: 72px; }
-.case-card.feito .tema, .case-card.feito .meta { color: #4a3600; }
-.case-nota { position: absolute; right: 14px; top: 50%; transform: translateY(-50%); background: #17325c; color: #ffd54a; font: 600 17px "IBM Plex Mono", monospace; border-radius: 10px; padding: 6px 10px; }
+/* Caso já feito (no mapa ou pela lista): a cor segue a nota */
+.case-card.feito { position: relative; padding-right: 72px; border-width: 2px; }
+.case-card.feito.verde { background: #cfeed6; border-color: #23804a; }
+.case-card.feito.amarelo { background: #ffe9a3; border-color: #c8960c; }
+.case-card.feito.vermelho { background: #f9d3cc; border-color: #b9392a; }
+.case-card.feito .tema, .case-card.feito .meta { color: #1d2733; }
+.case-nota { position: absolute; right: 14px; top: 50%; transform: translateY(-50%); background: #17325c; color: #fff; font: 600 17px "IBM Plex Mono", monospace; border-radius: 10px; padding: 6px 10px; }

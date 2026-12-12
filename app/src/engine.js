@@ -1065,6 +1065,8 @@ function renderMenu() {
 /* Casos com prova:"Todas" (tema que cai em qualquer prova da UC3) entram em
    TODOS os grupos de prova existentes, em vez de formarem um grupo "Todas"
    isolado — assim quem filtra por P1, por exemplo, não perde esses temas. */
+const faixaNota = n => n >= 8 ? "verde" : n >= 5 ? "amarelo" : "vermelho";
+
 function renderListaAgrupada(tab) {
   const feitos = lerJSONLocal(FEITOS_KEY, {});
   const nErrados = casesIndex.filter(c => feitos[c.arquivo] && !feitos[c.arquivo].acertou).length;
@@ -1103,12 +1105,12 @@ function renderListaAgrupada(tab) {
     <h1 class="stage-title">Casos clínicos disponíveis</h1>
     <p class="stage-hint">Cada caso é independente, com seu próprio orçamento de pontos de investigação.</p>
     ${cobertura}
-    <p class="stage-hint">Você já fez <strong>${casesIndex.filter(c => feitos[c.arquivo]).length} de ${casesIndex.length}</strong> casos. Os dourados podem ser refeitos.</p>
+    <p class="stage-hint">Você já fez <strong>${casesIndex.filter(c => feitos[c.arquivo]).length} de ${casesIndex.length}</strong> casos. Verde: nota 8 ou mais. Amarelo: de 5 a 7,9. Vermelho: abaixo de 5. Todos podem ser refeitos.</p>
     ${nErrados > 0 ? `<div class="actions"><button class="btn ghost" data-so-errados>${soErrados ? "Ver todos os casos" : `Refazer os que errei (${nErrados})`}</button></div>` : ""}
     ${chaves.map(k => `
       <p class="group-title">${k}</p>
       <ul class="case-list">${grupos[k].map(c => `
-        <li><button class="case-card ${feitos[c.arquivo] ? "feito" : ""}" data-caso="${c.arquivo}">
+        <li><button class="case-card ${feitos[c.arquivo] ? "feito " + faixaNota(feitos[c.arquivo].nota) : ""}" data-caso="${c.arquivo}">
           <span class="tema">${c.tema.startsWith("Caso extra") ? "Caso extra · " + c.area : c.tema}</span>
           <span class="meta">Dificuldade: ${c.dificuldade}${feitos[c.arquivo] ? ` · já feito · ${feitos[c.arquivo].acertou ? "acertou" : "revisar"}` : ""}</span>
           ${feitos[c.arquivo] ? `<span class="case-nota" title="Sua nota na última vez">${feitos[c.arquivo].nota.toFixed(1).replace(".", ",")}</span>` : ""}
