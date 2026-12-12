@@ -1039,7 +1039,7 @@ function comoJogarHTML() {
     ${secao("Jogar por casos", `<p>Escolha um caso por prova, tema ou área, e refaça os que errou.</p>
       <p>No <strong>Desafio</strong> são ${DESAFIO_TAMANHO} casos sorteados, e a média é a sua nota. Passa com ${NOTA_MINIMA_APROVACAO}. Com nota entre ${NOTA_MINIMA_PARA_RECUPERACAO} e ${NOTA_MINIMA_APROVACAO} há recuperação: ${RECUPERACAO_TAMANHO} casos difíceis, acertando ao menos ${RECUPERACAO_MINIMO_ACERTOS} diagnósticos.</p>`)}
     ${secao("Ranking", `<p>O <strong>ranking</strong> mostra sua evolução no mapa e nos desafios. Aparecer no ranking entre alunos é uma escolha sua: você entra com um apelido e pode sair quando quiser, em <strong>Sair do ranking e apagar meus dados</strong>.</p>`)}
-    ${secao("Conta", `<p>A conta é opcional. Ela guarda seu lugar no ranking e o seu progresso, para você continuar em outro aparelho. Dá para jogar sem conta, e você pode apagar a sua a qualquer momento, na própria tela da conta.</p>`)}
+    ${secao("Conta", `<p>A conta é opcional e usa o login do Google, sem senha no jogo. Ela guarda seu lugar no ranking e o seu progresso, para você continuar em outro aparelho. Dá para jogar sem conta, e você pode apagar a sua a qualquer momento, na própria tela da conta.</p>`)}
     ${secao("Pesquisa", `<p>A conta e o ranking <strong>não têm nada a ver com a pesquisa</strong>. A participação na pesquisa será pelo ambiente da faculdade, só para quem assinar o TCLE e receber um código de participante. O login daqui não é usado nela, e você pode sair da pesquisa a qualquer momento.</p>`)}
     ${secao("Erro ou sugestão", `<p>Pelo botão no canto da tela você avisa um erro ou sugere uma melhoria, sobre um caso ou sobre o mapa, e pode anexar imagem ou PDF.</p>`)}`;
 }
