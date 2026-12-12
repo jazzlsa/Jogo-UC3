@@ -164,7 +164,13 @@
       "texto": "Urocultura com antibiograma",
       "custo": 8,
       "relevante": true,
-      "resposta": "Mais de 100.000 UFC/mL de bastonetes Gram-negativos que fermentam a lactose em ágar MacConkey. Indol positivo."
+      "resposta": "Mais de 100.000 UFC/mL de bastonetes Gram-negativos que fermentam a lactose em ágar MacConkey. Indol positivo.",
+      "imagem": [
+        {
+          "src": "assets/livre-ecoli-agar.jpg",
+          "legenda": "Cultura em placa. Imagem de exemplo, não é deste paciente. Ajay Kumar Chaurasiya, CC0, Wikimedia Commons."
+        }
+      ]
     },
     {
       "texto": "Teste de gravidez (β-hCG)",

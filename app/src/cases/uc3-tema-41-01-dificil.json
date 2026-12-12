@@ -164,7 +164,13 @@
       "texto": "Urocultura com teste de urease e observação do padrão de crescimento",
       "custo": 14,
       "relevante": true,
-      "resposta": "Teste de urease fortemente positivo, com crescimento em ondas concêntricas (swarming) característico em ágar."
+      "resposta": "Teste de urease fortemente positivo, com crescimento em ondas concêntricas (swarming) característico em ágar.",
+      "imagem": [
+        {
+          "src": "assets/livre-proteus-agar.jpg",
+          "legenda": "Cultura em ágar-sangue. Imagem de exemplo, não é deste paciente. Microrao, CC BY-SA 4.0, Wikimedia Commons."
+        }
+      ]
     },
     {
       "texto": "Tomografia de abdome sem contraste",

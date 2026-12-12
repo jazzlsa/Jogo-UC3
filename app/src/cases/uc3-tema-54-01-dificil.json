@@ -160,7 +160,13 @@
       "texto": "Biópsia (nervo, gordura abdominal ou coração) com coloração de vermelho Congo",
       "custo": 16,
       "relevante": true,
-      "resposta": "Depósitos amiloides com birrefringência verde-maçã sob luz polarizada."
+      "resposta": "Depósitos amiloides com birrefringência verde-maçã sob luz polarizada.",
+      "imagem": [
+        {
+          "src": "assets/livre-amiloide.jpg",
+          "legenda": "Biópsia corada, luz polarizada. Imagem de exemplo, não é deste paciente. Ed Uthman from Houston, TX, USA, CC BY 2.0, Wikimedia Commons."
+        }
+      ]
     },
     {
       "texto": "Genotipagem do gene da transtirretina (TTR)",

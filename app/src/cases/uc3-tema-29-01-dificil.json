@@ -172,7 +172,13 @@
       "texto": "Eletrocardiograma",
       "custo": 10,
       "relevante": true,
-      "resposta": "Alterações de condução."
+      "resposta": "Alterações de condução.",
+      "imagem": [
+        {
+          "src": "assets/livre-ecg-bav.jpg",
+          "legenda": "Eletrocardiograma de 12 derivações. Imagem de exemplo, não é deste paciente. James Heilman, MD, CC BY-SA 3.0, Wikimedia Commons."
+        }
+      ]
     },
     {
       "texto": "Teste rápido para estreptococo do grupo A",

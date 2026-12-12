@@ -170,7 +170,13 @@
       "texto": "Radiografia de tórax",
       "custo": 10,
       "relevante": true,
-      "resposta": "Infiltrado difuso bilateral."
+      "resposta": "Infiltrado difuso bilateral.",
+      "imagem": [
+        {
+          "src": "assets/livre-rx-influenza.jpg",
+          "legenda": "Radiografia de tórax em PA. Imagem de exemplo, não é deste paciente. Mikael Häggström, M.D. Author info - Reusing images- Conflic, CC0, Wikimedia Commons."
+        }
+      ]
     },
     {
       "texto": "Procalcitonina sérica",

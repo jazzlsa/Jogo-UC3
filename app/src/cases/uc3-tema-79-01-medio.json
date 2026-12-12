@@ -182,7 +182,13 @@
       "texto": "Anatomopatológico da biópsia",
       "custo": 16,
       "relevante": true,
-      "resposta": "Adenocarcinoma invasivo surgindo a partir de um adenoma tubuloviloso, com transição visível entre tecido adenomatoso e carcinoma."
+      "resposta": "Adenocarcinoma invasivo surgindo a partir de um adenoma tubuloviloso, com transição visível entre tecido adenomatoso e carcinoma.",
+      "imagem": [
+        {
+          "src": "assets/livre-histo-colon.jpg",
+          "legenda": "Histologia (H&E), pequeno aumento. Imagem de exemplo, não é deste paciente. Netha Hussain, CC BY-SA 3.0, Wikimedia Commons."
+        }
+      ]
     },
     {
       "texto": "Antígeno carcinoembrionário (CEA)",

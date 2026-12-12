@@ -172,7 +172,13 @@
       "texto": "Eletrocardiograma",
       "custo": 10,
       "relevante": true,
-      "resposta": "Arritmia com prolongamento do intervalo QT."
+      "resposta": "Arritmia com prolongamento do intervalo QT.",
+      "imagem": [
+        {
+          "src": "assets/livre-ecg-torsades.jpg",
+          "legenda": "Eletrocardiograma de 12 derivações. Imagem de exemplo, não é deste paciente. Jer5150, CC BY-SA 3.0, Wikimedia Commons."
+        }
+      ]
     },
     {
       "texto": "Glicemia capilar",

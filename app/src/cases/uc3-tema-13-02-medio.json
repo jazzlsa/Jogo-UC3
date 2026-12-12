@@ -142,7 +142,13 @@
       "texto": "Radiografia de bacia e quadril direito",
       "custo": 10,
       "relevante": true,
-      "resposta": "Fratura transtrocantérica de fêmur direito."
+      "resposta": "Fratura transtrocantérica de fêmur direito.",
+      "imagem": [
+        {
+          "src": "assets/livre-rx-femur.jpg",
+          "legenda": "Radiografia do quadril. Imagem de exemplo, não é deste paciente. Rohan R. Memon, Drashtant Patel and Nishant Juva, CC BY 4.0, Wikimedia Commons."
+        }
+      ]
     },
     {
       "texto": "Eletrocardiograma",

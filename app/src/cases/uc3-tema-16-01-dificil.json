@@ -160,7 +160,13 @@
       "texto": "Ressonância magnética de crânio com foco em região selar",
       "custo": 18,
       "relevante": true,
-      "resposta": "Massa selar/supraselar parcialmente calcificada, comprimindo quiasma óptico e hipotálamo."
+      "resposta": "Massa selar/supraselar parcialmente calcificada, comprimindo quiasma óptico e hipotálamo.",
+      "imagem": [
+        {
+          "src": "assets/livre-rm-craniofaringioma.jpg",
+          "legenda": "Ressonância magnética, cortes sagitais e coronais. Imagem de exemplo, não é deste paciente. see above, CC BY 2.0, Wikimedia Commons."
+        }
+      ]
     },
     {
       "texto": "Perfil hormonal hipofisário (GH, prolactina, cortisol basal)",

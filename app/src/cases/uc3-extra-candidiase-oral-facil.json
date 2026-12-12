@@ -160,7 +160,13 @@
       "texto": "Cultura em ágar Sabouraud",
       "custo": 8,
       "relevante": true,
-      "resposta": "Colônias brancas, cremosas e lisas de leveduras, com tubo germinativo positivo."
+      "resposta": "Colônias brancas, cremosas e lisas de leveduras, com tubo germinativo positivo.",
+      "imagem": [
+        {
+          "src": "assets/livre-candida-cultura.jpg",
+          "legenda": "Cultura em ágar Sabouraud. Imagem de exemplo, não é deste paciente. Ajay Kumar Chaurasiya, CC0, Wikimedia Commons."
+        }
+      ]
     },
     {
       "texto": "Glicemia de jejum",

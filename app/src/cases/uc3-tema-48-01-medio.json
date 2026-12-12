@@ -164,7 +164,13 @@
       "texto": "Cultura do material da lesão em ágar Sabouraud",
       "custo": 14,
       "relevante": true,
-      "resposta": "Crescimento de fungo dimórfico com colônias características."
+      "resposta": "Crescimento de fungo dimórfico com colônias características.",
+      "imagem": [
+        {
+          "src": "assets/livre-sporo.jpg",
+          "legenda": "Cultura em ágar Sabouraud. Imagem de exemplo, não é deste paciente. Ajay Kumar Chaurasiya, CC BY-SA 4.0, Wikimedia Commons."
+        }
+      ]
     },
     {
       "texto": "Exame histopatológico da lesão",

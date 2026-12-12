@@ -152,7 +152,13 @@
       "texto": "Biópsia de linfonodo (broncoscópica ou mediastinoscópica)",
       "custo": 18,
       "relevante": true,
-      "resposta": "Granulomas não caseosos, bem organizados, sem necrose central; pesquisa de BAAR e cultura para micobactéria negativas."
+      "resposta": "Granulomas não caseosos, bem organizados, sem necrose central; pesquisa de BAAR e cultura para micobactéria negativas.",
+      "imagem": [
+        {
+          "src": "assets/livre-histo-sarcoide.jpg",
+          "legenda": "Histologia (H&E). Imagem de exemplo, não é deste paciente. Yale Rosen from USA, CC BY-SA 2.0, Wikimedia Commons."
+        }
+      ]
     },
     {
       "texto": "Enzima conversora de angiotensina (ECA) sérica",

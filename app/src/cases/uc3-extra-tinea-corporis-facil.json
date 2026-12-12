@@ -156,7 +156,13 @@
       "texto": "Cultura para fungos em ágar Sabouraud",
       "custo": 8,
       "relevante": true,
-      "resposta": "Colônias brancas e algodonosas, com macroconídios em formato de fuso."
+      "resposta": "Colônias brancas e algodonosas, com macroconídios em formato de fuso.",
+      "imagem": [
+        {
+          "src": "assets/livre-tinea-cultura.jpg",
+          "legenda": "Cultura em ágar Sabouraud. Imagem de exemplo, não é deste paciente. Public domain, Wikimedia Commons."
+        }
+      ]
     },
     {
       "texto": "Exame com lâmpada de Wood",

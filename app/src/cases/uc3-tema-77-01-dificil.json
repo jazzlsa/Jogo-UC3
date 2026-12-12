@@ -178,7 +178,13 @@
       "texto": "Biópsia hepática guiada por imagem",
       "custo": 18,
       "relevante": true,
-      "resposta": "Proliferação de células malignas de aspecto endotelial revestindo espaços vasculares irregulares e dissecando o parênquima hepático."
+      "resposta": "Proliferação de células malignas de aspecto endotelial revestindo espaços vasculares irregulares e dissecando o parênquima hepático.",
+      "imagem": [
+        {
+          "src": "assets/livre-histo-angiossarcoma.jpg",
+          "legenda": "Histologia (H&E). Imagem de exemplo, não é deste paciente. Ed Uthman from Houston, TX, USA, CC BY 2.0, Wikimedia Commons."
+        }
+      ]
     }
   ],
   "condutas": [

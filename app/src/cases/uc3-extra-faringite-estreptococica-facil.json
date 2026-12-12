@@ -164,7 +164,13 @@
       "texto": "Cultura de swab de orofaringe em ágar-sangue",
       "custo": 8,
       "relevante": true,
-      "resposta": "Colônias pequenas com halo de beta-hemólise completa. Gram: cocos Gram-positivos em cadeias. Catalase negativa."
+      "resposta": "Colônias pequenas com halo de beta-hemólise completa. Gram: cocos Gram-positivos em cadeias. Catalase negativa.",
+      "imagem": [
+        {
+          "src": "assets/livre-strep-agar.jpg",
+          "legenda": "Cultura em ágar-sangue. Imagem de exemplo, não é deste paciente. Micronerdbox @ Flickr, CC BY 2.0, Wikimedia Commons."
+        }
+      ]
     },
     {
       "texto": "Hemograma completo",

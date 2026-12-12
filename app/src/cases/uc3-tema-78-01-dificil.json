@@ -164,7 +164,13 @@
       "texto": "Biópsia da massa abdominal com histologia",
       "custo": 16,
       "relevante": true,
-      "resposta": "Infiltrado denso de células linfoides médias uniformes, com macrófagos entremeados devorando restos celulares, formando um padrão descrito como \"céu estrelado\"."
+      "resposta": "Infiltrado denso de células linfoides médias uniformes, com macrófagos entremeados devorando restos celulares, formando um padrão descrito como \"céu estrelado\".",
+      "imagem": [
+        {
+          "src": "assets/livre-histo-burkitt.jpg",
+          "legenda": "Histologia (H&E). Imagem de exemplo, não é deste paciente. Ed Uthman, MD., CC BY 2.0, Wikimedia Commons."
+        }
+      ]
     },
     {
       "texto": "Índice de proliferação Ki-67 na biópsia",

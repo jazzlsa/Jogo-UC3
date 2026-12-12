@@ -158,7 +158,13 @@
       "texto": "Ressonância magnética de órbitas e crânio",
       "custo": 16,
       "relevante": true,
-      "resposta": "Lesões retinianas bilaterais, sem lesão na região pineal."
+      "resposta": "Lesões retinianas bilaterais, sem lesão na região pineal.",
+      "imagem": [
+        {
+          "src": "assets/livre-retinoblastoma.jpg",
+          "legenda": "Ressonância magnética, corte sagital. Imagem de exemplo, não é deste paciente. Aerts et al., CC BY 2.0, Wikimedia Commons."
+        }
+      ]
     },
     {
       "texto": "Teste genético para mutação germinativa no gene RB1",

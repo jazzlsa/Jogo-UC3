@@ -158,7 +158,13 @@
       "texto": "Coloração de Gram do exsudato da lesão",
       "custo": 4,
       "relevante": true,
-      "resposta": "Cocos Gram-positivos agrupados em cachos, com numerosos neutrófilos."
+      "resposta": "Cocos Gram-positivos agrupados em cachos, com numerosos neutrófilos.",
+      "imagem": [
+        {
+          "src": "assets/livre-gram-cocos.jpg",
+          "legenda": "Coloração de Gram. Imagem de exemplo, não é deste paciente. Ajay Kumar Chaurasiya, CC BY-SA 4.0, Wikimedia Commons."
+        }
+      ]
     },
     {
       "texto": "Cultura do exsudato da lesão",

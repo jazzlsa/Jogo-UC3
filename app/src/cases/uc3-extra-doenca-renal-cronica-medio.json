@@ -176,7 +176,13 @@
       "texto": "Eletrocardiograma",
       "custo": 6,
       "relevante": true,
-      "resposta": "Ondas T apiculadas e alargamento do QRS."
+      "resposta": "Ondas T apiculadas e alargamento do QRS.",
+      "imagem": [
+        {
+          "src": "assets/livre-ecg-hipercalemia.jpg",
+          "legenda": "Eletrocardiograma de 12 derivações. Imagem de exemplo, não é deste paciente. Dr. Michael-Joseph F. Agbayani and Dr. Eddieson Gonzales (Ma, CC BY 4.0, Wikimedia Commons."
+        }
+      ]
     },
     {
       "texto": "Tomografia de abdome com contraste iodado",

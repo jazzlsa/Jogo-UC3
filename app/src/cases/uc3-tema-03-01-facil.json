@@ -158,7 +158,13 @@
       "texto": "Biópsia por agulha grossa (Core Biopsy) com histopatologia e imuno-histoquímica",
       "custo": 16,
       "relevante": true,
-      "resposta": "Histopatologia (H&E): Carcinoma ductal invasivo. Imuno-histoquímica: Receptores de Estrogênio e Progesterona positivos; superexpressão da proteína HER2 (3+)."
+      "resposta": "Histopatologia (H&E): Carcinoma ductal invasivo. Imuno-histoquímica: Receptores de Estrogênio e Progesterona positivos; superexpressão da proteína HER2 (3+).",
+      "imagem": [
+        {
+          "src": "assets/livre-histo-ductal.jpg",
+          "legenda": "Histologia (H&E). Imagem de exemplo, não é deste paciente. Mikael Häggström, M.D. Author info - Reusing images- Conflic, CC0, Wikimedia Commons."
+        }
+      ]
     },
     {
       "texto": "Hemograma completo com contagem de plaquetas",
