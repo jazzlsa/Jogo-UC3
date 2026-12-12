@@ -152,7 +152,13 @@
       "texto": "Tomografia de abdome com contraste, fase arterial",
       "custo": 16,
       "relevante": true,
-      "resposta": "Massa renal sólida com realce intenso e precoce ao contraste."
+      "resposta": "Massa renal sólida com realce intenso e precoce ao contraste.",
+      "imagem": [
+        {
+          "src": "assets/livre-tc-rim-tumor.png",
+          "legenda": "Tomografia de abdome com contraste, corte axial. Imagem de exemplo, não é deste paciente. Amalou H et al., CC BY 4.0, Case reports in urology (PubMed Central)."
+        }
+      ]
     },
     {
       "texto": "Doppler de veia renal e veia cava",

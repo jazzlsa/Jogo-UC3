@@ -154,7 +154,13 @@
       "texto": "Ressonância magnética de crânio com difusão (DWI)",
       "custo": 18,
       "relevante": true,
-      "resposta": "Área de restrição à difusão em tronco encefálico/cerebelo."
+      "resposta": "Área de restrição à difusão em tronco encefálico/cerebelo.",
+      "imagem": [
+        {
+          "src": "assets/livre-rm-avc-tronco.png",
+          "legenda": "Ressonância magnética de crânio, diferentes sequências. Imagem de exemplo, não é deste paciente. Jiang J et al., CC BY 4.0, Brain and behavior (PubMed Central)."
+        }
+      ]
     },
     {
       "texto": "Glicemia capilar",

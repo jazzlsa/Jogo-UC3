@@ -158,7 +158,13 @@
       "texto": "Radiografia simples de tórax (PA e perfil)",
       "custo": 8,
       "relevante": true,
-      "resposta": "Lâmina de ar no espaço pleural direito com hipertransparência periférica, ausência de trama vascular e colapso parcial do pulmão direito."
+      "resposta": "Lâmina de ar no espaço pleural direito com hipertransparência periférica, ausência de trama vascular e colapso parcial do pulmão direito.",
+      "imagem": [
+        {
+          "src": "assets/livre-pneumotorax-dir.png",
+          "legenda": "Radiografia de tórax em PA. Imagem de exemplo, não é deste paciente. Al Mosa AFH et al., CC BY 4.0, Case reports in radiology (PubMed Central)."
+        }
+      ]
     },
     {
       "texto": "Tomografia computadorizada de tórax",
