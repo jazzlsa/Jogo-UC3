@@ -351,6 +351,54 @@ async function carregarLeitos() {
   atualizarPainel();
 }
 
+// Onde estão os pacientes que faltam, pra ninguém rodar à toa.
+function pacientesPorZona() {
+  const zonas = { pinheiros: {}, butanta: {}, huRua: {} };
+  casosPendentes().forEach(c => {
+    const l = LUGARES[localDoCaso(c)], z = PREDIOS.find(p => p.porta === l.porta).zona;
+    zonas[z][l.sigla] = (zonas[z][l.sigla] || 0) + 1;
+  });
+  return zonas;
+}
+const totalNaZona = z => Object.values(pacientesPorZona()[z]).reduce((a, b) => a + b, 0);
+const ONDE_EMBARCAR = {
+  pinheiros: () => "do outro lado da Av. Dr. Arnaldo",
+  huRua: () => "na porta do HU",
+  butanta: destino => destino === "huRua" ? "na porta do ICB II" : "do outro lado da rua do ICB II",
+};
+
+function avisoPacientes() {
+  if (!LUGARES[lugar].zona) return "";
+  const zonas = pacientesPorZona();
+  const lista = z => Object.entries(zonas[z]).map(([sigla, n]) => `${sigla} (${n})`).join(", ");
+  const outras = Object.keys(zonas).filter(z => z !== lugar && lista(z));
+  const partes = outras.map(z => `<strong>${NOME_DESTINO[z]}</strong>: ${lista(z)}`);
+  if (lista(lugar)) {
+    return `<p class="stage-hint">📍 Pacientes esperando <strong>aqui</strong>: ${lista(lugar)}.${partes.length ? " Depois: " + partes.join(" · ") + "." : ""}</p>`;
+  }
+  if (!outras.length) return "";
+  return `<p class="stage-hint">✅ <strong>Aqui já está tudo atendido.</strong> Ainda há pacientes em ` +
+    outras.map(z => `<strong>${NOME_DESTINO[z]}</strong>: ${lista(z)} (701U-10 ${ONDE_EMBARCAR[lugar](z)})`).join("; ") + ".</p>";
+}
+
+// Sem ninguém por perto: seta amarela na placa do ônibus que leva a um paciente.
+function marcarPontoCerto(g) {
+  if (totalNaZona(lugar) || onibus || viagem) return;
+  EMBARQUE[lugar].forEach(p => {
+    const destinos = p.para.filter(totalNaZona);
+    if (!destinos.length) return;
+    const cx = (p.x + .5) * TILE, y = p.y * TILE - 30;
+    const rotulo = destinos.map(d => `${NOME_DESTINO[d]} (${totalNaZona(d)})`).join(" · ");
+    g.font = "bold 12px sans-serif"; g.textAlign = "center";
+    const l = g.measureText(rotulo).width + 14;
+    const x = Math.min(Math.max(cx, TILE + l / 2), 16 * TILE - l / 2);
+    caixa(g, x - l / 2, y - 26, l, 20, 5, "#ffd84d");
+    g.fillStyle = "#3a2d00"; g.fillText(rotulo, x, y - 12);
+    g.fillStyle = "#ffd84d"; g.beginPath(); g.moveTo(cx - 9, y - 5); g.lineTo(cx + 9, y - 5); g.lineTo(cx, y + 8); g.fill();
+    g.strokeStyle = "#8a6d00"; g.lineWidth = 1.5; g.stroke();
+  });
+}
+
 function renderMapa() {
   const m = mapaAtual();
   return `
@@ -363,6 +411,7 @@ function renderMapa() {
         <div class="actions menu-topo"><button class="btn ghost" data-voltar-home>← Sair do mapa</button> <button class="btn ghost" data-voz>${vozLigada() ? "🔊 Voz ligada" : "🔇 Voz desligada"}</button></div>
         <p class="stage-hint"><strong>${avisoFase()}</strong></p>
         <p class="stage-hint">${LUGARES[lugar].zona ? "Ande com as setas ou WASD, ou toque no mapa. Entre pela porta. Pra pegar o 701U-10, vá até a placa do ponto e espere. " + ({ pinheiros: "O da Cidade Universitária fica do outro lado da avenida.", butanta: "Na porta do ICB II ele vai pro HU; do outro lado da rua, pras Clínicas.", huRua: "Na porta do HU ele vai pro ICB II ou pras Clínicas." }[lugar]) : "Chegue ao lado de um caso pra atender. Pra sair, use a porta."}</p>
+        ${avisoPacientes()}
         <canvas data-mapa width="${m[0].length * TILE * NITIDEZ}" height="${m.length * TILE * NITIDEZ}" style="width:100%;height:auto;border-radius:8px;touch-action:manipulation;cursor:pointer"></canvas>
         ${LUGARES[lugar].zona ? '<div class="actions"><button class="btn primary" data-onibus hidden>⏩ Pular</button></div>' : ""}
         <div data-painel aria-live="polite" style="position:fixed;left:8px;right:8px;margin:0 auto;max-width:520px;max-height:55vh;overflow:auto;z-index:20;border-radius:12px;box-shadow:0 8px 30px rgba(0,0,0,.3);background:var(--surface,#fff)" hidden></div>
@@ -567,6 +616,7 @@ function desenharMapa() {
       bola(g, "#fff", bx, by, 13); bola(g, "#c8453b", bx, by, 11);
       g.fillStyle = "#fff"; g.font = "bold 14px sans-serif"; g.textAlign = "center"; g.fillText(n, bx, by + 5);
     });
+    marcarPontoCerto(g);
     texto(LUGARES[lugar].nome.toUpperCase(), 8.5, .7, "#fff");
     // Nome do rio em pé, pra caber dentro da água.
     if (RIO[lugar].length) {
@@ -1339,7 +1389,7 @@ function escolherDestino(stop) {
   if (!painel) return;
   painel.dataset.chave = "onibus";
   painel.innerHTML = '<div class="intro-panel"><p class="intro-panel-title">701U-10 · pra onde você vai?</p><div class="actions">' +
-    stop.para.map(d => `<button class="btn primary" data-descer="${d}">${NOME_DESTINO[d]}</button>`).join(" ") + "</div></div>";
+    stop.para.map(d => `<button class="btn primary" data-descer="${d}">${NOME_DESTINO[d]}${totalNaZona(d) ? " · " + totalNaZona(d) + (totalNaZona(d) > 1 ? " pacientes" : " paciente") : ""}</button>`).join(" ") + "</div></div>";
   painel.hidden = false;
   painel.style.top = "auto"; painel.style.bottom = "8px";
   painel.querySelectorAll("[data-descer]").forEach(b => b.addEventListener("click", () => chamarOnibus(b.dataset.descer)));
