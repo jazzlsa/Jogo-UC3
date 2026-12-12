@@ -1391,7 +1391,8 @@ function renderResultado() {
     // da 2ª em diante o jogador já viu as respostas.
     const anterior = feitos[state.arquivo];
     const tentativa = anterior ? (anterior.tentativas || 1) + 1 : 1;
-    feitos[state.arquivo] = { acertou: diagCerto && !!condutaCerta, nota: +notaDoTotal(total).toFixed(1), tentativas: tentativa };
+    feitos[state.arquivo] = { acertou: diagCerto && !!condutaCerta, nota: +notaDoTotal(total).toFixed(1), tentativas: tentativa, segundos: Math.round((Date.now() - state.inicio) / 1000), quando: Date.now() };
+    state.segundos = feitos[state.arquivo].segundos;
     gravarJSONLocal(FEITOS_KEY, feitos);
     state.registrado = true;
     desligarRelogios(chaveAndamento(state.arquivo, state.modoAvaliacao));
@@ -1428,6 +1429,7 @@ function renderResultado() {
     <p class="stage-kicker">Resultado</p>
     <h1 class="stage-title">${diagCerto ? "Diagnóstico correto" : "Não foi dessa vez"}</h1>
     ${state.tempoEsgotado ? `<p class="stage-hint"><strong>O tempo de consulta acabou.</strong> A nota considera o que você fez até ali.</p>` : ""}
+    <p class="stage-hint">Você levou <strong>${Math.floor(state.segundos / 60)} min ${state.segundos % 60} s</strong> neste caso.</p>
     <p class="stage-hint">O diagnóstico era <strong>${caso.hipoteses[diagCorretoIdx].texto}</strong>.</p>
     <p style="font-family:'IBM Plex Sans',sans-serif;font-size:14.5px;color:var(--ink-muted)">${caso.explicacao}</p>
     ${caso.materia_relacionada ? `<div class="materia-panel"><p class="materia-panel-title">Relação com a matéria</p><p>${caso.materia_relacionada}</p></div>` : ""}
