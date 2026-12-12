@@ -644,8 +644,8 @@ function renderHome() {
         </div>
       </div>
       <div class="home-modos">
-        ${modo("data-ir-mapa", "laranja", "mapa", "Jogar no mapa", "Das Clínicas à Cidade Universitária, fase a fase.", `${totalFases()} fases`)}
-        ${modo("data-ir-jogar", "azul", "casos", "Jogar por casos", "Por prova, área médica ou desafio sorteado.", `${casesIndex.length} casos`)}
+        ${modo("data-ir-mapa", "laranja", "mapa", "Jogar no mapa", "Vista o jaleco e vá atender no HC, no ICB e no HU.", `${totalFases()} fases`)}
+        ${modo("data-ir-jogar", "azul", "casos", "Jogar por casos", "Prova chegando? Escolha o tema e treine.", `${casesIndex.length} casos`)}
       </div>
       <nav class="home-nav">
         <button class="amarelo" data-ir-como>Como jogar</button>
