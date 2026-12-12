@@ -264,33 +264,43 @@ footer.note { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--b
 .campanha-vitoria .bubble::after { display: none; }
 
 /* ---------------- Tela inicial (home) ---------------- */
-.home-scene {
-  padding: 48px 32px 40px; text-align: center;
-  border-radius: 12px; border: 1px solid var(--border-strong);
-  background:
-    radial-gradient(ellipse 70% 60% at 50% -10%, var(--accent-soft), transparent 65%),
-    var(--surface);
-  box-shadow: 0 10px 30px rgba(10, 20, 18, 0.10);
-}
-.home-icons { font-size: 26px; letter-spacing: 8px; margin-bottom: 18px; opacity: .85; }
-.home-title {
-  font-family: "IBM Plex Sans", sans-serif; font-weight: 700; letter-spacing: -.02em;
-  font-size: 34px; line-height: 1.1; margin: 0 0 12px; color: var(--ink);
-}
-.home-title span { color: var(--accent-ink); }
-.home-subtitle {
-  font-family: "IBM Plex Sans", sans-serif; font-size: 14.5px; color: var(--ink-muted);
-  max-width: 46ch; margin: 0 auto 20px;
-}
-.home-burns { width: 160px; height: 160px; object-fit: contain; margin: 0 auto 20px; display: block; filter: drop-shadow(0 10px 16px rgba(10,20,18,.22)); }
-.home-escolha { font-weight: 600; margin: 0 0 10px; }
-.home-modos { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-bottom: 18px; }
-.home-modo { flex: 1 1 220px; max-width: 300px; display: flex; flex-direction: column; gap: 6px; padding: 16px; border-radius: 10px; border: 2px solid var(--accent); background: var(--accent); color: var(--surface); font: inherit; cursor: pointer; }
-.home-modo:hover { background: var(--accent-ink); border-color: var(--accent-ink); }
-.home-modo strong { font-size: 18px; }
-.home-modo span { font-size: 13.5px; line-height: 1.4; }
-.home-actions { justify-content: center; flex-wrap: wrap; }
-.home-scene .intro-panel { text-align: left; margin-top: 26px; }
+.home-scene { padding: 52px 36px 34px; text-align: center; border-radius: 14px; border-top: 4px solid var(--accent); background: var(--surface); }
+.home-selo { font: 600 11.5px "IBM Plex Sans", sans-serif; letter-spacing: .18em; text-transform: uppercase; color: var(--accent-ink); margin: 0 0 14px; }
+.home-title { font: 500 46px/1.1 "IBM Plex Serif", Georgia, serif; letter-spacing: -.02em; margin: 0 0 12px; color: var(--ink); }
+.home-subtitle { font: 400 15.5px/1.55 "IBM Plex Sans", sans-serif; color: var(--ink-muted); max-width: 40ch; margin: 0 auto 34px; }
+.home-modos { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; text-align: left; }
+.home-modo { display: flex; flex-direction: column; gap: 8px; padding: 22px; border-radius: 12px; border: 1px solid var(--border-strong); background: var(--surface); color: var(--ink); font-family: "IBM Plex Sans", sans-serif; text-align: left; transition: border-color .15s, box-shadow .15s, transform .15s; }
+.home-modo:hover { border-color: var(--accent); box-shadow: 0 12px 26px rgba(10, 20, 18, .10); transform: translateY(-2px); }
+.home-modo-icone { width: 42px; height: 42px; border-radius: 10px; background: var(--accent-soft); display: flex; align-items: center; justify-content: center; margin-bottom: 6px; }
+.home-modo svg { width: 22px; height: 22px; fill: none; stroke: var(--accent-ink); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.home-modo strong { font-size: 18px; font-weight: 600; }
+.home-modo-texto { font-size: 13.5px; line-height: 1.5; color: var(--ink-muted); flex: 1; }
+.home-modo-rodape { display: flex; justify-content: space-between; align-items: center; margin-top: 10px; padding-top: 12px; border-top: 1px solid var(--border); font-size: 12.5px; font-weight: 600; color: var(--accent-ink); }
+.home-modo-rodape i { font-style: normal; font-size: 17px; }
+.home-nav { display: flex; justify-content: center; flex-wrap: wrap; gap: 4px 30px; margin: 30px 0 28px; }
+.home-nav button { background: none; border: 0; border-bottom: 1px solid transparent; padding: 4px 0; font: 600 14px "IBM Plex Sans", sans-serif; color: var(--ink-muted); }
+.home-nav button:hover { color: var(--accent-ink); border-bottom-color: var(--accent); }
+.home-guia { display: flex; align-items: center; justify-content: center; gap: 12px; padding-top: 22px; border-top: 1px solid var(--border); }
+.home-guia img { width: 46px; height: 46px; object-fit: contain; }
+.home-guia p { margin: 0; font: 400 13px "IBM Plex Sans", sans-serif; color: var(--ink-muted); }
+@media (max-width: 560px) { .home-scene { padding: 36px 18px 26px; } .home-title { font-size: 36px; } }
+
+/* ---------------- Como jogar e cartões ---------------- */
+.como-secao { padding: 22px 0; border-top: 1px solid var(--border); font: 400 14.5px/1.6 "IBM Plex Sans", sans-serif; color: var(--ink-muted); }
+.como-secao h2 { font: 500 20px "IBM Plex Serif", Georgia, serif; color: var(--ink); margin: 0 0 12px; }
+.como-secao strong { color: var(--ink); }
+.como-etapas { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 8px; list-style: none; padding: 0; margin: 0 0 14px; counter-reset: etapa; }
+.como-etapas li { counter-increment: etapa; display: flex; align-items: center; gap: 10px; border: 1px solid var(--border); border-radius: 8px; padding: 9px 12px; color: var(--ink); }
+.como-etapas li::before { content: counter(etapa); font: 600 12px "IBM Plex Mono", monospace; color: var(--accent-ink); }
+.cartao { border: 1px solid var(--border); border-radius: 12px; padding: 22px; margin-bottom: 18px; }
+.cartao h2 { font: 500 22px "IBM Plex Serif", Georgia, serif; margin: 0 0 12px; }
+.progresso { height: 6px; border-radius: 99px; background: var(--surface-2); border: 1px solid var(--border); overflow: hidden; margin-bottom: 16px; }
+.progresso i { display: block; height: 100%; background: var(--accent); }
+.numeros { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 16px; }
+.numeros div { background: var(--surface-2); border-radius: 8px; padding: 12px; font-family: "IBM Plex Sans", sans-serif; }
+.numeros strong { display: block; font-size: 22px; font-weight: 600; }
+.numeros span { font-size: 12px; color: var(--ink-muted); }
+.vazio { font: 400 13.5px "IBM Plex Sans", sans-serif; color: var(--ink-muted); background: var(--surface-2); border-radius: 8px; padding: 14px; margin: 0; }
 
 /* ---------------- Ranking ---------------- */
 .ranking-list { list-style: none; margin: 0 0 20px; padding: 0; display: flex; flex-direction: column; gap: 8px; }

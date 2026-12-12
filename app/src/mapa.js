@@ -337,7 +337,7 @@ function casosPendentes() {
 
 function tituloCarreira() {
   const c = lerCampanha();
-  if (!c.atual.length) return "jogo zerado 🏆";
+  if (!c.atual.length) return "jogo zerado";
   return `P${provaAtual(c.vencidos)} · Fase ${c.fase}/${totalFases()} · ${Object.keys(c.notas).length}/${c.atual.length} atendidos`;
 }
 
@@ -383,10 +383,10 @@ function avisoPacientes() {
   const outras = Object.keys(zonas).filter(z => z !== lugar && lista(z));
   const partes = outras.map(z => `<strong>${NOME_DESTINO[z]}</strong>: ${lista(z)}`);
   if (lista(lugar)) {
-    return `<p class="stage-hint">📍 Pacientes esperando <strong>aqui</strong>: ${lista(lugar)}.${partes.length ? " Depois: " + partes.join(" · ") + "." : ""}</p>`;
+    return `<p class="stage-hint">Pacientes esperando <strong>aqui</strong>: ${lista(lugar)}.${partes.length ? " Depois: " + partes.join(" · ") + "." : ""}</p>`;
   }
   if (!outras.length) return "";
-  return `<p class="stage-hint">✅ <strong>Aqui já está tudo atendido.</strong> Ainda há pacientes em ` +
+  return `<p class="stage-hint"><strong>Aqui já está tudo atendido.</strong> Ainda há pacientes em ` +
     outras.map(z => `<strong>${NOME_DESTINO[z]}</strong>: ${lista(z)} (701U-10 ${ONDE_EMBARCAR[lugar](z)})`).join("; ") + ".</p>";
 }
 
@@ -413,16 +413,15 @@ function renderMapa() {
   return `
     <div class="game-window">
       <div class="window-bar">
-        <span class="window-dots"><i></i><i></i><i></i></span>
-        <span class="window-title">🗺️ ${LUGARES[lugar].nome} · ${tituloCarreira()}</span>
+        <span class="window-title">${LUGARES[lugar].nome} · ${tituloCarreira()}</span>
       </div>
       <div class="scene">
-        <div class="actions menu-topo"><button class="btn ghost" data-voltar-home>← Sair do mapa</button> <button class="btn ghost" data-voz>${vozLigada() ? "🔊 Voz ligada" : "🔇 Voz desligada"}</button></div>
+        <div class="actions menu-topo"><button class="btn ghost" data-voltar-home>← Sair do mapa</button> <button class="btn ghost" data-voz>${vozLigada() ? "Voz ligada" : "Voz desligada"}</button></div>
         <p class="stage-hint"><strong>${avisoFase()}</strong></p>
         <p class="stage-hint">${LUGARES[lugar].zona ? "Ande com as setas ou WASD, ou toque no mapa. Entre pela porta. Pra pegar o 701U-10, vá até a placa do ponto e espere. " + ({ pinheiros: "O da Cidade Universitária fica do outro lado da avenida.", butanta: "Na porta do ICB II ele vai pro HU; do outro lado da rua, pras Clínicas.", huRua: "Na porta do HU ele vai pro ICB II ou pras Clínicas." }[lugar]) : "Chegue ao lado de um caso pra atender. Pra sair, use a porta."}</p>
         ${avisoPacientes()}
         <canvas data-mapa width="${m[0].length * TILE * NITIDEZ}" height="${m.length * TILE * NITIDEZ}" style="width:100%;height:auto;border-radius:8px;touch-action:manipulation;cursor:pointer"></canvas>
-        ${LUGARES[lugar].zona ? '<div class="actions"><button class="btn primary" data-onibus hidden>⏩ Pular</button></div>' : ""}
+        ${LUGARES[lugar].zona ? '<div class="actions"><button class="btn primary" data-onibus hidden>Pular viagem</button></div>' : ""}
         <div data-painel aria-live="polite" style="position:fixed;left:8px;right:8px;margin:0 auto;max-width:520px;max-height:55vh;overflow:auto;z-index:20;border-radius:12px;box-shadow:0 8px 30px rgba(0,0,0,.3);background:var(--surface,#fff)" hidden></div>
       </div>
     </div>`;
@@ -436,7 +435,7 @@ function wireMapa() {
   voz.addEventListener("click", () => {
     gravarJSONLocal(VOZ_KEY, !vozLigada());
     calar();
-    voz.textContent = vozLigada() ? "🔊 Voz ligada" : "🔇 Voz desligada";
+    voz.textContent = vozLigada() ? "Voz ligada" : "Voz desligada";
   });
   document.querySelector("[data-mapa]").addEventListener("click", e => {
     const r = e.target.getBoundingClientRect();

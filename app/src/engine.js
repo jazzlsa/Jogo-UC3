@@ -451,7 +451,7 @@ function dicasControlHTML(stage) {
   if (stage === "intro" || stage === "resultado") return "";
   const dicas = state.caso.burns.dicas || [];
   if (dicas.length === 0) return "";
-  const label = state.dicasReveladas === 0 ? "💡 Pedir dica ao Burns" : `💡 Ver dica (${state.dicasReveladas}/${dicas.length})`;
+  const label = state.dicasReveladas === 0 ? "Pedir dica ao Burns" : `Ver dica (${state.dicasReveladas}/${dicas.length})`;
   return `<button class="hint-btn" data-dica>${label}</button>`;
 }
 
@@ -514,15 +514,29 @@ function desenhar() {
     return;
   }
 
+  if (state.screen === "como") {
+    ultimaEtapaRolada = null;
+    app.innerHTML = `
+      <div class="game-window">
+        <div class="window-bar"><span class="window-title">Grand Round · Como jogar</span></div>
+        <div class="scene">
+          <div class="actions menu-topo"><button class="btn ghost" data-voltar-home>← Voltar</button></div>
+          ${comoJogarHTML()}
+        </div>
+      </div>`;
+    app.querySelector("[data-voltar-home]").addEventListener("click", voltarHome);
+    window.scrollTo({ top: 0, behavior: "instant" });
+    return;
+  }
+
   if (state.screen === "ranking") {
     ultimaEtapaRolada = null;
     app.innerHTML = `
       <div class="game-window">
         <div class="window-bar">
-          <span class="window-dots"><i></i><i></i><i></i></span>
-          <span class="window-title">🏆 Ranking · Grand Round UC3</span>
+          <span class="window-title">Grand Round · Ranking</span>
         </div>
-        <div class="scene">${renderRanking()}</div>
+        <div class="scene"><div class="actions menu-topo"><button class="btn ghost" data-voltar-home>← Voltar</button></div>${renderRanking()}</div>
       </div>`;
     wireRanking();
     window.scrollTo({ top: 0, behavior: "instant" });
@@ -534,8 +548,7 @@ function desenhar() {
     app.innerHTML = `
       <div class="game-window">
         <div class="window-bar">
-          <span class="window-dots"><i></i><i></i><i></i></span>
-          <span class="window-title">🔬 Pesquisa · Grand Round UC3</span>
+          <span class="window-title">Grand Round · Pesquisa</span>
         </div>
         <div class="scene">${renderPesquisa()}</div>
       </div>`;
@@ -557,8 +570,7 @@ function desenhar() {
     app.innerHTML = `
       <div class="game-window">
         <div class="window-bar">
-          <span class="window-dots"><i></i><i></i><i></i></span>
-          <span class="window-title">🩺 Grand Round UC3</span>
+          <span class="window-title">Grand Round</span>
         </div>
         <div class="scene">
           <div class="actions menu-topo"><button class="btn ghost" data-voltar-home>← Voltar</button></div>
@@ -575,9 +587,8 @@ function desenhar() {
   app.innerHTML = `
     <div class="game-window">
       <div class="window-bar">
-        <span class="window-dots"><i></i><i></i><i></i></span>
-        <span class="window-title">🩺 Grand Round UC3${stage === "resultado" ? " · " + state.caso.tema : ""}</span>
-        ${typeof falar === "function" ? `<button class="hint-btn" data-som style="margin:0 0 0 auto;flex:none">${vozLigada() ? "🔊 Som" : "🔇 Mudo"}</button>` : ""}
+        <span class="window-title">Grand Round${stage === "resultado" ? " · " + state.caso.tema : ""}</span>
+        ${typeof falar === "function" ? `<button class="hint-btn" data-som style="margin:0 0 0 auto;flex:none">${vozLigada() ? "Som ligado" : "Som desligado"}</button>` : ""}
       </div>
       ${hudHTML(stage)}
       <div class="scene">
@@ -592,7 +603,7 @@ function desenhar() {
   if (som) som.addEventListener("click", () => {
     gravarJSONLocal(VOZ_KEY, !vozLigada());
     calar();
-    som.textContent = vozLigada() ? "🔊 Som" : "🔇 Mudo";
+    som.textContent = vozLigada() ? "Som ligado" : "Som desligado";
   });
   narrar(stage, dicaPop);
   // Só rola pro topo quando a etapa realmente muda (ex.: "Ir pro exame
@@ -606,31 +617,39 @@ function desenhar() {
 }
 
 /* ---------------- Tela inicial ---------------- */
+// Ícones de traço, no lugar de emojis.
+const ICONES = {
+  mapa: '<path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2Z"/><path d="M9 4v14M15 6v14"/>',
+  casos: '<rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M9 10h6M9 14h6M9 18h3"/>',
+};
+const icone = nome => `<svg viewBox="0 0 24 24" aria-hidden="true">${ICONES[nome]}</svg>`;
+
 function renderHome() {
+  const modo = (attr, ic, titulo, texto, rodape) => `
+    <button class="home-modo" ${attr}>
+      <span class="home-modo-icone">${icone(ic)}</span>
+      <strong>${titulo}</strong>
+      <span class="home-modo-texto">${texto}</span>
+      <span class="home-modo-rodape">${rodape}<i>→</i></span>
+    </button>`;
   return `
     <div class="home-scene">
-      <div class="home-icons">🩺 🧬 🫀 🧠 💊 🦴 🔬</div>
-      <h1 class="home-title">GRAND ROUND<br><span>UC3</span></h1>
-      <p class="home-subtitle">Raciocínio clínico e diagnóstico, pra quem estuda, já estudou, ou simplesmente ama Medicina.</p>
-      <img class="home-burns" src="assets/burns.png" alt="Burns, o professor-guia">
-      <p class="home-escolha">Escolha como jogar</p>
+      <p class="home-selo">UC3 · Raciocínio clínico</p>
+      <h1 class="home-title">Grand Round</h1>
+      <p class="home-subtitle">Atenda o paciente, investigue o que importa e feche o diagnóstico.</p>
       <div class="home-modos">
-        <button class="home-modo" data-ir-mapa>
-          <strong>🗺️ Jogar no mapa</strong>
-          <span>Ande pelas Clínicas e pela Cidade Universitária e vença as ${totalFases()} fases até zerar.</span>
-        </button>
-        <button class="home-modo" data-ir-jogar>
-          <strong>📋 Jogar por casos</strong>
-          <span>Escolha os casos por prova ou área, ou faça um desafio sorteado.</span>
-        </button>
+        ${modo("data-ir-mapa", "mapa", "Jogar no mapa", "Percorra as Clínicas e a Cidade Universitária atendendo os pacientes, fase a fase.", `${totalFases()} fases`)}
+        ${modo("data-ir-jogar", "casos", "Jogar por casos", "Escolha por prova ou área médica, ou faça um desafio sorteado.", `${casesIndex.length} casos`)}
       </div>
-      <div class="actions home-actions">
-        <button class="btn ghost" data-toggle-como-jogar>${state.mostrarComoJogar ? "Fechar" : "Como jogar"}</button>
-        <button class="btn ghost" data-ir-ranking>🏆 Ranking</button>
-        <button class="btn ghost" data-ir-pesquisa>🔬 Pesquisa${codigoPesquisa() ? ` · ${codigoPesquisa()}` : ""}</button>
+      <nav class="home-nav">
+        <button data-ir-como>Como jogar</button>
+        <button data-ir-ranking>Ranking</button>
+        <button data-ir-pesquisa>Pesquisa${codigoPesquisa() ? ` · ${codigoPesquisa()}` : ""}</button>
+      </nav>
+      <div class="home-guia">
+        <img src="assets/burns.png" alt="Professor Burns">
+        <p>O professor Burns acompanha você nos casos.</p>
       </div>
-      ${state.mostrarComoJogar ? comoJogarHTML() : ""}
-      <footer class="note">Jogo Clínico UC3 · Desenvolvido por Jéssica 113</footer>
     </div>`;
 }
 
@@ -641,8 +660,8 @@ function wireHome() {
   if (mapa) mapa.addEventListener("click", () => { state = { screen: "mapa" }; render(); });
   const ranking = document.querySelector("[data-ir-ranking]");
   if (ranking) ranking.addEventListener("click", () => { state.screen = "ranking"; render(); });
-  const comoJogar = document.querySelector("[data-toggle-como-jogar]");
-  if (comoJogar) comoJogar.addEventListener("click", () => { state.mostrarComoJogar = !state.mostrarComoJogar; render(); });
+  const comoJogar = document.querySelector("[data-ir-como]");
+  if (comoJogar) comoJogar.addEventListener("click", () => { state = { screen: "como" }; render(); });
   const pesquisa = document.querySelector("[data-ir-pesquisa]");
   if (pesquisa) pesquisa.addEventListener("click", () => { state = { screen: "pesquisa" }; render(); });
 }
@@ -804,7 +823,7 @@ function placarHTML() {
   const lista = !placarCache ? `<p class="stage-hint">Carregando o ranking…</p>`
     : placarCache.erro ? `<p class="stage-hint">Não consegui carregar o ranking agora (sem conexão?).</p>`
     : !placarCache.top.length ? `<p class="stage-hint">Ninguém entrou ainda. Seja a primeira pessoa!</p>`
-    : `<ol class="ranking-list">${placarCache.top.map((r, i) => `<li class="ranking-item${eu && r.apelido.toLowerCase() === eu.apelido.toLowerCase() ? " ranking-eu" : ""}"><span class="ranking-pos">#${i + 1}</span><span class="ranking-pontos">${r.vencidos}</span><span class="ranking-meta">${escaparHTML(r.apelido)} · casos vencidos (nota 5 ou mais) de ${r.casos} · média ${r.media.toFixed(1)}</span></li>`).join("")}</ol>`;
+    : `<ol class="ranking-list">${placarCache.top.map((r, i) => `<li class="ranking-item${eu && r.apelido.toLowerCase() === eu.apelido.toLowerCase() ? " ranking-eu" : ""}"><span class="ranking-pos">${i + 1}º</span><span class="ranking-pontos">${r.vencidos}</span><span class="ranking-meta">${escaparHTML(r.apelido)} · casos vencidos (nota 5 ou mais) de ${r.casos} · média ${r.media.toFixed(1)}</span></li>`).join("")}</ol>`;
   const entrada = eu ? `
       <p class="stage-hint">Você está no ranking como <strong>${escaparHTML(eu.apelido)}</strong>. Os casos que você concluir a partir de agora entram na sua pontuação.</p>
       <div class="actions"><button class="btn ghost" data-placar-sair>Sair do ranking e apagar meus dados</button></div>` : `
@@ -815,7 +834,7 @@ function placarHTML() {
         <label class="placar-aviso"><input type="checkbox" data-placar-aceite> Entendi que meu apelido e minha pontuação ficarão visíveis para todos.</label>
         <div class="actions"><button class="btn primary" data-placar-entrar>Entrar no ranking</button></div>
       </div>`;
-  return `<p class="stage-kicker">Entre os alunos</p><h1 class="stage-title">Ranking geral</h1>${msg}${lista}${entrada}`;
+  return `<p class="stage-kicker">Entre os alunos</p><h2>Ranking geral</h2>${msg}${lista}${entrada}`;
 }
 
 function escaparHTML(s) {
@@ -843,43 +862,48 @@ function wirePlacar() {
 }
 
 /* ---------------- Ranking ---------------- */
+function numeros(itens) {
+  return `<div class="numeros">${itens.map(([valor, rotulo]) => `<div><strong>${valor}</strong><span>${rotulo}</span></div>`).join("")}</div>`;
+}
+
 function jornadaHTML() {
   const c = lerCampanha();
   const h = c.historico;
-  const melhor = h.length ? Math.max(...h.map(r => r.media)) : 0;
-  const geral = h.length ? h.reduce((t, r) => t + r.media, 0) / h.length : 0;
+  const melhor = h.length ? Math.max(...h.map(r => r.media)).toFixed(1) : "–";
+  const geral = h.length ? (h.reduce((t, r) => t + r.media, 0) / h.length).toFixed(1) : "–";
   return `
-    <p class="stage-kicker">Sua jornada no mapa</p>
-    <h1 class="stage-title">${c.atual.length ? `Fase ${c.fase} de ${totalFases()} · P${provaAtual(c.vencidos)}` : "Jogo zerado 🏆"}</h1>
-    <p class="stage-hint">${c.vencidos.length} de ${casesIndex.length} casos vencidos.${h.length ? ` Sua média geral: ${geral.toFixed(1)}. Melhor fase: ${melhor.toFixed(1)}.` : " Nenhuma fase concluída ainda."}</p>
-    ${h.length ? `<ol class="ranking-list">${h.slice().reverse().slice(0, 20).map((r, i, l) => {
-      const antes = l[i + 1];
-      const dif = antes ? r.media - antes.media : 0;
-      return `<li class="ranking-item"><span class="ranking-pos">Fase ${r.fase}</span><span class="ranking-pontos ${r.passou ? "" : "reprovado"}">${r.media.toFixed(1)}</span><span class="ranking-meta">${dif > 0 ? "▲ " + dif.toFixed(1) : dif < 0 ? "▼ " + (-dif).toFixed(1) : "="} · ${new Date(r.data).toLocaleDateString("pt-BR")}</span></li>`;
-    }).join("")}</ol>` : ""}
-    ${c.atual.length ? "" : `<div class="actions"><button class="btn primary" data-recomecar>Recomeçar o mapa</button></div>`}`;
+    <section class="cartao">
+      <p class="stage-kicker">Sua jornada no mapa</p>
+      <h2>${c.atual.length ? `Fase ${c.fase} de ${totalFases()} · P${provaAtual(c.vencidos)}` : "Jogo zerado"}</h2>
+      <div class="progresso"><i style="width:${(100 * c.vencidos.length / casesIndex.length).toFixed(1)}%"></i></div>
+      ${numeros([[`${c.vencidos.length}/${casesIndex.length}`, "casos vencidos"], [geral, "média geral"], [melhor, "melhor fase"]])}
+      ${h.length ? `<ol class="ranking-list">${h.slice().reverse().slice(0, 10).map((r, i, l) => {
+        const antes = l[i + 1];
+        const dif = antes ? r.media - antes.media : 0;
+        return `<li class="ranking-item"><span class="ranking-pos">Fase ${r.fase}</span><span class="ranking-pontos ${r.passou ? "" : "reprovado"}">${r.media.toFixed(1)}</span><span class="ranking-meta">${dif > 0 ? "▲ " + dif.toFixed(1) + " · " : dif < 0 ? "▼ " + (-dif).toFixed(1) + " · " : ""}${new Date(r.data).toLocaleDateString("pt-BR")}</span></li>`;
+      }).join("")}</ol>` : ""}
+      ${c.atual.length ? "" : `<div class="actions"><button class="btn primary" data-recomecar>Recomeçar o mapa</button></div>`}
+    </section>`;
 }
 
 function renderRanking() {
   const ranking = carregarRanking();
+  const placar = placarHTML();
   return `
     ${jornadaHTML()}
-    ${placarHTML()}
-    <p class="stage-kicker">Seus desafios</p>
-    <h1 class="stage-title">Ranking</h1>
-    <p class="stage-hint">Cada desafio sorteia ${DESAFIO_TAMANHO} casos aleatórios e vira uma nota final, igual boletim. Precisa de ${NOTA_MINIMA_APROVACAO} pra passar.</p>
-    ${ranking.length === 0 ? `
-      <p class="stage-hint">Nenhum desafio concluído ainda. Jogue um em "Jogar → Desafio" pra aparecer aqui.</p>
-    ` : `
+    <section class="cartao">
+      <p class="stage-kicker">Seus desafios</p>
+      <h2>Notas</h2>
+      <p class="stage-hint">Cada desafio sorteia ${DESAFIO_TAMANHO} casos e vira uma nota. Passa com ${NOTA_MINIMA_APROVACAO}.</p>
+      ${ranking.length === 0 ? `<p class="vazio">Nenhum desafio concluído ainda. Comece em Jogar por casos, aba Desafio.</p>` : `
       <ol class="ranking-list">${ranking.map((r, i) => `
         <li class="ranking-item">
-          <span class="ranking-pos">#${i + 1}</span>
+          <span class="ranking-pos">${i + 1}º</span>
           <span class="ranking-pontos ${r.passou ? "" : "reprovado"}">${r.notaFinal.toFixed(1)}${r.viaRecuperacao ? " (rec.)" : ""}</span>
           <span class="ranking-meta">${r.passou ? "Aprovado" : "Reprovado"} · ${r.acertos}/${r.nCasos} diagnósticos certos · ${new Date(r.data).toLocaleDateString("pt-BR")}</span>
-        </li>
-      `).join("")}</ol>
-    `}
-    <div class="actions"><button class="btn ghost" data-voltar-home>Voltar</button></div>`;
+        </li>`).join("")}</ol>`}
+    </section>
+    ${placar ? `<section class="cartao">${placar}</section>` : ""}`;
 }
 
 function wireRanking() {
@@ -891,30 +915,31 @@ function wireRanking() {
 }
 
 function comoJogarHTML() {
+  const total = PONTOS_HIPOTESE_LISTADA + PONTOS_HIPOTESE_PRIMEIRO_LUGAR + PONTOS_DIAGNOSTICO_CERTO + PONTOS_CONDUTA_CERTA + PONTOS_EFICIENCIA_MAXIMO;
+  const secao = (titulo, corpo) => `<section class="como-secao"><h2>${titulo}</h2>${corpo}</section>`;
   return `
-    <div class="intro-panel">
-      <p class="intro-panel-title">Como jogar</p>
-      <p>Você é o médico(a). Cada caso simula um paciente chegando com uma queixa, e você percorre <strong>6 etapas</strong> até fechar o diagnóstico e a conduta: anamnese → exame físico → hipóteses diagnósticas → exames complementares → diagnóstico final → conduta. Dá pra voltar etapas anteriores a qualquer momento pra reler o que já descobriu, mas o que foi revelado continua pago e as hipóteses travam quando você avança pros exames.</p>
-
-      <p class="intro-panel-subtitle">A barra de pontos de investigação não é a nota</p>
-      <p>Enquanto você joga, a barra no topo mostra os <strong>pontos de investigação</strong>, um orçamento que varia por caso, não cobre tudo o que dá pra pedir e só desce: cada pergunta, manobra de exame ou exame complementar que você marca consome um custo fixo daquele item, relevante ou não. Esse número é só um medidor de tensão durante o caso — ele <strong>não vira nota</strong> em nenhum momento. A nota de verdade só é calculada do zero na tela de resultado, no final do caso.</p>
-
-      <p class="intro-panel-subtitle">Como a nota final do caso é calculada (0 a 10)</p>
-      <p>No resultado, a nota soma 5 partes independentes, sem nenhuma trava entre elas — nenhum componente é obrigatório pra ganhar os outros:</p>
-      <table class="result-table intro-panel-table">
-        <tr><td>Hipótese certa listada entre as 3 escolhidas</td><td>+${PONTOS_HIPOTESE_LISTADA}</td></tr>
-        <tr><td>Essa hipótese em 1º lugar na lista</td><td>+${PONTOS_HIPOTESE_PRIMEIRO_LUGAR}</td></tr>
+    <p class="stage-kicker">Guia</p>
+    <h1 class="stage-title">Como jogar</h1>
+    <p class="stage-hint">Você é o médico(a). Cada caso é um paciente que chega com uma queixa.</p>
+    ${secao("O atendimento", `<ol class="como-etapas"><li>Anamnese</li><li>Exame físico</li><li>Hipóteses</li><li>Exames complementares</li><li>Diagnóstico</li><li>Conduta</li></ol>
+      <p>Dá para voltar e reler o que já descobriu. As hipóteses travam quando você avança para os exames. A barra de pontos de investigação é um orçamento: cada pergunta, manobra ou exame consome uma parte, e ela <strong>não vira nota</strong>.</p>
+      <p>Quando travar, peça uma dica ao professor Burns. Dá para ligar e desligar o som.</p>`)}
+    ${secao("A nota", `<table class="result-table">
+        <tr><td>Hipótese certa entre as três escolhidas</td><td>+${PONTOS_HIPOTESE_LISTADA}</td></tr>
+        <tr><td>Hipótese certa em 1º lugar</td><td>+${PONTOS_HIPOTESE_PRIMEIRO_LUGAR}</td></tr>
         <tr><td>Diagnóstico final certo</td><td>+${PONTOS_DIAGNOSTICO_CERTO}</td></tr>
         <tr><td>Conduta certa</td><td>+${PONTOS_CONDUTA_CERTA}</td></tr>
         <tr><td>Eficiência da investigação</td><td>até +${PONTOS_EFICIENCIA_MAXIMO}</td></tr>
-        <tr class="total"><td>Total possível</td><td>${PONTOS_HIPOTESE_LISTADA + PONTOS_HIPOTESE_PRIMEIRO_LUGAR + PONTOS_DIAGNOSTICO_CERTO + PONTOS_CONDUTA_CERTA + PONTOS_EFICIENCIA_MAXIMO} pts = nota 10</td></tr>
+        <tr class="total"><td>Total (equivale à nota 10)</td><td>${total}</td></tr>
       </table>
-      <p>A <strong>eficiência</strong> é a única parte ligada ao que você marcou nas etapas de investigação, e não depende de quantos pontos de investigação sobraram: ela mede a proporção de achados <strong>relevantes</strong> do caso que você realmente foi atrás, descontando um pouco pra cada item <strong>irrelevante</strong> (distrator) que você também marcou. Dá pra ter eficiência alta gastando poucos pontos de investigação (só nos itens certos) ou eficiência baixa gastando muitos pontos de investigação (clicando em tudo, certo e errado).</p>
-      <p>Como nenhuma parte trava as outras, dá pra passar de formas diferentes: acertando diagnóstico e conduta mesmo com uma investigação mediana, ou investigando muito bem e listando a hipótese certa mesmo errando o diagnóstico final. Cada parte soma ponto por si só.</p>
-
-      <p>O professor <strong>Burns</strong> comenta em alguns momentos do caso, e você pode clicar em <strong>"Pedir dica ao Burns"</strong> quando estiver travado. As dicas nunca entregam o diagnóstico, só apontam a direção do raciocínio.</p>
-      <p>No <strong>Desafio</strong>, o jogo sorteia ${DESAFIO_TAMANHO} casos aleatórios (sem repetir) e sua <strong>nota final</strong> é a média de todos. Precisa de <strong>${NOTA_MINIMA_APROVACAO}</strong> pra passar, igual UC3 de verdade. Reprovou? Você pode tentar uma <strong>recuperação</strong>: ${RECUPERACAO_TAMANHO} casos difíceis, precisa acertar o diagnóstico de pelo menos ${RECUPERACAO_MINIMO_ACERTOS} pra passar. Se passar, sua nota final vira exatamente ${NOTA_APROVACAO_RECUPERACAO}.</p>
-    </div>`;
+      <p>Eficiência é buscar os achados que importam e evitar os que só distraem.</p>`)}
+    ${secao("Jogar no mapa", `<p>São ${totalFases()} fases de até 3 casos, na ordem das provas. Para avançar é preciso média ${NOTA_MINIMA_APROVACAO}; se não alcançar, a fase é sorteada de novo.</p>
+      <p>Ande com as setas, WASD ou tocando no mapa, e entre nos prédios para atender. Para ir das Clínicas à Cidade Universitária, ou do HU ao ICB, vá até a placa do ônibus 701U-10. O mapa mostra onde estão os pacientes que faltam.</p>`)}
+    ${secao("Jogar por casos", `<p>Escolha um caso por prova, tema ou área, e refaça os que errou.</p>
+      <p>No <strong>Desafio</strong> são ${DESAFIO_TAMANHO} casos sorteados, e a média é a sua nota. Passa com ${NOTA_MINIMA_APROVACAO}. Com nota entre ${NOTA_MINIMA_PARA_RECUPERACAO} e ${NOTA_MINIMA_APROVACAO} há recuperação: ${RECUPERACAO_TAMANHO} casos difíceis, acertando ao menos ${RECUPERACAO_MINIMO_ACERTOS} diagnósticos.</p>`)}
+    ${secao("Ranking e pesquisa", `<p>O <strong>ranking</strong> mostra sua evolução no mapa e seus desafios. Entrar no ranking entre alunos é opcional, com um apelido.</p>
+      <p>A área de <strong>pesquisa</strong> é só para quem assinou o TCLE e recebeu um código de participante.</p>`)}
+    ${secao("Erro ou sugestão", `<p>Pelo botão no canto da tela você avisa um erro ou sugere uma melhoria, sobre um caso ou sobre o mapa, e pode anexar imagem ou PDF.</p>`)}`;
 }
 
 function renderMenu() {
@@ -930,7 +955,7 @@ function renderMenu() {
     <div class="menu-tabs">
       <button class="menu-tab ${tab === "prova" ? "active" : ""}" data-tab="prova">Por prova/tema</button>
       <button class="menu-tab ${tab === "area" ? "active" : ""}" data-tab="area">Por área médica</button>
-      <button class="menu-tab ${tab === "desafio" ? "active" : ""}" data-tab="desafio">🎲 Desafio</button>
+      <button class="menu-tab ${tab === "desafio" ? "active" : ""}" data-tab="desafio">Desafio</button>
     </div>
     ${tab === "desafio" ? renderDesafioMenu() : renderListaAgrupada(tab)}`;
 }
@@ -1029,7 +1054,7 @@ function renderDesafioMenu() {
     </div>
     <p class="stage-hint">${nCasos} caso(s) disponível(is) com esse filtro.</p>
     <div class="actions">
-      <button class="btn primary" data-desafio-iniciar ${nCasos === 0 ? "disabled" : ""}>🎲 Sortear novo desafio</button>
+      <button class="btn primary" data-desafio-iniciar ${nCasos === 0 ? "disabled" : ""}>Sortear novo desafio</button>
       <button class="btn ghost" data-voltar-home>Voltar</button>
     </div>`;
 }
@@ -1320,8 +1345,8 @@ function renderResultado() {
     <h1 class="stage-title">${diagCerto ? "Diagnóstico correto" : "Não foi dessa vez"}</h1>
     <p class="stage-hint">O diagnóstico era <strong>${caso.hipoteses[diagCorretoIdx].texto}</strong>.</p>
     <p style="font-family:'IBM Plex Sans',sans-serif;font-size:14.5px;color:var(--ink-muted)">${caso.explicacao}</p>
-    ${caso.materia_relacionada ? `<div class="materia-panel"><p class="materia-panel-title">📚 Relação com a matéria</p><p>${caso.materia_relacionada}</p></div>` : ""}
-    ${caso.correlacao ? `<div class="materia-panel"><p class="materia-panel-title">🔬 Correlação com a lâmina</p>${imagemHTML({ imagem: caso.correlacao })}</div>` : ""}
+    ${caso.materia_relacionada ? `<div class="materia-panel"><p class="materia-panel-title">Relação com a matéria</p><p>${caso.materia_relacionada}</p></div>` : ""}
+    ${caso.correlacao ? `<div class="materia-panel"><p class="materia-panel-title">Correlação com a lâmina</p>${imagemHTML({ imagem: caso.correlacao })}</div>` : ""}
     <table class="result-table">
       <tr><td>Hipótese correta listada</td><td>${hipListaCerta ? `+${PONTOS_HIPOTESE_LISTADA}` : "0"}</td></tr>
       <tr><td>Hipótese correta em 1º lugar</td><td>${hipPrimeiraCerta ? `+${PONTOS_HIPOTESE_PRIMEIRO_LUGAR}` : "0"}</td></tr>
@@ -1330,8 +1355,8 @@ function renderResultado() {
       <tr><td>Eficiência (achados relevantes investigados, sem desperdício)</td><td>+${pts.efic}</td></tr>
       <tr class="total"><td>Nota do caso</td><td>${notaDoTotal(total).toFixed(1)} / 10</td></tr>
     </table>
-    ${state.avisoFase ? `<div class="materia-panel"><p class="materia-panel-title">🗺️ Mapa</p><p>${state.avisoFase}</p></div>` : ""}
-    <button class="hint-btn" data-toggle-revisao>${state.mostrarRevisao ? "Esconder revisão detalhada" : "📋 Ver revisão detalhada do caso"}</button>
+    ${state.avisoFase ? `<div class="materia-panel"><p class="materia-panel-title">Mapa</p><p>${state.avisoFase}</p></div>` : ""}
+    <button class="hint-btn" data-toggle-revisao>${state.mostrarRevisao ? "Esconder revisão detalhada" : "Ver revisão detalhada do caso"}</button>
     ${state.mostrarRevisao ? revisaoDetalhadaHTML(diagCorretoIdx, diagCerto, condutaCerta) : ""}
     ${state.modoAvaliacao ? avaliacaoResultActionsHTML() : `
     <div class="actions">
@@ -1419,14 +1444,14 @@ function avaliacaoResultActionsHTML() {
       </div>
       <p class="stage-hint">Nota final: <strong>${notaFinal.toFixed(1)}</strong>. Aprovado.</p>
       <div class="actions">
-        <button class="btn primary" data-novo-desafio>🎲 Jogar outro desafio</button>
+        <button class="btn primary" data-novo-desafio>Jogar outro desafio</button>
         <button class="btn ghost" data-ir-ranking-pos-jogo>Ver ranking</button>
       </div>` : `
       <p class="stage-kicker">Recuperação</p>
       <h1 class="stage-title">Não foi dessa vez</h1>
       <p class="stage-hint">Você acertou ${avaliacaoAtual.acertos} de ${avaliacaoAtual.arquivos.length}, precisava de pelo menos ${RECUPERACAO_MINIMO_ACERTOS}. Nota final: <strong>${notaFinal.toFixed(1)}</strong>. Reprovado.</p>
       <div class="actions">
-        <button class="btn primary" data-novo-desafio>🎲 Tentar outro desafio</button>
+        <button class="btn primary" data-novo-desafio>Tentar outro desafio</button>
         <button class="btn ghost" data-ir-ranking-pos-jogo>Ver ranking</button>
       </div>`;
   }
@@ -1454,7 +1479,7 @@ function avaliacaoResultActionsHTML() {
       </div>
       <p class="stage-hint">Nota final: <strong>${notaFinal.toFixed(1)}</strong>. Aprovado. ${avaliacaoAtual.acertos}/${avaliacaoAtual.arquivos.length} diagnósticos certos.</p>
       <div class="actions">
-        <button class="btn primary" data-novo-desafio>🎲 Jogar outro desafio</button>
+        <button class="btn primary" data-novo-desafio>Jogar outro desafio</button>
         <button class="btn ghost" data-ir-ranking-pos-jogo>Ver ranking</button>
       </div>`;
   }
@@ -1465,7 +1490,7 @@ function avaliacaoResultActionsHTML() {
       <h1 class="stage-title">Reprovado direto</h1>
       <p class="stage-hint">Nota final: <strong>${notaFinal.toFixed(1)}</strong>. Reprovado (precisa de ${NOTA_MINIMA_APROVACAO}). ${avaliacaoAtual.acertos}/${avaliacaoAtual.arquivos.length} diagnósticos certos. Nota abaixo de ${NOTA_MINIMA_PARA_RECUPERACAO}: sem direito a prova de recuperação, igual na UC3 de verdade.</p>
       <div class="actions">
-        <button class="btn primary" data-novo-desafio>🎲 Tentar outro desafio</button>
+        <button class="btn primary" data-novo-desafio>Tentar outro desafio</button>
         <button class="btn ghost" data-ir-ranking-pos-jogo>Ver ranking</button>
       </div>`;
   }
@@ -1476,7 +1501,7 @@ function avaliacaoResultActionsHTML() {
     <p class="stage-hint">Nota final: <strong>${notaFinal.toFixed(1)}</strong>. Reprovado (precisa de ${NOTA_MINIMA_APROVACAO}). ${avaliacaoAtual.acertos}/${avaliacaoAtual.arquivos.length} diagnósticos certos.</p>
     <div class="actions">
       <button class="btn primary" data-ir-recuperacao data-nota-original="${notaFinal}">Fazer prova de recuperação (${RECUPERACAO_TAMANHO} casos difíceis)</button>
-      <button class="btn ghost" data-novo-desafio>🎲 Tentar outro desafio</button>
+      <button class="btn ghost" data-novo-desafio>Tentar outro desafio</button>
     </div>`;
 }
 
@@ -1523,7 +1548,7 @@ async function prepararAnexo(arquivo) {
   const btn = document.createElement("button");
   btn.className = "report-btn";
   btn.type = "button";
-  btn.textContent = "⚠ Erro ou sugestão";
+  btn.textContent = "Erro ou sugestão";
   document.body.appendChild(btn);
   btn.addEventListener("click", () => {
     if (document.getElementById("report-modal")) return;
@@ -1533,7 +1558,7 @@ async function prepararAnexo(arquivo) {
       <h3>Reportar erro ou dar sugestão</h3>
       <p class="report-sub">Conte o que está errado ou o que você sugere, sobre um caso ou sobre o mapa. A tela em que você está segue junto automaticamente.</p>
       <textarea maxlength="1500" placeholder="Ex.: o resultado do exame entrega a resposta; sugiro usar esta radiografia neste caso..."></textarea>
-      <label class="report-anexo">📎 Anexar imagem ou PDF (opcional, até 3)
+      <label class="report-anexo">Anexar imagem ou PDF (opcional, até 3)
         <input type="file" accept="image/*,application/pdf" multiple></label>
       <p class="report-sub">Não envie nada que identifique um paciente (nome, rosto, número de registro).</p>
       <p class="report-status"></p>
