@@ -15,7 +15,7 @@ const AVATAR_OPCOES = [
   ["tamanho", "Tamanho do cabelo", ["Curto", "Médio", "Longo"]],
   ["penteado", "Penteado", ["Solto", "Coque", "Rabo de cavalo", "Trança", "Duas tranças", "Dois coques", "Meio preso"]],
   ["roupa", "Roupa", ["Jaleco", "Scrub"]],
-  ["calcado", "Calçado", ["Tênis", "Crocs"]],
+  ["calcado", "Calçado", ["Tênis", "Crocs", "Sapato social"]],
   ["cracha", "Crachá no bolso", ["", "#2466c9", "#1f8a70", "#c0392b", "#d6457f"], true],
   ["mascara", "Máscara", ["Nenhuma", "No rosto", "No queixo"]],
   ["luvas", "Luvas", ["Nenhuma", "Azuis", "Roxas"]],
@@ -447,6 +447,15 @@ function desenharAvatar(g, x, y, p, a) {
   // pernas e calçado
   [15.5, 25].forEach(px => bloco(g, calca, px, 55, 7.5, 12, 2));
   [18.5, 29.5].forEach((px, pe) => {
+    if (a.calcado === 2) { // sapato social: couro liso, bico fino, brilho, sola e salto
+      const fora = pe ? 1 : -1;
+      bloco(g, "#3a2a20", px - 5.2, 69.4, 10.4, 1.8, .7, "#1d130d");
+      forma(g, tenis, () => { g.moveTo(px - 3.6 * fora, 65); g.bezierCurveTo(px - 6 * fora, 66.5, px - 6 * fora, 69.6, px - 4.4 * fora, 70); g.lineTo(px + 4 * fora, 70); g.bezierCurveTo(px + 9 * fora, 70, px + 7.5 * fora, 66.6, px + 3 * fora, 65); g.quadraticCurveTo(px, 64.2, px - 3.6 * fora, 65); });
+      risco(g, tom(tenis, .55), .55, () => { g.moveTo(px - 2.6, 65.6); g.quadraticCurveTo(px, 68, px + 2.6, 65.6); });
+      [66, 67].forEach(cy => risco(g, tom(tenis, 1.5), .4, () => { g.moveTo(px - 1.1, cy - .2); g.lineTo(px + 1.1, cy + .2); }));
+      risco(g, "rgba(255,255,255,.75)", .9, () => { g.moveTo(px + 2.4 * fora, 67); g.quadraticCurveTo(px + 5 * fora, 67.4, px + 5.4 * fora, 68.6); });
+      return;
+    }
     if (a.calcado !== 1) { // tênis
       forma(g, tenis, () => { g.moveTo(px - 4, 65); g.bezierCurveTo(px - 7, 66, px - 6.6, 69.5, px - 5.4, 70); g.lineTo(px + 5.4, 70); g.bezierCurveTo(px + 6.6, 69.5, px + 7, 66, px + 4, 65); g.quadraticCurveTo(px, 64, px - 4, 65); });
       bloco(g, "#f4f4f4", px - 6, 69, 12, 2.4, 1.2, "#8a98a5");
