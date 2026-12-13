@@ -280,7 +280,7 @@ function oculos(g, tipo, tamanho, aro, escura) {
 }
 
 // Bóton redondo preso no jaleco: aro colorido, fundo claro e um desenho no meio.
-function adesivo(g, tipo, x = 15.6, y = 53.5, k = 1) {
+function adesivo(g, tipo, x = 16.2, y = 43.6, k = .86) {
   if (!tipo) return;
   const aro = ["", "#e0413a", "#e8a817", "#d6457f", "#2f7ee0", "#e8737a", "#7a4fc4", "#8a5a2b", "#1f8a70", "#e8590c"][tipo];
   const coracao = (cor, k) => forma(g, cor, () => { g.moveTo(0, 2.3 * k); g.bezierCurveTo(-3.8 * k, -.2 * k, -2.2 * k, -3.2 * k, 0, -1.2 * k); g.bezierCurveTo(2.2 * k, -3.2 * k, 3.8 * k, -.2 * k, 0, 2.3 * k); }, null);
@@ -464,11 +464,11 @@ function desenharAvatar(g, x, y, p, a) {
   if (tubo) {
     const borracha = (f, l) => { risco(g, tom(tubo, .45), l + 1, f); risco(g, tubo, l, f); risco(g, "rgba(255,255,255,.3)", .4, f); };
     borracha(() => { g.moveTo(24, 49); g.bezierCurveTo(23.6, 58.5, 33.8, 58.5, 33, 50.5); }, 1.6);
-    const hastes = () => [-1, 1].forEach(l => { g.moveTo(24 + l * 4.6, 37); g.bezierCurveTo(24 + l * 8, 38.6, 24 + l * 6.4, 42.5, 24 + l * 3.2, 45.4); });
+    const hastes = () => [-1, 1].forEach(l => { g.moveTo(24 + l * 3, 37.2); g.bezierCurveTo(24 + l * 5, 39, 24 + l * 4.4, 43, 24 + l * 2.2, 45.6); });
     risco(g, "#3b4650", 1.7, hastes);
     risco(g, "#eef3f7", .75, hastes);
-    borracha(() => [-1, 1].forEach(l => { g.moveTo(24 + l * 3.2, 45.4); g.quadraticCurveTo(24 + l * .4, 47.4, 24, 49.4); }), 1.6);
-    [-1, 1].forEach(l => forma(g, "#2b2b33", () => g.ellipse(24 + l * 4, 36.7, 1.5, 1.15, l * .35, 0, 7), "#0f0f14", .5));
+    borracha(() => [-1, 1].forEach(l => { g.moveTo(24 + l * 2.2, 45.6); g.quadraticCurveTo(24 + l * .3, 47.4, 24, 49.4); }), 1.6);
+    [-1, 1].forEach(l => forma(g, "#2b2b33", () => g.ellipse(24 + l * 2.55, 36.9, 1.25, 1, l * .35, 0, 7), "#0f0f14", .5));
     bloco(g, "#aeb9c6", 32.1, 47.6, 1.8, 3, .6, "#3b4650");
     circulo(g, "#cfd8e0", 33, 51.4, 2.7, "#3b4650", .8);
     circulo(g, "#f4f7f9", 33, 51.4, 1.75, "#8593a0", .5);
