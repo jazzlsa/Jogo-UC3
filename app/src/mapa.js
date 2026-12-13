@@ -91,6 +91,11 @@ const NOME_DESTINO = { butanta: "ICB II", huRua: "HU", pinheiros: "Clínicas" };
 // Pontas da avenida que ligam os dois trechos da Cidade Universitária a pé.
 const PASSAGENS = { butanta: { letra: "W", x: 0, para: "huRua", chega: 15 }, huRua: { letra: "X", x: 16, para: "butanta", chega: 1 } };
 
+/* A Dr. Arnaldo não se atravessa pela rua: entra-se no metrô de um lado e sai-se
+   do outro, sem pegar trem. */
+const METRO = [{ x: 13, y: 15 }, { x: 13, y: 18 }];
+const outraEntrada = p => METRO.find(m => m.y !== p.y);
+
 // A porta fica na última linha do prédio; com "cima", na primeira.
 function linhaDaPorta(p) { return p.cima ? p.y : p.y + p.h - 1; }
 
@@ -104,6 +109,7 @@ function montarRegiao(zona) {
   const pas = PASSAGENS[zona];
   if (pas) [5, 8].forEach(y => { g[y][pas.x] = pas.letra; });
   EMBARQUE[zona].forEach(p => { g[p.y][p.x] = "O"; });
+  if (zona === "pinheiros") METRO.forEach(p => { g[p.y][p.x] = "M"; });
   return g.map(l => l.join(""));
 }
 
@@ -193,8 +199,51 @@ function posicaoDe(letra) {
   return { x: y < 0 ? -9 : m[y].indexOf(letra), y };
 }
 
+/* Os prédios são desenhados mais altos que o terreno. Para ninguém andar por cima
+   deles, também fica fechado todo quadrado que o desenho cobre. Só se abre uma
+   passagem onde, sem ela, uma porta ou um ponto ficaria sem acesso. */
+const cobertosPorZona = {};
+function cobertos(zona) {
+  if (cobertosPorZona[zona]) return cobertosPorZona[zona];
+  const mapa = LUGARES[zona].mapa, L = mapa[0].length, A = mapa.length;
+  const tela = document.createElement("canvas");
+  tela.width = L * TILE; tela.height = A * TILE;
+  const g = tela.getContext("2d", { willReadFrequently: true });
+  PREDIOS.filter(p => p.zona === zona && !(p.estilo && p.estilo.tipo)).forEach(p => predio25D(g, p));
+  const px = g.getImageData(0, 0, tela.width, tela.height).data;
+  const tampado = new Set();
+  for (let y = 0; y < A; y++) for (let x = 0; x < L; x++) {
+    if (mapa[y][x] !== ".") continue;
+    let n = 0;
+    for (let j = 2; j < TILE; j += 4) for (let i = 2; i < TILE; i += 4) if (px[((y * TILE + j) * tela.width + x * TILE + i) * 4 + 3] > 200) n++;
+    if (n > 20) tampado.add(x + "," + y); // um quinto do quadrado já basta
+  }
+  // caminho mais barato (atravessando o mínimo de prédio) até cada porta e ponto
+  const inicio = { pinheiros: [11, 15], butanta: [10, 5], huRua: [5, 5] }[zona];
+  const passa = (x, y) => ".IFHCUQERTDSOWXM".includes(mapa[y]?.[x] || "#") && !(zona === "pinheiros" && RUA.pinheiros.includes(y));
+  const custo = new Map([[inicio.join(","), 0]]), de = new Map(), fila = [inicio];
+  while (fila.length) {
+    const [x, y] = fila.shift();
+    const viz = [[x + 1, y], [x - 1, y], [x, y + 1], [x, y - 1]];
+    if (mapa[y][x] === "M") { const o = outraEntrada({ y }); viz.push([o.x, o.y]); }
+    for (const [a, b] of viz) {
+      if (!passa(a, b)) continue;
+      const k = a + "," + b, c = custo.get(x + "," + y) + (tampado.has(k) ? 100 : 1);
+      if (custo.has(k) && custo.get(k) <= c) continue;
+      custo.set(k, c); de.set(k, x + "," + y); fila.push([a, b]);
+    }
+  }
+  mapa.forEach((linha, y) => [...linha].forEach((c, x) => {
+    if (c === "." || c === "#" || c === "~") return;
+    for (let k = x + "," + y; k; k = de.get(k)) tampado.delete(k);
+  }));
+  return (cobertosPorZona[zona] = tampado);
+}
+
 function livre(x, y) {
-  return ".IFHCUQERTDSOWX".includes(mapaAtual()[y]?.[x] || "#");
+  if (LUGARES[lugar].zona && cobertos(lugar).has(x + "," + y)) return false;
+  if (lugar === "pinheiros" && RUA.pinheiros.includes(y)) return false;
+  return ".IFHCUQERTDSOWXM".includes(mapaAtual()[y]?.[x] || "#");
 }
 
 function vizinho(a, b) {
@@ -205,6 +254,13 @@ function vizinho(a, b) {
    frente da porta por onde entrou. */
 function conferirPorta() {
   const c = mapaAtual()[jogador.y][jogador.x];
+  if (c === "M") { // mesma região: só muda de calçada, sem redesenhar a tela
+    jogador = { x: jogador.x, y: outraEntrada(jogador).y };
+    if (caminho[0]?.y === jogador.y && caminho[0]?.x === jogador.x) caminho.shift();
+    desenharMapa();
+    atualizarPainel();
+    return false;
+  }
   if (c === "S") {
     const porta = LUGARES[lugar].porta;
     const predio = PREDIOS.find(p => p.porta === porta);
@@ -371,7 +427,7 @@ function pacientesPorZona() {
 }
 const totalNaZona = z => Object.values(pacientesPorZona()[z]).reduce((a, b) => a + b, 0);
 const ONDE_EMBARCAR = {
-  pinheiros: () => "do outro lado da Av. Dr. Arnaldo",
+  pinheiros: () => "do outro lado da Av. Dr. Arnaldo (atravesse pelo metrô)",
   huRua: () => "na porta do HU",
   butanta: destino => destino === "huRua" ? "na porta do ICB II" : "do outro lado da rua do ICB II",
 };
@@ -418,7 +474,7 @@ function renderMapa() {
       <div class="scene">
         <div class="actions menu-topo"><button class="btn ghost" data-voltar-home>← Sair do mapa</button> <button class="btn ghost" data-ir-avatar>Meu boneco</button> <button class="btn ghost" data-voz>${vozLigada() ? "Voz ligada" : "Voz desligada"}</button></div>
         <p class="stage-hint"><strong>${avisoFase()}</strong></p>
-        <p class="stage-hint">${LUGARES[lugar].zona ? "Ande com as setas ou WASD, ou toque no mapa. Entre pela porta. Pra pegar o 701U-10, vá até a placa do ponto e espere. " + ({ pinheiros: "O da Cidade Universitária fica do outro lado da avenida.", butanta: "Na porta do ICB II ele vai pro HU; do outro lado da rua, pras Clínicas.", huRua: "Na porta do HU ele vai pro ICB II ou pras Clínicas." }[lugar]) : "Chegue ao lado de um caso pra atender. Pra sair, use a porta."}</p>
+        <p class="stage-hint">${LUGARES[lugar].zona ? "Ande com as setas ou WASD, ou toque no mapa. Entre pela porta. Pra pegar o 701U-10, vá até a placa do ponto e espere. " + ({ pinheiros: "O da Cidade Universitária fica do outro lado da Av. Dr. Arnaldo: atravesse pela entrada do metrô.", butanta: "Na porta do ICB II ele vai pro HU; do outro lado da rua, pras Clínicas.", huRua: "Na porta do HU ele vai pro ICB II ou pras Clínicas." }[lugar]) : "Chegue ao lado de um caso pra atender. Pra sair, use a porta."}</p>
         ${avisoPacientes()}
         <canvas data-mapa width="${m[0].length * TILE * NITIDEZ}" height="${m.length * TILE * NITIDEZ}" style="width:100%;height:auto;border-radius:8px;touch-action:manipulation;cursor:pointer"></canvas>
         ${LUGARES[lugar].zona ? '<div class="actions"><button class="btn primary" data-onibus hidden>Pular viagem</button></div>' : ""}
@@ -468,8 +524,9 @@ function andarAte(x, y) {
   while (filaBusca.length) {
     const p = filaBusca.shift();
     if (chegou(p)) { caminho = p.rota; seguirCaminho(); return; }
-    for (const [dx, dy] of [[1, 0], [-1, 0], [0, 1], [0, -1]]) {
-      const n = { x: p.x + dx, y: p.y + dy };
+    const vizinhos = [[1, 0], [-1, 0], [0, 1], [0, -1]].map(([dx, dy]) => ({ x: p.x + dx, y: p.y + dy }));
+    if (mapaAtual()[p.y][p.x] === "M") vizinhos.push(outraEntrada(p)); // passagem por baixo da avenida
+    for (const n of vizinhos) {
       const k = `${n.x},${n.y}`;
       if (!livre(n.x, n.y) || vistos.has(k)) continue;
       // Só passa pelo ponto quem tocou nele.
@@ -1032,53 +1089,51 @@ function fachada(g, p, e, m) {
 }
 
 function fachadaMedicina(g, x, larg, base, poli) {
+  // Prédio claro, de telhado reto com ameias: três torres do mesmo desenho
+  // (a do meio um pouco mais alta) ligadas por alas com janelas em arco.
   const cx = x + larg / 2, pe = base - 8;
-  const parede = "#f4eddb", sombra = "#d9cfb4", friso = "#cdbf9c", vidro = "#4a6b85";
-  const ogiva = (ax, ay, w, h) => { // janela em arco
-    bola(g, "#fffaf0", ax, ay, w / 2 + 1.5); pintar(g, "#fffaf0", ax - w / 2 - 1.5, ay, w + 3, h + 1.5);
-    bola(g, vidro, ax, ay, w / 2); pintar(g, vidro, ax - w / 2, ay, w, h); pintar(g, "#fffaf0", ax - .5, ay - w / 2, 1, h + w / 2);
+  const parede = "#f4f0e2", sombra = "#d6d0bc", friso = "#bfb8a2", vidro = "#46606f", moldura = "#fffdf5";
+  const ogiva = (ax, ay, w, h) => { // janela em arco pontudo
+    const arco = (cor, m) => poli_(cor, [[ax - w / 2 - m, ay + h + m], [ax - w / 2 - m, ay], [ax - w / 3 - m * .6, ay - w / 3 - m], [ax, ay - w / 2 - m * 1.4], [ax + w / 3 + m * .6, ay - w / 3 - m], [ax + w / 2 + m, ay], [ax + w / 2 + m, ay + h + m]]);
+    arco(moldura, 1.4); arco(vidro, 0); pintar(g, moldura, ax - .5, ay - w / 3, 1, h + w / 3); pintar(g, moldura, ax - w / 2, ay + h / 2, w, 1);
   };
-  const ameias = (ax, ay, w) => { for (let q = ax; q + 5 <= ax + w; q += 9) pintar(g, parede, q, ay - 5, 5, 5); pintar(g, friso, ax, ay, w, 2); };
+  const poli_ = (cor, pontos) => { g.fillStyle = cor; g.beginPath(); pontos.forEach(([a, b], i) => i ? g.lineTo(a, b) : g.moveTo(a, b)); g.closePath(); g.fill(); };
+  const ameias = (ax, ay, w) => { for (let q = ax; q + 5 <= ax + w + 1; q += 8.5) pintar(g, parede, q, ay - 4, 5, 4); pintar(g, friso, ax, ay, w, 2.5); };
   g.fillStyle = "rgba(0,0,0,.18)"; g.beginPath(); g.ellipse(cx + 12, base, larg / 2 + 14, 11, 0, 0, Math.PI * 2); g.fill();
-  // Alas de telhado vermelho que vão pra trás, com os pátios no meio.
-  [[x + 2, -1], [x + larg - 42, 1]].forEach(([ax, lado]) => {
-    poli("#8d4c36", [[ax + 20, pe - 112], [ax + 40, pe - 106], [ax + 40, pe - 74], [ax + 20, pe - 80]]);
-    poli("#b9674a", [[ax, pe - 106], [ax + 20, pe - 112], [ax + 20, pe - 74], [ax, pe - 68]]);
+
+  const meia = larg / 2, lt = 50; // largura de cada torre
+  const torres = [[cx - meia + lt / 2, 106], [cx + meia - lt / 2, 106], [cx, 124]];
+  // alas entre as torres, mais baixas e recuadas
+  [[torres[0][0] + lt / 2, torres[2][0] - lt / 2], [torres[2][0] + lt / 2, torres[1][0] - lt / 2]].forEach(([x1, x2]) => {
+    const w = x2 - x1;
+    pintar(g, sombra, x1 - 2, pe - 70, w + 4, 67);
+    ameias(x1 - 2, pe - 70, w + 4);
+    const n = Math.max(1, Math.floor(w / 14)), passo = w / n;
+    for (let i = 0; i < n; i++) {
+      const jx = x1 + passo * (i + .5);
+      ogiva(jx, pe - 57, 8, 11); ogiva(jx, pe - 36, 8, 9); pintar(g, vidro, jx - 4, pe - 19, 8, 11);
+    }
+    pintar(g, friso, x1, pe - 43, w, 2); pintar(g, friso, x1, pe - 23, w, 2);
   });
-  // Alas laterais, mais baixas e recuadas, três andares.
-  [x, x + larg - 50].forEach(ax => {
-    poli(TELHA, [[ax - 2, pe - 70], [ax + 8, pe - 84], [ax + 46, pe - 84], [ax + 52, pe - 70]]);
-    poli(parede, [[ax, pe - 70], [ax + 50, pe - 70], [ax + 50, pe - 3], [ax, pe - 3]]);
-    ameias(ax, pe - 70, 50);
-    [10, 25, 40].forEach(d => { ogiva(ax + d, pe - 59, 8, 9); ogiva(ax + d, pe - 39, 8, 9); pintar(g, vidro, ax + d - 4, pe - 22, 8, 12); });
-    pintar(g, friso, ax, pe - 45, 50, 2); pintar(g, friso, ax, pe - 26, 50, 2);
+  torres.forEach(([tx, alto], k) => {
+    const e = tx - lt / 2, topo = pe - alto;
+    poli(sombra, [[e + lt, pe - 3], [e + lt + 7, pe - 9], [e + lt + 7, topo - 5], [e + lt, topo]]); // lado
+    poli(parede, [[e, topo], [e + lt, topo], [e + lt, pe], [e, pe]]);
+    ameias(e, topo, lt);
+    pintar(g, parede, tx - 11, topo - 11, 22, 11); ameias(tx - 11, topo - 11, 22); // coroamento
+    [e, e + lt - 4].forEach(px => { pintar(g, sombra, px, topo, 4, alto); pintar(g, parede, px, topo - 9, 4, 9); pintar(g, friso, px - 1, topo - 10, 6, 2); }); // contrafortes
+    ogiva(tx, topo + 20, 18, 14); // o mesmo desenho nas três
+    [-12, 0, 12].forEach(d => ogiva(tx + d, topo + 48, 8, 12));
+    pintar(g, friso, e, topo + 39, lt, 2.5); pintar(g, friso, e, topo + 66, lt, 2.5);
+    if (k !== 2) [-11, 11].forEach(d => { ogiva(tx + d, pe - 30, 9, 9); pintar(g, vidro, tx + d - 4.5, pe - 15, 9, 9); });
   });
-  // Corpo central que avança: degraus de volumes até o coroamento do relógio.
-  poli(sombra, [[cx + 46, pe], [cx + 55, pe - 8], [cx + 55, pe - 116], [cx + 46, pe - 108]]);
-  poli(parede, [[cx - 46, pe - 108], [cx + 46, pe - 108], [cx + 46, pe], [cx - 46, pe]]);
-  ameias(cx - 46, pe - 108, 92);
-  poli(sombra, [[cx + 30, pe - 110], [cx + 37, pe - 116], [cx + 37, pe - 158], [cx + 30, pe - 152]]);
-  poli(parede, [[cx - 30, pe - 152], [cx + 30, pe - 152], [cx + 30, pe - 110], [cx - 30, pe - 110]]);
-  ameias(cx - 30, pe - 152, 60);
-  bola(g, friso, cx, pe - 141, 7); bola(g, "#fff", cx, pe - 141, 5.5); pintar(g, "#333", cx - .5, pe - 145, 1, 4.5); pintar(g, "#333", cx, pe - 141.5, 3.5, 1); // relógio
-  ogiva(cx, pe - 122, 22, 9); [-22, 22].forEach(d => ogiva(cx + d, pe - 124, 7, 11));
-  [-46, -30, 26, 42].forEach(d => { // contrafortes com pináculos
-    const h = Math.abs(d + 2) > 36 ? 108 : 152;
-    pintar(g, sombra, cx + d, pe - h, 4, h);
-    poli(friso, [[cx + d - 1, pe - h - 4], [cx + d + 2, pe - h - 13], [cx + d + 5, pe - h - 4]]);
-  });
-  [-13, 0, 13].forEach(d => { pintar(g, "#fffaf0", cx + d - 6, pe - 101, 12, 24); pintar(g, vidro, cx + d - 4.5, pe - 99.5, 9, 21); }); // janelões
-  [-12, 0, 12].forEach(d => ogiva(cx + d, pe - 60, 8, 12));
-  [-37, 37].forEach(d => { ogiva(cx + d, pe - 92, 8, 16); ogiva(cx + d, pe - 60, 8, 12); pintar(g, vidro, cx + d - 5, pe - 32, 10, 18); });
-  [pe - 73, pe - 42].forEach(y => pintar(g, friso, cx - 46, y, 92, 3));
-  // Portal em arco, lanternas, escadaria e o busto do Dr. Arnaldo.
-  bola(g, friso, cx, pe - 25, 18); pintar(g, friso, cx - 18, pe - 25, 36, 19);
-  bola(g, "#3c3029", cx, pe - 25, 14); pintar(g, "#3c3029", cx - 14, pe - 25, 28, 19); pintar(g, friso, cx - .5, pe - 36, 1, 30);
-  [-23, 23].forEach(d => { pintar(g, "#4a4438", cx + d - 2, pe - 27, 4, 8); bola(g, "#ffd873", cx + d, pe - 23, 2); });
-  [0, 1, 2, 3].forEach(n => pintar(g, n % 2 ? "#b9785f" : "#cf8d70", cx - 20 - n * 4, pe - 6 + n * 3, 40 + n * 8, 3));
-  pintar(g, "#a5694f", cx - 27, base - 12, 10, 12); bola(g, "#4f5f4a", cx - 22, base - 17, 5); pintar(g, "#4f5f4a", cx - 27, base - 15, 10, 4);
+  // Portal em arco da torre central e a escadaria.
+  bola(g, friso, cx, pe - 23, 17); pintar(g, friso, cx - 17, pe - 23, 34, 17);
+  bola(g, "#3c3029", cx, pe - 23, 13); pintar(g, "#3c3029", cx - 13, pe - 23, 26, 17); pintar(g, friso, cx - .5, pe - 34, 1, 28);
+  [-21, 21].forEach(d => { pintar(g, "#4a4438", cx + d - 2, pe - 27, 4, 8); bola(g, "#ffd873", cx + d, pe - 23, 2); });
+  [0, 1, 2, 3].forEach(n => pintar(g, n % 2 ? "#b8b2a4" : "#cdc8ba", cx - 20 - n * 4, pe - 6 + n * 3, 40 + n * 8, 3));
   g.font = "bold 10px sans-serif"; g.textAlign = "center";
-  caixa(g, cx - 39, pe - 174, 78, 16, 4, "#2f7d4f"); g.fillStyle = "#fff"; g.fillText("MEDICINA USP", cx, pe - 162);
+  caixa(g, cx - 39, pe - 158, 78, 16, 4, "#2f7d4f"); g.fillStyle = "#fff"; g.fillText("MEDICINA USP", cx, pe - 146);
 }
 
 // Praças e o campo da Atlética: chão, não prédio.
@@ -1115,6 +1170,23 @@ function pintar(g, cor, x, y, w, h) {
 
 function bola(g, cor, x, y, r) {
   g.fillStyle = cor; g.beginPath(); g.arc(x, y, r, 0, Math.PI * 2); g.fill();
+}
+
+// Entrada da estação Clínicas: a escada que leva à outra calçada.
+function entradaMetro(g, x, y) {
+  pintar(g, "#3a3f46", x, y, 68, 32); // vão da escada
+  for (let i = 0; i < 6; i++) { // degraus sumindo para dentro
+    const v = 190 - i * 24;
+    pintar(g, `rgb(${v},${v},${v + 6})`, x + 4 + i * 10, y + 4, 8, 24);
+  }
+  [y - 3, y + 30].forEach(cy => { pintar(g, "#1f5fbf", x - 2, cy, 72, 4); for (let i = 0; i <= 72; i += 12) pintar(g, "#163f80", x - 2 + i, cy - 2, 2, 7); });
+  pintar(g, "#1f5fbf", x + 66, y - 3, 4, 37);
+  // totem com o M e o nome
+  pintar(g, "#8d949c", x + 84, y - 14, 5, 46);
+  caixa(g, x + 72, y - 40, 30, 28, 5, "#1f5fbf");
+  g.textAlign = "center"; g.fillStyle = "#fff"; g.font = "bold 20px sans-serif"; g.fillText("M", x + 87, y - 19);
+  caixa(g, x + 2, y + 36, 66, 15, 4, "#1f5fbf");
+  g.fillStyle = "#fff"; g.font = "bold 10px sans-serif"; g.fillText("CLÍNICAS", x + 35, y + 47);
 }
 
 function enfeitarCidade(g) {
@@ -1162,10 +1234,12 @@ function enfeitarCidade(g) {
       for (let i = 1; i < 16; i++) pintar(g, "#f2e7a8", i * T + 10, (y + .5) * T - 1, 18, 3);
       nome(t, x, y + .4);
     });
-    avenida(); faixaDePedestre(9);
+    avenida(); // sem faixa: atravessa-se pelo metrô
+    for (let x = T + 6; x < 16 * T; x += 16) pintar(g, "#c9ced2", x, 17 * T - 6, 3, 10);
+    pintar(g, "#c9ced2", T, 17 * T - 6, 15 * T, 3);
     nome("⬆ descida", 13, 14.1); nome("AV. DR. ARNALDO", 3.2, 16.7);
     g.save(); g.translate(15.5 * T, 11 * T); g.rotate(-Math.atan2(7, 1.7)); nome("R. TEODORO SAMPAIO", 0, .1); g.restore();
-    placaRua("Ⓜ CLÍNICAS", 12.6, 15.1, 90);
+    METRO.forEach(p => entradaMetro(g, p.x * T - 14, p.y * T + 3));
     pintar(g, "#cfc8b8", T, 19 * T + 3, 15 * T, T - 6); // muro e túmulos do Araçá
     for (let x = 1; x < 16; x++) { pintar(g, "#b7ad98", x * T + 16, 19 * T + 6, 8, T - 14); pintar(g, "#8b836f", x * T + 13, 19 * T + 12, 14, 3); }
     pintar(g, "rgba(207,200,184,.95)", 5.8 * T, 19 * T + 10, 5.4 * T, 20);
