@@ -226,7 +226,7 @@ function adesivo(g, tipo) {
   if (!tipo) return;
   const aro = ["", "#e0413a", "#e8a817", "#d6457f", "#2f7ee0", "#e8737a", "#7a4fc4", "#8a5a2b", "#1f8a70", "#e8590c"][tipo];
   const coracao = (cor, k) => forma(g, cor, () => { g.moveTo(0, 2.3 * k); g.bezierCurveTo(-3.8 * k, -.2 * k, -2.2 * k, -3.2 * k, 0, -1.2 * k); g.bezierCurveTo(2.2 * k, -3.2 * k, 3.8 * k, -.2 * k, 0, 2.3 * k); }, null);
-  g.save(); g.translate(31.8, 50.5);
+  g.save(); g.translate(31.8, 55.6);
   circulo(g, "rgba(40,30,20,.18)", .35, .6, 4.4, null);
   circulo(g, aro, 0, 0, 4.4, tom(aro, .55), .6);
   circulo(g, tipo === 6 ? "#2c2a55" : "#fffdf6", 0, 0, 3.5, null);
@@ -282,12 +282,16 @@ function desenharAvatar(g, x, y, p, a) {
   });
 
   // braços, mãos e tronco (jaleco sobre a blusa, ou scrub de manga curta)
-  [[13 - d, 9 - d], [35 + d, 39 + d]].forEach(([ombro, punho]) => {
-    const dentro = punho < 24 ? 2 : -2;
-    const braco = (tinta) => forma(g, tinta, () => { g.moveTo(ombro, 40); g.quadraticCurveTo(punho - 3, 43, punho - 3, 54); g.lineTo(punho + 3, 55); g.quadraticCurveTo(punho + 3, 48, ombro + dentro, 45); g.closePath(); });
+  [[13 - d, 9 - d, 1], [35 + d, 39 + d, -1]].forEach(([ombro, punho, l]) => { // l espelha o lado direito
+    const braco = tinta => forma(g, tinta, () => { g.moveTo(ombro, 40); g.quadraticCurveTo(punho - 3 * l, 43, punho - 3 * l, 54.5); g.lineTo(punho + 3 * l, 54.5); g.quadraticCurveTo(punho + 3 * l, 48, ombro + 2 * l, 45); g.closePath(); });
     braco(scrub ? pele : roupa);
-    if (scrub) forma(g, roupa, () => { g.moveTo(ombro, 40); g.quadraticCurveTo(punho - dentro, 42, punho - dentro * 1.25, 48); g.lineTo(punho + dentro * 1.6, 49); g.lineTo(ombro + dentro, 45); g.closePath(); });
-    circulo(g, mao, punho, 56.5, 3);
+    if (scrub) forma(g, roupa, () => { g.moveTo(ombro, 40); g.quadraticCurveTo(punho - 2 * l, 42, punho - 2.6 * l, 48); g.lineTo(punho + 3.1 * l, 49); g.lineTo(ombro + 2 * l, 45); g.closePath(); });
+    else risco(g, "#9aa9b5", .7, () => { g.moveTo(punho - 3 * l, 52.6); g.lineTo(punho + 3 * l, 52.6); });
+    const borda = tom(mao, .52);
+    // polegar por baixo, do lado do corpo, e a palma com os dedos por cima
+    forma(g, mao, () => g.ellipse(punho + 2.5 * l, 57, 1.25, 2.1, -.55 * l, 0, 7), borda, .7);
+    forma(g, mao, () => { g.moveTo(punho - 2.7 * l, 54.6); g.lineTo(punho + 2.5 * l, 54.6); g.bezierCurveTo(punho + 3 * l, 58, punho + 2.2 * l, 61, punho, 61); g.bezierCurveTo(punho - 2.6 * l, 61, punho - 3.1 * l, 58, punho - 2.7 * l, 54.6); }, borda, .8);
+    [-.9, .6].forEach(dx => risco(g, borda, .5, () => { g.moveTo(punho + dx * l, 58.6); g.lineTo(punho + dx * l, 60.6); }));
   });
   const barra = scrub ? 58 : 61;
   forma(g, roupa, () => { g.moveTo(19, 37); g.quadraticCurveTo(12 - d, 38, 12.5 - d, 44); g.lineTo(12.5 - d * 1.3, barra); g.quadraticCurveTo(24, barra + 3, 35.5 + d * 1.3, barra); g.lineTo(35.5 + d, 44); g.quadraticCurveTo(36 + d, 38, 29, 37); g.closePath(); });
@@ -305,37 +309,39 @@ function desenharAvatar(g, x, y, p, a) {
     forma(g, roupa, () => { g.moveTo(29, 37); g.lineTo(24, 49); g.lineTo(31, 45); g.closePath(); });
     risco(g, "#9aa9b5", .9, () => { g.moveTo(24, 49); g.lineTo(24, 62); });
     [53, 58].forEach(by => circulo(g, "#8fa0ad", 22, by, .9, null));
-    bloco(g, null, 27.5, 54, 7, 4.5, 1, "#9aa9b5");
+    if (!a.adesivo) bloco(g, null, 27.5, 54, 7, 4.5, 1, "#9aa9b5");
   }
 
   if (a.cracha) {
-    bloco(g, "#ffffff", 28, 55, 6, 6.8, .9);
-    bloco(g, cor("cracha"), 28, 55, 6, 2, .6, null);
-    bloco(g, "#9aa9b5", 30, 53.8, 2, 2, .4, null);
-    risco(g, "#8a98a5", .7, () => { g.moveTo(29.3, 59); g.lineTo(32.7, 59); g.moveTo(29.3, 60.4); g.lineTo(31.5, 60.4); });
+    bloco(g, "#ffffff", 16, 55, 6, 6.6, .9);
+    bloco(g, cor("cracha"), 16, 55, 6, 2, .6, null);
+    bloco(g, "#9aa9b5", 18, 53.8, 2, 2, .4, null);
+    risco(g, "#8a98a5", .7, () => { g.moveTo(17.3, 58.8); g.lineTo(20.7, 58.8); g.moveTo(17.3, 60.2); g.lineTo(19.5, 60.2); });
   }
 
   // estetoscópio no pescoço: de um lado o auscultador, do outro as hastes com as olivas
   const tubo = cor("esteto");
   if (tubo) {
     const caminho = () => {
-      g.moveTo(19.5, 37.5); g.bezierCurveTo(14.5, 41, 14, 46, 15.8, 50);
-      g.moveTo(28.5, 37.5); g.quadraticCurveTo(31.6, 38.6, 31.8, 41);
+      g.moveTo(19.6, 37); g.bezierCurveTo(14.5, 39.5, 14.4, 43, 16.4, 47);
+      g.moveTo(28.4, 37); g.quadraticCurveTo(31.8, 38.2, 31.8, 41.4);
     };
-    risco(g, TRACO, 2.5, caminho);
-    risco(g, tubo, 1.6, caminho);
-    // hastes de metal abrindo em Y, com as pontas que vão no ouvido
-    const hastes = () => [-1, 1].forEach(l => { g.moveTo(31.8, 41); g.bezierCurveTo(31.8 + l * 3.2, 41.5, 31.8 + l * 3.4, 43.5, 31.8 + l * 2.3, 45.2); });
-    risco(g, "#3b4650", 1.8, hastes);
-    risco(g, "#dfe6ec", .9, hastes);
-    [-1, 1].forEach(l => oval(g, "#26262e", 31.8 + l * 2.2, 45.6, 1.35, 1.2, "#0f0f14"));
-    circulo(g, tubo, 31.8, 41, 1.1, TRACO, .5);
-    // auscultador: haste curta, aro de metal e diafragma
-    bloco(g, "#8593a0", 14.9, 48.8, 2, 2.8, .6, "#56626e");
-    circulo(g, "#aeb9c6", 16.3, 54.2, 3.7, "#3b4650", .8);
-    circulo(g, tubo, 16.3, 54.2, 2.7, null);
-    circulo(g, "#eef2f5", 16.3, 54.2, 2, "#8593a0", .5);
-    risco(g, "#ffffff", .7, () => g.arc(16.3, 54.2, 3.15, 3.6, 4.7));
+    risco(g, tom(tubo, .45), 2.7, caminho);
+    risco(g, tubo, 1.7, caminho);
+    risco(g, "rgba(255,255,255,.35)", .45, caminho);
+    const hastes = () => [-1, 1].forEach(l => { g.moveTo(31.8, 42); g.bezierCurveTo(31.8 + l * 3.6, 43, 31.8 + l * 4.2, 47, 31.8 + l * 1.9, 49.4); });
+    const mola = () => { g.moveTo(29.3, 44.2); g.quadraticCurveTo(31.8, 45.4, 34.3, 44.2); };
+    [hastes, mola].forEach(f => { risco(g, "#3b4650", 1.5, f); risco(g, "#e6edf2", .65, f); });
+    [-1, 1].forEach(l => forma(g, "#2b2b33", () => g.ellipse(31.8 + l * 1.35, 49.8, 1.25, .95, -.75 * l, 0, 7), "#0f0f14", .5));
+    bloco(g, tubo, 30.6, 40.2, 2.4, 2.6, .9, tom(tubo, .45));
+    // auscultador: haste de metal, sino atrás, aro e diafragma
+    bloco(g, "#aeb9c6", 15.5, 46.2, 2, 3.4, .7, "#3b4650");
+    circulo(g, "#8593a0", 19.2, 51, 1.7, "#3b4650", .6);
+    circulo(g, "#cfd8e0", 16.4, 52.6, 3.9, "#3b4650", .8);
+    circulo(g, tom(tubo, .8), 16.4, 52.6, 3, null);
+    circulo(g, "#f4f7f9", 16.4, 52.6, 2.35, "#8593a0", .5);
+    risco(g, "#c3ced8", .5, () => g.arc(16.4, 52.6, 1.3, .3, 2.6));
+    risco(g, "#ffffff", .7, () => g.arc(16.4, 52.6, 3.45, 3.6, 4.8));
   }
   adesivo(g, a.adesivo);
 
