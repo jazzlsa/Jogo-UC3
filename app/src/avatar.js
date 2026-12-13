@@ -19,6 +19,7 @@ const AVATAR_OPCOES = [
   ["cracha", "Cordão com crachá", ["", "#2466c9", "#1f8a70", "#c0392b", "#d6457f"], true],
   ["mascara", "Máscara", ["Nenhuma", "No rosto", "No queixo"]],
   ["luvas", "Luvas", ["Nenhuma", "Azuis", "Roxas"]],
+  // brinco saiu do editor (NR-32); a posição fica para os bonecos já gravados
   ["brinco", "Brinco", ["Nenhum", "Argola", "Pontinho"]],
   ["olhos", "Cor dos olhos", ["#4a2c17", "#171210", "#a5691f", "#2f8f4e", "#2f7ee0", "#7d8a96"], true],
   ["armacao", "Tamanho dos óculos", ["Médio", "Pequeno", "Grande"]],
@@ -33,7 +34,7 @@ const SECOES = [
   ["Cabelo", ["cabelo", "tamanho", "penteado", "corCabelo"]],
   ["Óculos", ["oculos", "armacao", "corOculos"]],
   ["Roupa", ["roupa", "camisa", "calca", "calcado", "tenis"]],
-  ["Adereços", ["esteto", "cracha", "chapeu", "mascara", "luvas", "brinco", "adesivo"]],
+  ["Adereços", ["esteto", "cracha", "chapeu", "mascara", "luvas", "adesivo"]],
 ];
 
 /* Desenho liso (vetorial) numa caixa de 48 x 72; chapéus e black power passam um
@@ -301,8 +302,6 @@ function desenharAvatar(g, x, y, p, a) {
   risco(g, batom ? tom(batom, .7) : a.barba === 4 ? "#f3d6c6" : tom(pele, .55), 1, () => { g.moveTo(21, 32.2); g.quadraticCurveTo(24, 33.4, 27, 32.2); });
 
   cabeloFrente(g, a, fio);
-
-  if (a.brinco) [10.6, 37.4].forEach(px => a.brinco === 1 ? risco(g, "#e8b23a", 1.1, () => g.arc(px, 29.6, 2.2, 0, 7)) : circulo(g, "#f4c542", px, 27.6, 1.1, TRACO, .5));
 
   if (a.mascara) {
     const alto = a.mascara === 1 ? 27 : 35.5, baixo = a.mascara === 1 ? 37 : 42.5;
