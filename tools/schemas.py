@@ -12,7 +12,7 @@ from typing import List, Literal, Optional
 from pydantic import BaseModel, Field
 
 # Lista fechada de áreas médicas — usada pro filtro "por área" na tela de
-# seleção de caso (ver app/src/engine.js). Lista fechada em vez de texto
+# seleção de caso (ver app/src/js/tela-menus.js). Lista fechada em vez de texto
 # livre pra garantir que o filtro sempre bata exatamente com os valores
 # reais dos casos.
 AreaMedica = Literal[
@@ -48,7 +48,7 @@ class SinalVital(BaseModel):
 
 class BurnsFalas(BaseModel):
     """As falas do personagem-guia (professor Burns) — três amarradas a um
-    momento fixo do jogo (ver engine.js:burnsFor()), mais as dicas, que o
+    momento fixo do jogo (ver js/hud.js:burnsFor()), mais as dicas, que o
     jogador libera sob demanda clicando em "Pedir dica"."""
 
     abertura: str = Field(description="Fala mostrada na etapa de apresentação do caso.")

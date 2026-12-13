@@ -1,5 +1,5 @@
 // POST /api/registro: recebe um lote de registros do modo pesquisa
-// (ver registrarPesquisa() em src/engine.js) e grava no D1.
+// (ver registrarPesquisa() em src/js/pesquisa.js) e grava no D1.
 // Aceita pedido de outra origem (CORS aberto) porque os builds desktop e
 // Android não rodam no mesmo domínio do Pages. Não há dado pessoal aqui:
 // só o código de participante, cuja chave fica com o pesquisador.

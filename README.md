@@ -27,6 +27,19 @@ Este é o único endereço do jogo na web.
 - `.github/workflows/build-release.yml` — builda os três instaladores e
   publica numa GitHub Release.
 
+## Organização do código do jogo
+
+Os scripts ficam em `app/src/js/`, sem etapa de build: são carregados por
+`index.html` numa ordem fixa e dividem o mesmo escopo.
+
+| Arquivos | O que fazem |
+| --- | --- |
+| `estado`, `armazenamento`, `partida`, `iniciar` | constantes, estado, `localStorage`, casos, desafios e partida do jogo |
+| `render`, `hud`, `tela-*` | escolha da tela, barra do caso e cada uma das telas |
+| `pesquisa`, `placar`, `conta`, `relatar-erro` | conversa com o servidor |
+| `mapa*`, `campanha`, `onibus`, `voz` | mapa, fases, ônibus e vozes |
+| `avatar`, `formatura`, `tecnicas` | boneco, formatura e dados das manobras |
+
 ## Jogar em desenvolvimento
 
 ```

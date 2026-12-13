@@ -2,7 +2,7 @@
 //
 // O jogo (src/) é servido por um protocolo customizado "app://" em vez de
 // carregado direto via file:// — file:// no Chromium bloqueia fetch() entre
-// arquivos locais (o engine.js usa fetch() pra ler cases/index.json e os
+// arquivos locais (o jogo usa fetch() pra ler cases/index.json e os
 // JSONs de cada caso), e um protocolo privilegiado resolve isso sem precisar
 // subir um servidor HTTP de verdade. Isso também mantém o src/ idêntico ao
 // que roda no Android (Capacitor), no GitHub Pages e num navegador comum —

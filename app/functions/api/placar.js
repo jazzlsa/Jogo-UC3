@@ -17,7 +17,7 @@ const APELIDO_REGEX = /^[\p{L}\p{N}][\p{L}\p{N} ._-]{1,18}[\p{L}\p{N}]$/u;
 const PROIBIDAS = ["puta", "porra", "caralho", "merda", "buceta", "cuzao", "viado", "fdp", "nazi", "hitler", "estupr", "pedofil"];
 const ARQUIVO_REGEX = /^uc3-[a-z0-9-]{3,60}\.json$/;
 const NOTA_MINIMA = 5;
-// Mesmos pesos do jogo (src/engine.js). Total 120 -> nota 10.
+// Mesmos pesos do jogo (src/js/estado.js). Total 120 -> nota 10.
 const P_HIP = 20, P_HIP1 = 10, P_DIAG = 30, P_COND = 30, P_EFIC = 30, DIVISOR = 12;
 
 function resposta(status, corpo) {
