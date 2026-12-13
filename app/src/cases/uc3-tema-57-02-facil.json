@@ -123,19 +123,19 @@
       "correta": true
     },
     {
-      "texto": "Febre chikungunya em fase de dor articular",
+      "texto": "Dengue com sinais de alarme",
       "correta": false
     },
     {
-      "texto": "Influenza",
+      "texto": "Chikungunya aguda",
       "correta": false
     },
     {
-      "texto": "Sarampo",
+      "texto": "Zika",
       "correta": false
     },
     {
-      "texto": "Infecção urinária",
+      "texto": "Leptospirose na fase inicial",
       "correta": false
     }
   ],

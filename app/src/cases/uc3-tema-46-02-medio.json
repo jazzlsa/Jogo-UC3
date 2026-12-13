@@ -123,19 +123,19 @@
       "correta": true
     },
     {
-      "texto": "Artrite séptica",
+      "texto": "Osteomielite aguda",
       "correta": false
     },
     {
-      "texto": "Leucemia aguda",
+      "texto": "Sequestro esplênico",
       "correta": false
     },
     {
-      "texto": "Febre reumática com artrite migratória",
+      "texto": "Leucemia linfoide aguda",
       "correta": false
     },
     {
-      "texto": "Dor do crescimento",
+      "texto": "Febre reumática",
       "correta": false
     }
   ],

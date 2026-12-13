@@ -123,19 +123,19 @@
       "correta": true
     },
     {
-      "texto": "Pneumonia bacteriana",
+      "texto": "Bronquiolite viral",
       "correta": false
     },
     {
-      "texto": "Corpo estranho no brônquio",
+      "texto": "Exacerbação de bronquiectasias",
       "correta": false
     },
     {
-      "texto": "Laringite viral",
+      "texto": "Disfunção de pregas vocais",
       "correta": false
     },
     {
-      "texto": "Insuficiência cardíaca",
+      "texto": "Pneumonia atípica por Mycoplasma",
       "correta": false
     }
   ],

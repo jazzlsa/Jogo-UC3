@@ -133,19 +133,19 @@
       "correta": true
     },
     {
-      "texto": "Exacerbação puramente viral de DPOC, sem consolidação nem pneumonia associada",
+      "texto": "Exacerbação bacteriana de DPOC sem consolidação pulmonar",
       "correta": false
     },
     {
-      "texto": "Tromboembolismo pulmonar agudo",
+      "texto": "Exacerbação viral de DPOC com atelectasia do lobo inferior",
       "correta": false
     },
     {
-      "texto": "Insuficiência cardíaca congestiva descompensada",
+      "texto": "Neoplasia pulmonar com pneumonia obstrutiva",
       "correta": false
     },
     {
-      "texto": "Infarto agudo do miocárdio com edema agudo de pulmão",
+      "texto": "Tromboembolismo pulmonar com infarto pulmonar em portador de DPOC",
       "correta": false
     }
   ],

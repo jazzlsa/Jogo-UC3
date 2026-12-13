@@ -127,23 +127,23 @@
       "correta": true
     },
     {
-      "texto": "Cirrose hepática estabelecida",
+      "texto": "Esteato-hepatite alcoólica com fibrose avançada",
       "correta": false
     },
     {
-      "texto": "Hepatite viral aguda",
+      "texto": "Hepatite viral crônica",
       "correta": false
     },
     {
-      "texto": "Colangite esclerosante",
+      "texto": "Hepatite autoimune",
       "correta": false
     },
     {
-      "texto": "Hepatocarcinoma",
+      "texto": "Hemocromatose hereditária",
       "correta": false
     },
     {
-      "texto": "Hepatite medicamentosa (droga-induzida)",
+      "texto": "Lesão hepática induzida por medicamento",
       "correta": false
     }
   ],

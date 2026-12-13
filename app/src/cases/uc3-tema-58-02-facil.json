@@ -123,19 +123,19 @@
       "correta": true
     },
     {
-      "texto": "Impetigo bolhoso",
-      "correta": false
-    },
-    {
-      "texto": "Escabiose",
-      "correta": false
-    },
-    {
-      "texto": "Picadas de inseto",
-      "correta": false
-    },
-    {
       "texto": "Síndrome mão-pé-boca",
+      "correta": false
+    },
+    {
+      "texto": "Prurigo estrófulo (reação a picada)",
+      "correta": false
+    },
+    {
+      "texto": "Herpes-zóster disseminado",
+      "correta": false
+    },
+    {
+      "texto": "Escabiose com lesões vesiculosas",
       "correta": false
     }
   ],

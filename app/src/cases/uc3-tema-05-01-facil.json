@@ -145,7 +145,7 @@
       "correta": true
     },
     {
-      "texto": "Hematoma epidural agudo",
+      "texto": "Hematoma epidural em intervalo lúcido",
       "correta": false
     },
     {
@@ -153,15 +153,15 @@
       "correta": false
     },
     {
+      "texto": "Contusão cerebral hemorrágica",
+      "correta": false
+    },
+    {
+      "texto": "Lesão axonal difusa",
+      "correta": false
+    },
+    {
       "texto": "Fratura de base de crânio",
-      "correta": false
-    },
-    {
-      "texto": "Enxaqueca sem relação com o trauma",
-      "correta": false
-    },
-    {
-      "texto": "Intoxicação alcoólica aguda concomitante",
       "correta": false
     }
   ],

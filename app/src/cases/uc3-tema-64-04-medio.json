@@ -123,19 +123,19 @@
       "correta": true
     },
     {
-      "texto": "Anafilaxia com choque",
+      "texto": "Anafilaxia",
       "correta": false
     },
     {
-      "texto": "Dermatite de contato",
+      "texto": "Urticária vasculite",
       "correta": false
     },
     {
-      "texto": "Eritema multiforme",
+      "texto": "Intoxicação escombroide",
       "correta": false
     },
     {
-      "texto": "Escarlatina",
+      "texto": "Urticária crônica espontânea em primeiro surto",
       "correta": false
     }
   ],

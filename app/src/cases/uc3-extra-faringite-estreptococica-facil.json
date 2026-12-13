@@ -137,19 +137,19 @@
       "correta": true
     },
     {
-      "texto": "Faringite viral por adenovírus",
+      "texto": "Faringite viral com exsudato por adenovírus",
       "correta": false
     },
     {
-      "texto": "Mononucleose infecciosa por vírus Epstein-Barr",
+      "texto": "Mononucleose infecciosa",
       "correta": false
     },
     {
-      "texto": "Abscesso periamigdaliano (flegmão de amígdala)",
+      "texto": "Abscesso periamigdaliano",
       "correta": false
     },
     {
-      "texto": "Difteria faríngea",
+      "texto": "Faringite por Fusobacterium necrophorum",
       "correta": false
     }
   ],

@@ -123,7 +123,11 @@
       "correta": true
     },
     {
-      "texto": "Anemia por falta de vitamina B12",
+      "texto": "Anemia de doença crônica",
+      "correta": false
+    },
+    {
+      "texto": "Traço talassêmico",
       "correta": false
     },
     {
@@ -131,11 +135,7 @@
       "correta": false
     },
     {
-      "texto": "Talassemia menor",
-      "correta": false
-    },
-    {
-      "texto": "Depressão",
+      "texto": "Anemia megaloblástica por carência mista",
       "correta": false
     }
   ],

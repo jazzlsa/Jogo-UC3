@@ -123,19 +123,19 @@
       "correta": true
     },
     {
-      "texto": "Tinha do corpo",
+      "texto": "Dermatite de contato por irritante primário",
       "correta": false
     },
     {
-      "texto": "Escabiose",
+      "texto": "Dermatite atópica localizada",
       "correta": false
     },
     {
-      "texto": "Psoríase",
+      "texto": "Dermatofitose modificada por corticoide",
       "correta": false
     },
     {
-      "texto": "Herpes simples com infecção bacteriana",
+      "texto": "Psoríase invertida",
       "correta": false
     }
   ],

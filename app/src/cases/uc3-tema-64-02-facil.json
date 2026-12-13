@@ -123,19 +123,19 @@
       "correta": true
     },
     {
-      "texto": "Sinusite bacteriana aguda",
+      "texto": "Rinite não alérgica eosinofílica",
       "correta": false
     },
     {
-      "texto": "Resfriado comum por vírus",
+      "texto": "Rinite vasomotora",
       "correta": false
     },
     {
-      "texto": "Rinite causada por descongestionante nasal",
+      "texto": "Rinossinusite crônica",
       "correta": false
     },
     {
-      "texto": "Desvio de septo nasal",
+      "texto": "Rinite medicamentosa",
       "correta": false
     }
   ],

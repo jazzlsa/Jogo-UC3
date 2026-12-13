@@ -123,19 +123,19 @@
       "correta": true
     },
     {
-      "texto": "Entorse do punho",
+      "texto": "Fratura do escafoide",
       "correta": false
     },
     {
-      "texto": "Fratura do escafoide sem desvio",
+      "texto": "Fratura-luxação do carpo",
       "correta": false
     },
     {
-      "texto": "Luxação do cotovelo",
+      "texto": "Entorse com lesão ligamentar escafolunar",
       "correta": false
     },
     {
-      "texto": "Crise de gota",
+      "texto": "Fratura da base do primeiro metacarpo",
       "correta": false
     }
   ],

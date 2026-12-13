@@ -123,19 +123,19 @@
       "correta": true
     },
     {
-      "texto": "Infarto agudo do miocárdio",
+      "texto": "Angina estável",
       "correta": false
     },
     {
-      "texto": "Embolia pulmonar",
+      "texto": "Pericardite aguda",
       "correta": false
     },
     {
-      "texto": "Herpes-zóster",
+      "texto": "Síndrome de Tietze",
       "correta": false
     },
     {
-      "texto": "Refluxo gastroesofágico",
+      "texto": "Dor por refluxo gastroesofágico",
       "correta": false
     }
   ],

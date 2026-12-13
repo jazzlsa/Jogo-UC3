@@ -123,19 +123,19 @@
       "correta": true
     },
     {
-      "texto": "Acidente vascular cerebral",
+      "texto": "Acidente vascular cerebral isquêmico",
       "correta": false
     },
     {
-      "texto": "Cetoacidose diabética",
+      "texto": "Ataque isquêmico transitório",
       "correta": false
     },
     {
-      "texto": "Crise epiléptica",
+      "texto": "Estado pós-ictal de crise não presenciada",
       "correta": false
     },
     {
-      "texto": "Infarto do miocárdio",
+      "texto": "Encefalopatia por hiponatremia",
       "correta": false
     }
   ],

@@ -123,19 +123,19 @@
       "correta": true
     },
     {
-      "texto": "Diabetes mellitus tipo 1",
+      "texto": "Diabetes autoimune latente do adulto",
       "correta": false
     },
     {
-      "texto": "Diabetes insípido",
+      "texto": "Diabetes monogênico (MODY)",
       "correta": false
     },
     {
-      "texto": "Infecção urinária",
+      "texto": "Diabetes secundário a endocrinopatia",
       "correta": false
     },
     {
-      "texto": "Hipertireoidismo",
+      "texto": "Pré-diabetes",
       "correta": false
     }
   ],

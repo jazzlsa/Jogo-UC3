@@ -129,11 +129,11 @@
   ],
   "hipoteses": [
     {
-      "texto": "Pneumotórax hipertensivo",
+      "texto": "Contusão de parede abdominal sem lesão de órgão",
       "correta": false
     },
     {
-      "texto": "Contusão muscular de parede abdominal",
+      "texto": "Perfuração de víscera oca com peritonite",
       "correta": false
     },
     {
@@ -141,15 +141,15 @@
       "correta": true
     },
     {
-      "texto": "Perfuração de víscera oca",
+      "texto": "Trauma renal esquerdo com hematoma retroperitoneal",
       "correta": false
     },
     {
-      "texto": "Fratura de fêmur com choque neurogênico",
+      "texto": "Fratura de arcos costais baixos com hemotórax",
       "correta": false
     },
     {
-      "texto": "Fratura de arcos costais isolada, sem lesão visceral associada",
+      "texto": "Lesão traumática do diafragma esquerdo",
       "correta": false
     }
   ],

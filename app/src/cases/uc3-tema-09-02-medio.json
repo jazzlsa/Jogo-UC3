@@ -133,7 +133,7 @@
       "correta": true
     },
     {
-      "texto": "Angina estável sem lesão miocárdica",
+      "texto": "Infarto sem supradesnivelamento de ST",
       "correta": false
     },
     {
@@ -145,7 +145,7 @@
       "correta": false
     },
     {
-      "texto": "Refluxo gastroesofágico com espasmo esofágico e dor torácica atípica",
+      "texto": "Angina vasoespástica",
       "correta": false
     }
   ],

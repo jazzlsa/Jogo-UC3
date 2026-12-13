@@ -121,19 +121,19 @@
       "correta": true
     },
     {
-      "texto": "Síncope cardiogênica como causa da queda",
-      "correta": false
-    },
-    {
-      "texto": "Acidente vascular cerebral causando a queda",
-      "correta": false
-    },
-    {
-      "texto": "Osteoporose isolada sem fratura associada",
-      "correta": false
-    },
-    {
       "texto": "Fratura patológica por metástase óssea",
+      "correta": false
+    },
+    {
+      "texto": "Fratura de ramo púbico",
+      "correta": false
+    },
+    {
+      "texto": "Luxação traumática do quadril",
+      "correta": false
+    },
+    {
+      "texto": "Fratura por insuficiência do sacro",
       "correta": false
     }
   ],

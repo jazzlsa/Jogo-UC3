@@ -139,11 +139,15 @@
       "correta": true
     },
     {
-      "texto": "Tempestade tireotóxica",
+      "texto": "Hipotireoidismo central (hipofisário)",
       "correta": false
     },
     {
-      "texto": "Síndrome de Cushing",
+      "texto": "Hipotireoidismo subclínico",
+      "correta": false
+    },
+    {
+      "texto": "Insuficiência adrenal primária",
       "correta": false
     },
     {
@@ -151,11 +155,7 @@
       "correta": false
     },
     {
-      "texto": "Anemia ferropriva isolada",
-      "correta": false
-    },
-    {
-      "texto": "Síndrome de fadiga crônica idiopática",
+      "texto": "Apneia obstrutiva do sono",
       "correta": false
     }
   ],

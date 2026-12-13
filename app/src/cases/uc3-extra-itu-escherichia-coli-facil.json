@@ -137,7 +137,7 @@
       "correta": true
     },
     {
-      "texto": "Pielonefrite aguda",
+      "texto": "Pielonefrite aguda em fase inicial",
       "correta": false
     },
     {
@@ -145,11 +145,11 @@
       "correta": false
     },
     {
-      "texto": "Vulvovaginite por Candida",
+      "texto": "Vaginite com disúria externa",
       "correta": false
     },
     {
-      "texto": "Litíase ureteral com cólica renal",
+      "texto": "Síndrome da bexiga dolorosa",
       "correta": false
     }
   ],

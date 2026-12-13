@@ -123,15 +123,15 @@
       "correta": true
     },
     {
-      "texto": "Uretrite por Chlamydia trachomatis",
+      "texto": "Uretrite não gonocócica por Chlamydia trachomatis",
       "correta": false
     },
     {
-      "texto": "Cistite por Escherichia coli",
+      "texto": "Uretrite por Mycoplasma genitalium",
       "correta": false
     },
     {
-      "texto": "Herpes genital",
+      "texto": "Uretrite por Trichomonas vaginalis",
       "correta": false
     },
     {

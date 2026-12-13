@@ -129,7 +129,11 @@
       "correta": true
     },
     {
-      "texto": "Pitiríase versicolor",
+      "texto": "Eczema numular",
+      "correta": false
+    },
+    {
+      "texto": "Granuloma anular",
       "correta": false
     },
     {
@@ -137,11 +141,7 @@
       "correta": false
     },
     {
-      "texto": "Eczema numular",
-      "correta": false
-    },
-    {
-      "texto": "Psoríase em placas",
+      "texto": "Pitiríase rósea (placa-mãe)",
       "correta": false
     }
   ],

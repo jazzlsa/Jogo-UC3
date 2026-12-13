@@ -123,19 +123,19 @@
       "correta": true
     },
     {
-      "texto": "Amigdalite estreptocócica",
+      "texto": "Faringite estreptocócica com alergia à amoxicilina",
       "correta": false
     },
     {
-      "texto": "Linfoma de Hodgkin",
+      "texto": "Infecção aguda pelo HIV",
       "correta": false
     },
     {
-      "texto": "Toxoplasmose",
+      "texto": "Toxoplasmose aguda",
       "correta": false
     },
     {
-      "texto": "Tuberculose ganglionar",
+      "texto": "Síndrome mononucleose-like por citomegalovírus",
       "correta": false
     }
   ],
