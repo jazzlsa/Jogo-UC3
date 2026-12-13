@@ -1194,20 +1194,21 @@ function bola(g, cor, x, y, r) {
 }
 
 // Entrada da estação Clínicas: a escada que leva à outra calçada.
-function entradaMetro(g, x, y) {
-  pintar(g, "#3a3f46", x, y + 14, 44, 20); // vão da escada
+function entradaMetro(g, x, y, nome) { // x, y: canto do vão da escada
+  pintar(g, "#3a3f46", x, y + 2, 44, 20);
   for (let i = 0; i < 5; i++) { // degraus sumindo para dentro
     const v = 190 - i * 28;
-    pintar(g, `rgb(${v},${v},${v + 6})`, x + 3 + i * 8, y + 17, 6, 14);
+    pintar(g, `rgb(${v},${v},${v + 6})`, x + 3 + i * 8, y + 5, 6, 14);
   }
-  [y + 12, y + 32].forEach(cy => { pintar(g, "#1f5fbf", x - 2, cy, 48, 3); for (let i = 0; i <= 48; i += 12) pintar(g, "#163f80", x - 2 + i, cy - 1, 2, 5); });
-  pintar(g, "#1f5fbf", x + 43, y + 12, 3, 23);
-  // totem com o M e o nome
-  pintar(g, "#8d949c", x + 52, y + 14, 3, 20);
-  caixa(g, x + 44, y - 2, 19, 18, 4, "#1f5fbf");
-  g.textAlign = "center"; g.fillStyle = "#fff"; g.font = "bold 14px sans-serif"; g.fillText("M", x + 53.5, y + 12);
-  caixa(g, x - 3, y, 46, 11, 3, "#1f5fbf");
-  g.fillStyle = "#fff"; g.font = "bold 8px sans-serif"; g.fillText("CLÍNICAS", x + 20, y + 8.5);
+  [y, y + 20].forEach(cy => { pintar(g, "#1f5fbf", x - 2, cy, 48, 3); for (let i = 0; i <= 48; i += 12) pintar(g, "#163f80", x - 2 + i, cy - 1, 2, 5); });
+  pintar(g, "#1f5fbf", x + 43, y, 3, 23);
+  // totem com o M
+  pintar(g, "#8d949c", x + 52, y + 12, 3, 11);
+  caixa(g, x + 44, y - 3, 19, 18, 4, "#1f5fbf");
+  g.textAlign = "center"; g.fillStyle = "#fff"; g.font = "bold 14px sans-serif"; g.fillText("M", x + 53.5, y + 11);
+  if (!nome) return;
+  caixa(g, x - 3, y - 14, 46, 11, 3, "#1f5fbf");
+  g.fillStyle = "#fff"; g.font = "bold 8px sans-serif"; g.fillText("CLÍNICAS", x + 20, y - 5.5);
 }
 
 // Estacionamento na frente do ICB II, com as vagas e alguns carros.
@@ -1277,7 +1278,7 @@ function enfeitarCidade(g) {
     pintar(g, "#c9ced2", T, 17 * T - 6, 15 * T, 3);
     nome("⬆ descida", 13, 14.1); nome("AV. DR. ARNALDO", 3.2, 16.7);
     g.save(); g.translate(15.5 * T, 11 * T); g.rotate(-Math.atan2(7, 1.7)); nome("R. TEODORO SAMPAIO", 0, .1); g.restore();
-    METRO.forEach(p => entradaMetro(g, p.x * T - 6, p.y * T + 2));
+    METRO.forEach((p, i) => entradaMetro(g, p.x * T - 6, p.y * T + (i ? 17 : -15), !i));
     pintar(g, "#cfc8b8", T, 19 * T + 3, 15 * T, T - 6); // muro e túmulos do Araçá
     for (let x = 1; x < 16; x++) { pintar(g, "#b7ad98", x * T + 16, 19 * T + 6, 8, T - 14); pintar(g, "#8b836f", x * T + 13, 19 * T + 12, 14, 3); }
     pintar(g, "rgba(207,200,184,.95)", 5.8 * T, 19 * T + 10, 5.4 * T, 20);
