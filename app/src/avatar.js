@@ -9,8 +9,8 @@ const AVATAR_OPCOES = [
   ["calca", "Calça", ["#3d4f6b", "#26262e", "#7b5a3c", "#2f6b4f", "#8e2f4f", "#8f98a5", "#1f8a70", "#2466c9"], true],
   ["tenis", "Cor do calçado", ["#26262e", "#f4f4f4", "#c0392b", "#2466c9", "#e05a9b", "#3fae6a", "#f4c542", "#7a4fc4"], true],
   ["chapeu", "Na cabeça", ["Nada", "Touca cirúrgica", "Boné", "Gorro", "Capelo"]],
-  ["oculos", "Formato dos óculos", ["Nenhum", "Redondo", "Quadrado", "Escuro", "Gatinho", "Aviador"]],
-  ["adesivo", "Adesivo", ["Nenhum", "Coração", "Estrela", "Flor", "Arco-íris"]],
+  ["oculos", "Formato dos óculos", ["Nenhum", "Redondo", "Quadrado", "Arredondado", "Gatinho", "Aviador"]],
+  ["adesivo", "Bóton", ["Nenhum", "Coração", "Estrela", "Flor", "Arco-íris", "Pulmões", "Lua", "Patinha", "ECG", "Carinha"]],
   ["esteto", "Estetoscópio", ["#4a5563", "#2466c9", "#d6457f", "#8e2f4f", ""], true],
   ["tamanho", "Tamanho do cabelo", ["Curto", "Médio", "Longo"]],
   ["penteado", "Penteado", ["Solto", "Coque", "Rabo de cavalo"]],
@@ -30,11 +30,12 @@ const AVATAR_OPCOES = [
   ["corpo", "Corpo", ["Médio", "Fino", "Largo"]],
   ["expressao", "Expressão", ["Sorriso", "Sorrisão", "Foco", "Confiança", "Piscadinha", "Surpresa"]],
   ["cilios", "Cílios", ["Discretos", "Marcados"]],
+  ["lente", "Lente (escura para quem tem fotossensibilidade)", ["", "#23232b", "#6b4226", "#1f3f7a", "#245c45", "#8e2f6b"], true],
 ];
 const SECOES = [
   ["Rosto", ["pele", "expressao", "olhos", "cilios", "sardas", "batom", "barba", "corpo"]],
   ["Cabelo", ["cabelo", "tamanho", "penteado", "corCabelo"]],
-  ["Óculos", ["oculos", "armacao", "corOculos"]],
+  ["Óculos", ["oculos", "armacao", "corOculos", "lente"]],
   ["Roupa", ["roupa", "camisa", "calca", "calcado", "tenis"]],
   ["Adereços", ["esteto", "cracha", "chapeu", "mascara", "luvas", "adesivo"]],
 ];
@@ -200,35 +201,61 @@ function chapeu(g, tipo) {
   }
 }
 
-function oculos(g, tipo, tamanho, aro) {
+function oculos(g, tipo, tamanho, aro, escura) {
   if (!tipo) return;
-  const e = [1, .82, 1.2][tamanho], w = 4.6 * e, h = 3.6 * e, lente = "rgba(190,225,255,.22)";
+  const e = [1, .82, 1.2][tamanho], w = 4.6 * e, h = 3.6 * e, lente = escura || "rgba(190,225,255,.22)";
   [18.5, 29.5].forEach((x, i) => {
     const lado = i ? 1 : -1;
     if (tipo === 1) oval(g, lente, x, 23.8, w, w * .9, aro);
     else if (tipo === 2) forma(g, lente, () => g.roundRect(x - w, 23.8 - h, w * 2, h * 2, 1.6), aro, 1.3);
     else if (tipo === 3) {
-      forma(g, "#23232b", () => g.roundRect(x - w, 23.8 - h, w * 2, h * 2, [1.5, 1.5, 4, 4]), aro, 1.3);
-      risco(g, "rgba(255,255,255,.55)", 1, () => { g.moveTo(x - w * .6, 23); g.lineTo(x - w * .2, 21.8); });
+      forma(g, lente, () => g.roundRect(x - w, 23.8 - h, w * 2, h * 2, [1.5, 1.5, 4, 4]), aro, 1.3);
     } else if (tipo === 4) {
       forma(g, lente, () => { g.moveTo(x - lado * w, 22); g.quadraticCurveTo(x, 20, x + lado * (w + 1.8), 19.6); g.quadraticCurveTo(x + lado * w, 28, x, 23.8 + h); g.quadraticCurveTo(x - lado * w, 26.5, x - lado * w, 22); }, aro, 1.3);
     } else {
       forma(g, lente, () => { g.moveTo(x - w, 21); g.lineTo(x + w, 21); g.bezierCurveTo(x + w + .5, 25, x + w * .5, 23.8 + h + 1, x, 23.8 + h + .6); g.bezierCurveTo(x - w * .8, 23.8 + h, x - w - .5, 25, x - w, 21); }, aro, 1);
     }
   });
+  if (escura) [18.5, 29.5].forEach(x => risco(g, "rgba(255,255,255,.6)", .9, () => { g.moveTo(x - w * .55, 23.4); g.lineTo(x - w * .1, 21.9); }));
   risco(g, aro, 1.2, () => { g.moveTo(29.5 - w, 23); g.quadraticCurveTo(24, 21.6, 18.5 + w, 23); });
   risco(g, aro, 1.1, () => { g.moveTo(18.5 - w, 22.8); g.lineTo(10.8, 22); g.moveTo(29.5 + w, 22.8); g.lineTo(37.2, 22); });
 }
 
+// Bóton redondo preso no jaleco: aro colorido, fundo claro e um desenho no meio.
 function adesivo(g, tipo) {
-  const x = 31.5, y = 51;
-  if (tipo === 1) forma(g, "#e0413a", () => { g.moveTo(x, y + 4); g.bezierCurveTo(x - 7, y - 1, x - 3, y - 6, x, y - 2); g.bezierCurveTo(x + 3, y - 6, x + 7, y - 1, x, y + 4); }, TRACO, .8);
-  if (tipo === 2) forma(g, "#f4c542", () => { for (let i = 0; i < 10; i++) { const r = i % 2 ? 1.8 : 4.2, t = i * Math.PI / 5 - Math.PI / 2; g.lineTo(x + r * Math.cos(t), y + r * Math.sin(t)); } g.closePath(); }, TRACO, .8);
+  if (!tipo) return;
+  const aro = ["", "#e0413a", "#e8a817", "#d6457f", "#2f7ee0", "#e8737a", "#7a4fc4", "#8a5a2b", "#1f8a70", "#e8590c"][tipo];
+  const coracao = (cor, k) => forma(g, cor, () => { g.moveTo(0, 2.3 * k); g.bezierCurveTo(-3.8 * k, -.2 * k, -2.2 * k, -3.2 * k, 0, -1.2 * k); g.bezierCurveTo(2.2 * k, -3.2 * k, 3.8 * k, -.2 * k, 0, 2.3 * k); }, null);
+  g.save(); g.translate(31.8, 49);
+  circulo(g, "rgba(40,30,20,.18)", .35, .6, 4.4, null);
+  circulo(g, aro, 0, 0, 4.4, tom(aro, .55), .6);
+  circulo(g, tipo === 6 ? "#2c2a55" : "#fffdf6", 0, 0, 3.5, null);
+  if (tipo === 1) coracao("#e0413a", 1);
+  if (tipo === 2) forma(g, "#f4c542", () => { for (let i = 0; i < 10; i++) { const r = i % 2 ? 1.35 : 2.9, t = i * Math.PI / 5 - Math.PI / 2; g.lineTo(r * Math.cos(t), r * Math.sin(t) + .15); } g.closePath(); }, "#b9861a", .4);
   if (tipo === 3) {
-    for (let i = 0; i < 5; i++) circulo(g, "#ee6fae", x + 2.4 * Math.cos(i * 1.257), y + 2.4 * Math.sin(i * 1.257), 1.8, TRACO, .6);
-    circulo(g, "#f4c542", x, y, 1.5, null);
+    for (let i = 0; i < 5; i++) circulo(g, "#ee6fae", 1.6 * Math.cos(i * 1.257 - 1.57), 1.6 * Math.sin(i * 1.257 - 1.57), 1.25, null);
+    circulo(g, "#f4c542", 0, 0, 1.05, null);
   }
-  if (tipo === 4) ["#e0413a", "#f08a24", "#f4c542", "#3fae6a", "#2f7ee0", "#3f4fc4", "#8e62d9"].forEach((c, i) => risco(g, c, .75, () => g.arc(x, y + 2.5, 5.6 - i * .7, Math.PI, 0)));
+  if (tipo === 4) ["#e0413a", "#f08a24", "#f4c542", "#3fae6a", "#2f7ee0", "#8e62d9"].forEach((c, i) => risco(g, c, .52, () => g.arc(0, 1.4, 2.9 - i * .45, Math.PI, 0)));
+  if (tipo === 5) { // pulmões
+    [-1, 1].forEach(l => forma(g, "#e8737a", () => { g.moveTo(l * .5, -1.3); g.bezierCurveTo(l * 2.6, -2, l * 3, 1, l * 2.6, 2.1); g.quadraticCurveTo(l * 1.5, 2.6, l * .5, 1.5); g.closePath(); }, "#a8424c", .35));
+    risco(g, "#a8424c", .55, () => { g.moveTo(0, -2.7); g.lineTo(0, -.6); g.lineTo(-.9, .3); g.moveTo(0, -.6); g.lineTo(.9, .3); });
+  }
+  if (tipo === 6) { // lua e estrelas
+    circulo(g, "#f7dd72", -.3, .2, 2.1, null); circulo(g, "#2c2a55", .7, -.5, 1.8, null);
+    [[1.8, .9], [1.2, -2], [-1.9, -1.9]].forEach(([x, y]) => circulo(g, "#ffffff", x, y, .35, null));
+  }
+  if (tipo === 7) { // patinha
+    oval(g, "#8a5a2b", 0, .9, 1.55, 1.25, null);
+    [[-2, -.5], [-.75, -1.8], [.75, -1.8], [2, -.5]].forEach(([x, y]) => circulo(g, "#8a5a2b", x, y, .7, null));
+  }
+  if (tipo === 8) risco(g, "#1f8a70", .65, () => { g.moveTo(-3, .3); g.lineTo(-1.5, .3); g.lineTo(-.7, -1.9); g.lineTo(.4, 2); g.lineTo(1.2, .3); g.lineTo(3, .3); });
+  if (tipo === 9) { // carinha
+    circulo(g, "#f4c542", 0, 0, 2.8, null);
+    [-1, 1].forEach(x => circulo(g, "#3a2a10", x, -.8, .42, null));
+    risco(g, "#3a2a10", .5, () => g.arc(0, .1, 1.5, .4, 2.75));
+  }
+  g.restore();
 }
 
 function desenharAvatar(g, x, y, p, a) {
@@ -259,7 +286,7 @@ function desenharAvatar(g, x, y, p, a) {
     const dentro = punho < 24 ? 2 : -2;
     const braco = (tinta) => forma(g, tinta, () => { g.moveTo(ombro, 40); g.quadraticCurveTo(punho - 3, 43, punho - 3, 54); g.lineTo(punho + 3, 55); g.quadraticCurveTo(punho + 3, 48, ombro + dentro, 45); g.closePath(); });
     braco(scrub ? pele : roupa);
-    if (scrub) forma(g, roupa, () => { g.moveTo(ombro, 40); g.quadraticCurveTo(punho - 2, 42, punho - 2.5, 48); g.lineTo(punho + 3.2, 49); g.lineTo(ombro + dentro, 45); g.closePath(); });
+    if (scrub) forma(g, roupa, () => { g.moveTo(ombro, 40); g.quadraticCurveTo(punho - dentro, 42, punho - dentro * 1.25, 48); g.lineTo(punho + dentro * 1.6, 49); g.lineTo(ombro + dentro, 45); g.closePath(); });
     circulo(g, mao, punho, 56.5, 3);
   });
   const barra = scrub ? 58 : 61;
@@ -292,13 +319,13 @@ function desenharAvatar(g, x, y, p, a) {
   if (tubo) {
     const caminho = () => {
       g.moveTo(19.5, 38); g.bezierCurveTo(13, 43, 13, 50, 16.5, 51);
-      g.moveTo(28.5, 38); g.bezierCurveTo(35, 42, 34, 47, 30.5, 48);
+      g.moveTo(28.5, 38); g.bezierCurveTo(33, 39.5, 33.5, 42, 31.5, 43.2);
     };
     risco(g, TRACO, 2.4, caminho);
     risco(g, tubo, 1.4, caminho);
     circulo(g, "#c9d2da", 16.8, 52.3, 2.9);
     circulo(g, "#8593a0", 16.8, 52.3, 1.1, null);
-    circulo(g, "#c9d2da", 30.3, 48.2, 1.5);
+    circulo(g, "#c9d2da", 31.3, 43.4, 1.3);
   }
   adesivo(g, a.adesivo);
 
@@ -378,7 +405,7 @@ function desenharAvatar(g, x, y, p, a) {
     [3.5, 6].forEach(dy => risco(g, "#6fb4da", .7, () => { g.moveTo(16.5, alto + dy - 1); g.quadraticCurveTo(24, alto + dy - 2, 31.5, alto + dy - 1); }));
   }
 
-  oculos(g, a.oculos, a.armacao, cor("corOculos"));
+  oculos(g, a.oculos, a.armacao, cor("corOculos"), cor("lente"));
   chapeu(g, a.chapeu);
   });
   g.restore();
@@ -395,6 +422,7 @@ function lerAvatar(texto) {
   if (n.length <= 10) [a.cabelo, a.tamanho, a.penteado] = CABELO_ANTIGO[Number(n[1]) || 0] || CABELO_ANTIGO[0];
   // antes a cor da armação vinha junto do formato
   if (n.length <= 18) a.corOculos = a.oculos === 1 ? 1 : a.oculos === 2 ? 2 : 0;
+  if (n.length <= 27 && a.oculos === 3) a.lente = 1;
   livres.forEach(par => {
     const [chave, hex] = par.split(".");
     if (AVATAR_OPCOES.some(o => o[0] === chave && o[3]) && /^[0-9a-f]{6}$/i.test(hex || "")) a[chave] = "#" + hex.toLowerCase();
