@@ -226,7 +226,7 @@ function adesivo(g, tipo) {
   if (!tipo) return;
   const aro = ["", "#e0413a", "#e8a817", "#d6457f", "#2f7ee0", "#e8737a", "#7a4fc4", "#8a5a2b", "#1f8a70", "#e8590c"][tipo];
   const coracao = (cor, k) => forma(g, cor, () => { g.moveTo(0, 2.3 * k); g.bezierCurveTo(-3.8 * k, -.2 * k, -2.2 * k, -3.2 * k, 0, -1.2 * k); g.bezierCurveTo(2.2 * k, -3.2 * k, 3.8 * k, -.2 * k, 0, 2.3 * k); }, null);
-  g.save(); g.translate(31.8, 49);
+  g.save(); g.translate(31.8, 50.5);
   circulo(g, "rgba(40,30,20,.18)", .35, .6, 4.4, null);
   circulo(g, aro, 0, 0, 4.4, tom(aro, .55), .6);
   circulo(g, tipo === 6 ? "#2c2a55" : "#fffdf6", 0, 0, 3.5, null);
@@ -315,17 +315,27 @@ function desenharAvatar(g, x, y, p, a) {
     risco(g, "#8a98a5", .7, () => { g.moveTo(29.3, 59); g.lineTo(32.7, 59); g.moveTo(29.3, 60.4); g.lineTo(31.5, 60.4); });
   }
 
+  // estetoscópio no pescoço: de um lado o auscultador, do outro as hastes com as olivas
   const tubo = cor("esteto");
   if (tubo) {
     const caminho = () => {
-      g.moveTo(19.5, 38); g.bezierCurveTo(13, 43, 13, 50, 16.5, 51);
-      g.moveTo(28.5, 38); g.bezierCurveTo(33, 39.5, 33.5, 42, 31.5, 43.2);
+      g.moveTo(19.5, 37.5); g.bezierCurveTo(14.5, 41, 14, 46, 15.8, 50);
+      g.moveTo(28.5, 37.5); g.quadraticCurveTo(31.6, 38.6, 31.8, 41);
     };
-    risco(g, TRACO, 2.4, caminho);
-    risco(g, tubo, 1.4, caminho);
-    circulo(g, "#c9d2da", 16.8, 52.3, 2.9);
-    circulo(g, "#8593a0", 16.8, 52.3, 1.1, null);
-    circulo(g, "#c9d2da", 31.3, 43.4, 1.3);
+    risco(g, TRACO, 2.5, caminho);
+    risco(g, tubo, 1.6, caminho);
+    // hastes de metal abrindo em Y, com as pontas que vão no ouvido
+    const hastes = () => [-1, 1].forEach(l => { g.moveTo(31.8, 41); g.bezierCurveTo(31.8 + l * 3.2, 41.5, 31.8 + l * 3.4, 43.5, 31.8 + l * 2.3, 45.2); });
+    risco(g, "#3b4650", 1.8, hastes);
+    risco(g, "#dfe6ec", .9, hastes);
+    [-1, 1].forEach(l => oval(g, "#26262e", 31.8 + l * 2.2, 45.6, 1.35, 1.2, "#0f0f14"));
+    circulo(g, tubo, 31.8, 41, 1.1, TRACO, .5);
+    // auscultador: haste curta, aro de metal e diafragma
+    bloco(g, "#8593a0", 14.9, 48.8, 2, 2.8, .6, "#56626e");
+    circulo(g, "#aeb9c6", 16.3, 54.2, 3.7, "#3b4650", .8);
+    circulo(g, tubo, 16.3, 54.2, 2.7, null);
+    circulo(g, "#eef2f5", 16.3, 54.2, 2, "#8593a0", .5);
+    risco(g, "#ffffff", .7, () => g.arc(16.3, 54.2, 3.15, 3.6, 4.7));
   }
   adesivo(g, a.adesivo);
 
