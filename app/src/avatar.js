@@ -31,13 +31,14 @@ const AVATAR_OPCOES = [
   ["expressao", "Expressão", ["Sorriso", "Sorrisão", "Foco", "Confiança", "Piscadinha", "Surpresa"]],
   ["cilios", "Cílios", ["Discretos", "Marcados"]],
   ["lente", "Lente (escura para quem tem fotossensibilidade)", ["", "#23232b", "#6b4226", "#1f3f7a", "#245c45", "#8e2f6b"], true],
+  ["mao", "Na mão", ["Nada", "Diapasão", "Oxímetro", "Cilindro de O₂", "Bisturi", "Martelo de reflexo", "Prancheta", "Seringa", "Café", "Otoscópio"]],
 ];
 const SECOES = [
   ["Rosto", ["pele", "expressao", "olhos", "cilios", "sardas", "batom", "barba", "corpo"]],
   ["Cabelo", ["cabelo", "tamanho", "penteado", "corCabelo"]],
   ["Óculos", ["oculos", "armacao", "corOculos", "lente"]],
   ["Roupa", ["roupa", "camisa", "calca", "calcado", "tenis"]],
-  ["Adereços", ["esteto", "cracha", "chapeu", "mascara", "luvas", "adesivo"]],
+  ["Adereços", ["mao", "esteto", "cracha", "chapeu", "mascara", "luvas", "adesivo"]],
 ];
 
 /* Desenho liso (vetorial) numa caixa de 48 x 72; chapéus e black power passam um
@@ -258,6 +259,73 @@ function adesivo(g, tipo) {
   g.restore();
 }
 
+// Instrumento na mão. O ponto (0, 0) é o meio da mão; o que se segura sobe a partir dele.
+function naMao(g, tipo) {
+  const metal = "#cfd8e0", aco = "#56626e";
+  const barra = (cor, x1, y1, x2, y2, l) => { risco(g, aco, l + .9, () => { g.moveTo(x1, y1); g.lineTo(x2, y2); }); risco(g, cor, l, () => { g.moveTo(x1, y1); g.lineTo(x2, y2); }); };
+  if (tipo === 1) { // diapasão
+    barra(metal, 0, 3, 0, -5, 1.2);
+    const u = () => { g.moveTo(-2.2, -15); g.lineTo(-2.2, -7.5); g.bezierCurveTo(-2.2, -4, 2.2, -4, 2.2, -7.5); g.lineTo(2.2, -15); };
+    risco(g, aco, 2.2, u); risco(g, metal, 1.3, u);
+    circulo(g, metal, 0, 3.6, 1.1, aco, .6);
+  }
+  if (tipo === 2) { // oxímetro de dedo
+    bloco(g, "#2f7ee0", -3.6, -9, 7.2, 9.5, 2.4);
+    bloco(g, "#0f1c2e", -2.6, -7.8, 5.2, 5, .9, null);
+    risco(g, "#5dffa0", .6, () => { g.moveTo(-2.1, -4.2); g.lineTo(-1, -4.2); g.lineTo(-.4, -5.4); g.lineTo(.4, -3.4); g.lineTo(1, -4.2); g.lineTo(2.1, -4.2); });
+    risco(g, "#ff6b6b", .7, () => { g.moveTo(-1.8, -6.4); g.lineTo(.2, -6.4); });
+    circulo(g, "#ffffff", 0, -1.3, .8, null);
+  }
+  if (tipo === 3) { // cilindro de oxigênio em pé no chão, com registro e manômetro
+    risco(g, aco, 1, () => { g.moveTo(1.5, -3); g.lineTo(1.5, -8); });
+    bloco(g, "#2f9e5b", -1.6, -3, 6.4, 15.5, 3);
+    bloco(g, "#ffffff", -1.6, 2.5, 6.4, 3.6, .2, null);
+    risco(g, "rgba(255,255,255,.45)", 1, () => { g.moveTo(.2, -.8); g.lineTo(.2, 10); });
+    bloco(g, metal, -.2, -6, 3.6, 3, .8, aco);
+    circulo(g, "#ffffff", -.8, -6.4, 1.7, aco, .6);
+    risco(g, "#e0413a", .5, () => { g.moveTo(-.8, -6.4); g.lineTo(.2, -7.3); });
+    bloco(g, "#1d1d24", -.4, -9.2, 4, 1.6, .7);
+  }
+  if (tipo === 4) { // bisturi
+    barra(metal, 0, 3.5, 0, -8, 1.5);
+    [-1, -3, -5].forEach(y => risco(g, aco, .4, () => { g.moveTo(-.7, y); g.lineTo(.7, y); }));
+    forma(g, "#f4f7f9", () => { g.moveTo(-.9, -8); g.lineTo(-.9, -12); g.quadraticCurveTo(-.6, -15.5, .6, -16.5); g.quadraticCurveTo(2.8, -12.5, .9, -8); g.closePath(); }, aco, .6);
+  }
+  if (tipo === 5) { // martelo de reflexo
+    barra(metal, 0, 3.5, 0, -10, 1.2);
+    forma(g, "#e8590c", () => { g.moveTo(-4.4, -11.8); g.lineTo(4.4, -15); g.quadraticCurveTo(5, -12, 4.4, -9); g.closePath(); });
+    circulo(g, metal, 0, -11.7, 1, aco, .5);
+  }
+  if (tipo === 6) { // prancheta
+    bloco(g, "#b07a46", -5, -10, 9.5, 13, 1.2);
+    bloco(g, "#ffffff", -4, -8.6, 7.5, 10.4, .5, null);
+    bloco(g, metal, -2.2, -11, 4, 2.2, .6, aco);
+    [-5.6, -3.6, -1.6, .4].forEach(y => risco(g, "#8a98a5", .5, () => { g.moveTo(-2.8, y); g.lineTo(2.2, y); }));
+  }
+  if (tipo === 7) { // seringa
+    barra(metal, 0, 3.5, 0, -1, .9);
+    bloco(g, metal, -2, 3, 4, 1.1, .4, aco);
+    bloco(g, "#eaf7ff", -1.9, -10, 3.8, 9.5, .6, aco);
+    bloco(g, "#f08aa8", -1.4, -7, 2.8, 6, .2, null);
+    [-8, -6, -4, -2].forEach(y => risco(g, aco, .35, () => { g.moveTo(.3, y); g.lineTo(1.8, y); }));
+    barra(metal, 0, -10, 0, -12, 1);
+    risco(g, aco, .5, () => { g.moveTo(0, -12); g.lineTo(0, -16.5); });
+  }
+  if (tipo === 8) { // copo de café
+    forma(g, "#ffffff", () => { g.moveTo(-3.4, -7); g.lineTo(3.4, -7); g.lineTo(2.5, 2.5); g.lineTo(-2.5, 2.5); g.closePath(); });
+    forma(g, "#8a5a2b", () => { g.moveTo(-3.1, -4.4); g.lineTo(3.1, -4.4); g.lineTo(2.7, -.4); g.lineTo(-2.7, -.4); g.closePath(); }, null);
+    bloco(g, "#3b2a20", -3.9, -8.4, 7.8, 1.8, .7);
+    [-1.2, 1.4].forEach(x => risco(g, "rgba(255,255,255,.85)", .7, () => { g.moveTo(x, -9.6); g.bezierCurveTo(x - 1.5, -11.5, x + 1.5, -12.5, x, -14.5); }));
+  }
+  if (tipo === 9) { // otoscópio
+    bloco(g, "#26262e", -1.5, -8, 3, 12, 1.2);
+    bloco(g, metal, -1.8, -9.5, 3.6, 1.8, .4, aco);
+    circulo(g, "#26262e", 0, -12, 3.1);
+    circulo(g, "#bfe3f7", 0, -12, 1.7, aco, .5);
+    forma(g, "#26262e", () => { g.moveTo(2.4, -14); g.lineTo(6, -13); g.lineTo(6, -12); g.lineTo(2.9, -10.6); g.closePath(); });
+  }
+}
+
 function desenharAvatar(g, x, y, p, a) {
   // número = cor pronta; texto "#rrggbb" = cor escolhida no seletor
   const cor = chave => typeof a[chave] === "string" ? a[chave] : AVATAR_OPCOES.find(o => o[0] === chave)[2][a[chave]];
@@ -344,6 +412,14 @@ function desenharAvatar(g, x, y, p, a) {
     risco(g, "#ffffff", .7, () => g.arc(16.4, 52.6, 3.45, 3.6, 4.8));
   }
   adesivo(g, a.adesivo);
+  if (a.mao) {
+    g.save(); g.translate(40.3 + d, 57);
+    naMao(g, a.mao);
+    g.restore();
+    // o polegar passa por cima do cabo, para parecer que está segurando
+    if (a.mao !== 3) forma(g, mao, () => g.ellipse(39 + d, 57.6, 2.4, 1.3, -.25, 0, 7), tom(mao, .52), .7);
+    else forma(g, mao, () => g.ellipse(40 + d, 56.5, 2.6, 2.2, 0, 0, 7), tom(mao, .52), .7);
+  }
 
   // cabeça redonda
   cabeca(() => {
