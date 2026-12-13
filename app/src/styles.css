@@ -442,3 +442,4 @@ footer.note { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--b
 .capa-nome { position: absolute; left: 50%; bottom: -12px; transform: translateX(-50%); white-space: nowrap; background: #17325c; color: #ffd54a; border: 3px solid #ffd54a; border-radius: 99px; padding: 2px 12px; font: 400 clamp(13px, 3vw, 16px) "Lilita One", "IBM Plex Sans", sans-serif; }
 .capa-retrato { position: relative; display: flex; }
 .avatar-secao { font: 400 20px "Lilita One", "IBM Plex Sans", sans-serif; color: #d6457f; border-bottom: 2px solid var(--border); margin: 20px 0 12px; }
+.materia-aula { margin: 10px 0 0; font-size: 14px; }

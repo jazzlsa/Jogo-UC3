@@ -991,6 +991,22 @@ function placarHTML() {
   return `<p class="stage-kicker">Entre os alunos</p><h2>Ranking geral</h2>${msg}${lista}${entrada}`;
 }
 
+// Só entram os professores cujo nome está escrito nos slides da própria aula.
+const BURNS_NOME = "Prof. Dr. Luiz Fernando Ferraz da Silva (Burns)";
+const PROFESSORES = {
+  2: "Profa. Dra. Claudia Leite", 3: BURNS_NOME, 14: BURNS_NOME, 21: "Dra. Sharon Nina Admoni", 23: BURNS_NOME,
+  26: "Profa. Elisabete Vicente", 27: "Profa. Elisabete Vicente", 38: BURNS_NOME, 47: BURNS_NOME,
+  48: "Prof. Benedito Corrêa", 50: "Prof. Benedito Corrêa", 52: "Prof. Dr. Alexandre Bruni", 61: BURNS_NOME,
+  63: "Profa. Vera Calich", 68: "Dr. Amaro Nunes Duarte Neto", 69: BURNS_NOME, 70: BURNS_NOME, 75: BURNS_NOME, 79: BURNS_NOME,
+};
+
+function aulaHTML(tema) {
+  const m = /^Tema (\d+)/.exec(tema || "");
+  if (!m) return "";
+  const prof = PROFESSORES[+m[1]];
+  return `<p class="materia-aula"><strong>Aula:</strong> ${tema}${prof ? `<br><strong>Professor(a):</strong> ${prof}` : ""}</p>`;
+}
+
 function escaparHTML(s) {
   return String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 }
@@ -1515,7 +1531,7 @@ function renderResultado() {
     <p class="stage-hint">Você levou <strong>${Math.floor(state.segundos / 60)} min ${state.segundos % 60} s</strong> neste caso.</p>
     <p class="stage-hint">O diagnóstico era <strong>${caso.hipoteses[diagCorretoIdx].texto}</strong>.</p>
     <p style="font-family:'IBM Plex Sans',sans-serif;font-size:14.5px;color:var(--ink-muted)">${caso.explicacao}</p>
-    ${caso.materia_relacionada ? `<div class="materia-panel"><p class="materia-panel-title">Relação com a matéria</p><p>${caso.materia_relacionada}</p></div>` : ""}
+    ${caso.materia_relacionada ? `<div class="materia-panel"><p class="materia-panel-title">Relação com a matéria</p><p>${caso.materia_relacionada}</p>${aulaHTML(caso.tema)}</div>` : ""}
     ${caso.correlacao ? `<div class="materia-panel"><p class="materia-panel-title">Correlação com a lâmina</p>${imagemHTML({ imagem: caso.correlacao })}</div>` : ""}
     <table class="result-table">
       <tr><td>Hipótese correta listada</td><td>${hipListaCerta ? `+${PONTOS_HIPOTESE_LISTADA}` : "0"}</td></tr>

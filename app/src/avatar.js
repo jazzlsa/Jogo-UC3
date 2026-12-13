@@ -187,16 +187,13 @@ function desenharAvatar(g, x, y, p, a) {
   pintar(camada().ret(3, 3, 12, 14, pele).ret(20, 20, 12, 14, pele));
   pintar(camada().meio({ 4: 4, 5: 6, 6: 7, 7: 8, 8: 8, 9: 8, 10: 8, 11: 8, 12: 8, 13: 8, 14: 8, 15: 8, 16: 7, 17: 7, 18: 6, 19: 4 }, pele));
 
-  // rosto
-  const sobr = escura(a.cabelo === 4 ? "#4a2f22" : fio, .65);
+  // rosto: traços simples, olhos redondos com brilho e um sorriso pequeno
+  const sobr = escura(a.cabelo === 4 ? "#4a2f22" : fio, .7);
   const iris = cor("olhos");
-  const rosto = camada().ret(6, 9, 9, 9, sobr).ret(14, 17, 9, 9, sobr);
-  [6, 14].forEach(ex => rosto
-    .ret(ex, ex + 3, 11, 12, "#ffffff").ret(ex + 1, ex + 2, 11, 13, iris)
-    .px(ex + 2, 12, "#120d0b").px(ex + 1, 11, "#ffffff").ret(ex, ex + 3, 10, 10, escura(pele, .55)));
-  rosto.ret(5, 6, 15, 15, "rgba(232,86,104,.45)").ret(17, 18, 15, 15, "rgba(232,86,104,.45)");
-  rosto.ret(11, 12, 14, 14, escura(pele, .75));
-  if (a.sardas) [[5, 14], [7, 14], [6, 15], [8, 15], [16, 14], [18, 14], [17, 15], [15, 15]].forEach(([i, j]) => rosto.px(i, j, escura(pele, .66)));
+  const rosto = camada().ret(7, 8, 9, 9, sobr).ret(15, 16, 9, 9, sobr);
+  [7, 15].forEach(ex => rosto.ret(ex, ex + 1, 11, 13, iris).ret(ex, ex + 1, 11, 11, "#1c1412").px(ex, 11, "#ffffff"));
+  rosto.ret(5, 6, 15, 15, "rgba(232,86,104,.35)").ret(17, 18, 15, 15, "rgba(232,86,104,.35)");
+  if (a.sardas) [[6, 14], [8, 15], [5, 16], [17, 14], [15, 15], [18, 16]].forEach(([i, j]) => rosto.px(i, j, escura(pele, .66)));
   pintar(rosto, false);
 
   const pelo = a.cabelo === 4 ? "#4a2f22" : fio;
@@ -209,9 +206,9 @@ function desenharAvatar(g, x, y, p, a) {
   if (a.barba === 3) pintar(camada().ret(10, 13, 18, 19, pelo), false);
   if (a.barba === 4) pintar(camada().ret(4, 5, 13, 16, pelo).ret(18, 19, 13, 16, pelo).ret(5, 18, 16, 17, pelo).ret(6, 17, 18, 18, pelo).ret(8, 15, 19, 20, pelo).ret(9, 14, 15, 15, pelo), false);
 
-  const labio = cor("batom") || "#8c2f39";
-  const boca = camada().ret(10, 13, 16, 16, labio).ret(11, 12, 17, 17, labio);
-  if (!a.barba) boca.px(9, 15, labio).px(14, 15, labio);
+  const labio = cor("batom") || escura(pele, .48);
+  const boca = camada().px(10, 16, labio).ret(11, 12, 17, 17, labio).px(13, 16, labio);
+  if (cor("batom")) boca.ret(11, 12, 16, 16, labio);
   pintar(boca, false);
 
   if (a.cabelo === 4) pintar(camada().ret(7, 9, 6, 6, "rgba(255,255,255,.5)").px(6, 7, "rgba(255,255,255,.5)"), false);
