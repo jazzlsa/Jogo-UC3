@@ -1497,7 +1497,7 @@ function horariosHTML() {
   return `<p class="horarios"><strong>701U-10</strong>${EMBARQUE[lugar].map(p => {
     const v = previsao(lugar, p);
     return `<span>para ${rumo(p)} <b style="background:${v.cor}">${v.texto}</b>${v.atrasado && v.min ? " <em>atrasado</em>" : ""}</span>`;
-  }).join("")}</p><p class="como-pegar">Clique no ponto para esperar nele e pegar o ônibus a tempo.</p>`;
+  }).join("")}</p>${Object.keys(EMBARQUE).some(z => z !== lugar && totalNaZona(z)) ? '<p class="como-pegar">Tem paciente esperando longe daqui. Se quiser ir de ônibus, clique no ponto para esperar nele e pegar o ônibus a tempo.</p>' : ""}`;
 }
 // Placa com os minutos embaixo de cada ponto.
 function marcarHorarios(g) {
@@ -1505,7 +1505,7 @@ function marcarHorarios(g) {
   EMBARQUE[lugar].forEach(p => {
     const v = previsao(lugar, p), cx = (p.x + .5) * TILE, y = (p.y + 1) * TILE - 11;
     g.font = "bold 11px sans-serif"; g.textAlign = "center";
-    const texto = v.min ? "espere aqui · " + v.texto : v.texto;
+    const texto = v.texto;
     const l = g.measureText(texto).width + 12;
     caixa(g, cx - l / 2, y, l, 15, 5, v.cor);
     g.fillStyle = "#fff"; g.fillText(texto, cx, y + 11);
