@@ -3,7 +3,7 @@ const AVATAR_KEY = "uc3-avatar";
 // A ordem aqui é a ordem em que o boneco é gravado: opção nova entra no fim.
 const AVATAR_OPCOES = [
   ["pele", "Cor de pele", ["#c98e68", "#f6d3bd", "#e8b48f", "#a86b48", "#7d4a30", "#543020"], true],
-  ["cabelo", "Tipo de cabelo", ["Liso", "Ondulado", "Cacheado", "Black power", "Careca"]],
+  ["cabelo", "Tipo de cabelo", ["Liso", "Ondulado", "Cacheado", "Black power", "Careca", "Raspado", "Topete", "Trancinhas"]],
   ["corCabelo", "Cor do cabelo", ["#4a2f22", "#141014", "#8a5a2b", "#e0b34a", "#b5452a", "#b9bcc2", "#d9559c", "#3a6fd8"], true],
   ["camisa", "Cor da blusa ou do scrub", ["#1f8a70", "#2466c9", "#c0392b", "#7a4fc4", "#e8590c", "#e05a9b", "#26262e"], true],
   ["calca", "Calça", ["#3d4f6b", "#26262e", "#7b5a3c", "#2f6b4f", "#8e2f4f", "#8f98a5", "#1f8a70", "#2466c9"], true],
@@ -13,7 +13,7 @@ const AVATAR_OPCOES = [
   ["adesivo", "Bóton", ["Nenhum", "Coração", "Estrela", "Flor", "Arco-íris", "Pulmões", "Lua", "Patinha", "ECG", "Carinha"]],
   ["esteto", "Estetoscópio", ["#4a5563", "#2466c9", "#d6457f", "#8e2f4f", ""], true],
   ["tamanho", "Tamanho do cabelo", ["Curto", "Médio", "Longo"]],
-  ["penteado", "Penteado", ["Solto", "Coque", "Rabo de cavalo"]],
+  ["penteado", "Penteado", ["Solto", "Coque", "Rabo de cavalo", "Trança", "Duas tranças", "Dois coques", "Meio preso"]],
   ["roupa", "Roupa", ["Jaleco", "Scrub"]],
   ["calcado", "Calçado", ["Tênis", "Sapato fechado"]],
   ["cracha", "Crachá no bolso", ["", "#2466c9", "#1f8a70", "#c0392b", "#d6457f"], true],
@@ -98,15 +98,47 @@ function cacho(g, cor, x, y, r) {
   risco(g, tom(cor, .6), .65, () => g.arc(x + r * .1, y + r * .12, r * .34, .2, 4.2));
 }
 
+// Trança: gomos que alternam de lado, com um elástico e a pontinha.
+function tranca(g, cor, x, y1, y2, r = 2.8) {
+  const n = Math.max(2, Math.round((y2 - y1) / (r * 1.25))), passo = (y2 - y1) / n;
+  for (let i = 0; i < n; i++) {
+    const y = y1 + passo * (i + .5), l = i % 2 ? 1 : -1, k = 1 - i / n * .3;
+    forma(g, i % 2 ? cor : tom(cor, 1.14), () => g.ellipse(x + l * .5, y, r * k, passo * .8, l * .55, 0, 7), tom(cor, .45), .7);
+  }
+  bloco(g, "#e8590c", x - 1.6, y2 - .4, 3.2, 1.6, .7);
+  forma(g, cor, () => { g.moveTo(x - 1.3, y2 + 1.2); g.quadraticCurveTo(x, y2 + 5.5, x + 1.3, y2 + 1.2); g.closePath(); }, tom(cor, .45), .6);
+}
+
 // Parte do cabelo que fica atrás da cabeça.
 function cabeloAtras(g, a, cor) {
   const { cabelo: tipo, tamanho: tam, penteado: pen } = a;
-  if (tipo === 4) return;
+  if (tipo === 4 || tipo === 5) return;
+  const comprimento = [34, 43, 52][tam];
+  if (pen === 3 || pen === 4) {
+    const fimT = Math.max(comprimento, 40);
+    (pen === 3 ? [39.5] : [8.5, 39.5]).forEach(x => tranca(g, cor, x, 23, fimT));
+    return;
+  }
+  if (pen === 5) {
+    [11.5, 36.5].forEach(x => {
+      if (tipo === 3) crespo(g, cor, x, 5, 6.5, 6); else cacho(g, cor, x, 6, [4.5, 5.5, 6.5][tam]);
+    });
+    return;
+  }
+  if (tipo === 7 && (pen === 0 || pen === 6)) {
+    if (pen === 6) cacho(g, cor, 24, 2, 5);
+    for (let i = 0; i < 9; i++) {
+      const x = 7 + i * 4.25, fimT = comprimento - 3 - (i > 1 && i < 7 ? 3 : 0) + (i % 2) * 2;
+      if (i < 3 || i > 5) tranca(g, cor, x, 14 + (i > 1 && i < 7 ? 0 : 4), Math.max(fimT, 27), 1.9);
+    }
+    return;
+  }
   if (tipo === 3) {
+    if (pen === 6) crespo(g, cor, 24, -2, 7, 6);
     const [rx, ry, cy] = [[17, 14, 15], [20, 17, 15], [22, 19, 17]][tam];
     if (pen === 1) crespo(g, cor, 24, -3, 8, 7);
     if (pen === 2) crespo(g, cor, 40, 12, 7, 9);
-    if (!pen) crespo(g, cor, 24, cy, rx, ry);
+    if (pen === 0 || pen === 6) crespo(g, cor, 24, cy, rx, ry);
     return;
   }
   if (pen === 1) {
@@ -115,7 +147,11 @@ function cabeloAtras(g, a, cor) {
     [.75, .45].forEach(k => risco(g, tom(cor, 1.35), .7, () => g.arc(24, 2.5, r * k, 3.4, 6)));
     return;
   }
-  const fim = [34, 43, 52][tam];
+  if (pen === 6) { // meio preso: um coquinho em cima e o resto solto
+    pelagem(g, cor, () => g.arc(24, 2.5, 4.5, 0, 7), -2, 7);
+    bloco(g, "#e8590c", 21, 5.2, 6, 2, .9);
+  }
+  const fim = comprimento;
   if (pen === 2) {
     pelagem(g, cor, () => { g.moveTo(33, 10); g.bezierCurveTo(48, 8, 47, fim - 18, 44, fim); g.quadraticCurveTo(42, fim - 2, 41, fim + 2); g.quadraticCurveTo(39, fim - 2, 37, fim); g.quadraticCurveTo(41, fim - 13, 35, 22); g.closePath(); }, 8, fim);
     fios(g, cor, 1.35, [[37, 13, 43, 20, 42, fim - 7], [36, 17, 40, 26, 39.5, fim - 4]]);
@@ -158,6 +194,26 @@ function cabeloFrente(g, a, cor) {
       const x = 13 + (i % 8) * 3.1 + (i > 7 ? 1.4 : 0), y = (i > 7 ? 10 : 7) - Math.sin((i % 8) / 7 * Math.PI) * 2.6;
       risco(g, tom(cor, 1.35), .55, () => g.arc(x, y, 1.1, i, i + 4));
     }
+    return;
+  }
+  if (tipo === 5) { // raspado: só a sombra dos fios na cabeça
+    const rala = () => { g.moveTo(10.9, 20); g.bezierCurveTo(10.9, 3.6, 37.1, 3.6, 37.1, 20); g.bezierCurveTo(34, 12.5, 30, 11.5, 24, 11.5); g.bezierCurveTo(18, 11.5, 14, 12.5, 10.9, 20); };
+    g.save(); g.globalAlpha = .55; forma(g, cor, rala, null); g.restore();
+    for (let i = 0; i < 60; i++) {
+      const x = 12 + (i * 7.3) % 24, y = 9 + (i * 3.7) % 7;
+      if ((x - 24) ** 2 / 169 + (y - 17) ** 2 / 81 < 1) circulo(g, tom(cor, .8), x, y, .35, null);
+    }
+    return;
+  }
+  if (tipo === 6) { // topete
+    pelagem(g, cor, () => { g.moveTo(10.5, 23); g.bezierCurveTo(9, 13, 11, 8, 15, 6); g.bezierCurveTo(17, -3, 31, -4, 36, 3); g.bezierCurveTo(33, 3, 32, 4, 32.5, 5.5); g.bezierCurveTo(38, 8, 39, 14, 37.5, 23); g.quadraticCurveTo(36, 15, 32, 13); g.bezierCurveTo(26, 15.5, 17, 15, 14, 13.5); g.quadraticCurveTo(11.5, 17, 10.5, 23); g.closePath(); }, -2, 22);
+    fios(g, cor, 1.4, [[15, 11, 18, 0, 31, .5], [18, 12, 22, 3, 33, 3], [23, 12.5, 27, 7, 33, 7]], .9);
+    fios(g, cor, .62, [[13, 13, 14, 7, 20, 3], [21, 13, 25, 9.5, 31, 10]]);
+    return;
+  }
+  if (tipo === 7) { // trancinhas: raiz dividida em fileiras
+    pelagem(g, cor, () => { g.moveTo(10.5, 22); g.bezierCurveTo(8, 1, 40, 1, 37.5, 22); g.bezierCurveTo(35, 12, 30, 11.5, 24, 11.5); g.bezierCurveTo(18, 11.5, 13, 12, 10.5, 22); }, 3, 20);
+    for (let x = 14; x <= 34; x += 3.3) risco(g, tom(cor, 1.55), .6, () => { g.moveTo(x, 12.2); g.quadraticCurveTo(24 + (x - 24) * 1.05, 8.5, 24 + (x - 24) * .55, 7.6); });
     return;
   }
   if (tipo === 2) {
@@ -227,7 +283,7 @@ function adesivo(g, tipo) {
   if (!tipo) return;
   const aro = ["", "#e0413a", "#e8a817", "#d6457f", "#2f7ee0", "#e8737a", "#7a4fc4", "#8a5a2b", "#1f8a70", "#e8590c"][tipo];
   const coracao = (cor, k) => forma(g, cor, () => { g.moveTo(0, 2.3 * k); g.bezierCurveTo(-3.8 * k, -.2 * k, -2.2 * k, -3.2 * k, 0, -1.2 * k); g.bezierCurveTo(2.2 * k, -3.2 * k, 3.8 * k, -.2 * k, 0, 2.3 * k); }, null);
-  g.save(); g.translate(31.8, 55.6);
+  g.save(); g.translate(15.6, 53.5);
   circulo(g, "rgba(40,30,20,.18)", .35, .6, 4.4, null);
   circulo(g, aro, 0, 0, 4.4, tom(aro, .55), .6);
   circulo(g, tipo === 6 ? "#2c2a55" : "#fffdf6", 0, 0, 3.5, null);
@@ -377,39 +433,31 @@ function desenharAvatar(g, x, y, p, a) {
     forma(g, roupa, () => { g.moveTo(29, 37); g.lineTo(24, 49); g.lineTo(31, 45); g.closePath(); });
     risco(g, "#9aa9b5", .9, () => { g.moveTo(24, 49); g.lineTo(24, 62); });
     [53, 58].forEach(by => circulo(g, "#8fa0ad", 22, by, .9, null));
-    if (!a.adesivo) bloco(g, null, 27.5, 54, 7, 4.5, 1, "#9aa9b5");
+    bloco(g, null, 27.5, 54, 7, 4.5, 1, "#9aa9b5");
   }
 
   if (a.cracha) {
-    bloco(g, "#ffffff", 16, 55, 6, 6.6, .9);
-    bloco(g, cor("cracha"), 16, 55, 6, 2, .6, null);
-    bloco(g, "#9aa9b5", 18, 53.8, 2, 2, .4, null);
-    risco(g, "#8a98a5", .7, () => { g.moveTo(17.3, 58.8); g.lineTo(20.7, 58.8); g.moveTo(17.3, 60.2); g.lineTo(19.5, 60.2); });
+    bloco(g, "#ffffff", 26.5, 55.6, 6, 6.4, .9);
+    bloco(g, cor("cracha"), 26.5, 55.6, 6, 2, .6, null);
+    bloco(g, "#9aa9b5", 28.5, 54.4, 2, 2, .4, null);
+    risco(g, "#8a98a5", .7, () => { g.moveTo(27.8, 59.2); g.lineTo(31.2, 59.2); g.moveTo(27.8, 60.6); g.lineTo(30, 60.6); });
   }
 
-  // estetoscópio no pescoço: de um lado o auscultador, do outro as hastes com as olivas
+  // estetoscópio: olivas junto ao pescoço, hastes de metal longas, borracha em Y
+  // e um tubo só até o auscultador, que é pequeno perto da parte dos ouvidos
   const tubo = cor("esteto");
   if (tubo) {
-    const caminho = () => {
-      g.moveTo(19.6, 37); g.bezierCurveTo(14.5, 39.5, 14.4, 43, 16.4, 47);
-      g.moveTo(28.4, 37); g.quadraticCurveTo(31.8, 38.2, 31.8, 41.4);
-    };
-    risco(g, tom(tubo, .45), 2.7, caminho);
-    risco(g, tubo, 1.7, caminho);
-    risco(g, "rgba(255,255,255,.35)", .45, caminho);
-    const hastes = () => [-1, 1].forEach(l => { g.moveTo(31.8, 42); g.bezierCurveTo(31.8 + l * 3.6, 43, 31.8 + l * 4.2, 47, 31.8 + l * 1.9, 49.4); });
-    const mola = () => { g.moveTo(29.3, 44.2); g.quadraticCurveTo(31.8, 45.4, 34.3, 44.2); };
-    [hastes, mola].forEach(f => { risco(g, "#3b4650", 1.5, f); risco(g, "#e6edf2", .65, f); });
-    [-1, 1].forEach(l => forma(g, "#2b2b33", () => g.ellipse(31.8 + l * 1.35, 49.8, 1.25, .95, -.75 * l, 0, 7), "#0f0f14", .5));
-    bloco(g, tubo, 30.6, 40.2, 2.4, 2.6, .9, tom(tubo, .45));
-    // auscultador: haste de metal, sino atrás, aro e diafragma
-    bloco(g, "#aeb9c6", 15.5, 46.2, 2, 3.4, .7, "#3b4650");
-    circulo(g, "#8593a0", 19.2, 51, 1.7, "#3b4650", .6);
-    circulo(g, "#cfd8e0", 16.4, 52.6, 3.9, "#3b4650", .8);
-    circulo(g, tom(tubo, .8), 16.4, 52.6, 3, null);
-    circulo(g, "#f4f7f9", 16.4, 52.6, 2.35, "#8593a0", .5);
-    risco(g, "#c3ced8", .5, () => g.arc(16.4, 52.6, 1.3, .3, 2.6));
-    risco(g, "#ffffff", .7, () => g.arc(16.4, 52.6, 3.45, 3.6, 4.8));
+    const borracha = (f, l) => { risco(g, tom(tubo, .45), l + 1, f); risco(g, tubo, l, f); risco(g, "rgba(255,255,255,.3)", .4, f); };
+    borracha(() => { g.moveTo(24, 49); g.bezierCurveTo(23.6, 58.5, 33.8, 58.5, 33, 50.5); }, 1.6);
+    const hastes = () => [-1, 1].forEach(l => { g.moveTo(24 + l * 4.6, 37); g.bezierCurveTo(24 + l * 8, 38.6, 24 + l * 6.4, 42.5, 24 + l * 3.2, 45.4); });
+    risco(g, "#3b4650", 1.7, hastes);
+    risco(g, "#eef3f7", .75, hastes);
+    borracha(() => [-1, 1].forEach(l => { g.moveTo(24 + l * 3.2, 45.4); g.quadraticCurveTo(24 + l * .4, 47.4, 24, 49.4); }), 1.6);
+    [-1, 1].forEach(l => forma(g, "#2b2b33", () => g.ellipse(24 + l * 4, 36.7, 1.5, 1.15, l * .35, 0, 7), "#0f0f14", .5));
+    bloco(g, "#aeb9c6", 32.1, 47.6, 1.8, 3, .6, "#3b4650");
+    circulo(g, "#cfd8e0", 33, 51.4, 2.7, "#3b4650", .8);
+    circulo(g, "#f4f7f9", 33, 51.4, 1.75, "#8593a0", .5);
+    risco(g, "#ffffff", .5, () => g.arc(33, 51.4, 2.25, 3.6, 4.8));
   }
   adesivo(g, a.adesivo);
   if (a.mao) {
