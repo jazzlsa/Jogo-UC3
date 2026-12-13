@@ -61,10 +61,10 @@
       "resposta": "Ela tem diabetes tipo 1 desde os 12 anos e usa insulina. Parou de aplicar faz 3 dias porque a insulina acabou e eu não comprei mais."
     },
     {
-      "texto": "Ela tem bebido muita água e feito muito xixi?",
+      "texto": "Ela perdeu peso nos últimos dias?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Tem, bebe água sem parar e faz muito xixi há 3 dias."
+      "resposta": "Perdeu, a roupa está larga, mesmo bebendo água o dia todo e fazendo muito xixi."
     },
     {
       "texto": "Ela vomitou ou sentiu dor na barriga?",

@@ -55,10 +55,10 @@
   },
   "anamnese": [
     {
-      "texto": "Foi de repente ou foi piorando aos poucos?",
+      "texto": "Ela sentiu tontura ou dor junto?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Foi de repente, em questão de minutos."
+      "resposta": "Disse que tudo rodava e que a nuca doía, tudo em questão de minutos."
     },
     {
       "texto": "Ela tem enxaqueca?",

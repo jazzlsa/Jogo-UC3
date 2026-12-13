@@ -56,10 +56,11 @@ function bonecoSVG(pontos) {
 }
 
 function comoFazerHTML(nome) {
+  if (/cardíaca e pulmonar/i.test(nome)) return comoFazerHTML("Ausculta cardíaca") + comoFazerHTML("Ausculta pulmonar");
   const t = TECNICAS.find(([re]) => re.test(nome));
   if (!t) return "";
   return `<div style="display:flex;gap:12px;align-items:center;margin-top:10px;padding:10px;border:1px solid #cfe0da;border-radius:8px;background:#fff">
     ${bonecoSVG(t[1])}
-    <div style="font-size:12.5px"><strong>Como se faz</strong><ol style="margin:6px 0 0;padding-left:18px">${t[2].map(p => `<li>${p}</li>`).join("")}</ol></div>
+    <div style="font-size:12.5px"><strong>Como se faz: ${nome.toLowerCase()}</strong><ol style="margin:6px 0 0;padding-left:18px">${t[2].map(p => `<li>${p}</li>`).join("")}</ol></div>
   </div>`;
 }

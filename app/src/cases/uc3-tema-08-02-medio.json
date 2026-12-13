@@ -166,7 +166,13 @@
       "texto": "Radiografia/tomografia de tórax",
       "custo": 14,
       "relevante": true,
-      "resposta": "Consolidação em base direita com áreas hipotransparentes internas."
+      "resposta": "Consolidação em base direita com áreas hipotransparentes internas.",
+      "imagem": [
+        {
+          "src": "assets/livre-pneumonia-base-dir.jpg",
+          "legenda": "Radiografia de tórax com consolidação em base direita. Imagem de exemplo, não é deste paciente. James Heilman, MD, CC BY 3.0, Wikimedia Commons."
+        }
+      ]
     },
     {
       "texto": "Dosagem de imunoglobulinas séricas",

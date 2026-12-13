@@ -79,10 +79,10 @@
       "resposta": "Não, nenhum sangramento nem fraqueza diferente."
     },
     {
-      "texto": "Acorda de noite com falta de ar ou precisa de mais travesseiro pra dormir?",
+      "texto": "O senhor ganhou peso ou notou algum inchaço ultimamente?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sim. Passei a dormir com dois travesseiros e às vezes acordo sem ar."
+      "resposta": "Ganhei uns 3 quilos e os tornozelos incham no fim do dia."
     },
     {
       "texto": "Emagreceu, sente o coração disparar ou tem intolerância ao calor?",

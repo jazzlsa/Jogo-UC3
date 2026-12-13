@@ -61,10 +61,10 @@
       "resposta": "Tenho diabetes há 22 anos e pressão alta há 25. Uso insulina e anlodipino, mas sem acompanhar direito com médico."
     },
     {
-      "texto": "Como estão o xixi, o apetite e a coceira?",
+      "texto": "Tem sentido gosto ruim na boca ou soluço?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Faço muito pouco xixi, estou sem fome, com enjoo e uma coceira forte, pior à noite."
+      "resposta": "Sim, um gosto de metal e soluço. O xixi diminuiu muito e a coceira piora à noite."
     },
     {
       "texto": "Já avisaram que o exame dos rins estava alterado?",

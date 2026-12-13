@@ -55,10 +55,10 @@
   },
   "anamnese": [
     {
-      "texto": "Emagreceu sem querer ou tem suado muito de noite?",
+      "texto": "Percebeu alguma mudança no peso ou no apetite?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Perdi uns 6 quilos esse mês e acordo muitas vezes com a roupa de cama molhada de suor."
+      "resposta": "Perdi uns 6 quilos esse mês sem fazer dieta, e ando com menos fome."
     },
     {
       "texto": "Os caroços doem depois que o senhor bebe álcool?",

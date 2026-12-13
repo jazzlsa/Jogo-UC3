@@ -55,10 +55,10 @@
   },
   "anamnese": [
     {
-      "texto": "Sente ardência pra urinar e vai muito ao banheiro?",
+      "texto": "Desde quando começou, e como é cada ida ao banheiro?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Sinto, sim. Arde quando faço xixi e vou ao banheiro a cada meia hora, saindo pouquinho, desde ontem."
+      "resposta": "Desde ontem. Vou a cada meia hora e sai só um pouquinho."
     },
     {
       "texto": "Teve febre, calafrio ou dor nas costas?",

@@ -61,10 +61,10 @@
       "resposta": "Não, apertando o peito a dor não muda."
     },
     {
-      "texto": "A dor no peito começou de repente?",
+      "texto": "Já teve alguma coisa parecida antes?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Foi de repente, há umas 2 horas, enquanto eu estava sentado estudando."
+      "resposta": "Não, nunca tive nada assim."
     },
     {
       "texto": "Teve febre, tosse ou catarro nos últimos dias?",

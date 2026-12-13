@@ -55,10 +55,10 @@
   },
   "anamnese": [
     {
-      "texto": "A dor começou de repente e não para?",
+      "texto": "Alguma posição ou remédio alivia a dor?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Foi de repente, há umas 3 horas, logo depois do almoço. É a pior dor da minha vida, nota 10, e nenhuma posição alivia."
+      "resposta": "Nenhuma posição alivia. Tomei um analgésico e não fez nada. É a pior dor da minha vida."
     },
     {
       "texto": "O senhor tem algum problema no coração, tipo batimento irregular?",

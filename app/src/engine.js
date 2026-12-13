@@ -991,19 +991,20 @@ function placarHTML() {
   return `<p class="stage-kicker">Entre os alunos</p><h2>Ranking geral</h2>${msg}${lista}${entrada}`;
 }
 
-// Só entram os professores cujo nome está escrito nos slides da própria aula.
+// Nomes dos slides de cada aula; o que faltar vem do texto do próprio caso.
 const BURNS_NOME = "Prof. Dr. Luiz Fernando Ferraz da Silva (Burns)";
 const PROFESSORES = {
   2: "Profa. Dra. Claudia Leite", 3: BURNS_NOME, 14: BURNS_NOME, 21: "Dra. Sharon Nina Admoni", 23: BURNS_NOME,
   26: "Profa. Elisabete Vicente", 27: "Profa. Elisabete Vicente", 38: BURNS_NOME, 47: BURNS_NOME,
   48: "Prof. Benedito Corrêa", 50: "Prof. Benedito Corrêa", 52: "Prof. Dr. Alexandre Bruni", 61: BURNS_NOME,
   63: "Profa. Vera Calich", 68: "Dr. Amaro Nunes Duarte Neto", 69: BURNS_NOME, 70: BURNS_NOME, 75: BURNS_NOME, 79: BURNS_NOME,
+  4: "Raphael Oliveira", 5: "Mauricio Ricardo Moreira da Silva Filho", 7: "Prof. Barbuto", 8: "Prof. Barbuto", 17: "Prof. Barbuto", 20: "Prof. Barbuto", 22: "Prof. Barbuto", 24: "Profa. Thaís Mauad", 30: "Ana Marcia de Sá Guimarães", 31: "Prof. Barbuto", 32: "Nilton Lincopan", 34: "Profa. Elisabete Vicente", 39: "Profa. Elisabete Vicente", 40: "Profa. Elisabete Vicente", 41: "Profa. Elisabete Vicente", 42: "Dra. Princila Oliveira", 45: "Prof. Niels Olsen", 49: "Prof. Barbuto", 56: "André Bordini", 57: "Prof. Enrique Boccardo", 59: "Prof. Paolo Zanotto", 60: "Prof. Paolo Zanotto", 62: "Profa. Thaís Mauad", 64: "Prof. Barbuto", 65: "Prof. Dr. Luiz Fernando Ferraz da Silva", 66: "Prof. Barbuto", 67: "Prof. Barbuto", 72: "Prof. Barbuto", 73: "Dr. Vitor Ribeiro Paes", 77: "Prof. Dr. Luiz Fernando Ferraz da Silva", 78: "Prof. Enrique Boccardo", 81: "Prof. Barbuto", 83: "Profa. Deborah Schechtman",
 };
 
-function aulaHTML(tema) {
+function aulaHTML(tema, materia) {
   const m = /^Tema (\d+)/.exec(tema || "");
   if (!m) return "";
-  const prof = PROFESSORES[+m[1]];
+  const prof = PROFESSORES[+m[1]] || (/Aula:\s*(.+?)\.?\s*$/s.exec(materia || "") || [])[1];
   return `<p class="materia-aula"><strong>Aula:</strong> ${tema}${prof ? `<br><strong>Professor(a):</strong> ${prof}` : ""}</p>`;
 }
 
@@ -1531,7 +1532,7 @@ function renderResultado() {
     <p class="stage-hint">Você levou <strong>${Math.floor(state.segundos / 60)} min ${state.segundos % 60} s</strong> neste caso.</p>
     <p class="stage-hint">O diagnóstico era <strong>${caso.hipoteses[diagCorretoIdx].texto}</strong>.</p>
     <p style="font-family:'IBM Plex Sans',sans-serif;font-size:14.5px;color:var(--ink-muted)">${caso.explicacao}</p>
-    ${caso.materia_relacionada ? `<div class="materia-panel"><p class="materia-panel-title">Relação com a matéria</p><p>${caso.materia_relacionada}</p>${aulaHTML(caso.tema)}</div>` : ""}
+    ${caso.materia_relacionada ? `<div class="materia-panel"><p class="materia-panel-title">Relação com a matéria</p><p>${caso.materia_relacionada.replace(/\s*Aula:.*$/s, "")}</p>${aulaHTML(caso.tema, caso.materia_relacionada)}</div>` : ""}
     ${caso.correlacao ? `<div class="materia-panel"><p class="materia-panel-title">Correlação com a lâmina</p>${imagemHTML({ imagem: caso.correlacao })}</div>` : ""}
     <table class="result-table">
       <tr><td>Hipótese correta listada</td><td>${hipListaCerta ? `+${PONTOS_HIPOTESE_LISTADA}` : "0"}</td></tr>

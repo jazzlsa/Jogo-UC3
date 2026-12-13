@@ -61,10 +61,10 @@
       "resposta": "Não tomei antibiótico nenhum nesse tempo."
     },
     {
-      "texto": "Há quanto tempo está com a tosse e a febre no fim da tarde?",
+      "texto": "Como estão o sono e o apetite?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Faz umas 3 semanas, junto com suor à noite e 5 quilos a menos."
+      "resposta": "Acordo suado quase toda noite e perdi a vontade de comer."
     },
     {
       "texto": "Já teve essa tosse antes, ou já fez algum teste para tuberculose?",

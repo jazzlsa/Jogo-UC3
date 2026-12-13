@@ -67,10 +67,10 @@
       "resposta": "Não, nunca teve risco."
     },
     {
-      "texto": "Quantas vezes ele já teve meningite por esse germe confirmada?",
+      "texto": "Como foi o tratamento da primeira vez?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Essa é a segunda vez em dois anos."
+      "resposta": "Foi há dois anos. Fiquei internado, tomei antibiótico na veia e saí sem sequela."
     },
     {
       "texto": "Alguém da família já teve meningite por esse germe mais de uma vez?",
