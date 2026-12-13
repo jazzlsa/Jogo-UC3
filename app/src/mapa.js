@@ -1092,51 +1092,69 @@ function fachada(g, p, e, m) {
 }
 
 function fachadaMedicina(g, x, larg, base, poli) {
-  // Prédio claro, de telhado reto com ameias: três torres do mesmo desenho
-  // (a do meio um pouco mais alta) ligadas por alas com janelas em arco.
+  // Como no prédio de verdade: claro, baixo e comprido, com frisos, três corpos
+  // parecidos, janelas altas de arco abatido em cima, retas embaixo, e caixilhos
+  // escuros em quadriculado.
   const cx = x + larg / 2, pe = base - 8;
-  const parede = "#f4f0e2", sombra = "#d6d0bc", friso = "#bfb8a2", vidro = "#46606f", moldura = "#fffdf5";
-  const ogiva = (ax, ay, w, h) => { // janela em arco pontudo
-    const arco = (cor, m) => poli_(cor, [[ax - w / 2 - m, ay + h + m], [ax - w / 2 - m, ay], [ax - w / 3 - m * .6, ay - w / 3 - m], [ax, ay - w / 2 - m * 1.4], [ax + w / 3 + m * .6, ay - w / 3 - m], [ax + w / 2 + m, ay], [ax + w / 2 + m, ay + h + m]]);
-    arco(moldura, 1.4); arco(vidro, 0); pintar(g, moldura, ax - .5, ay - w / 3, 1, h + w / 3); pintar(g, moldura, ax - w / 2, ay + h / 2, w, 1);
+  const parede = "#f1eee3", sombra = "#d9d4c4", friso = "#c3bdaa", pedra = "#faf8f0", vidro = "#56666f", caixilho = "#d5ddde";
+  const forma = (cor, pontos) => { g.fillStyle = cor; g.beginPath(); pontos.forEach(([a, b], i) => i ? g.lineTo(a, b) : g.moveTo(a, b)); g.closePath(); g.fill(); };
+  // contorno com arco abatido e levemente pontudo
+  const arco = (cor, ax, ay, w, h) => {
+    const r = w / 2;
+    g.fillStyle = cor; g.beginPath();
+    g.moveTo(ax - r, ay + h); g.lineTo(ax - r, ay + r * .6);
+    g.quadraticCurveTo(ax - r, ay, ax, ay - r * .25);
+    g.quadraticCurveTo(ax + r, ay, ax + r, ay + r * .6);
+    g.lineTo(ax + r, ay + h); g.closePath(); g.fill();
   };
-  const poli_ = (cor, pontos) => { g.fillStyle = cor; g.beginPath(); pontos.forEach(([a, b], i) => i ? g.lineTo(a, b) : g.moveTo(a, b)); g.closePath(); g.fill(); };
-  const ameias = (ax, ay, w) => { for (let q = ax; q + 5 <= ax + w + 1; q += 8.5) pintar(g, parede, q, ay - 4, 5, 4); pintar(g, friso, ax, ay, w, 2.5); };
+  const grade = (ax, ay, w, h) => { // caixilho em quadriculado
+    for (let i = 1; i * 3 < w; i++) pintar(g, caixilho, ax - w / 2 + i * w / Math.ceil(w / 3), ay, .6, h);
+    for (let j = 4; j < h; j += 4) pintar(g, caixilho, ax - w / 2, ay + j, w, .6);
+  };
+  const emArco = (ax, ay, w, h) => { arco(pedra, ax, ay - 1.5, w + 3, h + 3); arco(vidro, ax, ay, w, h); grade(ax, ay, w, h); };
+  const reta = (ax, ay, w, h) => { pintar(g, pedra, ax - w / 2 - 1.2, ay - 1.2, w + 2.4, h + 3); pintar(g, vidro, ax - w / 2, ay, w, h); grade(ax, ay, w, h); };
+  const corpo = (e, w, alto, cor) => { // parede com frisos e platibanda
+    const topo = pe - alto;
+    pintar(g, cor, e, topo, w, alto);
+    g.fillStyle = "rgba(120,110,85,.14)"; for (let q = topo + 7; q < pe - 3; q += 5) g.fillRect(e, q, w, .7);
+    pintar(g, friso, e - 1.5, topo, w + 3, 3); pintar(g, pedra, e - 1.5, topo - 2, w + 3, 2);
+  };
   g.fillStyle = "rgba(0,0,0,.18)"; g.beginPath(); g.ellipse(cx + 12, base, larg / 2 + 14, 11, 0, 0, Math.PI * 2); g.fill();
 
-  const meia = larg / 2, lt = 50; // largura de cada torre
-  const torres = [[cx - meia + lt / 2, 106], [cx + meia - lt / 2, 106], [cx, 124]];
-  // alas entre as torres, mais baixas e recuadas
+  const meia = larg / 2, lt = 56;
+  const torres = [[cx - meia + lt / 2, 82], [cx + meia - lt / 2, 82], [cx, 92]];
+  // alas entre os três corpos
   [[torres[0][0] + lt / 2, torres[2][0] - lt / 2], [torres[2][0] + lt / 2, torres[1][0] - lt / 2]].forEach(([x1, x2]) => {
     const w = x2 - x1;
-    pintar(g, sombra, x1 - 2, pe - 70, w + 4, 67);
-    ameias(x1 - 2, pe - 70, w + 4);
-    const n = Math.max(1, Math.floor(w / 14)), passo = w / n;
+    corpo(x1 - 2, w + 4, 68, sombra);
+    const n = Math.max(1, Math.floor(w / 13)), passo = w / n;
     for (let i = 0; i < n; i++) {
       const jx = x1 + passo * (i + .5);
-      ogiva(jx, pe - 57, 8, 11); ogiva(jx, pe - 36, 8, 9); pintar(g, vidro, jx - 4, pe - 19, 8, 11);
+      emArco(jx, pe - 58, 9, 16); reta(jx, pe - 34, 9, 12); reta(jx, pe - 16, 9, 10);
     }
-    pintar(g, friso, x1, pe - 43, w, 2); pintar(g, friso, x1, pe - 23, w, 2);
+    pintar(g, friso, x1, pe - 38, w, 2);
   });
   torres.forEach(([tx, alto], k) => {
     const e = tx - lt / 2, topo = pe - alto;
-    poli(sombra, [[e + lt, pe - 3], [e + lt + 7, pe - 9], [e + lt + 7, topo - 5], [e + lt, topo]]); // lado
-    poli(parede, [[e, topo], [e + lt, topo], [e + lt, pe], [e, pe]]);
-    ameias(e, topo, lt);
-    pintar(g, parede, tx - 11, topo - 11, 22, 11); ameias(tx - 11, topo - 11, 22); // coroamento
-    [e, e + lt - 4].forEach(px => { pintar(g, sombra, px, topo, 4, alto); pintar(g, parede, px, topo - 9, 4, 9); pintar(g, friso, px - 1, topo - 10, 6, 2); }); // contrafortes
-    ogiva(tx, topo + 20, 18, 14); // o mesmo desenho nas três
-    [-12, 0, 12].forEach(d => ogiva(tx + d, topo + 48, 8, 12));
-    pintar(g, friso, e, topo + 39, lt, 2.5); pintar(g, friso, e, topo + 66, lt, 2.5);
-    if (k !== 2) [-11, 11].forEach(d => { ogiva(tx + d, pe - 30, 9, 9); pintar(g, vidro, tx + d - 4.5, pe - 15, 9, 9); });
+    poli(sombra, [[e + lt, pe - 3], [e + lt + 6, pe - 8], [e + lt + 6, topo - 4], [e + lt, topo]]); // lado
+    corpo(e, lt, alto, parede);
+    forma(parede, [[tx - 12, topo - 2], [tx - 12, topo - 7], [tx - 5, topo - 7], [tx, topo - 11], [tx + 5, topo - 7], [tx + 12, topo - 7], [tx + 12, topo - 2]]); // pequeno frontão
+    [e + 3, e + lt - 3].forEach(px => pintar(g, friso, px - 2, topo + 3, 4, alto - 3)); // pilastras
+    [-13, 0, 13].forEach(d => emArco(tx + d, topo + 14, d ? 10 : 12, 22));
+    pintar(g, friso, e, topo + 41, lt, 2.5); pintar(g, pedra, e, topo + 39.5, lt, 1.5);
+    if (k !== 2) [-13, 0, 13].forEach(d => { reta(tx + d, pe - 35, 9, 13); reta(tx + d, pe - 16, 9, 11); });
+    else [-19, 19].forEach(d => reta(tx + d, pe - 35, 8, 13));
   });
-  // Portal em arco da torre central e a escadaria.
-  bola(g, friso, cx, pe - 23, 17); pintar(g, friso, cx - 17, pe - 23, 34, 17);
-  bola(g, "#3c3029", cx, pe - 23, 13); pintar(g, "#3c3029", cx - 13, pe - 23, 26, 17); pintar(g, friso, cx - .5, pe - 34, 1, 28);
-  [-21, 21].forEach(d => { pintar(g, "#4a4438", cx + d - 2, pe - 27, 4, 8); bola(g, "#ffd873", cx + d, pe - 23, 2); });
-  [0, 1, 2, 3].forEach(n => pintar(g, n % 2 ? "#b8b2a4" : "#cdc8ba", cx - 20 - n * 4, pe - 6 + n * 3, 40 + n * 8, 3));
+  // Portal: arco abatido, bandeira de janelinhas em ponta e portão de ferro.
+  arco(friso, cx, pe - 37, 38, 37); arco(pedra, cx, pe - 34, 32, 34); arco("#4a555c", cx, pe - 30, 25, 30);
+  [-9, -4.5, 0, 4.5, 9].forEach(d => arco("#a9bcc6", cx + d, pe - 27 + Math.abs(d) * .25, 3.4, 6));
+  pintar(g, pedra, cx - 13, pe - 20, 26, 2.5);
+  pintar(g, "#2f2a26", cx - 6, pe - 17.5, 12, 17.5); // meio aberto
+  [-12.5, 6].forEach(a => { pintar(g, "#8b929a", cx + a, pe - 17.5, 6.5, 17.5); for (let q = 1.5; q < 6; q += 2) pintar(g, "#555c64", cx + a + q, pe - 16, .7, 15); });
+  [-22, 22].forEach(d => { pintar(g, "#2b2f33", cx + d - .5, pe - 25, 1, 6); caixa(g, cx + d - 3, pe - 34, 6, 9, 2, "#2b2f33"); pintar(g, "#ffe6a0", cx + d - 1.5, pe - 32, 3, 5); });
+  [0, 1, 2, 3].forEach(n => pintar(g, n % 2 ? "#b9a398" : "#cbb7ab", cx - 20 - n * 4, pe - 1 + n * 2.5, 40 + n * 8, 2.5));
   g.font = "bold 10px sans-serif"; g.textAlign = "center";
-  caixa(g, cx - 39, pe - 158, 78, 16, 4, "#2f7d4f"); g.fillStyle = "#fff"; g.fillText("MEDICINA USP", cx, pe - 146);
+  caixa(g, cx - 39, pe - 122, 78, 16, 4, "#2f7d4f"); g.fillStyle = "#fff"; g.fillText("MEDICINA USP", cx, pe - 110);
 }
 
 // Praças e o campo da Atlética: chão, não prédio.
@@ -1177,19 +1195,19 @@ function bola(g, cor, x, y, r) {
 
 // Entrada da estação Clínicas: a escada que leva à outra calçada.
 function entradaMetro(g, x, y) {
-  pintar(g, "#3a3f46", x, y, 68, 32); // vão da escada
-  for (let i = 0; i < 6; i++) { // degraus sumindo para dentro
-    const v = 190 - i * 24;
-    pintar(g, `rgb(${v},${v},${v + 6})`, x + 4 + i * 10, y + 4, 8, 24);
+  pintar(g, "#3a3f46", x, y + 14, 44, 20); // vão da escada
+  for (let i = 0; i < 5; i++) { // degraus sumindo para dentro
+    const v = 190 - i * 28;
+    pintar(g, `rgb(${v},${v},${v + 6})`, x + 3 + i * 8, y + 17, 6, 14);
   }
-  [y - 3, y + 30].forEach(cy => { pintar(g, "#1f5fbf", x - 2, cy, 72, 4); for (let i = 0; i <= 72; i += 12) pintar(g, "#163f80", x - 2 + i, cy - 2, 2, 7); });
-  pintar(g, "#1f5fbf", x + 66, y - 3, 4, 37);
+  [y + 12, y + 32].forEach(cy => { pintar(g, "#1f5fbf", x - 2, cy, 48, 3); for (let i = 0; i <= 48; i += 12) pintar(g, "#163f80", x - 2 + i, cy - 1, 2, 5); });
+  pintar(g, "#1f5fbf", x + 43, y + 12, 3, 23);
   // totem com o M e o nome
-  pintar(g, "#8d949c", x + 84, y - 14, 5, 46);
-  caixa(g, x + 72, y - 40, 30, 28, 5, "#1f5fbf");
-  g.textAlign = "center"; g.fillStyle = "#fff"; g.font = "bold 20px sans-serif"; g.fillText("M", x + 87, y - 19);
-  caixa(g, x + 2, y + 36, 66, 15, 4, "#1f5fbf");
-  g.fillStyle = "#fff"; g.font = "bold 10px sans-serif"; g.fillText("CLÍNICAS", x + 35, y + 47);
+  pintar(g, "#8d949c", x + 52, y + 14, 3, 20);
+  caixa(g, x + 44, y - 2, 19, 18, 4, "#1f5fbf");
+  g.textAlign = "center"; g.fillStyle = "#fff"; g.font = "bold 14px sans-serif"; g.fillText("M", x + 53.5, y + 12);
+  caixa(g, x - 3, y, 46, 11, 3, "#1f5fbf");
+  g.fillStyle = "#fff"; g.font = "bold 8px sans-serif"; g.fillText("CLÍNICAS", x + 20, y + 8.5);
 }
 
 // Estacionamento na frente do ICB II, com as vagas e alguns carros.
@@ -1259,7 +1277,7 @@ function enfeitarCidade(g) {
     pintar(g, "#c9ced2", T, 17 * T - 6, 15 * T, 3);
     nome("⬆ descida", 13, 14.1); nome("AV. DR. ARNALDO", 3.2, 16.7);
     g.save(); g.translate(15.5 * T, 11 * T); g.rotate(-Math.atan2(7, 1.7)); nome("R. TEODORO SAMPAIO", 0, .1); g.restore();
-    METRO.forEach(p => entradaMetro(g, p.x * T - 14, p.y * T + 3));
+    METRO.forEach(p => entradaMetro(g, p.x * T - 6, p.y * T + 2));
     pintar(g, "#cfc8b8", T, 19 * T + 3, 15 * T, T - 6); // muro e túmulos do Araçá
     for (let x = 1; x < 16; x++) { pintar(g, "#b7ad98", x * T + 16, 19 * T + 6, 8, T - 14); pintar(g, "#8b836f", x * T + 13, 19 * T + 12, 14, 3); }
     pintar(g, "rgba(207,200,184,.95)", 5.8 * T, 19 * T + 10, 5.4 * T, 20);
