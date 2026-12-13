@@ -15,8 +15,8 @@ const AVATAR_OPCOES = [
   ["tamanho", "Tamanho do cabelo", ["Curto", "Médio", "Longo"]],
   ["penteado", "Penteado", ["Solto", "Coque", "Rabo de cavalo"]],
   ["roupa", "Roupa", ["Jaleco", "Scrub"]],
-  ["calcado", "Calçado", ["Tênis", "Crocs"]],
-  ["cracha", "Cordão com crachá", ["", "#2466c9", "#1f8a70", "#c0392b", "#d6457f"], true],
+  ["calcado", "Calçado", ["Tênis", "Sapato fechado"]],
+  ["cracha", "Crachá no bolso", ["", "#2466c9", "#1f8a70", "#c0392b", "#d6457f"], true],
   ["mascara", "Máscara", ["Nenhuma", "No rosto", "No queixo"]],
   ["luvas", "Luvas", ["Nenhuma", "Azuis", "Roxas"]],
   // brinco saiu do editor (NR-32); a posição fica para os bonecos já gravados
@@ -47,7 +47,8 @@ function tom(hex, f) {
 }
 
 // Preenche e contorna o caminho descrito em f.
-function forma(g, cor, f, traco = TRACO, grossura = 1.1) {
+function forma(g, cor, f, traco, grossura = .9) {
+  if (traco === undefined) traco = /^#[0-9a-f]{6}$/i.test(cor) ? tom(cor, .52) : TRACO;
   g.beginPath(); f();
   if (cor) { g.fillStyle = cor; g.fill(); }
   if (traco) { g.strokeStyle = traco; g.lineWidth = grossura; g.stroke(); }
@@ -213,16 +214,15 @@ function desenharAvatar(g, x, y, p, a) {
   g.translate(x, y); g.scale(p / 4, p / 4);
   g.lineJoin = "round"; g.lineCap = "round";
 
-  cabeloAtras(g, a, fio);
+  const cabeca = desenho => { g.save(); g.translate(24, 37); g.scale(1.08, 1.08); g.translate(-24, -37); desenho(); g.restore(); };
+  cabeca(() => cabeloAtras(g, a, fio));
 
   // pernas e calçado
   [15.5, 25].forEach(px => bloco(g, calca, px, 55, 7.5, 12, 2));
   [18.5, 29.5].forEach(px => {
     oval(g, tenis, px, 68, 5.8, 3.2);
-    if (a.calcado === 1) {
-      [[-2, 67], [.5, 66.6], [3, 67.2]].forEach(([dx, fy]) => circulo(g, tom(tenis, .5), px + dx - .5, fy, .6, null));
-      risco(g, tom(tenis, .5), 1, () => g.arc(px, 66.5, 3.6, 3.5, 5.9));
-    } else risco(g, "rgba(255,255,255,.6)", .9, () => { g.moveTo(px - 3, 66.8); g.lineTo(px + 1.5, 66.2); });
+    if (a.calcado === 1) risco(g, "rgba(255,255,255,.35)", .8, () => g.arc(px, 68.5, 3.8, 3.7, 5.2));
+    else risco(g, "rgba(255,255,255,.6)", .9, () => { g.moveTo(px - 3, 66.8); g.lineTo(px + 1.5, 66.2); });
   });
 
   // braços, mãos e tronco (jaleco sobre a blusa, ou scrub de manga curta)
@@ -253,10 +253,10 @@ function desenharAvatar(g, x, y, p, a) {
   }
 
   if (a.cracha) {
-    risco(g, cor("cracha"), 1.3, () => { g.moveTo(20, 37.5); g.lineTo(24, 51); g.lineTo(28, 37.5); });
-    bloco(g, "#ffffff", 20.8, 50, 6.4, 8, 1);
-    bloco(g, "#6aa7d8", 22.2, 51.5, 3.6, 3, .6, null);
-    risco(g, "#8a98a5", .8, () => { g.moveTo(22.2, 56); g.lineTo(25.8, 56); });
+    bloco(g, "#ffffff", 28, 55, 6, 6.8, .9);
+    bloco(g, cor("cracha"), 28, 55, 6, 2, .6, null);
+    bloco(g, "#9aa9b5", 30, 53.8, 2, 2, .4, null);
+    risco(g, "#8a98a5", .7, () => { g.moveTo(29.3, 59); g.lineTo(32.7, 59); g.moveTo(29.3, 60.4); g.lineTo(31.5, 60.4); });
   }
 
   const tubo = cor("esteto");
@@ -273,20 +273,21 @@ function desenharAvatar(g, x, y, p, a) {
   }
   adesivo(g, a.adesivo);
 
-  // cabeça, com queixo mais marcado que um círculo
+  // cabeça redonda
+  cabeca(() => {
   [10.7, 37.3].forEach(px => { oval(g, pele, px, 24.5, 2.6, 3.4); risco(g, sombra, .8, () => g.arc(px, 24.5, 1.4, 1.5, 4.8)); });
-  forma(g, pele, () => { g.moveTo(11, 20); g.bezierCurveTo(11, 4, 37, 4, 37, 20); g.bezierCurveTo(37, 30, 32, 36.5, 24, 36.5); g.bezierCurveTo(16, 36.5, 11, 30, 11, 20); });
+  forma(g, pele, () => { g.moveTo(10.8, 21); g.bezierCurveTo(10.8, 3.5, 37.2, 3.5, 37.2, 21); g.bezierCurveTo(37.2, 32, 32, 36.5, 24, 36.5); g.bezierCurveTo(16, 36.5, 10.8, 32, 10.8, 21); });
 
-  // rosto: olhos amendoados com a cor escolhida, sobrancelhas retas, sorriso leve
+  // rosto: olhos redondos com brilho, bochecha leve e sorriso pequeno
+  [15, 33].forEach(px => oval(g, "rgba(232,96,110,.22)", px, 28.8, 2.6, 1.5, null));
   [18.5, 29.5].forEach(px => {
-    oval(g, "#ffffff", px, 23.8, 2.5, 1.55, null);
-    circulo(g, cor("olhos"), px, 23.9, 1.4, null);
-    circulo(g, "#140d0a", px, 23.9, .7, null);
-    circulo(g, "#ffffff", px + .5, 23.4, .35, null);
-    risco(g, TRACO, .9, () => { g.moveTo(px - 2.7, 23.3); g.quadraticCurveTo(px, 21.2, px + 2.7, 23.3); });
-    risco(g, tom(pelo, .75), 1.25, () => { g.moveTo(px - 3, 20.2); g.quadraticCurveTo(px, 19, px + 3, 19.9); });
+    oval(g, cor("olhos"), px, 24, 2.1, 2.6, "#1c120e");
+    oval(g, "#140d0a", px, 24.3, 1.15, 1.6, null);
+    circulo(g, "#ffffff", px + .7, 22.8, .8, null);
+    circulo(g, "#ffffff", px - .7, 25.3, .35, null);
+    risco(g, tom(pelo, .75), 1, () => { g.moveTo(px - 2.6, 19.6); g.quadraticCurveTo(px, 18.1, px + 2.6, 19.4); });
   });
-  risco(g, sombra, 1, () => { g.moveTo(24.4, 24.5); g.lineTo(23.2, 28.6); g.lineTo(25, 29); });
+  risco(g, sombra, .9, () => { g.moveTo(23.2, 28); g.quadraticCurveTo(24.2, 28.9, 25.2, 27.9); });
   if (a.sardas) [[15, 27], [17, 28.2], [14.5, 29.2], [33, 27], [31, 28.2], [33.5, 29.2]].forEach(([i, j]) => circulo(g, tom(pele, .66), i, j, .45, null));
 
   if (a.barba === 1) for (let j = 29; j <= 35.5; j += 1.3) for (let i = 15; i <= 33; i += 1.6) {
@@ -299,7 +300,7 @@ function desenharAvatar(g, x, y, p, a) {
 
   const batom = cor("batom");
   if (batom) forma(g, batom, () => { g.moveTo(21, 32.2); g.quadraticCurveTo(22.7, 31, 24, 31.8); g.quadraticCurveTo(25.3, 31, 27, 32.2); g.quadraticCurveTo(24, 35.2, 21, 32.2); }, null);
-  risco(g, batom ? tom(batom, .7) : a.barba === 4 ? "#f3d6c6" : tom(pele, .55), 1, () => { g.moveTo(21, 32.2); g.quadraticCurveTo(24, 33.4, 27, 32.2); });
+  risco(g, batom ? tom(batom, .7) : a.barba === 4 ? "#f3d6c6" : tom(pele, .55), 1, () => { g.moveTo(21, 31.6); g.quadraticCurveTo(24, 34.2, 27, 31.6); });
 
   cabeloFrente(g, a, fio);
 
@@ -312,6 +313,7 @@ function desenharAvatar(g, x, y, p, a) {
 
   oculos(g, a.oculos, a.armacao, cor("corOculos"));
   chapeu(g, a.chapeu);
+  });
   g.restore();
 }
 
