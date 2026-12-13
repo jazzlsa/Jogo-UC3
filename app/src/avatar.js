@@ -280,7 +280,7 @@ function oculos(g, tipo, tamanho, aro, escura) {
 }
 
 // Bóton redondo preso no jaleco: aro colorido, fundo claro e um desenho no meio.
-function adesivo(g, tipo, x = 16.2, y = 43.6, k = .86) {
+function adesivo(g, tipo, x = 14.9, y = 43.6, k = .76) {
   if (!tipo) return;
   const aro = ["", "#e0413a", "#e8a817", "#d6457f", "#2f7ee0", "#e8737a", "#7a4fc4", "#8a5a2b", "#1f8a70", "#e8590c"][tipo];
   const coracao = (cor, k) => forma(g, cor, () => { g.moveTo(0, 2.3 * k); g.bezierCurveTo(-3.8 * k, -.2 * k, -2.2 * k, -3.2 * k, 0, -1.2 * k); g.bezierCurveTo(2.2 * k, -3.2 * k, 3.8 * k, -.2 * k, 0, 2.3 * k); }, null);
@@ -458,21 +458,24 @@ function desenharAvatar(g, x, y, p, a) {
     risco(g, "#8a98a5", .7, () => { g.moveTo(27.8, 59.2); g.lineTo(31.2, 59.2); g.moveTo(27.8, 60.6); g.lineTo(30, 60.6); });
   }
 
-  // estetoscópio: olivas junto ao pescoço, hastes de metal longas, borracha em Y
-  // e um tubo só até o auscultador, que é pequeno perto da parte dos ouvidos
+  // estetoscópio pendurado no pescoço: o tubo passa por trás da nuca e cai dos dois
+  // lados, o auscultador de um e a parte dos ouvidos do outro; nada cruza a frente
   const tubo = cor("esteto");
   if (tubo) {
-    const borracha = (f, l) => { risco(g, tom(tubo, .45), l + 1, f); risco(g, tubo, l, f); risco(g, "rgba(255,255,255,.3)", .4, f); };
-    borracha(() => { g.moveTo(24, 49); g.bezierCurveTo(23.6, 58.5, 33.8, 58.5, 33, 50.5); }, 1.6);
-    const hastes = () => [-1, 1].forEach(l => { g.moveTo(24 + l * 3, 37.2); g.bezierCurveTo(24 + l * 5, 39, 24 + l * 4.4, 43, 24 + l * 2.2, 45.6); });
-    risco(g, "#3b4650", 1.7, hastes);
-    risco(g, "#eef3f7", .75, hastes);
-    borracha(() => [-1, 1].forEach(l => { g.moveTo(24 + l * 2.2, 45.6); g.quadraticCurveTo(24 + l * .3, 47.4, 24, 49.4); }), 1.6);
-    [-1, 1].forEach(l => forma(g, "#2b2b33", () => g.ellipse(24 + l * 2.55, 36.9, 1.25, 1, l * .35, 0, 7), "#0f0f14", .5));
-    bloco(g, "#aeb9c6", 32.1, 47.6, 1.8, 3, .6, "#3b4650");
-    circulo(g, "#cfd8e0", 33, 51.4, 2.7, "#3b4650", .8);
-    circulo(g, "#f4f7f9", 33, 51.4, 1.75, "#8593a0", .5);
-    risco(g, "#ffffff", .5, () => g.arc(33, 51.4, 2.25, 3.6, 4.8));
+    const borracha = f => { risco(g, tom(tubo, .45), 2.9, f); risco(g, tubo, 1.9, f); risco(g, "rgba(255,255,255,.3)", .45, f); };
+    borracha(() => { g.moveTo(20.6, 36); g.bezierCurveTo(17.6, 38.5, 19.2, 44, 19.2, 49.5); });
+    borracha(() => { g.moveTo(27.4, 36); g.bezierCurveTo(30, 38, 30.4, 40.5, 30.4, 43.5); });
+    // hastes de metal com as olivas nas pontas
+    const hastes = () => [-1, 1].forEach(l => { g.moveTo(30.4, 44); g.bezierCurveTo(30.4 + l * 3.2, 45.5, 30.4 + l * 3.6, 49.5, 30.4 + l * 1.7, 52.6); });
+    const mola = () => { g.moveTo(28.2, 46.4); g.quadraticCurveTo(30.4, 47.5, 32.6, 46.4); };
+    [hastes, mola].forEach(f => { risco(g, "#3b4650", 1.6, f); risco(g, "#eef3f7", .7, f); });
+    [-1, 1].forEach(l => forma(g, "#2b2b33", () => g.ellipse(30.4 + l * 1.3, 53.1, 1.25, 1, -.7 * l, 0, 7), "#0f0f14", .5));
+    bloco(g, tubo, 29.2, 42.6, 2.4, 2.4, .9, tom(tubo, .45));
+    // auscultador
+    bloco(g, "#aeb9c6", 18.3, 48.4, 1.8, 2.6, .6, "#3b4650");
+    circulo(g, "#cfd8e0", 19.2, 52.8, 2.9, "#3b4650", .8);
+    circulo(g, "#f4f7f9", 19.2, 52.8, 1.85, "#8593a0", .5);
+    risco(g, "#ffffff", .5, () => g.arc(19.2, 52.8, 2.4, 3.6, 4.8));
   }
   adesivo(g, a.adesivo);
   if (a.mao) {
