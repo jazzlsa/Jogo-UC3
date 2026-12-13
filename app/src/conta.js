@@ -3,7 +3,7 @@
    registros do estudo nunca entram aqui. */
 const CONTA_KEY = "uc3-conta";
 const CONTA_CHAVES = ["uc3-casos-feitos", "uc3-casos-andamento", "uc3-avaliacao-atual", "uc3-ranking-desafios",
-  "uc3-relogios", "uc3-placar", "uc3-plantao-filas-3", "uc3-campanha", "uc3-avatar", "uc3-primeiras"];
+  "uc3-relogios", "uc3-placar", "uc3-plantao-filas-3", "uc3-campanha", "uc3-avatar", "uc3-primeiras", "uc3-convite-ranking"];
 const CONTA_API = /^(localhost|127\.0\.0\.1)$/.test(location.hostname)
   ? "/api/conta" : (window.UC3_CONFIG && window.UC3_CONFIG.contaApi) || "";
 
@@ -154,6 +154,8 @@ async function entrarComGoogle(resposta) {
   localStorage.setItem(CONTA_KEY, JSON.stringify({ token: r.token, rev: r.rev, ultimo: textoDados(r.dados) }));
   contaMsg = "";
   await salvarConta();
+  // quem ainda não respondeu sobre o ranking é perguntado depois de recarregar
+  if (!localStorage.getItem("uc3-placar") && !localStorage.getItem("uc3-convite-ranking")) sessionStorage.setItem("uc3-convidar", "1");
   location.reload(); // o mapa relê o progresso do zero
 }
 

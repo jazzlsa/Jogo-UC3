@@ -376,25 +376,25 @@ const ONDE_EMBARCAR = {
   butanta: destino => destino === "huRua" ? "na porta do ICB II" : "do outro lado da rua do ICB II",
 };
 
+// Vale na rua e dentro dos prédios: sempre diz onde há paciente, aqui e longe.
+const NOME_ZONA = { pinheiros: "nas Clínicas", butanta: "na Cidade Universitária, ICB II", huRua: "na Cidade Universitária, HU" };
+function zonaAtual() {
+  return LUGARES[lugar].zona ? lugar : PREDIOS.find(p => p.porta === LUGARES[lugar].porta).zona;
+}
 function avisoPacientes() {
-  if (!LUGARES[lugar].zona) return "";
-  const zonas = pacientesPorZona();
+  const zonas = pacientesPorZona(), aqui = zonaAtual();
   const lista = z => Object.entries(zonas[z]).map(([sigla, n]) => `${sigla} (${n})`).join(", ");
-  const outras = Object.keys(zonas).filter(z => z !== lugar && lista(z));
-  const partes = outras.map(z => `<strong>${NOME_DESTINO[z]}</strong>: ${lista(z)}`);
-  if (lista(lugar)) {
-    return `<p class="stage-hint">Pacientes esperando <strong>aqui</strong>: ${lista(lugar)}.${partes.length ? " Depois: " + partes.join(" · ") + "." : ""}</p>`;
-  }
-  if (!outras.length) return "";
-  return `<p class="stage-hint"><strong>Aqui já está tudo atendido.</strong> Ainda há pacientes em ` +
-    outras.map(z => `<strong>${NOME_DESTINO[z]}</strong>: ${lista(z)} (701U-10 ${ONDE_EMBARCAR[lugar](z)})`).join("; ") + ".</p>";
+  const comoIr = z => LUGARES[lugar].zona ? ` · pegue o 701U-10 ${ONDE_EMBARCAR[aqui](z)}` : " · saia e pegue o 701U-10";
+  const linhas = Object.keys(zonas).filter(z => lista(z)).sort(z => z === aqui ? -1 : 1)
+    .map(z => z === aqui ? `<li><strong>Por aqui:</strong> ${lista(z)}</li>` : `<li><strong>Esperando ${NOME_ZONA[z]}:</strong> ${lista(z)}${comoIr(z)}</li>`);
+  return linhas.length ? `<ul class="aviso-pacientes">${linhas.join("")}</ul>` : "";
 }
 
-// Sem ninguém por perto: seta amarela na placa do ônibus que leva a um paciente.
+// Seta amarela na placa do ônibus sempre que houver paciente em outro lugar.
 function marcarPontoCerto(g) {
-  if (totalNaZona(lugar) || onibus || viagem) return;
+  if (onibus || viagem) return;
   EMBARQUE[lugar].forEach(p => {
-    const destinos = p.para.filter(totalNaZona);
+    const destinos = p.para.filter(z => z !== lugar && totalNaZona(z));
     if (!destinos.length) return;
     const cx = (p.x + .5) * TILE, y = p.y * TILE - 30;
     const rotulo = destinos.map(d => `${NOME_DESTINO[d]} (${totalNaZona(d)})`).join(" · ");

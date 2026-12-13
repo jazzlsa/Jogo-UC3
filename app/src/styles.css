@@ -446,3 +446,5 @@ footer.note { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--b
 /* bolinha de cor livre: aro colorido que abre o seletor do aparelho */
 .avatar-cor.livre { position: relative; overflow: hidden; cursor: pointer; background: linear-gradient(var(--cor), var(--cor)) padding-box, conic-gradient(red, #ff0, #0f0, #0ff, #00f, #f0f, red) border-box; border: 6px solid transparent; }
 .avatar-cor.livre input { position: absolute; inset: -6px; width: 40px; height: 40px; opacity: 0; cursor: pointer; }
+.aviso-pacientes { list-style: none; margin: 0 0 12px; padding: 10px 14px; border-radius: 10px; background: #fff3bf; color: #3a2d00; font-size: 14px; }
+.aviso-pacientes li + li { margin-top: 4px; }

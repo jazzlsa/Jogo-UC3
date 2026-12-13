@@ -94,6 +94,8 @@ async function boot() {
     casesIndex = [];
   }
   avaliacaoAtual = lerJSONLocal(AVALIACAO_KEY, null);
+  if (sessionStorage.getItem("uc3-convidar") && placarURL() && !placarLocal()) state = { screen: "convite", etapa: "pergunta" };
+  sessionStorage.removeItem("uc3-convidar");
   render();
   enviarFilaPesquisa();
   contaIniciar();
@@ -588,6 +590,18 @@ function desenhar() {
     return;
   }
 
+  if (state.screen === "convite") {
+    ultimaEtapaRolada = null;
+    app.innerHTML = `
+      <div class="game-window">
+        <div class="window-bar"><span class="window-title">Grand Round UC3 · Ranking</span></div>
+        <div class="scene">${conviteHTML()}</div>
+      </div>`;
+    wireConvite();
+    window.scrollTo({ top: 0, behavior: "instant" });
+    return;
+  }
+
   if (state.screen === "conta") {
     ultimaEtapaRolada = null;
     app.innerHTML = `
@@ -1032,6 +1046,64 @@ function wirePlacar() {
     await sairDoPlacar();
     placarCache = null;
     render();
+  });
+}
+
+/* Depois do primeiro login com o Google: pergunta se quer entrar no ranking. */
+function conviteHTML() {
+  if (state.etapa === "apelido") return `
+    <h1 class="stage-title">Escolha seu apelido</h1>
+    <p class="stage-hint">É o nome que aparece no ranking, ao lado do seu boneco, para todos que abrirem o jogo. Se não quiser ser reconhecido, escolha um que não identifique você.</p>
+    ${placarMsg ? `<p class="conta-msg">${escaparHTML(placarMsg)}</p>` : ""}
+    <input type="text" data-placar-apelido maxlength="20" placeholder="apelido (3 a 20 caracteres)" autocomplete="off">
+    <label class="placar-aviso"><input type="checkbox" data-placar-aceite> Entendi que meu apelido e minha pontuação ficarão visíveis para todos.</label>
+    <div class="actions"><button class="btn primary" data-convite-entrar>Entrar no ranking</button><button class="btn ghost" data-convite="depois">Agora não</button></div>`;
+  if (state.etapa === "depois") return `
+    <h1 class="stage-title">Tudo bem</h1>
+    <p class="stage-hint">Se quiser participar mais tarde, é só tocar em <strong>Ranking</strong> na tela inicial. Lá você também pode sair quando quiser.</p>
+    <div class="actions"><button class="btn primary" data-convite="fim">OK</button></div>`;
+  if (state.etapa === "pronto") return `
+    <h1 class="stage-title">Você está no ranking</h1>
+    <p class="stage-hint">Vale a primeira vez que você fez cada caso. Para sair, é só tocar em <strong>Ranking</strong> na tela inicial.</p>
+    <div class="actions"><button class="btn primary" data-convite="fim">OK</button></div>`;
+  return `
+    <h1 class="stage-title">Você quer participar do ranking?</h1>
+    <p class="stage-hint">É opcional e não tem relação com a pesquisa: é só a brincadeira entre colegas.</p>
+    <div class="actions"><button class="btn primary" data-convite="apelido">Sim, quero</button><button class="btn ghost" data-convite="depois">Agora não</button></div>`;
+}
+
+function wireConvite() {
+  document.querySelectorAll("[data-convite]").forEach(b => b.addEventListener("click", () => {
+    const etapa = b.dataset.convite;
+    placarMsg = "";
+    if (etapa === "fim") return voltarHome();
+    if (etapa === "depois") localStorage.setItem("uc3-convite-ranking", "nao");
+    state.etapa = etapa;
+    render();
+  }));
+  const entrar = document.querySelector("[data-convite-entrar]");
+  if (entrar) entrar.addEventListener("click", async () => {
+    const apelido = document.querySelector("[data-placar-apelido]").value.trim();
+    const aceite = document.querySelector("[data-placar-aceite]").checked;
+    let erro = aceite ? "" : "Marque a caixa para confirmar que entendeu.";
+    if (!erro) {
+      entrar.disabled = true;
+      const r = await enviarPlacar(apelido);
+      if (r.ok) {
+        localStorage.setItem("uc3-convite-ranking", "sim");
+        state.etapa = "pronto";
+        placarMsg = "";
+        placarCache = null;
+        enviarPrimeiras();
+        return render();
+      }
+      erro = r.erro;
+    }
+    // mostra o erro sem apagar o que foi digitado
+    placarMsg = erro;
+    render();
+    document.querySelector("[data-placar-apelido]").value = apelido;
+    document.querySelector("[data-placar-aceite]").checked = aceite;
   });
 }
 
