@@ -1476,9 +1476,9 @@ let pularViagem = null; // encerra a viagem em andamento
 
 /* Espera no ponto, o ônibus encosta, leva até a outra região e vai embora. */
 /* Previsão do 701U-10 em cada ponto. O intervalo (20 a 30 min em dia útil) é o da
-   linha de verdade; o horário é simulado, e um minuto do jogo dura dois segundos.
+   linha de verdade; o horário é simulado, e um minuto do jogo dura um segundo.
    Verde: no horário. Laranja: atrasou alguns minutos, mas vem. */
-const MINUTO_ONIBUS = 2000, NO_PONTO = 6000;
+const MINUTO_ONIBUS = 1000, NO_PONTO = 5000;
 const previsoes = {};
 function previsao(zona, p) {
   const chave = `${zona}:${p.x},${p.y}`, agora = Date.now();
