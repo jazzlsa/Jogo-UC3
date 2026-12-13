@@ -49,8 +49,8 @@
     "fechamento": "O rim dela não estava só perdendo proteína pela urina. Estava jogando fora, junto, parte da própria defesa que protegia a barriga dela.",
     "dicas": [
       "Releia com atenção se ela já tem diagnóstico de alguma doença renal que faz perder proteína na urina, e há quanto tempo.",
-      "Pensa em como um rim que deixa vazar proteína pela urina não filtra só albumina, ele também pode deixar escapar imunoglobulinas e proteínas do complemento, enfraquecendo a defesa contra um tipo específico de bactéria.",
-      "Que exame, analisando o líquido de dentro da própria cavidade abdominal, mostra uma infecção causada por uma única bactéria (não várias ao mesmo tempo), típica de uma peritonite que não veio de perfuração intestinal, e sim de uma defesa imunológica enfraquecida?"
+      "A doença que ela já tem deixa uma porta aberta. Qual?",
+      "A resposta está dentro da barriga. O que você precisa saber sobre esse líquido?"
     ]
   },
   "anamnese": [
@@ -181,21 +181,21 @@
   ],
   "condutas": [
     {
-      "texto": "Cefalosporina de 3ª geração, sem cirurgia",
+      "texto": "Cefalosporina de 3ª geração venosa, albumina se preciso e reavaliação da paracentese em 48 horas",
       "correta": true
     },
     {
-      "texto": "Indicar laparotomia exploradora de urgência para procurar o foco de perfuração",
+      "texto": "Cefalosporina de 3ª geração com metronidazol e laparotomia exploradora nas primeiras horas",
       "correta": false
     },
     {
-      "texto": "Apenas hidratação venosa, sem antibiótico",
+      "texto": "Penicilina oral por sete dias, diurético em dose alta e reavaliação ambulatorial em uma semana",
       "correta": false
     },
     {
-      "texto": "Realizar apendicectomia empírica",
+      "texto": "Aguardar a cultura do líquido para iniciar o antibiótico, mantendo diurético e reavaliação",
       "correta": false
     }
   ],
-  "explicacao": "Na síndrome nefrótica, a perda maciça de proteínas pela urina não se limita à albumina: imunoglobulinas (especialmente IgG) e proteínas do sistema complemento também são perdidas, criando uma imunodeficiência secundária que predispõe especificamente a infecções por bactérias encapsuladas, como Streptococcus pneumoniae. Isso explica a peritonite bacteriana espontânea, uma infecção do líquido ascítico por um único organismo, sem qualquer perfuração intestinal ou foco cirúrgico associado, diferente da peritonite secundária (tipicamente polimicrobiana, decorrente de perfuração). O sinal de Blumberg difuso (não localizado, como seria numa apendicite) e a ausência de achados cirúrgicos na tomografia reforçam esse raciocínio. O tratamento é antibiótico dirigido, sem necessidade de intervenção cirúrgica, ao contrário do que a dor abdominal intensa e os sinais peritoneais poderiam sugerir à primeira vista."
+  "explicacao": "Na síndrome nefrótica, a perda maciça de proteínas pela urina não se limita à albumina: imunoglobulinas (especialmente IgG) e proteínas do sistema complemento também são perdidas, criando uma imunodeficiência secundária que predispõe especificamente a infecções por bactérias encapsuladas, como Streptococcus pneumoniae. Isso explica a peritonite bacteriana espontânea, uma infecção do líquido ascítico por um único organismo, sem qualquer perfuração intestinal ou foco cirúrgico associado, diferente da peritonite secundária (tipicamente polimicrobiana, decorrente de perfuração). O sinal de Blumberg difuso (não localizado, como seria numa apendicite) e a ausência de achados cirúrgicos na tomografia reforçam esse raciocínio. O tratamento é antibiótico dirigido, sem necessidade de intervenção cirúrgica, ao contrário do que a dor abdominal intensa e os sinais peritoneais poderiam sugerir à primeira vista. Líquido com um só germe e sem perfuração não pede cirurgia, e o antibiótico começa antes da cultura."
 }

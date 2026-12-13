@@ -173,21 +173,21 @@
   ],
   "condutas": [
     {
-      "texto": "Afastar o metal e usar corticoide tópico",
+      "texto": "Evitar o contato com o níquel e usar corticoide tópico por curto período",
       "correta": true
     },
     {
-      "texto": "Antifúngico em creme por um mês, sem mudar a roupa que usa",
+      "texto": "Evitar o contato com o níquel e usar neomicina tópica por curto período",
       "correta": false
     },
     {
-      "texto": "Permetrina para a paciente e para todas as pessoas da casa",
+      "texto": "Manter o contato e usar anti-histamínico oral todos os dias",
       "correta": false
     },
     {
-      "texto": "Antibiótico por via oral por dez dias e compressas quentes",
+      "texto": "Evitar o contato com o níquel e usar antifúngico tópico por um mês",
       "correta": false
     }
   ],
-  "explicacao": "Placa pruriginosa no ponto do botão metálico, história de reação a bijuteria e teste de contato positivo para níquel definem dermatite de contato alérgica. O tratamento é afastar o metal e usar corticoide tópico."
+  "explicacao": "Placa pruriginosa no ponto do botão metálico, história de reação a bijuteria e teste de contato positivo para níquel definem dermatite de contato alérgica. O tratamento é afastar o metal e usar corticoide tópico. Sem afastar o alérgeno a placa volta, a neomicina sensibiliza com frequência e não há fungo."
 }

@@ -48,9 +48,9 @@
     "piBaixo": "Cuidado com a cota de investigação, doutor(a). Vai com calma nos pedidos.",
     "fechamento": "O pescoço dele quase não denunciava nada. Só uma gotinha de tinta no líquor é que mostrou o verdadeiro tamanho do problema.",
     "dicas": [
-      "Releia com atenção como está a rigidez de nuca dele, e como essa dor de cabeça vem evoluindo ao longo das semanas, é mais devagar do que o esperado numa meningite comum.",
+      "A velocidade da história é uma pista. Compare com o que você esperaria de um quadro comum.",
       "Pensa em qual estrutura extra, ao redor da parede de certos fungos, dificulta o reconhecimento pelo sistema imune e também pode ser vista com uma coloração simples e barata direto no líquor.",
-      "Pensa em que tipo de estrutura extra, presente só em alguns fungos, dificulta tanto o reconhecimento pelo sistema imune (por isso a inflamação meníngea fica tão discreta) quanto a drenagem normal do líquor, favorecendo o acúmulo silencioso de pressão dentro do crânio."
+      "Por que a inflamação está tão discreta, se os sintomas não são?"
     ]
   },
   "anamnese": [
@@ -193,21 +193,21 @@
   ],
   "condutas": [
     {
-      "texto": "Anfotericina B com flucitosina, punções de alívio e adiar a TARV",
+      "texto": "Anfotericina com flucitosina, punções de alívio repetidas e TARV reiniciada após algumas semanas",
       "correta": true
     },
     {
-      "texto": "Fluconazol oral em dose baixa desde o início, reiniciando a TARV no mesmo dia",
+      "texto": "Anfotericina com flucitosina, corticoide em dose alta para a pressão e TARV reiniciada após algumas semanas",
       "correta": false
     },
     {
-      "texto": "Iniciar corticoide isolado, sem tratamento antifúngico",
+      "texto": "Anfotericina com flucitosina, punções de alívio repetidas e TARV reiniciada no primeiro dia",
       "correta": false
     },
     {
-      "texto": "Iniciar antibioticoterapia empírica para meningite bacteriana, sem investigar causa fúngica",
+      "texto": "Fluconazol em monoterapia, acetazolamida para a pressão e TARV reiniciada após algumas semanas",
       "correta": false
     }
   ],
-  "explicacao": "Cryptococcus neoformans possui uma cápsula polissacarídica espessa que reduz o reconhecimento pelo sistema imune, explicando a resposta inflamatória discreta (rigidez de nuca quase ausente) apesar do comprometimento importante do sistema nervoso central, um padrão típico dessa meningite em pacientes com imunossupressão avançada (CD4 muito baixo). A evolução insidiosa ao longo de semanas, a febre discreta e a exposição a fezes de aves (fonte ambiental clássica do fungo) reforçam a suspeita. A cápsula é visualizada diretamente pela tinta da China, e o antígeno criptocócico confirma o diagnóstico com alta sensibilidade. A pressão de abertura muito elevada é um achado crítico: o controle da pressão intracraniana por punções seriadas reduz significativamente a mortalidade, além do tratamento antifúngico de indução propriamente dito."
+  "explicacao": "Cryptococcus neoformans possui uma cápsula polissacarídica espessa que reduz o reconhecimento pelo sistema imune, explicando a resposta inflamatória discreta (rigidez de nuca quase ausente) apesar do comprometimento importante do sistema nervoso central, um padrão típico dessa meningite em pacientes com imunossupressão avançada (CD4 muito baixo). A evolução insidiosa ao longo de semanas, a febre discreta e a exposição a fezes de aves (fonte ambiental clássica do fungo) reforçam a suspeita. A cápsula é visualizada diretamente pela tinta da China, e o antígeno criptocócico confirma o diagnóstico com alta sensibilidade. A pressão de abertura muito elevada é um achado crítico: o controle da pressão intracraniana por punções seriadas reduz significativamente a mortalidade, além do tratamento antifúngico de indução propriamente dito. A pressão se controla com punções, não com corticoide ou acetazolamida, e antecipar a TARV arrisca reconstituição imune no sistema nervoso."
 }

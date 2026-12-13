@@ -193,21 +193,21 @@
   ],
   "condutas": [
     {
-      "texto": "Ganciclovir ou valganciclovir precoce, com seguimento auditivo e neurológico por longo prazo",
+      "texto": "Valganciclovir por seis meses, hemograma seriado e seguimento auditivo e do desenvolvimento",
       "correta": true
     },
     {
-      "texto": "Iniciar pirimetamina, sulfadiazina e ácido folínico, tratando como toxoplasmose congênita",
+      "texto": "Valganciclovir por duas semanas, hemograma seriado e alta do seguimento se a audição estiver normal",
       "correta": false
     },
     {
-      "texto": "Iniciar penicilina benzatina, tratando como sífilis congênita",
+      "texto": "Aciclovir venoso por 21 dias, seguimento auditivo e do desenvolvimento",
       "correta": false
     },
     {
-      "texto": "Apenas observação clínica, sem tratamento antiviral específico",
+      "texto": "Imunoglobulina específica e vacinação, com seguimento auditivo e do desenvolvimento",
       "correta": false
     }
   ],
-  "explicacao": "O citomegalovírus infecta células e produz um efeito citopático característico: aumento nuclear com uma inclusão central bem definida cercada por um halo claro, o padrão \"olho de coruja\". Na infecção congênita, isso se traduz clinicamente em microcefalia, petéquias, hepatoesplenomegalia, icterícia e, um achado particularmente importante, perda auditiva neurossensorial progressiva. As calcificações periventriculares na tomografia (diferentes do padrão difuso da toxoplasmose) e o PCR positivo para CMV na urina/saliva colhido ainda nas primeiras semanas de vida (confirmando que a infecção é congênita, não adquirida depois do parto) fecham o diagnóstico. VDRL e sorologia para toxoplasmose negativos no recém-nascido afastam sífilis e toxoplasmose congênitas. O tratamento antiviral precoce reduz significativamente o risco de sequelas neurológicas e auditivas a longo prazo, o que reforça a importância de identificar a infecção rapidamente."
+  "explicacao": "O citomegalovírus infecta células e produz um efeito citopático característico: aumento nuclear com uma inclusão central bem definida cercada por um halo claro, o padrão \"olho de coruja\". Na infecção congênita, isso se traduz clinicamente em microcefalia, petéquias, hepatoesplenomegalia, icterícia e, um achado particularmente importante, perda auditiva neurossensorial progressiva. As calcificações periventriculares na tomografia (diferentes do padrão difuso da toxoplasmose) e o PCR positivo para CMV na urina/saliva colhido ainda nas primeiras semanas de vida (confirmando que a infecção é congênita, não adquirida depois do parto) fecham o diagnóstico. VDRL e sorologia para toxoplasmose negativos no recém-nascido afastam sífilis e toxoplasmose congênitas. O tratamento antiviral precoce reduz significativamente o risco de sequelas neurológicas e auditivas a longo prazo, o que reforça a importância de identificar a infecção rapidamente. Aciclovir age pouco no citomegalovírus, não há vacina, e a perda auditiva pode surgir ou progredir depois, por isso o seguimento é longo."
 }

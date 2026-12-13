@@ -189,21 +189,21 @@
   ],
   "condutas": [
     {
-      "texto": "IECA, betabloqueador e espironolactona, com diurético para o edema, restrição de sal, pesagem diária e suspensão do anti-inflamatório",
+      "texto": "IECA, betabloqueador, espironolactona e iSGLT2, diurético se congestão e suspender o anti-inflamatório",
       "correta": true
     },
     {
-      "texto": "Prescrever apenas furosemida em dose alta, manter o anti-inflamatório para o joelho e pedir retorno em três meses sem outros medicamentos",
+      "texto": "IECA, bloqueador do receptor de angiotensina e betabloqueador, diurético e suspender o anti-inflamatório",
       "correta": false
     },
     {
-      "texto": "Usar digoxina e amiodarona como base do tratamento para melhorar a contração do coração e controlar o ritmo, sem outros medicamentos",
+      "texto": "Diltiazem, hidralazina e digoxina, diurético se congestão e suspender o anti-inflamatório",
       "correta": false
     },
     {
-      "texto": "Internar para dobutamina em infusão contínua e manter até o desaparecimento completo do edema, antes de iniciar qualquer outro tratamento",
+      "texto": "Betabloqueador em dose plena já de início, IECA depois, diurético e manter o anti-inflamatório",
       "correta": false
     }
   ],
-  "explicacao": "A ortopneia, a dispneia paroxística noturna, o edema, a turgência jugular, os estertores nas bases e a terceira bulha mostram congestão pulmonar e sistêmica por falência da bomba. O ecocardiograma com fração de ejeção de 32%, o NT-proBNP muito alto e a cardiomegalia confirmam a insuficiência cardíaca com fração de ejeção reduzida, aqui com causa isquêmica e hipertensiva. O diurético alivia o sintoma, mas o que reduz mortalidade e internações é o tripé inibidor da ECA, betabloqueador e antagonista da aldosterona, com restrição de sal, controle do peso e suspensão de anti-inflamatórios, que retêm sódio e água. Digoxina e amiodarona não são a base do tratamento, e inotrópico venoso fica para o choque cardiogênico, não para o paciente compensado."
+  "explicacao": "A ortopneia, a dispneia paroxística noturna, o edema, a turgência jugular, os estertores nas bases e a terceira bulha mostram congestão pulmonar e sistêmica por falência da bomba. O ecocardiograma com fração de ejeção de 32%, o NT-proBNP muito alto e a cardiomegalia confirmam a insuficiência cardíaca com fração de ejeção reduzida, aqui com causa isquêmica e hipertensiva. O diurético alivia o sintoma, mas o que reduz mortalidade e internações é o tripé inibidor da ECA, betabloqueador e antagonista da aldosterona, com restrição de sal, controle do peso e suspensão de anti-inflamatórios, que retêm sódio e água. Digoxina e amiodarona não são a base do tratamento, e inotrópico venoso fica para o choque cardiogênico, não para o paciente compensado. Diltiazem piora a função sistólica, dois bloqueadores do mesmo sistema lesam o rim e o betabloqueador começa em dose baixa no paciente sem congestão importante."
 }

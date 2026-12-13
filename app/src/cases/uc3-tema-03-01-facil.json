@@ -45,12 +45,12 @@
   ],
   "burns": {
     "abertura": "A imagem mostra a alteração morfológica, mas só o estudo do tecido revela o mecanismo da doença e guia a terapia. Pense em qual ferramenta do patologista você precisa.",
-    "piBaixo": "Atenção com seus pontos de investigação. Na patologia, escolher a biópsia certa economiza tempo e recursos preciosos.",
+    "piBaixo": "Atenção com seus pontos. Peça o que vai mudar a sua decisão.",
     "fechamento": "Muito bem! O diagnóstico histopatológico associado à imuno-histoquímica não serve apenas para dar nome à doença, mas para quantificar marcadores biológicos e direcionar a terapia-alvo. É exatamente isso que eu falo nas minhas aulas de patologia.",
     "dicas": [
       "Releia como a paciente descreve a textura e a evolução desse nódulo ao longo do último mês.",
       "Pensa em quais características de um nódulo mamário ao exame físico diferenciam um processo proliferativo descontrolado de um cisto ou tecido fibroglandular normal.",
-      "A mamografia com padrão suspeito e o histórico familiar mudam bastante a probabilidade, mas qual exame realmente fecha o diagnóstico, além da imagem?"
+      "Suspeita não é confirmação. O que ainda falta para fechar, e para escolher o tratamento?"
     ]
   },
   "anamnese": [
@@ -181,21 +181,21 @@
   ],
   "condutas": [
     {
-      "texto": "Estadiar e planejar tratamento oncológico com terapia anti-HER2 e hormonoterapia",
+      "texto": "Estadiamento e decisão em equipe multidisciplinar, com tratamento sistêmico incluindo terapia anti-HER2 e hormonoterapia",
       "correta": true
     },
     {
-      "texto": "Prescrever antibioticoterapia oral por 14 dias para provável abscesso mamário, com compressas mornas e reavaliação clínica em um mês",
+      "texto": "Estadiamento e decisão em equipe multidisciplinar, com inibidor de CDK4/6 e hormonoterapia, poupando quimioterapia",
       "correta": false
     },
     {
-      "texto": "Manter conduta expectante por se tratar de provável fibroadenoma, repetindo mamografia e ultrassonografia das mamas em seis meses",
+      "texto": "Estadiamento e decisão em equipe multidisciplinar, com quimioterapia e imunoterapia anti-PD-1 antes da cirurgia",
       "correta": false
     },
     {
-      "texto": "Encaminhar apenas para mastectomia, sem avaliação do perfil molecular do tumor (receptores hormonais e HER2)",
+      "texto": "Estadiamento e decisão em equipe multidisciplinar, com inibidor de PARP e hormonoterapia após a cirurgia",
       "correta": false
     }
   ],
-  "explicacao": "O caso ilustra a evolução do diagnóstico patológico: da alteração morfológica macroscópica/imagiológica (massa espiculada BI-RADS 5) até a caracterização biomolecular. A alteração bioquímica e genética primária (etiologia/patogênese da neoplasia) resulta na perda de controle do ciclo celular e proliferação atípica. A análise microscópica por hematoxilina-eosina (H&E) confirma o diagnóstico de carcinoma ductal invasivo, enquanto a imuno-histoquímica quantifica proteínas específicas (receptores hormonais e HER2), permitindo a escolha de terapias-alvo direcionadas."
+  "explicacao": "O caso ilustra a evolução do diagnóstico patológico: da alteração morfológica macroscópica/imagiológica (massa espiculada BI-RADS 5) até a caracterização biomolecular. A alteração bioquímica e genética primária (etiologia/patogênese da neoplasia) resulta na perda de controle do ciclo celular e proliferação atípica. A análise microscópica por hematoxilina-eosina (H&E) confirma o diagnóstico de carcinoma ductal invasivo, enquanto a imuno-histoquímica quantifica proteínas específicas (receptores hormonais e HER2), permitindo a escolha de terapias-alvo direcionadas. A escolha do alvo segue o perfil do tumor: inibidor de CDK4/6 é usado em tumor hormonal HER2 negativo, anti-PD-1 no triplo-negativo e inibidor de PARP em mutação de BRCA."
 }

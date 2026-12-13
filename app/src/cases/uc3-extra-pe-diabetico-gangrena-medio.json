@@ -193,21 +193,21 @@
   ],
   "condutas": [
     {
-      "texto": "Internar, antibiótico venoso de amplo espectro, controle glicêmico e desbridamento cirúrgico com avaliação vascular urgente",
+      "texto": "Internar, antibiótico venoso, controlar glicemia, desbridar com urgência e avaliar revascularização",
       "correta": true
     },
     {
-      "texto": "Antibiótico oral ambulatorial, curativo diário e retorno em uma semana, pois o dedo ainda pode se recuperar sozinho com o tempo",
+      "texto": "Internar, antibiótico venoso, controlar glicemia, revascularizar e só então pensar em desbridar em semanas",
       "correta": false
     },
     {
-      "texto": "Aguardar a mumificação do dedo, sem tratar, como se faz na gangrena seca estável, e reavaliar em um mês",
+      "texto": "Internar, antibiótico venoso, controlar glicemia e aguardar a delimitação do tecido antes de operar",
       "correta": false
     },
     {
-      "texto": "Apenas insulina e orientação sobre calçados adequados, sem qualquer intervenção na lesão, para evitar procedimentos",
+      "texto": "Tratar em casa com antibiótico oral, curativo, controle glicêmico e revisão vascular em duas semanas",
       "correta": false
     }
   ],
-  "explicacao": "Necrose escura do hálux com bolhas, secreção fétida e eritema ascendente, pulsos ausentes, perda de sensibilidade, febre e leucocitose caracterizam gangrena úmida, em que a necrose isquêmica de coagulação recebeu infecção bacteriana mista e liquefez. O Doppler com oclusão arterial e a radiografia com gás nos tecidos moles e osteíte mostram isquemia e infecção profunda, e a glicemia de 410 mg/dL com a taxa alta de leucócitos mostram a resposta sistêmica. Trata-se com internação, antibiótico venoso, controle glicêmico e desbridamento cirúrgico, com avaliação vascular para tentar revascularizar e salvar o máximo do membro. Antibiótico oral e esperar são arriscados, e na gangrena úmida a infecção avança e pode levar à sepse e à amputação maior."
+  "explicacao": "Necrose escura do hálux com bolhas, secreção fétida e eritema ascendente, pulsos ausentes, perda de sensibilidade, febre e leucocitose caracterizam gangrena úmida, em que a necrose isquêmica de coagulação recebeu infecção bacteriana mista e liquefez. O Doppler com oclusão arterial e a radiografia com gás nos tecidos moles e osteíte mostram isquemia e infecção profunda, e a glicemia de 410 mg/dL com a taxa alta de leucócitos mostram a resposta sistêmica. Trata-se com internação, antibiótico venoso, controle glicêmico e desbridamento cirúrgico, com avaliação vascular para tentar revascularizar e salvar o máximo do membro. Antibiótico oral e esperar são arriscados, e na gangrena úmida a infecção avança e pode levar à sepse e à amputação maior. Há infecção em tecido morto: o foco precisa sair já, em paralelo à avaliação vascular; esperar é próprio da gangrena seca."
 }

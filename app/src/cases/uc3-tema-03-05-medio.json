@@ -179,21 +179,21 @@
   ],
   "condutas": [
     {
-      "texto": "Crioterapia da cicatriz e do entorno, com acompanhamento clínico trimestral e sem nova abordagem cirúrgica no momento",
+      "texto": "Ampliação de margens de cinco centímetros, independentemente da espessura, com esvaziamento linfonodal completo da axila",
       "correta": false
     },
     {
-      "texto": "Ampliar margens conforme o Breslow e avaliar linfonodo sentinela",
+      "texto": "Ampliação das margens conforme a espessura de Breslow, com biópsia do linfonodo sentinela quando indicada pela espessura",
       "correta": true
     },
     {
-      "texto": "Início imediato de quimioterapia sistêmica paliativa com dacarbazina, dispensando estadiamento adicional",
+      "texto": "Ampliação das margens conforme o nível de Clark, com radioterapia adjuvante sobre a cicatriz e a cadeia linfonodal",
       "correta": false
     },
     {
-      "texto": "Apenas observação dermatoscópica semestral da cicatriz da biópsia",
+      "texto": "Cirurgia micrográfica de Mohs com margens mínimas, dispensando a avaliação linfonodal pela localização no dorso",
       "correta": false
     }
   ],
-  "explicacao": "O diagnóstico do melanoma cutâneo exemplifica o papel central da patologia no raciocínio clínico. A análise macroscópica orientada pelos critérios clínicos de assimetria, bordas e cor leva à suspeita inicial. A biópsia excisional permite a avaliação microscópica histopatológica, na qual se observa a proliferação de melanócitos atípicos e a invasão da derme. A quantificação da espessura de Breslow em milímetros é o principal fator prognóstico histopatológico e direciona a margem de ampliação cirúrgica. A imuno-histoquímica com marcadores como S100, Melan-A e HMB-45 confirma a linhagem melanocítica da neoplasia, diferenciando-a de outros tumores anaplásicos e orientando a conduta terapêutica definitiva."
+  "explicacao": "O diagnóstico do melanoma cutâneo exemplifica o papel central da patologia no raciocínio clínico. A análise macroscópica orientada pelos critérios clínicos de assimetria, bordas e cor leva à suspeita inicial. A biópsia excisional permite a avaliação microscópica histopatológica, na qual se observa a proliferação de melanócitos atípicos e a invasão da derme. A quantificação da espessura de Breslow em milímetros é o principal fator prognóstico histopatológico e direciona a margem de ampliação cirúrgica. A imuno-histoquímica com marcadores como S100, Melan-A e HMB-45 confirma a linhagem melanocítica da neoplasia, diferenciando-a de outros tumores anaplásicos e orientando a conduta terapêutica definitiva. É a espessura de Breslow que define margem e linfonodo sentinela; margens de 5 cm e esvaziamento de rotina foram abandonados."
 }

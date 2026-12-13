@@ -183,21 +183,21 @@
   ],
   "condutas": [
     {
-      "texto": "Avaliar ressecção com urgência, proteger a via aérea e discutir radio e quimioterapia paliativas",
+      "texto": "Proteger a via aérea, estadiar com urgência, testar BRAF e decidir com a equipe entre cirurgia, rádio e sistêmico",
       "correta": true
     },
     {
-      "texto": "Tireoidectomia eletiva seguida de iodo radioativo, como num carcinoma diferenciado de tireoide",
+      "texto": "Tireoidectomia total programada, iodo radioativo em dose alta e supressão do TSH com levotiroxina até a consulta de retorno",
       "correta": false
     },
     {
-      "texto": "Apenas observação clínica, tratando como bócio multinodular de longa data",
+      "texto": "Supressão do TSH com levotiroxina em dose alta e nova ultrassonografia em três meses",
       "correta": false
     },
     {
-      "texto": "Iniciar apenas reposição hormonal tireoidiana",
+      "texto": "Iodo radioativo em dose alta como primeiro passo, reavaliando a cirurgia conforme a redução",
       "correta": false
     }
   ],
-  "explicacao": "Diferenciação é o quanto uma célula neoplásica ainda se assemelha, estrutural e funcionalmente, à célula normal de origem, e é um dos principais determinantes da agressividade clínica de um tumor, independente de ele já ser maligno há tempos. Neste caso, um bócio estável por mais de 15 anos sofreu uma transformação abrupta: uma população celular dentro da lesão perdeu quase toda a semelhança com a célula folicular tireoidiana original, dando origem ao carcinoma anaplásico, um dos tumores humanos mais agressivos, com crescimento explosivo e invasão local rápida de traqueia, esôfago e nervo laríngeo recorrente (explicando a disfagia e a rouquidão). Diferente dos carcinomas papilífero e folicular, que mantêm arquitetura reconhecível e captam iodo radioativo, o carcinoma anaplásico geralmente não capta iodo e tem prognóstico muito reservado, mesmo mantendo, às vezes, uma marcação residual fraca por tireoglobulina que ainda aponta para sua origem tireoidiana."
+  "explicacao": "Diferenciação é o quanto uma célula neoplásica ainda se assemelha, estrutural e funcionalmente, à célula normal de origem, e é um dos principais determinantes da agressividade clínica de um tumor, independente de ele já ser maligno há tempos. Neste caso, um bócio estável por mais de 15 anos sofreu uma transformação abrupta: uma população celular dentro da lesão perdeu quase toda a semelhança com a célula folicular tireoidiana original, dando origem ao carcinoma anaplásico, um dos tumores humanos mais agressivos, com crescimento explosivo e invasão local rápida de traqueia, esôfago e nervo laríngeo recorrente (explicando a disfagia e a rouquidão). Diferente dos carcinomas papilífero e folicular, que mantêm arquitetura reconhecível e captam iodo radioativo, o carcinoma anaplásico geralmente não capta iodo e tem prognóstico muito reservado, mesmo mantendo, às vezes, uma marcação residual fraca por tireoglobulina que ainda aponta para sua origem tireoidiana. O carcinoma anaplásico não capta iodo nem responde à supressão do TSH e cresce em semanas; a presença de mutação BRAF abre terapia-alvo."
 }

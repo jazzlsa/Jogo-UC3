@@ -173,21 +173,21 @@
   ],
   "condutas": [
     {
-      "texto": "Mudança de hábitos, metformina e acompanhamento",
+      "texto": "Mudança de hábitos, metformina, avaliação de órgãos-alvo e glicada em três meses",
       "correta": true
     },
     {
-      "texto": "Insulina em bomba desde o primeiro dia, com internação hospitalar",
+      "texto": "Mudança de hábitos, sulfonilureia em dose alta, avaliação de órgãos-alvo e glicada em três meses",
       "correta": false
     },
     {
-      "texto": "Restringir a água e repetir os exames apenas daqui a um ano",
+      "texto": "Insulina em vários horários desde já, avaliação de órgãos-alvo e glicada em três meses",
       "correta": false
     },
     {
-      "texto": "Antibiótico por sete dias e aumentar a ingestão de líquidos",
+      "texto": "Mudança de hábitos, adiando remédio e avaliação de órgãos-alvo por um ano",
       "correta": false
     }
   ],
-  "explicacao": "Sede e urina em excesso, obesidade abdominal, acantose, história familiar, glicemia de jejum e glicada elevadas sem autoanticorpos definem diabetes tipo 2. Começa-se com mudança de hábitos e metformina."
+  "explicacao": "Sede e urina em excesso, obesidade abdominal, acantose, história familiar, glicemia de jejum e glicada elevadas sem autoanticorpos definem diabetes tipo 2. Começa-se com mudança de hábitos e metformina. Sulfonilureia engorda e causa hipoglicemia, insulina fica para descompensação importante e as complicações podem já existir ao diagnóstico."
 }

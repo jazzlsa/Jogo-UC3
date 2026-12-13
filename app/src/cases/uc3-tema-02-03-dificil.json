@@ -183,21 +183,21 @@
   ],
   "condutas": [
     {
-      "texto": "Ressuscitação volêmica, anticoagulação plena e avaliação urgente da cirurgia vascular ou da radiologia intervencionista para revascularizar o território acometido",
+      "texto": "Ressuscitação volêmica, antibiótico, heparina plena e revascularização de urgência, com laparotomia se houver sinais de necrose intestinal",
       "correta": true
     },
     {
-      "texto": "Jejum, hidratação venosa, analgesia com opioide e antibioticoterapia de amplo espectro, com reavaliação clínica e laboratorial seriada em 24 horas",
+      "texto": "Ressuscitação volêmica, antibiótico, heparina plena e controle do lactato a cada seis horas, indicando revascularização se ele continuar subindo",
       "correta": false
     },
     {
-      "texto": "Sonda nasogástrica, reposição volêmica e correção da acidose, programando videolaparoscopia diagnóstica após normalizar a gasometria",
+      "texto": "Ressuscitação volêmica, antibiótico, vasopressor para elevar a pressão de perfusão e revascularização programada após estabilização em 24 horas",
       "correta": false
     },
     {
-      "texto": "Anticoagulação plena com heparina e internação em enfermaria, solicitando avaliação cirúrgica apenas se surgirem sinais de peritonite ou instabilidade hemodinâmica",
+      "texto": "Ressuscitação volêmica, antibiótico e colonoscopia de urgência para avaliar a mucosa, definindo a anticoagulação conforme o achado",
       "correta": false
     }
   ],
-  "explicacao": "A Isquemia Mesentérica Aguda embólica (comum em pacientes com Fibrilação Atrial descompensada) caracteriza-se por um desacoplamento clássico: dor abdominal excruciante e de início súbito com exame físico abdominal inicialmente brando (sem peritonismo). Quanto às ferramentas de imagem, a ultrassonografia é inadequada pois o gás intestinal (íleo paralítico) impede a propagação das ondas sonoras. A radiografia convencional é inespecífica no início. O método não invasivo de escolha é a Angio-TC de abdome em fase arterial, que demonstra o trombo oclytivo na artéria mesentérica superior. O tempo é crucial para evitar necrose transmural e peritonite, indicando-se revascularização urgente via cirurgia vascular ou via Radiologia Intervencionista (angiografia e angioplastia/trombectomia)."
+  "explicacao": "A Isquemia Mesentérica Aguda embólica (comum em pacientes com Fibrilação Atrial descompensada) caracteriza-se por um desacoplamento clássico: dor abdominal excruciante e de início súbito com exame físico abdominal inicialmente brando (sem peritonismo). Quanto às ferramentas de imagem, a ultrassonografia é inadequada pois o gás intestinal (íleo paralítico) impede a propagação das ondas sonoras. A radiografia convencional é inespecífica no início. O método não invasivo de escolha é a Angio-TC de abdome em fase arterial, que demonstra o trombo oclytivo na artéria mesentérica superior. O tempo é crucial para evitar necrose transmural e peritonite, indicando-se revascularização urgente via cirurgia vascular ou via Radiologia Intervencionista (angiografia e angioplastia/trombectomia). O intestino isquêmico não tolera espera: seguir o lactato atrasa o tratamento, vasopressor pode agravar a vasoconstrição mesentérica e a colonoscopia não avalia o delgado."
 }

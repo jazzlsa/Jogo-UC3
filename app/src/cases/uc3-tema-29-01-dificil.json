@@ -189,21 +189,21 @@
   ],
   "condutas": [
     {
-      "texto": "Antitoxina precoce, antibiótico, isolamento e monitor cardíaco",
+      "texto": "Antitoxina na suspeita clínica, penicilina ou macrolídeo, isolamento, via aérea e monitor cardíaco",
       "correta": true
     },
     {
-      "texto": "Iniciar penicilina, aguardar a cultura confirmar o diagnóstico e só então avaliar antitoxina",
+      "texto": "Antitoxina após confirmar a toxina em laboratório, penicilina ou macrolídeo, isolamento e monitor cardíaco",
       "correta": false
     },
     {
-      "texto": "Tratar apenas com corticoide, sem antibiótico ou antitoxina",
+      "texto": "Vacina antidiftérica em dose imediata no lugar da antitoxina, antibiótico, isolamento e monitor cardíaco",
       "correta": false
     },
     {
-      "texto": "Indicar drenagem cirúrgica da placa, como se fosse um abscesso",
+      "texto": "Antitoxina na suspeita clínica, remoção das placas para liberar a via aérea, antibiótico e isolamento",
       "correta": false
     }
   ],
-  "explicacao": "Corynebacterium diphtheriae só produz a toxina diftérica quando carrega um bacteriófago lisogênico portador do gene tox, cuja expressão é reprimida por uma proteína sensível a ferro (DtxR): em baixa concentração de ferro, a repressão diminui e a produção de toxina aumenta, a mesma lógica de regulação gênica por sinal ambiental do operon lac, só que no sentido de ativar a toxina em vez de uma enzima metabólica. A toxina inibe a síntese proteica das células do hospedeiro, causando a necrose tecidual que forma a pseudomembrana aderente e sangrante na orofaringe, além de atingir coração (miocardite, explicando a taquicardia e as alterações eletrocardiográficas) e nervos periféricos à distância, independente de bacteremia. A falta de vacinação (contra a toxina, não contra a bactéria em si) explica a suscetibilidade da criança, e a antitoxina precisa ser administrada rapidamente para neutralizar a toxina já circulante, já que o antibiótico apenas interrompe a produção de mais toxina, sem reverter o dano já causado."
+  "explicacao": "Corynebacterium diphtheriae só produz a toxina diftérica quando carrega um bacteriófago lisogênico portador do gene tox, cuja expressão é reprimida por uma proteína sensível a ferro (DtxR): em baixa concentração de ferro, a repressão diminui e a produção de toxina aumenta, a mesma lógica de regulação gênica por sinal ambiental do operon lac, só que no sentido de ativar a toxina em vez de uma enzima metabólica. A toxina inibe a síntese proteica das células do hospedeiro, causando a necrose tecidual que forma a pseudomembrana aderente e sangrante na orofaringe, além de atingir coração (miocardite, explicando a taquicardia e as alterações eletrocardiográficas) e nervos periféricos à distância, independente de bacteremia. A falta de vacinação (contra a toxina, não contra a bactéria em si) explica a suscetibilidade da criança, e a antitoxina precisa ser administrada rapidamente para neutralizar a toxina já circulante, já que o antibiótico apenas interrompe a produção de mais toxina, sem reverter o dano já causado. A toxina já fixada não é revertida, então não se espera o laboratório; a vacina não age a tempo e arrancar a pseudomembrana sangra e absorve mais toxina."
 }

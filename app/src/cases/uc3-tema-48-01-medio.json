@@ -50,7 +50,7 @@
     "dicas": [
       "Releia com atenção como e onde apareceu a primeira lesão, e o que ela foi fazendo ao longo do braço depois disso.",
       "Pensa em como certos fungos e bactérias, ao serem introduzidos na pele por um trauma (arranhão, espinho), sobem seguindo o trajeto dos vasos linfáticos, formando uma fileira de novas lesões, um padrão chamado de linfocutâneo.",
-      "Que fungo dimórfico, transmitido classicamente por arranhão de gato ou espinho de planta, é a causa mais comum desse padrão de disseminação linfocutânea, muito frequente no Brasil?"
+      "O caminho das lesões no braço diz tanto quanto o arranhão."
     ]
   },
   "anamnese": [
@@ -193,21 +193,21 @@
   ],
   "condutas": [
     {
-      "texto": "Itraconazol oral até a cura clínica completa das lesões",
+      "texto": "Itraconazol oral até duas a quatro semanas após a cura, com controle clínico e das enzimas hepáticas",
       "correta": true
     },
     {
-      "texto": "Antibiótico betalactâmico por 14 dias",
+      "texto": "Fluconazol oral em dose baixa por duas semanas, com controle clínico e das enzimas hepáticas",
       "correta": false
     },
     {
-      "texto": "Iniciar anfotericina B isolada de primeira linha",
+      "texto": "Anfotericina B venosa até a cura das lesões, com controle da função renal e dos eletrólitos",
       "correta": false
     },
     {
-      "texto": "Aguardar resolução espontânea sem tratamento",
+      "texto": "Cefalexina associada a drenagem dos nódulos até a cicatrização, com curativos e controle clínico",
       "correta": false
     }
   ],
-  "explicacao": "O trauma por arranhão de gato inoculou Sporothrix spp. na pele, e o fungo se disseminou seguindo o trajeto dos vasos linfáticos regionais, formando novos nódulos em fileira a partir da lesão inicial (padrão linfocutâneo ou esporotricoide), o mesmo padrão de disseminação visto em algumas outras infecções, como Mycobacterium marinum e, ocasionalmente, leishmaniose cutânea, o que exige confirmação laboratorial. A cultura em ágar Sabouraud confirma o fungo dimórfico, a pesquisa de BAAR negativa afasta M. marinum, e a PCR/sorologia negativa para Leishmania afasta a leishmaniose. O tratamento de escolha para a forma cutânea/linfocutânea da esporotricose é o itraconazol oral por período prolongado, reservando anfotericina B para casos graves ou disseminados."
+  "explicacao": "O trauma por arranhão de gato inoculou Sporothrix spp. na pele, e o fungo se disseminou seguindo o trajeto dos vasos linfáticos regionais, formando novos nódulos em fileira a partir da lesão inicial (padrão linfocutâneo ou esporotricoide), o mesmo padrão de disseminação visto em algumas outras infecções, como Mycobacterium marinum e, ocasionalmente, leishmaniose cutânea, o que exige confirmação laboratorial. A cultura em ágar Sabouraud confirma o fungo dimórfico, a pesquisa de BAAR negativa afasta M. marinum, e a PCR/sorologia negativa para Leishmania afasta a leishmaniose. O tratamento de escolha para a forma cutânea/linfocutânea da esporotricose é o itraconazol oral por período prolongado, reservando anfotericina B para casos graves ou disseminados. Fluconazol tem pouca atividade, a anfotericina é para formas graves e o fungo não responde a betalactâmico nem à drenagem."
 }

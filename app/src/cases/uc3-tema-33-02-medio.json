@@ -173,21 +173,21 @@
   ],
   "condutas": [
     {
-      "texto": "Glicose imediata, alimentar e rever a insulina",
+      "texto": "Glicose na veia ou glucagon, alimentar ao acordar, reavaliar a glicemia e ajustar a insulina",
       "correta": true
     },
     {
-      "texto": "Aplicar mais insulina e hidratar com soro fisiológico",
+      "texto": "Açúcar líquido pela boca mesmo sonolento, reavaliar a glicemia e ajustar a insulina",
       "correta": false
     },
     {
-      "texto": "Aguardar a tomografia antes de oferecer qualquer tratamento",
+      "texto": "Glicose na veia, alta assim que acordar e suspensão definitiva da insulina",
       "correta": false
     },
     {
-      "texto": "Dar um calmante e observar em casa até a confusão passar",
+      "texto": "Soro fisiológico, tomografia de crânio e, depois do resultado, corrigir a glicemia em seguida",
       "correta": false
     }
   ],
-  "explicacao": "Confusão, suor e tremor em diabético que usou insulina, não comeu e se exercitou indicam hipoglicemia, confirmada pela glicemia capilar. Trata-se com glicose imediata e revisão do esquema."
+  "explicacao": "Confusão, suor e tremor em diabético que usou insulina, não comeu e se exercitou indicam hipoglicemia, confirmada pela glicemia capilar. Trata-se com glicose imediata e revisão do esquema. Dar líquido a quem está confuso arrisca aspiração, a queda pode voltar e o diabético não deve ficar sem insulina."
 }

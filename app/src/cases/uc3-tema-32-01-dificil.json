@@ -49,8 +49,8 @@
     "fechamento": "O antibiograma disse \"sensível\". Só que esse \"sensível\" tinha uma letra pequena que ele esqueceu de mostrar de cara. É exatamente isso que o Prof. Nilton Lincopan mostra.",
     "dicas": [
       "Releia com atenção o resultado do antibiograma dele: ele veio resistente a um antibiótico e aparentemente sensível a outro de mecanismo de ação parecido, e isso não é tão simples quanto parece.",
-      "Pensa em como um gene de resistência bacteriana pode ficar \"desligado\" até o contato com um antibiótico específico da mesma família, sendo \"ligado\" (induzido) só durante o próprio tratamento, fazendo um remédio que parecia funcionar parar de funcionar no meio do caminho.",
-      "Que teste laboratorial específico, colocando dois discos de antibióticos próximos um do outro na placa de cultura, detecta esse tipo de resistência que só aparece quando induzida, mesmo com o antibiograma padrão mostrando sensibilidade?"
+      "Um resultado de laboratório nem sempre conta a história inteira.",
+      "Antes de confiar no antibiograma, pergunte o que ele pode não estar mostrando."
     ]
   },
   "anamnese": [
@@ -171,21 +171,21 @@
   ],
   "condutas": [
     {
-      "texto": "Drenar e usar antibiótico anti-MRSA que não seja clindamicina",
+      "texto": "Drenagem, envio de material para cultura e sulfametoxazol-trimetoprim, com reavaliação em 48 horas",
       "correta": true
     },
     {
-      "texto": "Drenar e tratar com clindamicina, já que o antibiograma padrão mostrou sensibilidade",
+      "texto": "Drenagem, envio de material para cultura e clindamicina em dose alta, com reavaliação em 48 horas",
       "correta": false
     },
     {
-      "texto": "Tratar com amoxicilina isolada",
+      "texto": "Drenagem, envio de material para cultura e cefalexina, com reavaliação em 48 horas",
       "correta": false
     },
     {
-      "texto": "Apenas drenar o abscesso, sem qualquer antibiótico sistêmico, apesar da celulite associada",
+      "texto": "Drenagem, envio de material para cultura e rifampicina em monoterapia, com reavaliação em 48 horas",
       "correta": false
     }
   ],
-  "explicacao": "O antibiograma mostrou o Staphylococcus aureus resistente à eritromicina mas aparentemente sensível à clindamicina, um padrão que exige atenção: certas cepas carregam um gene (erm) que confere resistência cruzada a macrolídeos e lincosamidas, mas esse gene pode estar silencioso até ser induzido pelo contato com um macrolídeo, como o que o paciente já havia usado. O teste de zona D detecta justamente essa resistência induzível, colocando discos de eritromicina e clindamicina próximos e observando um achatamento característico (\"D\") na zona de inibição da clindamicina quando a resistência está presente, mas latente. Como o teste D foi positivo aqui, usar clindamicina traria risco real de falha terapêutica no meio do tratamento, mesmo com o resultado inicial \"sensível\", sendo mais seguro escolher outra classe ativa contra MRSA."
+  "explicacao": "O antibiograma mostrou o Staphylococcus aureus resistente à eritromicina mas aparentemente sensível à clindamicina, um padrão que exige atenção: certas cepas carregam um gene (erm) que confere resistência cruzada a macrolídeos e lincosamidas, mas esse gene pode estar silencioso até ser induzido pelo contato com um macrolídeo, como o que o paciente já havia usado. O teste de zona D detecta justamente essa resistência induzível, colocando discos de eritromicina e clindamicina próximos e observando um achatamento característico (\"D\") na zona de inibição da clindamicina quando a resistência está presente, mas latente. Como o teste D foi positivo aqui, usar clindamicina traria risco real de falha terapêutica no meio do tratamento, mesmo com o resultado inicial \"sensível\", sendo mais seguro escolher outra classe ativa contra MRSA. D-teste positivo contraindica a clindamicina, cefalexina não atua em MRSA e rifampicina sozinha gera resistência rapidamente."
 }

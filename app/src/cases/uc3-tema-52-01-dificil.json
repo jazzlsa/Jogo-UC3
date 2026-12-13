@@ -50,7 +50,7 @@
     "dicas": [
       "Releia com atenção o histórico familiar dele, principalmente do lado materno, e como as características físicas mudaram com a idade, principalmente depois da puberdade.",
       "Pensa em como uma sequência de DNA repetida em excesso pode fazer a região ao redor dela se compactar de um jeito que a maquinaria de transcrição simplesmente não consegue mais acessar aquele gene, mesmo sem nenhuma mutação na sequência do gene em si.",
-      "Pra confirmar isso você vai precisar de um teste genético molecular que meça diretamente o tamanho dessa repetição expandida, um cariótipo convencional costuma sair completamente normal nesse tipo de alteração."
+      "O teste genético certo depende do tipo de alteração que você suspeita."
     ]
   },
   "anamnese": [
@@ -183,21 +183,21 @@
   ],
   "condutas": [
     {
-      "texto": "Reabilitação multidisciplinar com apoio escolar e aconselhamento genético à família",
+      "texto": "Reabilitação multidisciplinar, apoio escolar, rastrear comorbidades e aconselhamento genético familiar",
       "correta": true
     },
     {
-      "texto": "Iniciar reposição hormonal isolada",
+      "texto": "Reabilitação multidisciplinar, apoio escolar, metilfolato em dose alta como terapia modificadora da doença",
       "correta": false
     },
     {
-      "texto": "Iniciar terapia comportamental e dispensar a investigação genética da família",
+      "texto": "Reabilitação multidisciplinar, apoio escolar e aconselhamento genético restrito aos futuros filhos do paciente",
       "correta": false
     },
     {
-      "texto": "Indicar correção cirúrgica das características faciais",
+      "texto": "Reabilitação multidisciplinar, apoio escolar, hormônio de crescimento e antipsicótico de uso contínuo",
       "correta": false
     }
   ],
-  "explicacao": "O gene FMR1 tem, em sua região reguladora, uma sequência repetitiva CGG que normalmente é curta e estável. Quando essa repetição se expande além de cerca de 200 cópias (mutação completa), a região torna-se hipermetilada, levando à condensação da cromatina ao redor do gene e ao bloqueio físico do acesso da maquinaria de transcrição, silenciando completamente sua expressão, mesmo sem qualquer alteração na sequência codificante do gene. Isso explica a deficiência intelectual, o comportamento do espectro autista, a face alongada com orelhas proeminentes (mais evidentes após a puberdade) e o macroorquidismo, achados que compõem o quadro clássico da síndrome do X frágil. O histórico familiar de acometimento em parentes masculinos do lado materno reflete o padrão de herança ligado ao X, e a confirmação exige análise molecular direta do número de repetições e do padrão de metilação, já que o cariótipo convencional costuma ser normal."
+  "explicacao": "O gene FMR1 tem, em sua região reguladora, uma sequência repetitiva CGG que normalmente é curta e estável. Quando essa repetição se expande além de cerca de 200 cópias (mutação completa), a região torna-se hipermetilada, levando à condensação da cromatina ao redor do gene e ao bloqueio físico do acesso da maquinaria de transcrição, silenciando completamente sua expressão, mesmo sem qualquer alteração na sequência codificante do gene. Isso explica a deficiência intelectual, o comportamento do espectro autista, a face alongada com orelhas proeminentes (mais evidentes após a puberdade) e o macroorquidismo, achados que compõem o quadro clássico da síndrome do X frágil. O histórico familiar de acometimento em parentes masculinos do lado materno reflete o padrão de herança ligado ao X, e a confirmação exige análise molecular direta do número de repetições e do padrão de metilação, já que o cariótipo convencional costuma ser normal. Não há remédio que reverta o quadro, e o aconselhamento precisa incluir mãe e parentes, que podem ter pré-mutação."
 }

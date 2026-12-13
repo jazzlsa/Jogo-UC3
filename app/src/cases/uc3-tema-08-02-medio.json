@@ -50,7 +50,7 @@
     "dicas": [
       "Ela consegue fagocitar o micro-organismo normalmente, pensa em qual etapa DEPOIS da fagocitose pode estar falhando.",
       "Pensa na enzima responsável por gerar espécies reativas de oxigênio dentro do fagócito, usadas pra matar o que foi fagocitado.",
-      "O organismo isolado na cultura tem uma característica bioquímica específica, pesquise o que liga catalase-positivo a essa via de defesa."
+      "O agente isolado tem algo em comum com os das outras vezes. O quê?"
     ]
   },
   "anamnese": [
@@ -177,21 +177,21 @@
   ],
   "condutas": [
     {
-      "texto": "Antimicrobiano dirigido, profilaxia contínua e avaliar transplante",
+      "texto": "Tratar a infecção atual conforme a cultura, manter sulfametoxazol-trimetoprim e itraconazol e avaliar transplante",
       "correta": true
     },
     {
-      "texto": "Drenagem cirúrgica dos abscessos e alta após a cicatrização, sem investigação imunológica adicional",
+      "texto": "Tratar a infecção atual conforme a cultura, repor imunoglobulina mensalmente e avaliar transplante",
       "correta": false
     },
     {
-      "texto": "Reposição de imunoglobulina endovenosa mensal",
+      "texto": "Tratar a infecção atual conforme a cultura, manter amoxicilina profilática e fator estimulador de colônias",
       "correta": false
     },
     {
-      "texto": "Apenas vacinação de rotina em dia e alta, sem profilaxia antimicrobiana",
+      "texto": "Tratar a infecção atual conforme a cultura e reservar a profilaxia para depois de um abscesso profundo ou pneumonia",
       "correta": false
     }
   ],
-  "explicacao": "A doença granulomatosa crônica é causada por mutações que inativam a NADPH oxidase dos fagócitos, a enzima responsável pela 'explosão respiratória', que gera espécies reativas de oxigênio usadas para destruir micro-organismos fagocitados. Sem esse mecanismo, neutrófilos e macrófagos conseguem fagocitar bactérias e fungos, mas não conseguem matá-los eficientemente, levando a infecções recorrentes e à formação de granulomas, tentativas do organismo de conter microrganismos que não consegue eliminar (daí a hepatoesplenomegalia e linfonodomegalia). O padrão de suscetibilidade é característico: organismos catalase-positivos (Staphylococcus aureus, Aspergillus, Burkholderia, Serratia), porque catalase degrada o pouco peróxido de hidrogênio que o próprio micro-organismo produziria e que poderia compensar parcialmente o defeito do hospedeiro. O teste de DHR (dihidrorodamina) por citometria de fluxo é o exame confirmatório padrão, medindo diretamente a capacidade oxidativa dos neutrófilos."
+  "explicacao": "A doença granulomatosa crônica é causada por mutações que inativam a NADPH oxidase dos fagócitos, a enzima responsável pela 'explosão respiratória', que gera espécies reativas de oxigênio usadas para destruir micro-organismos fagocitados. Sem esse mecanismo, neutrófilos e macrófagos conseguem fagocitar bactérias e fungos, mas não conseguem matá-los eficientemente, levando a infecções recorrentes e à formação de granulomas, tentativas do organismo de conter microrganismos que não consegue eliminar (daí a hepatoesplenomegalia e linfonodomegalia). O padrão de suscetibilidade é característico: organismos catalase-positivos (Staphylococcus aureus, Aspergillus, Burkholderia, Serratia), porque catalase degrada o pouco peróxido de hidrogênio que o próprio micro-organismo produziria e que poderia compensar parcialmente o defeito do hospedeiro. O teste de DHR (dihidrorodamina) por citometria de fluxo é o exame confirmatório padrão, medindo diretamente a capacidade oxidativa dos neutrófilos. A falha é oxidativa dos fagócitos: a profilaxia antibacteriana e antifúngica deve ser contínua desde o diagnóstico; imunoglobulina e G-CSF não corrigem o defeito."
 }

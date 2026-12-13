@@ -50,7 +50,7 @@
     "dicas": [
       "Releia com atenção a idade dela e como esses sintomas foram evoluindo, rápido em semanas ou devagar ao longo de meses.",
       "Pensa em como uma mutação num gene de uma enzima do ciclo de Krebs pode mudar completamente o comportamento biológico e a agressividade de um tumor cerebral, mesmo que a aparência ao microscópio pareça parecida com a de um tumor mais agressivo.",
-      "Que alteração molecular específica, buscada por imuno-histoquímica na biópsia de um tumor cerebral infiltrativo, separa um grupo de gliomas de crescimento mais lento e melhor prognóstico do glioblastoma clássico, mesmo antes de saber se há perda combinada dos braços 1p e 19q?"
+      "Hoje o nome do tumor não sai só do microscópio. O que mais ele precisa dizer?"
     ]
   },
   "anamnese": [
@@ -165,21 +165,21 @@
   ],
   "condutas": [
     {
-      "texto": "Ressecção máxima e seguimento molecular",
+      "texto": "Ressecção máxima segura e, conforme o risco, radioterapia e quimioterapia ou inibidor de IDH",
       "correta": true
     },
     {
-      "texto": "Radioterapia de crânio total empírica, dispensando a biópsia da lesão",
+      "texto": "Ressecção máxima segura seguida do esquema do glioblastoma, com radioterapia e temozolomida para todos",
       "correta": false
     },
     {
-      "texto": "Realizar drenagem cirúrgica, tratando como abscesso cerebral",
+      "texto": "Biópsia estereotáxica, observando com imagem até que surja realce pelo contraste",
       "correta": false
     },
     {
-      "texto": "Iniciar quimioterapia para linfoma sem confirmação histológica",
+      "texto": "Ressecção máxima segura e alta do seguimento se a margem estiver livre na ressonância",
       "correta": false
     }
   ],
-  "explicacao": "A isocitrato desidrogenase (IDH) é uma enzima regulatória chave do ciclo de Krebs; sua mutação altera o metabolismo celular e está associada a gliomas de comportamento biologicamente menos agressivo e melhor prognóstico do que o glioblastoma clássico (IDH-selvagem), mesmo quando a aparência histológica inicial é parecida. A idade mais jovem, a evolução insidiosa ao longo de meses (em vez de semanas, mais típico do glioblastoma IDH-selvagem) e o padrão de imagem sem realce importante nem necrose (com o sinal de discordância T2-FLAIR) já sugerem um glioma IDH-mutante. A confirmação por imuno-histoquímica positiva para IDH1 R132H fecha esse ponto, e a ausência de codeleção 1p/19q no FISH diferencia o astrocitoma IDH-mutante do oligodendroglioma (que também é IDH-mutante, mas com essa codeleção característica). Sorologia HIV negativa torna linfoma primário do sistema nervoso central menos provável. Essa classificação molecular, e não apenas a aparência ao microscópio, é o que hoje orienta prognóstico e intensidade do tratamento adjuvante."
+  "explicacao": "A isocitrato desidrogenase (IDH) é uma enzima regulatória chave do ciclo de Krebs; sua mutação altera o metabolismo celular e está associada a gliomas de comportamento biologicamente menos agressivo e melhor prognóstico do que o glioblastoma clássico (IDH-selvagem), mesmo quando a aparência histológica inicial é parecida. A idade mais jovem, a evolução insidiosa ao longo de meses (em vez de semanas, mais típico do glioblastoma IDH-selvagem) e o padrão de imagem sem realce importante nem necrose (com o sinal de discordância T2-FLAIR) já sugerem um glioma IDH-mutante. A confirmação por imuno-histoquímica positiva para IDH1 R132H fecha esse ponto, e a ausência de codeleção 1p/19q no FISH diferencia o astrocitoma IDH-mutante do oligodendroglioma (que também é IDH-mutante, mas com essa codeleção característica). Sorologia HIV negativa torna linfoma primário do sistema nervoso central menos provável. Essa classificação molecular, e não apenas a aparência ao microscópio, é o que hoje orienta prognóstico e intensidade do tratamento adjuvante. O glioma difuso infiltra além do que a imagem mostra e recidiva; o tratamento adjuvante depende do grau, do resíduo e da idade, e IDH mutante não é tratado como glioblastoma."
 }

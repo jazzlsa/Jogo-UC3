@@ -50,7 +50,7 @@
     "dicas": [
       "Releia com atenção se ela fez alguma viagem longa ou ficou muito tempo imóvel recentemente, e como está a perna dela.",
       "Pensa em como um coágulo formado numa veia profunda da perna pode se soltar, viajar pela circulação venosa, passar pelo lado direito do coração, e ficar preso numa artéria bem mais estreita, nos pulmões.",
-      "Que exame de imagem, feito com contraste específico pra vasos pulmonares, mostra diretamente uma falha de enchimento dentro da artéria pulmonar, confirmando a obstrução por um êmbolo vindo de outro lugar do corpo?"
+      "Qual exame mostra o problema no lugar onde ele está, e não só as consequências?"
     ]
   },
   "anamnese": [
@@ -197,23 +197,23 @@
   ],
   "condutas": [
     {
-      "texto": "Anticoagulação plena; trombólise se instável",
+      "texto": "Anticoagulação plena imediata, estratificação de risco e trombólise se houver instabilidade",
       "correta": true
     },
     {
-      "texto": "Iniciar antibioticoterapia empírica e oxigênio, tratando como pneumonia comunitária",
+      "texto": "Trombólise sistêmica imediata, seguida de anticoagulação e estratificação de risco nas primeiras horas",
       "correta": false
     },
     {
-      "texto": "Prescrever ansiolítico isolado, tratando como crise de pânico",
+      "texto": "Heparina em dose profilática, estratificação de risco e dose plena se piorar",
       "correta": false
     },
     {
-      "texto": "Apenas observação clínica, sem tratamento específico",
+      "texto": "Filtro de veia cava como primeira medida, estratificação de risco e antiagregante",
       "correta": false
     }
   ],
-  "explicacao": "A imobilização prolongada (voo longo) e o uso de anticoncepcional hormonal são fatores de risco clássicos para trombose venosa profunda, que aqui se manifesta como edema e dor unilateral na perna direita. Um fragmento desse trombo se desprendeu (embolizou), viajou pela veia cava até o átrio e ventrículo direitos, e se alojou num ramo da artéria pulmonar, causando infarto do território pulmonar correspondente, explicando a dispneia súbita, a dor pleurítica e a hemoptise. A ausculta pulmonar frequentemente normal é um achado importante: sua normalidade não exclui embolia pulmonar. O D-dímero elevado, a falha de enchimento na angiotomografia e a hipoxemia com alcalose respiratória na gasometria confirmam o diagnóstico, e a anticoagulação imediata é essencial para impedir a progressão do trombo e novos episódios embólicos.",
+  "explicacao": "A imobilização prolongada (voo longo) e o uso de anticoncepcional hormonal são fatores de risco clássicos para trombose venosa profunda, que aqui se manifesta como edema e dor unilateral na perna direita. Um fragmento desse trombo se desprendeu (embolizou), viajou pela veia cava até o átrio e ventrículo direitos, e se alojou num ramo da artéria pulmonar, causando infarto do território pulmonar correspondente, explicando a dispneia súbita, a dor pleurítica e a hemoptise. A ausculta pulmonar frequentemente normal é um achado importante: sua normalidade não exclui embolia pulmonar. O D-dímero elevado, a falha de enchimento na angiotomografia e a hipoxemia com alcalose respiratória na gasometria confirmam o diagnóstico, e a anticoagulação imediata é essencial para impedir a progressão do trombo e novos episódios embólicos. Sem instabilidade o risco de sangramento supera o ganho da trombólise; o filtro fica para quem não pode anticoagular.",
   "correlacao": [
     {
       "src": "assets/edisc-trombo.jpg",

@@ -49,7 +49,7 @@
     "fechamento": "Não era resistência à insulina perdendo controle. Era a fábrica de insulina sendo destruída aos poucos, só que de um jeito mais devagar do que a gente costuma esperar. É exatamente isso que a Dra. Sharon Admoni mostra.",
     "dicas": [
       "Releia com atenção como ele respondeu ao primeiro remédio em comprimido, e por quanto tempo essa resposta durou antes de piorar.",
-      "Pensa em como duas doenças que parecem a mesma coisa de fora (glicemia alta, mesma faixa de idade e peso) podem ter mecanismos de destruição da célula beta completamente diferentes: um mais rápido e ligado à resistência periférica, outro mais lento e de origem autoimune.",
+      "Duas doenças podem parecer iguais por fora. O que na evolução dele não combina?",
       "Que exame de sangue mede diretamente se o próprio corpo está atacando as células que produzem insulina, independente do peso ou da idade do paciente?"
     ]
   },
@@ -177,21 +177,21 @@
   ],
   "condutas": [
     {
-      "texto": "Insulina precoce e rastrear autoimunidade",
+      "texto": "Iniciar insulina em dose baixa conforme a glicemia, ensinar monitorização e acompanhar o peptídeo C",
       "correta": true
     },
     {
-      "texto": "Manter metformina e orientação dietética, intensificando a dose como no diabetes tipo 2 habitual",
+      "texto": "Associar sulfonilureia à metformina para poupar insulina e repetir o peptídeo C em um ano",
       "correta": false
     },
     {
-      "texto": "Aguardar sem tratamento farmacológico, orientando só mudança de estilo de vida",
+      "texto": "Associar inibidor de SGLT2 à metformina e orientar dieta muito pobre em carboidrato",
       "correta": false
     },
     {
-      "texto": "Iniciar sulfonilureia em dose alta isolada",
+      "texto": "Iniciar imunossupressão para preservar as células beta e manter a metformina como único hipoglicemiante",
       "correta": false
     }
   ],
-  "explicacao": "O quadro inicial (idade adulta, sobrepeso leve, resposta inicial boa a hipoglicemiante oral) sugere diabetes tipo 2, mas a perda de resposta ao comprimido em poucos meses, o emagrecimento não intencional, o episódio sugestivo de cetose e a tireoidite de Hashimoto associada (outra doença autoimune) apontam para diabetes autoimune latente do adulto (LADA): uma destruição autoimune da célula beta mais lenta que no diabetes tipo 1 clássico da infância, mas real e progressiva, ao contrário da resistência insulínica predominante do tipo 2. O peptídeo C baixo confirma queda da produção endógena de insulina, e o anti-GAD65 positivo confirma o mecanismo autoimune, motivo pelo qual manter apenas hipoglicemiante oral (que depende de alguma reserva de célula beta funcionante) tende a falhar, sendo necessária insulina mais precocemente do que no diabetes tipo 2 usual."
+  "explicacao": "O quadro inicial (idade adulta, sobrepeso leve, resposta inicial boa a hipoglicemiante oral) sugere diabetes tipo 2, mas a perda de resposta ao comprimido em poucos meses, o emagrecimento não intencional, o episódio sugestivo de cetose e a tireoidite de Hashimoto associada (outra doença autoimune) apontam para diabetes autoimune latente do adulto (LADA): uma destruição autoimune da célula beta mais lenta que no diabetes tipo 1 clássico da infância, mas real e progressiva, ao contrário da resistência insulínica predominante do tipo 2. O peptídeo C baixo confirma queda da produção endógena de insulina, e o anti-GAD65 positivo confirma o mecanismo autoimune, motivo pelo qual manter apenas hipoglicemiante oral (que depende de alguma reserva de célula beta funcionante) tende a falhar, sendo necessária insulina mais precocemente do que no diabetes tipo 2 usual. Sulfonilureia tende a acelerar a perda de reserva, o inibidor de SGLT2 pode precipitar cetoacidose na deficiência de insulina e imunossupressão não é tratamento de rotina."
 }

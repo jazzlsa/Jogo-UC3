@@ -193,21 +193,21 @@
   ],
   "condutas": [
     {
-      "texto": "Fotoproteção rigorosa, vigilância de pele e olhos e aconselhamento genético",
+      "texto": "Bloqueio de UV em casa e na rua, exame frequente de pele e olhos e aconselhamento genético",
       "correta": true
     },
     {
-      "texto": "Excisar a lesão facial e dar alta após a cicatrização, sem medidas adicionais de fotoproteção",
+      "texto": "Protetor solar nos dias de sol, exame anual da pele e aconselhamento genético",
       "correta": false
     },
     {
-      "texto": "Suplementar vitamina D e reavaliar as manchas em seis meses, tratando como fotossensibilidade carencial",
+      "texto": "Fototerapia gradual para aumentar a tolerância, exame da pele e aconselhamento genético",
       "correta": false
     },
     {
-      "texto": "Investigar apenas causa infecciosa para as manchas de pele",
+      "texto": "Quimioterapia preventiva contínua, liberando a exposição solar, e exame anual da pele",
       "correta": false
     }
   ],
-  "explicacao": "O xeroderma pigmentoso é uma doença autossômica recessiva causada por mutação bialélica num dos genes responsáveis pelo reparo por excisão de nucleotídeos, a via especializada em remover o dano ao DNA causado pela radiação ultravioleta antes da próxima duplicação celular. Sem essa via funcionando, o dano ultravioleta se acumula sem correção a cada exposição solar, mesmo mínima, explicando tanto as queimaduras solares desproporcionalmente graves desde bebê quanto o acúmulo acelerado de mutações que leva ao surgimento de múltiplos cânceres de pele (basocelular, espinocelular e melanoma) numa idade extremamente precoce, muito antes do esperado pela população geral. O acometimento ocular (fotofobia, conjuntivas ressecadas, maior risco de neoplasias conjuntivais) e o padrão familiar consistente com herança recessiva (pais consanguíneos, irmão também afetado) reforçam o diagnóstico, confirmado pelo teste funcional de reparo reduzido e pela identificação da mutação genética específica. Como não existe cura para o defeito genético em si, o manejo depende inteiramente de evitar a exposição que desencadeia o dano e de detectar e remover precocemente qualquer lesão maligna que surja."
+  "explicacao": "O xeroderma pigmentoso é uma doença autossômica recessiva causada por mutação bialélica num dos genes responsáveis pelo reparo por excisão de nucleotídeos, a via especializada em remover o dano ao DNA causado pela radiação ultravioleta antes da próxima duplicação celular. Sem essa via funcionando, o dano ultravioleta se acumula sem correção a cada exposição solar, mesmo mínima, explicando tanto as queimaduras solares desproporcionalmente graves desde bebê quanto o acúmulo acelerado de mutações que leva ao surgimento de múltiplos cânceres de pele (basocelular, espinocelular e melanoma) numa idade extremamente precoce, muito antes do esperado pela população geral. O acometimento ocular (fotofobia, conjuntivas ressecadas, maior risco de neoplasias conjuntivais) e o padrão familiar consistente com herança recessiva (pais consanguíneos, irmão também afetado) reforçam o diagnóstico, confirmado pelo teste funcional de reparo reduzido e pela identificação da mutação genética específica. Como não existe cura para o defeito genético em si, o manejo depende inteiramente de evitar a exposição que desencadeia o dano e de detectar e remover precocemente qualquer lesão maligna que surja. Luz ultravioleta atravessa nuvens e janelas, e qualquer exposição soma dano que não é reparado; fototerapia é justamente o que não pode."
 }

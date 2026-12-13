@@ -45,10 +45,10 @@
   ],
   "burns": {
     "abertura": "Não é um caso de coluna comum, e o que você pergunta primeiro precisa mostrar isso.",
-    "piBaixo": "Seus pontos estão acabando. Em dor óssea num paciente oncológico, o importante é saber se existe perigo para a medula e se a lesão é de origem tumoral.",
+    "piBaixo": "Seus pontos estão acabando. Pergunte o que, se passar despercebido, traria o maior dano.",
     "fechamento": "Radioterapia não serve só para curar. Quando o objetivo é aliviar, usa-se pouca dose, em um só lugar e em poucos dias, para poupar o que está ao redor.",
     "dicas": [
-      "Dor noturna que não melhora com analgésico, em quem já teve câncer, tem um significado diferente de dor mecânica.",
+      "Compare essa dor com a dor mecânica comum. O passado dele pesa.",
       "Fraqueza nas pernas ou perda do controle do esfíncter mudariam a urgência. Procure esses sinais.",
       "O objetivo do tratamento aqui define a dose: curar e aliviar usam estratégias bem diferentes."
     ]
@@ -185,21 +185,21 @@
   ],
   "condutas": [
     {
-      "texto": "Radioterapia paliativa localizada em L3 em esquema curto, com analgesia escalonada, bisfosfonato e hormonioterapia mantida",
+      "texto": "Radioterapia paliativa em L3 em dose única ou curta, analgesia, agente protetor ósseo e manter bloqueio hormonal",
       "correta": true
     },
     {
-      "texto": "Radioterapia radical de toda a coluna em dose alta fracionada, com o objetivo de curar a doença óssea e evitar novas lesões",
+      "texto": "Radioterapia em L3 com 37 sessões em dose radical, analgesia, agente protetor ósseo e manter bloqueio hormonal",
       "correta": false
     },
     {
-      "texto": "Cirurgia de descompressão e fixação da coluna em caráter de urgência, antes de qualquer outro tratamento ou exame adicional",
+      "texto": "Irradiação de todo o esqueleto axial, analgesia, agente protetor ósseo e suspender o bloqueio hormonal",
       "correta": false
     },
     {
-      "texto": "Manter apenas opioide e anti-inflamatório, sem tratar a lesão, e reavaliar em três meses com nova cintilografia óssea",
+      "texto": "Laminectomia profilática de L3, analgesia, agente protetor ósseo e manter bloqueio hormonal",
       "correta": false
     }
   ],
-  "explicacao": "Um homem com câncer de próstata em tratamento, dor lombar noturna que não responde a analgésicos, PSA de 86, cintilografia com captações e lesão osteoblástica em L3 na ressonância tem metástase óssea sintomática, sem sinais de compressão medular (força, reflexos e esfíncteres normais). A intenção do tratamento é paliativa: aliviar a dor e prevenir complicações. A radioterapia localizada em L3, com um esquema curto (por exemplo dose única de 8 Gy ou poucas frações), alivia a dor em boa parte dos pacientes e poupa os tecidos normais vizinhos, como a medula. O bisfosfonato reduz eventos ósseos, a analgesia é escalonada e a hormonioterapia continua. Campo amplo com dose alta aumentaria a toxicidade sem benefício, a cirurgia de urgência é para compressão medular ou instabilidade, e apenas medicar deixa a lesão sem tratamento."
+  "explicacao": "Um homem com câncer de próstata em tratamento, dor lombar noturna que não responde a analgésicos, PSA de 86, cintilografia com captações e lesão osteoblástica em L3 na ressonância tem metástase óssea sintomática, sem sinais de compressão medular (força, reflexos e esfíncteres normais). A intenção do tratamento é paliativa: aliviar a dor e prevenir complicações. A radioterapia localizada em L3, com um esquema curto (por exemplo dose única de 8 Gy ou poucas frações), alivia a dor em boa parte dos pacientes e poupa os tecidos normais vizinhos, como a medula. O bisfosfonato reduz eventos ósseos, a analgesia é escalonada e a hormonioterapia continua. Campo amplo com dose alta aumentaria a toxicidade sem benefício, a cirurgia de urgência é para compressão medular ou instabilidade, e apenas medicar deixa a lesão sem tratamento. Para dor óssea sem compressão, esquemas curtos têm o mesmo alívio que os longos, e a privação androgênica continua mesmo na progressão."
 }

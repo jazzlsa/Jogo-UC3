@@ -199,21 +199,21 @@
   ],
   "condutas": [
     {
-      "texto": "Isolamento, sem vacinas vivas e transplante urgente",
+      "texto": "Isolamento, profilaxia antimicrobiana, imunoglobulina, hemocomponentes irradiados e transplante de medula urgente",
       "correta": true
     },
     {
-      "texto": "Repor imunoglobulina intravenosa mensalmente e seguir em ambulatório, sem indicar transplante",
+      "texto": "Isolamento, profilaxia antimicrobiana, imunoglobulina, hemocomponentes comuns e transplante após o primeiro ano",
       "correta": false
     },
     {
-      "texto": "Iniciar terapia antirretroviral empírica",
+      "texto": "Isolamento, profilaxia antimicrobiana, reposição de adenosina desaminase peguilada e reavaliação em um ano",
       "correta": false
     },
     {
-      "texto": "Encaminhar para timectomia",
+      "texto": "Isolamento, profilaxia antimicrobiana, imunoglobulina, vacinas de vírus vivos e implante de tecido tímico",
       "correta": false
     }
   ],
-  "explicacao": "A recombinação V(D)J, mediada pelas enzimas RAG1/RAG2, é o mecanismo que monta o receptor de antígeno tanto de linfócitos T quanto de linfócitos B. Quando esse mecanismo falha, os dois braços da imunidade adaptativa deixam de se desenvolver ao mesmo tempo (ausência de linfócitos T e B), mas as células NK, que reconhecem alvos por outros receptores e não dependem dessa recombinação, permanecem presentes, exatamente o padrão T-B-NK+ encontrado na imunofenotipagem. Isso explica as infecções fúngicas e virais graves desde as primeiras semanas de vida, a ausência completa de tecido linfoide (tonsilas, linfonodos, timo) e a reação exagerada à BCG (uma vacina de bactéria viva atenuada, perigosa sem defesa celular funcionante). HIV negativo, adenosina desaminase normal (afastando outra causa de SCID) e ausência da deleção 22q11 (afastando DiGeorge, que preserva linfócitos B) fecham o raciocínio pra um defeito específico da própria recombinação do receptor antigênico."
+  "explicacao": "A recombinação V(D)J, mediada pelas enzimas RAG1/RAG2, é o mecanismo que monta o receptor de antígeno tanto de linfócitos T quanto de linfócitos B. Quando esse mecanismo falha, os dois braços da imunidade adaptativa deixam de se desenvolver ao mesmo tempo (ausência de linfócitos T e B), mas as células NK, que reconhecem alvos por outros receptores e não dependem dessa recombinação, permanecem presentes, exatamente o padrão T-B-NK+ encontrado na imunofenotipagem. Isso explica as infecções fúngicas e virais graves desde as primeiras semanas de vida, a ausência completa de tecido linfoide (tonsilas, linfonodos, timo) e a reação exagerada à BCG (uma vacina de bactéria viva atenuada, perigosa sem defesa celular funcionante). HIV negativo, adenosina desaminase normal (afastando outra causa de SCID) e ausência da deleção 22q11 (afastando DiGeorge, que preserva linfócitos B) fecham o raciocínio pra um defeito específico da própria recombinação do receptor antigênico. Hemocomponentes precisam ser irradiados, vacinas vivas são proibidas, a reposição enzimática é só para deficiência de ADA e o timo não é o problema."
 }

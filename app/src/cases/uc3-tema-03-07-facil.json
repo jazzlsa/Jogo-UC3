@@ -50,7 +50,7 @@
     "dicas": [
       "Pense no que a história de vida do paciente diz sobre a capacidade de defesa dele.",
       "Lesões muito pequenas e espalhadas pelos dois pulmões sugerem que o agente chegou por qual via?",
-      "Que tipo de inflamação reúne macrófagos modificados e células gigantes, e que coloração mostra bactérias que resistem à descoloração por álcool e ácido?"
+      "O tecido mostra o tipo de resposta; falta mostrar contra quem."
     ]
   },
   "anamnese": [
@@ -209,21 +209,21 @@
   ],
   "condutas": [
     {
-      "texto": "Iniciar o esquema RIPE, notificar o caso e retomar a terapia antirretroviral no momento adequado, com seguimento próximo",
+      "texto": "Iniciar o esquema com quatro fármacos, notificar e introduzir a antirretroviral em cerca de duas semanas",
       "correta": true
     },
     {
-      "texto": "Iniciar corticoide em dose alta para tratar a inflamação granulomatosa e reavaliar com nova tomografia de tórax em três meses",
+      "texto": "Iniciar o esquema com quatro fármacos, notificar e introduzir a antirretroviral no mesmo dia",
       "correta": false
     },
     {
-      "texto": "Iniciar sulfametoxazol-trimetoprima em dose alta por três semanas e só depois investigar outros agentes se a febre persistir",
+      "texto": "Iniciar o esquema com quatro fármacos, notificar e introduzir a antirretroviral após os seis meses",
       "correta": false
     },
     {
-      "texto": "Iniciar isoniazida isolada por nove meses e retomar a terapia antirretroviral no mesmo dia, com retorno ambulatorial em um mês",
+      "texto": "Aguardar a cultura, iniciar antirretroviral agora e tratar a tuberculose quando confirmada",
       "correta": false
     }
   ],
-  "explicacao": "Na tuberculose miliar, o bacilo chega à corrente sanguínea e semeia vários órgãos, formando inúmeros focos pequenos, do tamanho de grãos de painço. É mais comum quando a imunidade celular está comprometida, como no HIV sem tratamento. No tecido, a resposta aparece como granulomas com histiócitos epitelioides, linfócitos e células gigantes; o Ziehl-Neelsen mostra o bacilo álcool-ácido resistente. Em imunossuprimidos graves os granulomas podem ser malformados e ter muitos bacilos."
+  "explicacao": "Na tuberculose miliar, o bacilo chega à corrente sanguínea e semeia vários órgãos, formando inúmeros focos pequenos, do tamanho de grãos de painço. É mais comum quando a imunidade celular está comprometida, como no HIV sem tratamento. No tecido, a resposta aparece como granulomas com histiócitos epitelioides, linfócitos e células gigantes; o Ziehl-Neelsen mostra o bacilo álcool-ácido resistente. Em imunossuprimidos graves os granulomas podem ser malformados e ter muitos bacilos. Começar tudo junto aumenta o risco de reconstituição imune e esperar seis meses aumenta a mortalidade em imunossuprimido grave."
 }

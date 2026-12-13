@@ -50,7 +50,7 @@
     "dicas": [
       "Releia com atenção como essa falta de ar evoluiu, foi um início súbito e doloroso ou uma piora mais lenta ao longo de semanas?",
       "Pensa em como anos de tabagismo destroem progressivamente a parede alveolar, criando espaços de ar grandes dentro do próprio pulmão, sem precisar de ar escapando pra fora dele.",
-      "Na radiografia, um espaço de ar sem trama vascular pode até parecer pneumotórax, mas a tomografia mostra se esse espaço tem parede própria (dentro do pulmão) ou é só ar livre entre pulmão e caixa torácica. Qual dos dois combina mais com anos de destruição alveolar por tabagismo?"
+      "Nem todo espaço preto na imagem é a mesma coisa. Onde exatamente está esse ar?"
     ]
   },
   "anamnese": [
@@ -183,21 +183,21 @@
   ],
   "condutas": [
     {
-      "texto": "Seguimento e bulhectomia eletiva se preciso",
+      "texto": "Cessar tabagismo, tratar a doença de base e indicar bulhectomia se houver sintomas limitantes ou complicação",
       "correta": true
     },
     {
-      "texto": "Drenagem torácica em selo d'água de urgência, tratando a imagem como um pneumotórax volumoso",
+      "texto": "Drenar a bolha com cateter de pequeno calibre guiado por imagem e repetir a radiografia em sequência",
       "correta": false
     },
     {
-      "texto": "Toracocentese diagnóstica",
+      "texto": "Fazer pleurodese química por cateter para colabar a bolha, mantendo o tratamento da doença de base, com alta após a reexpansão",
       "correta": false
     },
     {
-      "texto": "Iniciar tratamento antituberculose empírico",
+      "texto": "Indicar redução volumétrica por válvulas endobrônquicas nos dois pulmões, como primeira medida",
       "correta": false
     }
   ],
-  "explicacao": "Décadas de tabagismo destroem progressivamente os septos alveolares (enfisema), e em alguns pontos essa destruição forma bolhas gigantes de parede fina dentro do próprio parênquima pulmonar. Na radiografia simples, uma bolha grande pode parecer indistinguível de um pneumotórax, um espaço radiotransparente sem trama vascular, mas a evolução insidiosa ao longo de meses (em vez de dor súbita), a ausência de desvio traqueal e a tomografia mostrando uma parede própria bem definida (e não a fina linha pleural característica do ar livre entre pulmão e caixa torácica) fecham o diagnóstico de bolha, não pneumotórax. Essa distinção é crítica na prática: inserir um dreno torácico numa bolha gigante, tratando-a como pneumotórax, pode causar uma fístula broncopleural persistente e piorar drasticamente o quadro do paciente."
+  "explicacao": "Décadas de tabagismo destroem progressivamente os septos alveolares (enfisema), e em alguns pontos essa destruição forma bolhas gigantes de parede fina dentro do próprio parênquima pulmonar. Na radiografia simples, uma bolha grande pode parecer indistinguível de um pneumotórax, um espaço radiotransparente sem trama vascular, mas a evolução insidiosa ao longo de meses (em vez de dor súbita), a ausência de desvio traqueal e a tomografia mostrando uma parede própria bem definida (e não a fina linha pleural característica do ar livre entre pulmão e caixa torácica) fecham o diagnóstico de bolha, não pneumotórax. Essa distinção é crítica na prática: inserir um dreno torácico numa bolha gigante, tratando-a como pneumotórax, pode causar uma fístula broncopleural persistente e piorar drasticamente o quadro do paciente. Bolha não é ar livre na pleura: puncioná-la pode criar fístula e a pleurodese não a trata; a cirurgia é reservada a quem tem sintoma ou complicação."
 }

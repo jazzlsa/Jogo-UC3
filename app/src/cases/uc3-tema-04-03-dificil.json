@@ -193,21 +193,21 @@
   ],
   "condutas": [
     {
-      "texto": "Tratamento conservador com jejum e antibioticoterapia",
+      "texto": "Jejum, ressuscitação volêmica, antibiótico, inibidor de bomba de prótons e endoscopia de urgência para clipar a perfuração",
       "correta": false
     },
     {
-      "texto": "Colonoscopia de urgência para descompressão",
+      "texto": "Jejum, ressuscitação volêmica, antibiótico, inibidor de bomba de prótons e reavaliação clínica em 24 horas antes de decidir pela cirurgia",
       "correta": false
     },
     {
-      "texto": "Laparotomia com rafia da úlcera",
+      "texto": "Jejum, ressuscitação volêmica, antibiótico, inibidor de bomba de prótons e cirurgia de urgência para fechar a perfuração com omento",
       "correta": true
     },
     {
-      "texto": "Colecistectomia videolaparoscópica de urgência",
+      "texto": "Jejum, ressuscitação volêmica, antibiótico, inibidor de bomba de prótons e gastrectomia subtotal de urgência",
       "correta": false
     }
   ],
-  "explicacao": "A dor súbita em facada seguida de peritonite generalizada (abdome em tábua) é a apresentação clássica da perfuração de víscera oca, mais frequentemente decorrente de úlcera péptica duodenal ou gástrica relacionada ao uso de anti-inflamatórios. O sinal de Jobert (timpanismo na loja hepática) traduz fisicamente o acúmulo de ar livre na cavidade peritoneal (pneumoperitônio). Radiograficamente, o ar se acumula na porção mais alta da cavidade: abaixo das cúpulas diafragmáticas na posição de pé (ortostatismo) ou entre a parede abdominal e o fígado na incidência de Laurell (decúbito lateral esquerdo com raios horizontais). Isso demonstra a importância de compreender a física da imagem e o posicionamento do paciente para o diagnóstico correto de emergências cirúrgicas."
+  "explicacao": "A dor súbita em facada seguida de peritonite generalizada (abdome em tábua) é a apresentação clássica da perfuração de víscera oca, mais frequentemente decorrente de úlcera péptica duodenal ou gástrica relacionada ao uso de anti-inflamatórios. O sinal de Jobert (timpanismo na loja hepática) traduz fisicamente o acúmulo de ar livre na cavidade peritoneal (pneumoperitônio). Radiograficamente, o ar se acumula na porção mais alta da cavidade: abaixo das cúpulas diafragmáticas na posição de pé (ortostatismo) ou entre a parede abdominal e o fígado na incidência de Laurell (decúbito lateral esquerdo com raios horizontais). Isso demonstra a importância de compreender a física da imagem e o posicionamento do paciente para o diagnóstico correto de emergências cirúrgicas. Com horas de evolução e pneumoperitônio, a espera piora a peritonite; a endoscopia insufla a cavidade; e a gastrectomia é desproporcional para a maioria das úlceras perfuradas."
 }

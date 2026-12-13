@@ -185,21 +185,21 @@
   ],
   "condutas": [
     {
-      "texto": "Terbinafina creme duas vezes ao dia por duas a quatro semanas, suspender o corticoide e tratar a gata",
+      "texto": "Terbinafina creme por duas a quatro semanas, suspender o corticoide e tratar a gata",
       "correta": true
     },
     {
-      "texto": "Betametasona creme potente, uma vez ao dia por quatro semanas contínuas, para reduzir a inflamação da lesão",
+      "texto": "Creme combinado de corticoide potente e antifúngico por quatro semanas e tratar a gata",
       "correta": false
     },
     {
-      "texto": "Itraconazol oral em dose alta por seis meses, que é o esquema padrão para qualquer lesão de pele por fungo",
+      "texto": "Nistatina creme por duas a quatro semanas, suspender o corticoide e tratar a gata",
       "correta": false
     },
     {
-      "texto": "Rifampicina com dapsona por seis meses, em esquema de poliquimioterapia, e notificação do caso",
+      "texto": "Terbinafina creme até parar de coçar, suspender o corticoide e reavaliar a gata só se houver lesão visível",
       "correta": false
     }
   ],
-  "explicacao": "A placa anular com borda ativa, elevada e vesiculosa e centro claro, que cresceu depois de um corticoide tópico e surgiu em quem convive com uma gata com falhas de pelo, é a lesão clássica da tinha do corpo. O exame direto com KOH mostrando hifas septadas e a cultura com colônias algodonosas e macroconídios fusiformes confirmam o dermatófito, e a sensibilidade preservada afasta hanseníase. O tratamento é antifúngico tópico com terbinafina, a suspensão do corticoide (que atenua a lesão sem tratá-la) e o tratamento do animal, fonte da reinfecção. Corticoide potente piora o quadro, antifúngico oral por meses é exagero para lesão única e poliquimioterapia é para hanseníase."
+  "explicacao": "A placa anular com borda ativa, elevada e vesiculosa e centro claro, que cresceu depois de um corticoide tópico e surgiu em quem convive com uma gata com falhas de pelo, é a lesão clássica da tinha do corpo. O exame direto com KOH mostrando hifas septadas e a cultura com colônias algodonosas e macroconídios fusiformes confirmam o dermatófito, e a sensibilidade preservada afasta hanseníase. O tratamento é antifúngico tópico com terbinafina, a suspensão do corticoide (que atenua a lesão sem tratá-la) e o tratamento do animal, fonte da reinfecção. Corticoide potente piora o quadro, antifúngico oral por meses é exagero para lesão única e poliquimioterapia é para hanseníase. Nistatina não age contra dermatófitos, o corticoide mascara e favorece a infecção, e o animal pode transmitir sem lesão aparente."
 }

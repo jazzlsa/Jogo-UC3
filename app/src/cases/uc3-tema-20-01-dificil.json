@@ -49,8 +49,8 @@
     "fechamento": "As células dela até tinham os soldados certos. O problema era que ninguém conseguia mostrar o inimigo pra eles. É exatamente isso que o Prof. Barbuto mostra.",
     "dicas": [
       "Releia com atenção o resultado daquele exame de fezes anterior, esse parasita específico não costuma causar diarreia grave em quem tem defesa celular funcionando normalmente.",
-      "Pensa em como uma célula do sistema imune \"mostra\" um pedaço do invasor pra ativar o tipo certo de linfócito T, e o que aconteceria se essa célula simplesmente não conseguisse mostrar nada pra ninguém.",
-      "Se o problema não é o linfócito T em si, e sim a molécula que apresenta antígeno pra ativar justamente o auxiliar (CD4), que consequência isso teria tanto na defesa celular quanto na produção de anticorpo, que depende da ajuda desse auxiliar?"
+      "Ter a célula não basta: pense no que ela precisa receber para trabalhar.",
+      "Que etapa da conversa entre as células de defesa pode ter falhado?"
     ]
   },
   "anamnese": [
@@ -189,21 +189,21 @@
   ],
   "condutas": [
     {
-      "texto": "Transplante de medula, com profilaxia de infecções enquanto aguarda",
+      "texto": "Profilaxia antimicrobiana, imunoglobulina, suporte nutricional e transplante de medula de doador compatível",
       "correta": true
     },
     {
-      "texto": "Repor imunoglobulina intravenosa mensalmente e seguir em ambulatório, sem indicar transplante",
+      "texto": "Profilaxia antimicrobiana, imunoglobulina, interferon gama para induzir o HLA classe II e seguimento",
       "correta": false
     },
     {
-      "texto": "Iniciar terapia antirretroviral empírica",
+      "texto": "Profilaxia antimicrobiana, imunoglobulina, enxerto de tecido tímico e seguimento ambulatorial",
       "correta": false
     },
     {
-      "texto": "Iniciar corticoide em dose alta de forma empírica",
+      "texto": "Profilaxia antimicrobiana, imunoglobulina e vacinas de vírus vivos, reservando o transplante para a vida adulta",
       "correta": false
     }
   ],
-  "explicacao": "Na síndrome do linfócito nu tipo II, um defeito nos genes reguladores da expressão de MHC de classe II impede que células apresentadoras de antígeno (dendríticas, macrófagos, linfócitos B) exibam esse complexo na superfície. Sem MHC de classe II, os linfócitos T CD4 (que reconhecem antígeno justamente via MHC de classe II) não são ativados corretamente, o que explica o CD4 baixo apesar de linfócitos T totais e B estarem presentes em número normal (diferente da SCID por defeito de V(D)J, onde T e B estão ausentes). Sem a ajuda dos CD4, os linfócitos B não recebem o sinal necessário pra trocar de classe de imunoglobulina, causando hipogamaglobulinemia funcional mesmo com B presentes. Isso explica as infecções respiratórias recorrentes, a diarreia grave por um parasita tipicamente oportunista (Cryptosporidium) e a falha de crescimento. A ausência de expressão de HLA-DR nas células apresentadoras é o achado laboratorial que confirma o mecanismo exato."
+  "explicacao": "Na síndrome do linfócito nu tipo II, um defeito nos genes reguladores da expressão de MHC de classe II impede que células apresentadoras de antígeno (dendríticas, macrófagos, linfócitos B) exibam esse complexo na superfície. Sem MHC de classe II, os linfócitos T CD4 (que reconhecem antígeno justamente via MHC de classe II) não são ativados corretamente, o que explica o CD4 baixo apesar de linfócitos T totais e B estarem presentes em número normal (diferente da SCID por defeito de V(D)J, onde T e B estão ausentes). Sem a ajuda dos CD4, os linfócitos B não recebem o sinal necessário pra trocar de classe de imunoglobulina, causando hipogamaglobulinemia funcional mesmo com B presentes. Isso explica as infecções respiratórias recorrentes, a diarreia grave por um parasita tipicamente oportunista (Cryptosporidium) e a falha de crescimento. A ausência de expressão de HLA-DR nas células apresentadoras é o achado laboratorial que confirma o mecanismo exato. O defeito está nos fatores de transcrição do MHC II nas células hematopoéticas: interferon não o contorna, o timo não é a origem e vacinas vivas são perigosas."
 }

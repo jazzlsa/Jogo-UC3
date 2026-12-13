@@ -169,21 +169,21 @@
   ],
   "condutas": [
     {
-      "texto": "Suspender o antibiótico causador, tratar com vancomicina oral ou fidaxomicina e isolar por contato",
+      "texto": "Suspender o antibiótico causador se possível, vancomicina oral ou fidaxomicina e precaução de contato",
       "correta": true
     },
     {
-      "texto": "Iniciar loperamida para reduzir a diarreia, sem tratar a causa",
+      "texto": "Suspender o antibiótico causador se possível, vancomicina venosa e precaução de contato",
       "correta": false
     },
     {
-      "texto": "Trocar o antibiótico atual por outro de espectro mais amplo e manter higiene com álcool em gel",
+      "texto": "Manter o antibiótico, acrescentar metronidazol venoso em monoterapia e precaução respiratória",
       "correta": false
     },
     {
-      "texto": "Apenas hidratação venosa, sem tratamento específico da infecção",
+      "texto": "Suspender o antibiótico causador, repor probióticos, loperamida para as evacuações e precaução de contato",
       "correta": false
     }
   ],
-  "explicacao": "A microbiota intestinal normal exerce resistência à colonização, ocupando espaço e nutrientes que impedem micro-organismos oportunistas de se instalarem. O uso recente de clindamicina, um antibiótico de amplo espectro, reduziu drasticamente essa população residente, permitindo a proliferação de Clostridioides difficile, uma bactéria formadora de esporos que produz toxinas (A e B) responsáveis pela inflamação da mucosa colônica e formação das pseudomembranas visualizadas na colonoscopia. Coprocultura negativa para Salmonella e a ausência de viagem ou alimento suspeito tornam uma infecção adquirida no ambiente menos provável, reforçando a origem por disbiose relacionada ao antibiótico. Tratar exige suspender o agente causador quando possível e iniciar antibiótico específico (vancomicina oral), além de precauções de contato, já que os esporos de C. difficile não são eliminados por álcool gel, apenas por lavagem das mãos com água e sabão."
+  "explicacao": "A microbiota intestinal normal exerce resistência à colonização, ocupando espaço e nutrientes que impedem micro-organismos oportunistas de se instalarem. O uso recente de clindamicina, um antibiótico de amplo espectro, reduziu drasticamente essa população residente, permitindo a proliferação de Clostridioides difficile, uma bactéria formadora de esporos que produz toxinas (A e B) responsáveis pela inflamação da mucosa colônica e formação das pseudomembranas visualizadas na colonoscopia. Coprocultura negativa para Salmonella e a ausência de viagem ou alimento suspeito tornam uma infecção adquirida no ambiente menos provável, reforçando a origem por disbiose relacionada ao antibiótico. Tratar exige suspender o agente causador quando possível e iniciar antibiótico específico (vancomicina oral), além de precauções de contato, já que os esporos de C. difficile não são eliminados por álcool gel, apenas por lavagem das mãos com água e sabão. A vancomicina venosa não atinge a luz do cólon, e antidiarreico pode reter toxina."
 }

@@ -197,21 +197,21 @@
   ],
   "condutas": [
     {
-      "texto": "Suspender a quimioterapia e iniciar antifúngico sistêmico com manutenção",
+      "texto": "Suspender a quimioterapia e iniciar antifúngico sistêmico, anfotericina B nas formas graves, e manutenção",
       "correta": true
     },
     {
-      "texto": "Manter a quimioterapia e aumentar a dose, presumindo linfoma refratário ao primeiro ciclo",
+      "texto": "Completar o ciclo de quimioterapia em curso e associar antifúngico profilático em dose baixa até o fim das oito semanas",
       "correta": false
     },
     {
-      "texto": "Iniciar apenas esquema antituberculose, sem tratar causa fúngica",
+      "texto": "Suspender a quimioterapia e iniciar esquema antituberculose com quatro fármacos",
       "correta": false
     },
     {
-      "texto": "Realizar apenas nova biópsia excisional de um linfonodo, sem iniciar qualquer tratamento sistêmico",
+      "texto": "Suspender a quimioterapia e usar fluconazol em dose baixa por oito semanas, sem manutenção",
       "correta": false
     }
   ],
-  "explicacao": "Paracoccidioides brasiliensis é inalado do solo (área endêmica, como a região de Ribeirão Preto) na forma de esporo/conídio e, pela temperatura corporal, se transforma em levedura. Na forma aguda/subaguda (chamada juvenil, por acometer predominantemente crianças e adultos jovens), a doença ataca principalmente o sistema fagocítico-mononuclear, causando linfonodomegalia generalizada e necrótica, hepatoesplenomegalia e comprometimento da medula óssea, um padrão clínico e radiológico que imita fortemente um linfoma, levando ao erro real de iniciar quimioterapia empírica sem confirmação, como ocorreu neste caso, sem resposta e com piora clínica. A revisão cuidadosa da biópsia, mostrando granulomas com necrose caseosa e leveduras de tamanho variável com múltiplos brotamentos de base estreita (\"roda de leme\", confirmado pela coloração de prata), muda completamente o diagnóstico e a conduta: antifúngico, não quimioterapia. A ausência de acometimento pulmonar significativo torna a tuberculose disseminada menos provável, já que o bacilo tipicamente entra pela via respiratória e costuma deixar algum sinal pulmonar associado."
+  "explicacao": "Paracoccidioides brasiliensis é inalado do solo (área endêmica, como a região de Ribeirão Preto) na forma de esporo/conídio e, pela temperatura corporal, se transforma em levedura. Na forma aguda/subaguda (chamada juvenil, por acometer predominantemente crianças e adultos jovens), a doença ataca principalmente o sistema fagocítico-mononuclear, causando linfonodomegalia generalizada e necrótica, hepatoesplenomegalia e comprometimento da medula óssea, um padrão clínico e radiológico que imita fortemente um linfoma, levando ao erro real de iniciar quimioterapia empírica sem confirmação, como ocorreu neste caso, sem resposta e com piora clínica. A revisão cuidadosa da biópsia, mostrando granulomas com necrose caseosa e leveduras de tamanho variável com múltiplos brotamentos de base estreita (\"roda de leme\", confirmado pela coloração de prata), muda completamente o diagnóstico e a conduta: antifúngico, não quimioterapia. A ausência de acometimento pulmonar significativo torna a tuberculose disseminada menos provável, já que o bacilo tipicamente entra pela via respiratória e costuma deixar algum sinal pulmonar associado. A quimioterapia agrava a infecção; a forma juvenil disseminada pede indução e manutenção longa."
 }

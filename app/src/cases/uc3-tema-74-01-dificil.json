@@ -175,21 +175,21 @@
   ],
   "condutas": [
     {
-      "texto": "Cirurgia com estadiamento e avaliar adjuvância",
+      "texto": "Cirurgia de estadiamento e citorredução, quimioterapia com platina e taxano e teste de BRCA",
       "correta": true
     },
     {
-      "texto": "Acompanhamento com ultrassom seriado, tratando como cisto funcional simples",
+      "texto": "Punção percutânea da massa para diagnóstico e radioterapia pélvica como tratamento principal",
       "correta": false
     },
     {
-      "texto": "Indicar drenagem de abscesso pélvico",
+      "texto": "Ooforectomia unilateral por videolaparoscopia e seguimento com CA-125 a cada seis meses",
       "correta": false
     },
     {
-      "texto": "Indicar miomectomia isolada",
+      "texto": "Quimioterapia com platina e taxano como tratamento exclusivo, dispensando a cirurgia",
       "correta": false
     }
   ],
-  "explicacao": "A distinção entre neoplasia benigna e maligna não depende só do tamanho da massa, mas de características biológicas do parênquima neoplásico: crescimento rápido, capacidade de invadir tecidos vizinhos (explicando a massa fixa e endurecida) e capacidade de disseminação à distância, aqui evidenciada pela ascite com células malignas na citologia, indicando disseminação peritoneal. Os componentes sólidos e a vascularização aumentada na imagem, junto ao CA-125 muito elevado, reforçam a suspeita de malignidade em vez de um cisto simples ou um mioma. O anatomopatológico confirmando invasão do estroma adjacente fecha o diagnóstico de cistoadenocarcinoma seroso, exigindo estadiamento cirúrgico oncológico completo, uma conduta bem diferente do simples acompanhamento adequado para uma massa benigna."
+  "explicacao": "A distinção entre neoplasia benigna e maligna não depende só do tamanho da massa, mas de características biológicas do parênquima neoplásico: crescimento rápido, capacidade de invadir tecidos vizinhos (explicando a massa fixa e endurecida) e capacidade de disseminação à distância, aqui evidenciada pela ascite com células malignas na citologia, indicando disseminação peritoneal. Os componentes sólidos e a vascularização aumentada na imagem, junto ao CA-125 muito elevado, reforçam a suspeita de malignidade em vez de um cisto simples ou um mioma. O anatomopatológico confirmando invasão do estroma adjacente fecha o diagnóstico de cistoadenocarcinoma seroso, exigindo estadiamento cirúrgico oncológico completo, uma conduta bem diferente do simples acompanhamento adequado para uma massa benigna. Punção pode disseminar células, a cirurgia conservadora só cabe em casos iniciais muito selecionados e a quimioterapia sozinha não substitui a citorredução."
 }

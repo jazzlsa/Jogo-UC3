@@ -49,8 +49,8 @@
     "fechamento": "O fígado dele ficou sem as duas saídas ao mesmo tempo: sem estoque guardado e sem conseguir fabricar glicose nova, porque a substância que ele vinha consumindo bloqueou justamente essa segunda via.",
     "dicas": [
       "Releia com atenção há quanto tempo ele não come de verdade, e o que ele estava consumindo nesse período no lugar de comida.",
-      "Pensa em como o fígado mantém a glicose no sangue durante o jejum, usando primeiro um estoque guardado e depois fabricando glicose nova a partir de outras moléculas, e o que uma certa substância consumida em excesso faz especificamente com essa segunda via.",
-      "Se o problema não é excesso de insulina sendo produzida por algum tumor, e sim o fígado sem conseguir sustentar a glicemia durante o jejum, que par de exames (insulina e peptídeo C) mostraria isso, vindo baixos em vez de inapropriadamente altos?"
+      "Pense em como o corpo se mantém entre uma refeição e outra, e no que atrapalha isso.",
+      "Os hormônios deveriam estar altos ou baixos agora? Compare com o que você achou."
     ]
   },
   "anamnese": [
@@ -165,21 +165,21 @@
   ],
   "condutas": [
     {
-      "texto": "Glicose intravenosa, com tiamina antes ou junto",
+      "texto": "Tiamina venosa antes ou junto da glicose, glicemia capilar seriada, infusão contínua e observação",
       "correta": true
     },
     {
-      "texto": "Apenas observar em jejum, sem correção glicêmica imediata",
+      "texto": "Glicose em bolus agora e tiamina oral após a alta, com glicemia capilar seriada e observação",
       "correta": false
     },
     {
-      "texto": "Iniciar hidrocortisona em dose de estresse, tratando o quadro como crise addisoniana",
+      "texto": "Glucagon intramuscular como tratamento principal, tiamina venosa e alta assim que acordar",
       "correta": false
     },
     {
-      "texto": "Iniciar antibioticoterapia empírica, tratando como sepse",
+      "texto": "Tiamina venosa, glicose depois de completar a primeira dose em três horas e observação",
       "correta": false
     }
   ],
-  "explicacao": "Durante o jejum, o fígado sustenta a glicemia primeiro consumindo o glicogênio armazenado e depois produzindo glicose nova por gliconeogênese. O metabolismo do etanol consome NAD+, cofator essencial para a gliconeogênese, então em quem bebe por dias sem comer, o estoque de glicogênio se esgota e a via de reposição fica bloqueada ao mesmo tempo, levando à hipoglicemia grave. Insulina e peptídeo C baixos no momento da hipoglicemia excluem insulinoma (que cursaria com ambos inapropriadamente elevados) e uso oculto de hipoglicemiante. Cortisol normal exclui insuficiência adrenal, e a ausência de sinais de infecção torna sepse improvável. Corrigir a glicemia é urgente, mas administrar tiamina antes ou junto da glicose é igualmente importante em etilistas crônicos, já que glicose isolada pode precipitar encefalopatia de Wernicke numa reserva de tiamina já depletada."
+  "explicacao": "Durante o jejum, o fígado sustenta a glicemia primeiro consumindo o glicogênio armazenado e depois produzindo glicose nova por gliconeogênese. O metabolismo do etanol consome NAD+, cofator essencial para a gliconeogênese, então em quem bebe por dias sem comer, o estoque de glicogênio se esgota e a via de reposição fica bloqueada ao mesmo tempo, levando à hipoglicemia grave. Insulina e peptídeo C baixos no momento da hipoglicemia excluem insulinoma (que cursaria com ambos inapropriadamente elevados) e uso oculto de hipoglicemiante. Cortisol normal exclui insuficiência adrenal, e a ausência de sinais de infecção torna sepse improvável. Corrigir a glicemia é urgente, mas administrar tiamina antes ou junto da glicose é igualmente importante em etilistas crônicos, já que glicose isolada pode precipitar encefalopatia de Wernicke numa reserva de tiamina já depletada. Sem glicogênio hepático o glucagon pouco funciona; a glicose não deve esperar horas pela tiamina, e um único bolus permite nova queda."
 }

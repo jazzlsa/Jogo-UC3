@@ -187,21 +187,21 @@
   ],
   "condutas": [
     {
-      "texto": "Reintroduzir a TARV e avaliar quimioterapia conforme a extensão",
+      "texto": "Reintroduzir a TARV eficaz e associar quimioterapia sistêmica se doença extensa ou visceral",
       "correta": true
     },
     {
-      "texto": "Tratar com doxiciclina ou eritromicina prolongada, como angiomatose bacilar",
+      "texto": "Iniciar quimioterapia agora e reintroduzir a TARV depois do último ciclo",
       "correta": false
     },
     {
-      "texto": "Indicar apenas excisão cirúrgica das lesões, sem tratar a imunossupressão de base",
+      "texto": "Radioterapia de todas as lesões como tratamento principal, adiando a TARV até o fim",
       "correta": false
     },
     {
-      "texto": "Apenas observação clínica, sem qualquer intervenção",
+      "texto": "Reintroduzir a TARV e associar corticoide em dose alta para reduzir as lesões nas primeiras semanas",
       "correta": false
     }
   ],
-  "explicacao": "O HHV-8 permanece latente sob vigilância de linfócitos T citotóxicos eficazes em pessoas imunocompetentes, mas na imunossupressão avançada por HIV (CD4 muito baixo, carga viral não controlada por abandono da TARV), essa vigilância falha e o vírus reativa, infectando células endoteliais e induzindo proliferação vascular anormal que forma o sarcoma de Kaposi. As lesões violáceas indolores, sem sangramento fácil, e a lesão de mucosa oral são típicas, mas o diagnóstico diferencial mais importante é a angiomatose bacilar, causada por Bartonella, que pode ter aparência clínica semelhante mas costuma sangrar com facilidade e é tratável com antibiótico; a coloração de Warthin-Starry negativa afasta essa possibilidade aqui. A biópsia com proliferação de células fusiformes e a imuno-histoquímica positiva para LANA-1 confirmam o sarcoma de Kaposi. Como a doença está diretamente ligada ao grau de imunossupressão, retomar a terapia antirretroviral é essencial, e frequentemente já reduz as lesões, além do tratamento oncológico específico conforme a extensão."
+  "explicacao": "O HHV-8 permanece latente sob vigilância de linfócitos T citotóxicos eficazes em pessoas imunocompetentes, mas na imunossupressão avançada por HIV (CD4 muito baixo, carga viral não controlada por abandono da TARV), essa vigilância falha e o vírus reativa, infectando células endoteliais e induzindo proliferação vascular anormal que forma o sarcoma de Kaposi. As lesões violáceas indolores, sem sangramento fácil, e a lesão de mucosa oral são típicas, mas o diagnóstico diferencial mais importante é a angiomatose bacilar, causada por Bartonella, que pode ter aparência clínica semelhante mas costuma sangrar com facilidade e é tratável com antibiótico; a coloração de Warthin-Starry negativa afasta essa possibilidade aqui. A biópsia com proliferação de células fusiformes e a imuno-histoquímica positiva para LANA-1 confirmam o sarcoma de Kaposi. Como a doença está diretamente ligada ao grau de imunossupressão, retomar a terapia antirretroviral é essencial, e frequentemente já reduz as lesões, além do tratamento oncológico específico conforme a extensão. Controlar o HIV é a base e não deve esperar; corticoide pode fazer o sarcoma de Kaposi progredir."
 }

@@ -49,8 +49,8 @@
     "fechamento": "A bactéria até era reconhecida direitinho pelo corpo dele. Faltava só a etapa que fura o inimigo de vez. É exatamente isso que o Prof. Barbuto mostra.",
     "dicas": [
       "Releia com atenção quantas vezes ele já teve infecção meningocócica confirmada antes, mais de um episódio grave pela mesma bactéria não é comum.",
-      "Pensa em qual etapa final da cascata do complemento é responsável por furar diretamente a membrana da bactéria, formando um poro, numa função diferente de só marcar o invasor pra um fagócito comer.",
-      "Que grupo de proteínas do complemento, quando ausente, deixa a pessoa suscetível especificamente a um gênero de bactéria capaz de resistir bem à opsonização isolada, mas não sobreviveria a esse poro final formado na própria membrana dela?"
+      "É a segunda vez, pelo mesmo tipo de agente. Que defesa é específica contra ele?",
+      "Qual parte da defesa, se faltar, deixa passar justamente esse agente e poupa os outros?"
     ]
   },
   "anamnese": [
@@ -183,21 +183,21 @@
   ],
   "condutas": [
     {
-      "texto": "Antibiótico, vacinas antimeningocócicas e alarmes",
+      "texto": "Ceftriaxona agora, vacinas conjugada e anti-B, reforços, rastreio familiar e plano para febre",
       "correta": true
     },
     {
-      "texto": "Indicar esplenectomia profilática para reduzir o risco de novos episódios invasivos",
+      "texto": "Ceftriaxona agora, profilaxia com rifampicina por dois dias e dispensa de novas vacinas",
       "correta": false
     },
     {
-      "texto": "Repor imunoglobulina intravenosa isoladamente",
+      "texto": "Ceftriaxona agora, plasma fresco mensal para repor o complemento e rastreio familiar",
       "correta": false
     },
     {
-      "texto": "Iniciar C1-inibidor purificado ou icatibanto",
+      "texto": "Ceftriaxona agora, vacinas antipneumocócicas, esplenectomia descartada e alta habitual",
       "correta": false
     }
   ],
-  "explicacao": "O complexo de ataque à membrana (C5b a C9) forma um poro direto na parede do micro-organismo, mecanismo de defesa distinto da opsonização feita por C3b. Sem os componentes terminais do complemento, bactérias do gênero Neisseria (meningococo, gonococo), que resistem relativamente bem à fagocitose isolada, tornam-se capazes de causar infecção invasiva recorrente mesmo com vacinação em dia, exatamente o padrão de dois episódios confirmados em dois anos. CH50 muito reduzido reflete disfunção de qualquer parte da via terminal comum, e a dosagem específica das frações C5-C9 localiza o defeito. C4 e C1-inibidor normais afastam angioedema hereditário (outra doença do sistema complemento, mas de mecanismo diferente), e a ausência de corpos de Howell-Jolly no esfregaço confirma função esplênica preservada, afastando asplenia como causa alternativa da suscetibilidade a encapsuladas."
+  "explicacao": "O complexo de ataque à membrana (C5b a C9) forma um poro direto na parede do micro-organismo, mecanismo de defesa distinto da opsonização feita por C3b. Sem os componentes terminais do complemento, bactérias do gênero Neisseria (meningococo, gonococo), que resistem relativamente bem à fagocitose isolada, tornam-se capazes de causar infecção invasiva recorrente mesmo com vacinação em dia, exatamente o padrão de dois episódios confirmados em dois anos. CH50 muito reduzido reflete disfunção de qualquer parte da via terminal comum, e a dosagem específica das frações C5-C9 localiza o defeito. C4 e C1-inibidor normais afastam angioedema hereditário (outra doença do sistema complemento, mas de mecanismo diferente), e a ausência de corpos de Howell-Jolly no esfregaço confirma função esplênica preservada, afastando asplenia como causa alternativa da suscetibilidade a encapsuladas. A proteção vem de vacinar contra meningococo, inclusive o B, e reagir cedo à febre; plasma periódico não é rotina e uma quimioprofilaxia curta não protege no futuro."
 }

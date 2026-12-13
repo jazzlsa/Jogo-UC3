@@ -193,21 +193,21 @@
   ],
   "condutas": [
     {
-      "texto": "Fosfomicina em dose única ou nitrofurantoína por cinco dias, com hidratação e retorno se não melhorar em 72 horas",
+      "texto": "Nitrofurantoína por cinco dias ou fosfomicina em dose única, com sinais de alarme",
       "correta": true
     },
     {
-      "texto": "Ciprofloxacino venoso por 14 dias, com internação para tratar a infecção que atingiu os rins",
+      "texto": "Ciprofloxacino por sete dias como primeira escolha, com sinais de alarme",
       "correta": false
     },
     {
-      "texto": "Aguardar o resultado da urocultura sem tratar, orientando apenas aumentar a ingestão de líquidos e suco de cranberry",
+      "texto": "Amoxicilina por três dias como primeira escolha, com sinais de alarme",
       "correta": false
     },
     {
-      "texto": "Fluconazol oral em dose única para tratar a candidíase, que é a causa mais comum desses sintomas urinários",
+      "texto": "Nitrofurantoína por 14 dias, com urocultura de controle e ultrassonografia após o tratamento",
       "correta": false
     }
   ],
-  "explicacao": "Disúria, polaciúria e dor suprapúbica sem febre nem dor lombar mostram infecção limitada à bexiga, ou seja, cistite aguda não complicada. O exame de urina com leucócitos, nitrito positivo e bactérias, e a urocultura com mais de 100.000 UFC/mL de bastonetes Gram-negativos lactose positivos e indol positivo, identificam Escherichia coli, o agente de cerca de 80% dos casos. O tratamento empírico é curto e com drogas que se concentram na urina, como fosfomicina ou nitrofurantoína, depois de excluir gravidez. Internar e usar quinolona venosa é desproporcional, esperar a cultura sem tratar prolonga o sofrimento e antifúngico não tem indicação."
+  "explicacao": "Disúria, polaciúria e dor suprapúbica sem febre nem dor lombar mostram infecção limitada à bexiga, ou seja, cistite aguda não complicada. O exame de urina com leucócitos, nitrito positivo e bactérias, e a urocultura com mais de 100.000 UFC/mL de bastonetes Gram-negativos lactose positivos e indol positivo, identificam Escherichia coli, o agente de cerca de 80% dos casos. O tratamento empírico é curto e com drogas que se concentram na urina, como fosfomicina ou nitrofurantoína, depois de excluir gravidez. Internar e usar quinolona venosa é desproporcional, esperar a cultura sem tratar prolonga o sofrimento e antifúngico não tem indicação. Quinolona é poupada pelos efeitos adversos e resistência, amoxicilina falha com frequência e cistite simples não pede 14 dias nem exames de controle."
 }

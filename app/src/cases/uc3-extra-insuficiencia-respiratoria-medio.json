@@ -45,12 +45,12 @@
   ],
   "burns": {
     "abertura": "Respirar mal e respirar muito não são a mesma coisa. Pense no que cada achado está dizendo.",
-    "piBaixo": "Seus pontos estão acabando e o paciente não pode esperar. Num quadro como esse, um exame de sangue arterial vale mais do que vários outros juntos.",
-    "fechamento": "Um paciente que sempre retém gás carbônico não reage ao oxigênio como os outros. A saturação-alvo dele é menor, e o que mais ajuda é apoiar a ventilação.",
+    "piBaixo": "Seus pontos estão acabando e o paciente não pode esperar. Peça o que muda a sua conduta agora.",
+    "fechamento": "Este paciente não responde ao tratamento como qualquer outro. Ajuste as metas a quem está na sua frente.",
     "dicas": [
-      "A sonolência neste contexto pode ser sinal de que algo se acumulou no sangue por ventilar pouco.",
-      "Um exame de sangue arterial traz três respostas ao mesmo tempo: oxigênio, gás carbônico e acidez.",
-      "A forma de dar oxigênio importa. Mais nem sempre é melhor nesse tipo de paciente."
+      "Nem toda falta de ar é só falta de oxigênio. Observe como ele está se comportando.",
+      "Antes de escolher o suporte, saiba exatamente que tipo de falha respiratória é esta.",
+      "O que ajuda um paciente pode atrapalhar outro. Pense nas metas e no tipo de suporte."
     ]
   },
   "anamnese": [
@@ -133,23 +133,23 @@
   ],
   "hipoteses": [
     {
-      "texto": "Insuficiência respiratória hipercápnica no DPOC agudizado",
+      "texto": "Exacerbação do DPOC por pneumonia, com insuficiência respiratória hipercápnica e acidose",
       "correta": true
     },
     {
-      "texto": "Tromboembolismo pulmonar agudo com infarto pulmonar",
+      "texto": "Pneumonia em portador de DPOC, com insuficiência respiratória hipoxêmica isolada",
       "correta": false
     },
     {
-      "texto": "Edema agudo de pulmão cardiogênico por descompensação cardíaca",
+      "texto": "Exacerbação do DPOC com retenção crônica de CO₂ compensada, sem acidose aguda",
       "correta": false
     },
     {
-      "texto": "Pneumotórax hipertensivo com desvio do mediastino",
+      "texto": "Edema agudo de pulmão cardiogênico em portador de DPOC",
       "correta": false
     },
     {
-      "texto": "Crise de pânico com hiperventilação e alcalose respiratória",
+      "texto": "Tromboembolismo pulmonar complicando um DPOC avançado",
       "correta": false
     }
   ],
@@ -193,21 +193,21 @@
   ],
   "condutas": [
     {
-      "texto": "VNI, oxigênio titulado para 88 a 92%, broncodilatador, corticoide e antibiótico, com nova gasometria em 1 a 2 horas",
+      "texto": "Ventilação não invasiva em dois níveis, oxigênio titulado para 88–92%, broncodilatador, corticoide sistêmico e antibiótico, com nova gasometria em 1–2 horas",
       "correta": true
     },
     {
-      "texto": "Oferecer oxigênio em alto fluxo por máscara com reservatório até a saturação chegar a 100% e apenas observar a evolução",
+      "texto": "CPAP com pressão única de 10 cmH₂O, oxigênio titulado para 88–92%, broncodilatador, corticoide sistêmico e antibiótico, com nova gasometria em 1–2 horas",
       "correta": false
     },
     {
-      "texto": "Sedar com benzodiazepínico para reduzir a ansiedade e a frequência respiratória, mantendo o paciente em ar ambiente",
+      "texto": "Ventilação não invasiva em dois níveis, oxigênio titulado para 94–98%, broncodilatador, corticoide sistêmico e antibiótico, com nova gasometria em 1–2 horas",
       "correta": false
     },
     {
-      "texto": "Aplicar furosemida venosa e nitrato sublingual para tratar edema pulmonar e reavaliar em seis horas sem nova gasometria",
+      "texto": "Intubação orotraqueal e ventilação invasiva imediatas, meta de PaCO₂ de 40 mmHg, broncodilatador, corticoide sistêmico e antibiótico, com gasometria em 1 hora",
       "correta": false
     }
   ],
-  "explicacao": "O paciente é um DPOC com piora do escarro (provável infecção), taquipneia, uso de musculatura acessória, sibilos e sonolência com flapping. A gasometria com pH de 7,26 e PaCO₂ de 72 mmHg mostra acidose respiratória aguda sobre uma retenção crônica de CO₂, ou seja, insuficiência respiratória hipercápnica, além de hipoxemia. O tratamento tem várias frentes: ventilação não invasiva para descansar a musculatura e eliminar CO₂, oxigênio titulado para 88 a 92% (valores maiores podem agravar a hipercapnia), broncodilatador, corticoide sistêmico e antibiótico pelo escarro purulento, com nova gasometria logo em seguida. Oxigênio sem limite, sedativo (que deprime o drive respiratório) e diurético para um quadro que não é cardíaco pioram ou não tratam o problema."
+  "explicacao": "O paciente é um DPOC com piora do escarro (provável infecção), taquipneia, uso de musculatura acessória, sibilos e sonolência com flapping. A gasometria com pH de 7,26 e PaCO₂ de 72 mmHg mostra acidose respiratória aguda sobre uma retenção crônica de CO₂, ou seja, insuficiência respiratória hipercápnica, além de hipoxemia. O tratamento tem várias frentes: ventilação não invasiva para descansar a musculatura e eliminar CO₂, oxigênio titulado para 88 a 92% (valores maiores podem agravar a hipercapnia), broncodilatador, corticoide sistêmico e antibiótico pelo escarro purulento, com nova gasometria logo em seguida. Oxigênio sem limite, sedativo (que deprime o drive respiratório) e diurético para um quadro que não é cardíaco pioram ou não tratam o problema. Entre as outras opções: o CPAP ajuda a oxigenar, mas não acrescenta suporte inspiratório para eliminar CO₂; a meta de 94–98% pode piorar a hipercapnia; e, com o paciente ainda despertável e protegendo via aérea, a VNI vem antes da intubação, além de ser arriscado normalizar a PaCO₂ de um retentor crônico."
 }

@@ -181,21 +181,21 @@
   ],
   "condutas": [
     {
-      "texto": "Nefrectomia com abordagem do trombo venoso",
+      "texto": "Nefrectomia radical com trombectomia, após estadiamento, discutindo terapia sistêmica",
       "correta": true
     },
     {
-      "texto": "Quimioterapia citotóxica convencional como primeira linha, sem abordagem cirúrgica do rim",
+      "texto": "Nefrectomia parcial da lesão, deixando o trombo para anticoagulação prolongada com nova imagem em seis meses",
       "correta": false
     },
     {
-      "texto": "Indicar apenas antibioticoterapia, tratando como pielonefrite",
+      "texto": "Ablação percutânea por radiofrequência da lesão e anticoagulação prolongada",
       "correta": false
     },
     {
-      "texto": "Realizar apenas biópsia percutânea e manter conduta expectante, sem programar ressecção",
+      "texto": "Radioterapia do rim e da veia, seguida de quimioterapia com platina",
       "correta": false
     }
   ],
-  "explicacao": "Nenhum tumor sólido cresce além de cerca de 2 milímetros sem induzir a formação de vasos sanguíneos novos, já que depende de suprimento direto de oxigênio e nutrientes por difusão limitada. O carcinoma de células renais é um exemplo clássico de neoplasia extremamente dependente desse processo, o que explica o realce intenso e precoce ao contraste na tomografia. Essa vascularização exuberante também favorece a invasão direta da veia renal por um trombo tumoral, comprimindo a drenagem venosa testicular e explicando a varicocele esquerda de aparecimento súbito (achado que não desaparece ao deitar, diferente de uma varicocele primária comum), além de facilitar a disseminação hematogênica para os pulmões, formando os nódulos bem delimitados característicos vistos na tomografia de tórax. A citologia urinária negativa ajuda a afastar um tumor urotelial da via excretora. Justamente por depender tanto da formação de vasos novos, a doença metastática responde a terapias sistêmicas que bloqueiam esse processo, diferente da maioria dos tumores sólidos, que costuma responder melhor à quimioterapia citotóxica clássica."
+  "explicacao": "Nenhum tumor sólido cresce além de cerca de 2 milímetros sem induzir a formação de vasos sanguíneos novos, já que depende de suprimento direto de oxigênio e nutrientes por difusão limitada. O carcinoma de células renais é um exemplo clássico de neoplasia extremamente dependente desse processo, o que explica o realce intenso e precoce ao contraste na tomografia. Essa vascularização exuberante também favorece a invasão direta da veia renal por um trombo tumoral, comprimindo a drenagem venosa testicular e explicando a varicocele esquerda de aparecimento súbito (achado que não desaparece ao deitar, diferente de uma varicocele primária comum), além de facilitar a disseminação hematogênica para os pulmões, formando os nódulos bem delimitados característicos vistos na tomografia de tórax. A citologia urinária negativa ajuda a afastar um tumor urotelial da via excretora. Justamente por depender tanto da formação de vasos novos, a doença metastática responde a terapias sistêmicas que bloqueiam esse processo, diferente da maioria dos tumores sólidos, que costuma responder melhor à quimioterapia citotóxica clássica. Nefrectomia parcial e ablação são para tumores pequenos e localizados; o trombo é tumoral e sai na cirurgia, e esse tumor resiste à quimio e à radioterapia convencionais."
 }

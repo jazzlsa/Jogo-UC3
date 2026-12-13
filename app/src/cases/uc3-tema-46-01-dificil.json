@@ -187,21 +187,21 @@
   ],
   "condutas": [
     {
-      "texto": "Equipe multidisciplinar, gonadectomia programada e reposição hormonal",
+      "texto": "Apoio psicológico, informação franca, gonadectomia após a puberdade e reposição de estrogênio",
       "correta": true
     },
     {
-      "texto": "Iniciar reposição de testosterona em dose crescente para estimular caracteres sexuais masculinos",
+      "texto": "Apoio psicológico, informação franca, gonadectomia imediata e reposição de testosterona",
       "correta": false
     },
     {
-      "texto": "Indicar cirurgia de urgência sem investigação genética prévia",
+      "texto": "Apoio psicológico, informação franca, preservação das gônadas sem vigilância e anticoncepcional combinado",
       "correta": false
     },
     {
-      "texto": "Prescrever progestágeno tentando induzir menstruação",
+      "texto": "Apoio psicológico, informação franca, gonadectomia após a puberdade e reposição de estrogênio com progestágeno",
       "correta": false
     }
   ],
-  "explicacao": "Na síndrome de insensibilidade androgênica completa, um cariótipo 46,XY produz testosterona em níveis normais/masculinos, mas o receptor de andrógeno, defeituoso por mutação, não consegue mediar a ação desse hormônio nos tecidos-alvo. Parte da testosterona é convertida perifericamente em estrogênio (aromatização), explicando o desenvolvimento mamário normal, enquanto os efeitos diretos da testosterona sobre pelos pubianos/axilares e sobre a diferenciação genital masculina não ocorrem, resultando em genitália externa feminina, vagina em fundo cego e ausência de útero (já que o hormônio antimülleriano produzido pelos testículos ainda funciona normalmente, regredindo as estruturas müllerianas). O cariótipo 46,XY diferencia essa condição da síndrome de Rokitansky (46,XX, com ovários normais e pelos pubianos presentes) e a confirmação da mutação no receptor de andrógeno fecha o diagnóstico. As gônadas testiculares intra-abdominais/inguinais têm risco aumentado de malignização e geralmente são removidas em momento programado, após a puberdade."
+  "explicacao": "Na síndrome de insensibilidade androgênica completa, um cariótipo 46,XY produz testosterona em níveis normais/masculinos, mas o receptor de andrógeno, defeituoso por mutação, não consegue mediar a ação desse hormônio nos tecidos-alvo. Parte da testosterona é convertida perifericamente em estrogênio (aromatização), explicando o desenvolvimento mamário normal, enquanto os efeitos diretos da testosterona sobre pelos pubianos/axilares e sobre a diferenciação genital masculina não ocorrem, resultando em genitália externa feminina, vagina em fundo cego e ausência de útero (já que o hormônio antimülleriano produzido pelos testículos ainda funciona normalmente, regredindo as estruturas müllerianas). O cariótipo 46,XY diferencia essa condição da síndrome de Rokitansky (46,XX, com ovários normais e pelos pubianos presentes) e a confirmação da mutação no receptor de andrógeno fecha o diagnóstico. As gônadas testiculares intra-abdominais/inguinais têm risco aumentado de malignização e geralmente são removidas em momento programado, após a puberdade. As gônadas costumam ser mantidas até completar a puberdade; sem útero, o progestágeno não é necessário, e testosterona não tem ação pelo receptor defeituoso."
 }

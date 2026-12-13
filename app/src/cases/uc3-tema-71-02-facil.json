@@ -173,21 +173,21 @@
   ],
   "condutas": [
     {
-      "texto": "Analgesia, repouso relativo e sinais de alarme",
+      "texto": "Analgesia simples ou anti-inflamatório, evitar o esforço e orientar sinais de alarme",
       "correta": true
     },
     {
-      "texto": "Cateterismo de urgência e anticoagulação plena por seis meses",
+      "texto": "Opioide por duas semanas, repouso absoluto no leito e orientar sinais de alarme",
       "correta": false
     },
     {
-      "texto": "Antiviral por sete dias e isolamento de contato em casa",
+      "texto": "Antiagregante, nitrato se houver dor e teste ergométrico antes de liberar",
       "correta": false
     },
     {
-      "texto": "Alta sem exames, afirmando que na idade dela essa dor é normal",
+      "texto": "Corticoide oral por um mês, evitar o esforço e orientar sinais de alarme",
       "correta": false
     }
   ],
-  "explicacao": "Dor reproduzida pela palpação após esforço, com eletrocardiograma e troponina normais, é costocondrite. Analgesia e orientação sobre sinais de alarme bastam."
+  "explicacao": "Dor reproduzida pela palpação após esforço, com eletrocardiograma e troponina normais, é costocondrite. Analgesia e orientação sobre sinais de alarme bastam. Dor reproduzível com exames normais não pede tratamento cardíaco, e opioide ou corticoide prolongado são desproporcionais."
 }

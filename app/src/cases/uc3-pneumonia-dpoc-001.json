@@ -193,21 +193,21 @@
   ],
   "condutas": [
     {
-      "texto": "Internação hospitalar, oxigenoterapia almejando SpO₂ entre 88-92%, broncodilatadores inalatórios, corticoide sistêmico e antibioticoterapia empírica para pneumonia comunitária",
+      "texto": "Internação, oxigênio para SpO₂ de 88–92%, broncodilatador de curta ação, corticoide sistêmico e betalactâmico associado a macrolídeo, com gasometria de controle",
       "correta": true
     },
     {
-      "texto": "Alta hospitalar com broncodilatador de curta ação em casa, antibiótico oral por três dias, orientação de repouso e hidratação e retorno ambulatorial somente se houver piora",
+      "texto": "Internação, oxigênio para SpO₂ de 94–98%, broncodilatador de curta ação, corticoide sistêmico e betalactâmico associado a macrolídeo, com gasometria de controle",
       "correta": false
     },
     {
-      "texto": "Internação hospitalar com oxigênio de alto fluxo para atingir SpO₂ de 100%, broncodilatadores inalatórios e corticoide sistêmico, sem iniciar antibiótico até o resultado da cultura",
+      "texto": "Internação, oxigênio para SpO₂ de 88–92%, broncodilatador de longa ação, corticoide inalatório em dose alta e betalactâmico, com gasometria de controle",
       "correta": false
     },
     {
-      "texto": "Observação por seis horas no pronto-socorro com nebulização de soro fisiológico, fisioterapia respiratória e antitérmico, reservando antibiótico e corticoide para caso de piora",
+      "texto": "Internação, oxigênio para SpO₂ de 88–92%, broncodilatador de curta ação, corticoide sistêmico e azitromicina em monoterapia, com gasometria de controle",
       "correta": false
     }
   ],
-  "explicacao": "O tabagismo crônico (40 maços-ano) causa destruição do aparelho mucociliar e dos septos alveolares (enfisema), comprometendo os mecanismos de defesa inata do pulmão na DPOC. A invasão de patógenos bacterianos no parênquima deflagra uma resposta inflamatória exsudativa com recrutamento maciço de neutrófilos e preenchimento dos alvéolos por exsudato purulento, gerando a consolidação em lobo médio direito visível no raio-X (apagando a silhueta do bordo cardíaco direito). O desequilíbrio na relação ventilação-perfusão (V/Q) agrava a hipoxemia no paciente. A antibioticoterapia precoce associada à broncodilatação, corticoterapia e oxigenoterapia controlada (alvo de SpO₂ entre 88% e 92% para evitar a inibição do drive respiratório hipóxico) constitui o pilar do tratamento."
+  "explicacao": "O tabagismo crônico (40 maços-ano) causa destruição do aparelho mucociliar e dos septos alveolares (enfisema), comprometendo os mecanismos de defesa inata do pulmão na DPOC. A invasão de patógenos bacterianos no parênquima deflagra uma resposta inflamatória exsudativa com recrutamento maciço de neutrófilos e preenchimento dos alvéolos por exsudato purulento, gerando a consolidação em lobo médio direito visível no raio-X (apagando a silhueta do bordo cardíaco direito). O desequilíbrio na relação ventilação-perfusão (V/Q) agrava a hipoxemia no paciente. A antibioticoterapia precoce associada à broncodilatação, corticoterapia e oxigenoterapia controlada (alvo de SpO₂ entre 88% e 92% para evitar a inibição do drive respiratório hipóxico) constitui o pilar do tratamento. Nas demais opções, a meta alta de oxigênio arrisca reter CO₂, a crise pede broncodilatador de curta ação com corticoide sistêmico, e o paciente internado com DPOC não deve receber macrolídeo isolado."
 }

@@ -49,8 +49,8 @@
     "fechamento": "As culturas de sempre vieram todas limpas. Só que tinha um morador ali que simplesmente não aparece rápido o suficiente pra esses exames de rotina. É exatamente isso que a Dra. Princila Oliveira mostra.",
     "dicas": [
       "Releia com atenção o teste de sensibilidade à tuberculina que ele já tinha feito antes de adoecer, e pensa se um resultado negativo nesse teste realmente descarta a doença em alguém com o histórico dele.",
-      "Pensa em como uma bactéria de crescimento extremamente lento, que quase não aparece nas culturas bacteriológicas convencionais rápidas, pode estar por trás de uma inflamação óssea arrastada há meses, mesmo com os exames bacteriológicos padrão vindo negativos.",
-      "Que teste molecular rápido, feito direto no material cirúrgico, detecta o DNA de um complexo bacteriano específico (incluindo resistência a um antibiótico chave) em poucas horas, quando a cultura tradicional desse mesmo microrganismo levaria de 6 a 8 semanas pra crescer?"
+      "Cultura negativa não é o mesmo que ausência de agente.",
+      "O tratamento não pode esperar semanas. Que resposta você consegue mais rápido?"
     ]
   },
   "anamnese": [
@@ -193,21 +193,21 @@
   ],
   "condutas": [
     {
-      "texto": "Esquema antituberculose prolongado, ajustar a TARV e notificar",
+      "texto": "Esquema antituberculose prolongado com rifabutina se a TARV exigir, ajustes da TARV e notificação",
       "correta": true
     },
     {
-      "texto": "Manter apenas o antibiótico de amplo espectro já iniciado empiricamente, mesmo com o TRM-TB positivo",
+      "texto": "Esquema antituberculose por seis meses com rifampicina, mantendo a TARV atual sem ajustes nem acréscimo de drogas",
       "correta": false
     },
     {
-      "texto": "Iniciar quimioterapia empírica, presumindo neoplasia sem biópsia adequada",
+      "texto": "Esquema antituberculose sem rifamicinas, mantendo a TARV atual e notificação",
       "correta": false
     },
     {
-      "texto": "Aguardar a cultura para micobactéria (6 a 8 semanas) antes de iniciar qualquer tratamento específico",
+      "texto": "Suspender a TARV até terminar o esquema antituberculose prolongado e notificar",
       "correta": false
     }
   ],
-  "explicacao": "A dor lombar arrastada por meses, o emagrecimento importante e a espondilodiscite em paciente vivendo com HIV, mesmo em uso regular de terapia antirretroviral, são compatíveis com tuberculose extrapulmonar (mal de Pott), uma reativação de infecção latente possível mesmo sem contato recente conhecido com um caso ativo. O PPD não reator feito no passado não exclui o diagnóstico: pacientes com HIV, principalmente com histórico de imunossupressão significativa (como a neurotoxoplasmose prévia), podem ter anergia cutânea e testes de base falsamente negativos. As culturas convencionais do material cirúrgico vieram negativas porque o Mycobacterium tuberculosis cresce muito mais lentamente que bactérias comuns (semanas a meses, contra horas a poucos dias), tornando a cultura tradicional inadequada para confirmação rápida; por isso, o teste molecular rápido (TRM-TB), que detecta o DNA do complexo M. tuberculosis e a resistência à rifampicina em poucas horas, foi o exame que efetivamente confirmou o diagnóstico e orientou o início imediato do tratamento específico, sem esperar o resultado lento da cultura de micobactéria."
+  "explicacao": "A dor lombar arrastada por meses, o emagrecimento importante e a espondilodiscite em paciente vivendo com HIV, mesmo em uso regular de terapia antirretroviral, são compatíveis com tuberculose extrapulmonar (mal de Pott), uma reativação de infecção latente possível mesmo sem contato recente conhecido com um caso ativo. O PPD não reator feito no passado não exclui o diagnóstico: pacientes com HIV, principalmente com histórico de imunossupressão significativa (como a neurotoxoplasmose prévia), podem ter anergia cutânea e testes de base falsamente negativos. As culturas convencionais do material cirúrgico vieram negativas porque o Mycobacterium tuberculosis cresce muito mais lentamente que bactérias comuns (semanas a meses, contra horas a poucos dias), tornando a cultura tradicional inadequada para confirmação rápida; por isso, o teste molecular rápido (TRM-TB), que detecta o DNA do complexo M. tuberculosis e a resistência à rifampicina em poucas horas, foi o exame que efetivamente confirmou o diagnóstico e orientou o início imediato do tratamento específico, sem esperar o resultado lento da cultura de micobactéria. A forma óssea pede tratamento mais longo, a rifampicina interage com vários antirretrovirais, retirar rifamicina enfraquece o esquema e suspender a TARV aumenta mortalidade."
 }

@@ -49,8 +49,8 @@
     "fechamento": "O esquema de sempre teria deixado esse bastonete específico livre, leve, solto. Por isso o formato dele no microscópio importa tanto quanto o nome final. É exatamente isso que a Profa. Elisabete Vicente mostra.",
     "dicas": [
       "Releia com atenção a idade dele, se ele toma algum remédio que reduz a imunidade, e o que ele andou comendo ultimamente.",
-      "Pensa em como o formato de uma bactéria no microscópio (bastonete ou esfera) e a forma como ela cora (roxo ou rosa, Gram-positiva ou Gram-negativa) já entregam pistas importantes sobre qual grupo ela pertence, antes mesmo da cultura ficar pronta.",
-      "Que grupo de bactérias, em forma de bastonete Gram-positivo, é uma causa clássica de meningite justamente nos extremos de idade e em quem tem a imunidade celular reduzida, escapando da cobertura antibiótica padrão usada pra outras meningites bacterianas?"
+      "O microscópio dá pistas antes da cultura. Use o que ele mostra.",
+      "O tratamento de costume cobre todo mundo? Pense em quem é este paciente."
     ]
   },
   "anamnese": [
@@ -187,21 +187,21 @@
   ],
   "condutas": [
     {
-      "texto": "Acrescentar ampicilina à ceftriaxona e à dexametasona",
+      "texto": "Ampicilina associada à ceftriaxona e à vancomicina até a identificação, ajustando pela cultura",
       "correta": true
     },
     {
-      "texto": "Manter o esquema de ceftriaxona, vancomicina e dexametasona sem alterações",
+      "texto": "Ceftriaxona em dose dobrada associada à vancomicina até a identificação, ajustando pela cultura",
       "correta": false
     },
     {
-      "texto": "Iniciar aciclovir isolado, tratando como encefalite herpética",
+      "texto": "Meropeném substituído por ceftazidima, mantendo a vancomicina até a identificação da cultura",
       "correta": false
     },
     {
-      "texto": "Aguardar resultado da cultura antes de iniciar qualquer antibiótico",
+      "texto": "Ceftriaxona e vancomicina associadas a rifampicina até a identificação, ajustando pela cultura",
       "correta": false
     }
   ],
-  "explicacao": "O achado de bastonetes Gram-positivos no líquor, num paciente idoso e imunossuprimido por quimioterapia, com exposição a queijo artesanal (fonte clássica de contaminação) e sinais de comprometimento de tronco encefálico, aponta para meningite por Listeria monocytogenes, um bastonete Gram-positivo intracelular facultativo. Esse detalhe muda a conduta de forma crítica: o esquema empírico padrão para meningite bacterina em adultos (ceftriaxona, associada ou não a vancomicina) não cobre Listeria, sendo necessário adicionar ampicilina especificamente para esse agente, algo que a simples leitura da morfologia e coloração de Gram já sinaliza antes mesmo da cultura confirmar a espécie."
+  "explicacao": "O achado de bastonetes Gram-positivos no líquor, num paciente idoso e imunossuprimido por quimioterapia, com exposição a queijo artesanal (fonte clássica de contaminação) e sinais de comprometimento de tronco encefálico, aponta para meningite por Listeria monocytogenes, um bastonete Gram-positivo intracelular facultativo. Esse detalhe muda a conduta de forma crítica: o esquema empírico padrão para meningite bacterina em adultos (ceftriaxona, associada ou não a vancomicina) não cobre Listeria, sendo necessário adicionar ampicilina especificamente para esse agente, algo que a simples leitura da morfologia e coloração de Gram já sinaliza antes mesmo da cultura confirmar a espécie. Listeria é naturalmente resistente às cefalosporinas em qualquer dose: o que a cobre aqui é a ampicilina."
 }

@@ -49,7 +49,7 @@
     "fechamento": "Excelente raciocínio. O raio-X simples nos deu o diagnóstico de forma rápida e barata, aproveitando o próprio gás como contraste natural. Um belo exemplo de física aplicada. É exatamente isso que o Prof. Raphael Oliveira mostra.",
     "dicas": [
       "Preste atenção na história intestinal crônica do paciente e no tempo de evolução dos sintomas atuais.",
-      "A radiografia convencional depende do contraste natural entre diferentes densidades. Pense em como o acúmulo massivo de gás destaca os contornos das paredes intestinais distendidas.",
+      "Pense em qual método aproveita o que está acumulado, em vez de ser atrapalhado por isso.",
       "Que tipo de torção de uma alça intestinal longa e móvel no quadrante inferior esquerdo causaria essa imagem clássica de obstrução em alça fechada lembrando um grão de café?"
     ]
   },
@@ -175,21 +175,21 @@
   ],
   "condutas": [
     {
-      "texto": "Laxativos osmóticos por via oral em dose fracionada, dieta rica em fibras e alta com retorno ambulatorial",
+      "texto": "Descompressão endoscópica por via retal e alta, indicando ressecção do sigmoide a partir do terceiro episódio",
       "correta": false
     },
     {
-      "texto": "Descompressão endoscópica por colonoscopia seguida de programação cirúrgica eletiva",
+      "texto": "Descompressão endoscópica por via retal e, na mesma internação, ressecção programada do sigmoide",
       "correta": true
     },
     {
-      "texto": "Colectomia total de urgência com anastomose primária imediata sem preparo",
+      "texto": "Laparotomia de urgência com distorção da alça e fixação do sigmoide à parede, sem ressecção",
       "correta": false
     },
     {
-      "texto": "Dieta zero, sonda nasogástrica aberta e enema glicerinado seriado, aguardando a resolução espontânea da torção",
+      "texto": "Descompressão com neostigmina venosa sob monitorização e, na mesma internação, ressecção do sigmoide",
       "correta": false
     }
   ],
-  "explicacao": "O vólvulo de sigmóide é a torção do cólon sigmóide sobre o seu próprio mesentério, gerando uma obstrução em alça fechada. Isso leva a um acúmulo massivo de gás e fezes na alça afetada. Na radiografia convencional de abdome, o ar acumulado contrasta fortemente com as paredes musculares do cólon, gerando a imagem clássica do grão de café ou U invertido. O ultrassom de abdome é pouco útil aqui devido ao artefato de atenuação e reflexão total das ondas sonoras pelo ar, impedindo a visualização de estruturas profundas. A conduta inicial em pacientes sem sinais de peritonite ou gangrena é a descompressão colonoscópica por via retal, seguida de cirurgia eletiva para ressecção devido ao alto índice de recorrência."
+  "explicacao": "O vólvulo de sigmóide é a torção do cólon sigmóide sobre o seu próprio mesentério, gerando uma obstrução em alça fechada. Isso leva a um acúmulo massivo de gás e fezes na alça afetada. Na radiografia convencional de abdome, o ar acumulado contrasta fortemente com as paredes musculares do cólon, gerando a imagem clássica do grão de café ou U invertido. O ultrassom de abdome é pouco útil aqui devido ao artefato de atenuação e reflexão total das ondas sonoras pelo ar, impedindo a visualização de estruturas profundas. A conduta inicial em pacientes sem sinais de peritonite ou gangrena é a descompressão colonoscópica por via retal, seguida de cirurgia eletiva para ressecção devido ao alto índice de recorrência. A recorrência após destorcer é alta, então não se espera novo episódio; a fixação isolada recidiva; e a neostigmina serve para pseudo-obstrução, sendo perigosa na obstrução mecânica."
 }

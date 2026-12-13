@@ -171,21 +171,21 @@
   ],
   "condutas": [
     {
-      "texto": "Retirar o tampão, suporte e clindamicina associada",
+      "texto": "Retirar o tampão, volume e vasopressor, antibiótico antiestafilocócico e clindamicina",
       "correta": true
     },
     {
-      "texto": "Apenas suporte hemodinâmico, sem antibiótico",
+      "texto": "Retirar o tampão, volume e vasopressor e antibiótico antiestafilocócico betalactâmico isolado",
       "correta": false
     },
     {
-      "texto": "Iniciar aciclovir empírico",
+      "texto": "Retirar o tampão, volume e vasopressor, ceftriaxona com azitromicina e anti-histamínico",
       "correta": false
     },
     {
-      "texto": "Iniciar corticoide em dose alta e anti-histamínico, tratando como reação medicamentosa",
+      "texto": "Retirar o tampão, volume e vasopressor, imunoglobulina e antibiótico após as culturas",
       "correta": false
     }
   ],
-  "explicacao": "O uso prolongado do mesmo tampão vaginal cria condições para proliferação de Staphylococcus aureus produtor da toxina TSST-1, um superantígeno que ativa de forma não específica uma proporção enorme de linfócitos T, liberando uma tempestade de citocinas sem precisar de bacteremia verdadeira, o que explica hemoculturas negativas apesar da gravidade do quadro. O eritema difuso tipo queimadura solar, a hipotensão, a hiperemia de mucosas e a disfunção de múltiplos órgãos (fígado, rim) compõem o quadro clássico da síndrome do choque tóxico estafilocócico, que tipicamente evolui para descamação de palmas e plantas dias depois. A ausência de faringite recente torna escarlatina menos provável, e hemocultura negativa torna sepse por Gram-negativo pouco compatível. Remover o foco (o tampão) e usar um antibiótico com ação de suprimir a produção da toxina, além do combate à bactéria, é essencial, não bastando apenas tratar a hipotensão."
+  "explicacao": "O uso prolongado do mesmo tampão vaginal cria condições para proliferação de Staphylococcus aureus produtor da toxina TSST-1, um superantígeno que ativa de forma não específica uma proporção enorme de linfócitos T, liberando uma tempestade de citocinas sem precisar de bacteremia verdadeira, o que explica hemoculturas negativas apesar da gravidade do quadro. O eritema difuso tipo queimadura solar, a hipotensão, a hiperemia de mucosas e a disfunção de múltiplos órgãos (fígado, rim) compõem o quadro clássico da síndrome do choque tóxico estafilocócico, que tipicamente evolui para descamação de palmas e plantas dias depois. A ausência de faringite recente torna escarlatina menos provável, e hemocultura negativa torna sepse por Gram-negativo pouco compatível. Remover o foco (o tampão) e usar um antibiótico com ação de suprimir a produção da toxina, além do combate à bactéria, é essencial, não bastando apenas tratar a hipotensão. A clindamicina interrompe a produção de toxina, o que o betalactâmico sozinho não faz, e o antibiótico não pode esperar cultura."
 }

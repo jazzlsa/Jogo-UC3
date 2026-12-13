@@ -193,21 +193,21 @@
   ],
   "condutas": [
     {
-      "texto": "Suporte respiratório e fisioterapia, notificação imediata e vacinação de toda a comunidade",
+      "texto": "Suporte com vigilância respiratória, repouso na fase aguda, reabilitação depois e notificação imediata",
       "correta": true
     },
     {
-      "texto": "Iniciar imunoglobulina intravenosa ou plasmaférese, como na síndrome de Guillain-Barré",
+      "texto": "Imunoglobulina venosa em dose alta, fisioterapia intensiva imediata e notificação após a sorologia",
       "correta": false
     },
     {
-      "texto": "Administrar antitoxina botulínica",
+      "texto": "Corticoide em pulso, fisioterapia intensiva imediata e notificação imediata",
       "correta": false
     },
     {
-      "texto": "Apenas fisioterapia, sem notificação compulsória",
+      "texto": "Antiviral de amplo espectro, injeções intramusculares de vitaminas e notificação imediata",
       "correta": false
     }
   ],
-  "explicacao": "O poliovírus entra pela via fecal-oral (porta de entrada digestiva), replica-se inicialmente no tecido linfoide da orofaringe e do intestino, causando os sintomas gastrointestinais e a febre iniciais, e depois causa viremia, disseminando-se até um alvo bem específico: os neurônios motores do corno anterior da medula espinhal. A destruição desses neurônios explica a fraqueza flácida assimétrica, com reflexos abolidos no lado afetado e sensibilidade preservada (já que apenas a via motora é comprometida), um padrão bem diferente da fraqueza simétrica ascendente com alteração sensitiva leve típica da síndrome de Guillain-Barré. A vacinação incompleta, o saneamento precário e a confirmação do poliovírus nas fezes fecham o diagnóstico. Como é uma doença de vigilância epidemiológica intensa (visando erradicação global), a notificação compulsória imediata e o reforço vacinal da comunidade são tão importantes quanto o cuidado individual do paciente."
+  "explicacao": "O poliovírus entra pela via fecal-oral (porta de entrada digestiva), replica-se inicialmente no tecido linfoide da orofaringe e do intestino, causando os sintomas gastrointestinais e a febre iniciais, e depois causa viremia, disseminando-se até um alvo bem específico: os neurônios motores do corno anterior da medula espinhal. A destruição desses neurônios explica a fraqueza flácida assimétrica, com reflexos abolidos no lado afetado e sensibilidade preservada (já que apenas a via motora é comprometida), um padrão bem diferente da fraqueza simétrica ascendente com alteração sensitiva leve típica da síndrome de Guillain-Barré. A vacinação incompleta, o saneamento precário e a confirmação do poliovírus nas fezes fecham o diagnóstico. Como é uma doença de vigilância epidemiológica intensa (visando erradicação global), a notificação compulsória imediata e o reforço vacinal da comunidade são tão importantes quanto o cuidado individual do paciente. Não há antiviral específico; exercício vigoroso e injeções na fase aguda podem piorar a paralisia."
 }

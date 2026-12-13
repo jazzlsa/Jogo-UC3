@@ -48,9 +48,9 @@
     "piBaixo": "Cuidado com a cota de investigação, doutor(a). Vai com calma nos pedidos.",
     "fechamento": "O corpo dela reagiu exatamente como reagiria numa alergia de verdade. Só que dessa vez, não precisou de anticorpo nenhum pra isso acontecer. É exatamente isso que o Prof. André Bordini mostra.",
     "dicas": [
-      "Releia com atenção o tempo entre a infusão do contraste e o início dos sintomas, e como estão a frequência cardíaca e a pressão dela juntas.",
-      "Pensa em como uma reação grave a um contraste pode ativar mastócitos e liberar histamina diretamente, sem precisar de um anticorpo específico já formado contra aquela substância, diferente de uma alergia clássica.",
-      "Que tipo de reação ao contraste iodado, clinicamente indistinguível de uma anafilaxia verdadeira (urticária, broncoespasmo, hipotensão com taquicardia), mas com mecanismo direto de ativação de mastócito em vez de IgE prévio, exige o mesmo tratamento de emergência mesmo sem sensibilização alérgica confirmada?"
+      "Releia o tempo entre a causa e os sintomas, e os sinais vitais em conjunto.",
+      "O nome do mecanismo muda a urgência do tratamento? Pense bem.",
+      "Trate o que o paciente está fazendo agora, não o rótulo."
     ]
   },
   "anamnese": [
@@ -181,21 +181,21 @@
   ],
   "condutas": [
     {
-      "texto": "Parar o contraste, adrenalina IM, anti-histamínico, corticoide e suporte",
+      "texto": "Suspender o contraste, adrenalina intramuscular na coxa, deitar, oxigênio e volume, depois adjuvantes",
       "correta": true
     },
     {
-      "texto": "Seguir a infusão em velocidade menor, já que o mecanismo não é uma alergia mediada por IgE",
+      "texto": "Suspender o contraste, anti-histamínico e corticoide venosos, reservando adrenalina se a pressão não subir",
       "correta": false
     },
     {
-      "texto": "Tratar apenas com atropina, como numa reação vasovagal",
+      "texto": "Suspender o contraste, adrenalina 1 mg em bolus venoso, oxigênio e volume, depois adjuvantes",
       "correta": false
     },
     {
-      "texto": "Aguardar resolução espontânea sem qualquer tratamento",
+      "texto": "Suspender o contraste, glucagon como primeira droga pelo uso de betabloqueador, oxigênio e volume",
       "correta": false
     }
   ],
-  "explicacao": "Diferente de uma reação vasovagal (que cursaria com bradicardia e palidez), o quadro aqui tem taquicardia, urticária, broncoespasmo e hipotensão, indistinguível clinicamente de uma anafilaxia verdadeira. Contudo, o contraste iodado pode causar uma reação anafilactoide por ativação direta de mastócitos e liberação de histamina, sem depender de sensibilização prévia por IgE, o que explica a reação já na primeira exposição da paciente ao contraste. Histórico de asma e uso de betabloqueador são fatores que aumentam o risco e a gravidade da reação, e podem dificultar a resposta à adrenalina. Como o quadro clínico e a gravidade são equivalentes a uma anafilaxia verdadeira, o tratamento de emergência é idêntico, independentemente do mecanismo exato por trás da reação."
+  "explicacao": "Diferente de uma reação vasovagal (que cursaria com bradicardia e palidez), o quadro aqui tem taquicardia, urticária, broncoespasmo e hipotensão, indistinguível clinicamente de uma anafilaxia verdadeira. Contudo, o contraste iodado pode causar uma reação anafilactoide por ativação direta de mastócitos e liberação de histamina, sem depender de sensibilização prévia por IgE, o que explica a reação já na primeira exposição da paciente ao contraste. Histórico de asma e uso de betabloqueador são fatores que aumentam o risco e a gravidade da reação, e podem dificultar a resposta à adrenalina. Como o quadro clínico e a gravidade são equivalentes a uma anafilaxia verdadeira, o tratamento de emergência é idêntico, independentemente do mecanismo exato por trás da reação. Adrenalina intramuscular é a primeira droga; bolus venoso de 1 mg é da parada cardíaca e o glucagon é complementar."
 }

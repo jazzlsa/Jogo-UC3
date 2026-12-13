@@ -199,21 +199,21 @@
   ],
   "condutas": [
     {
-      "texto": "Investigar a causa de base (com biópsia renal, se preciso), restringir o sal e usar diurético com cautela",
+      "texto": "Corticoide oral conforme o protocolo da idade, restrição de sal, diurético cauteloso e biópsia se não responder",
       "correta": true
     },
     {
-      "texto": "Tratar como insuficiência cardíaca descompensada, com furosemida em dose alta e restrição hídrica rigorosa",
+      "texto": "Biópsia renal antes de qualquer tratamento, restrição de sal, diurético cauteloso e corticoide conforme o resultado",
       "correta": false
     },
     {
-      "texto": "Realizar paracentese de alívio sem investigar a causa do edema",
+      "texto": "Albumina e furosemida em dose alta diariamente até o edema desaparecer, iniciando corticoide se houver recidiva",
       "correta": false
     },
     {
-      "texto": "Prescrever apenas diurético, sem investigar proteinúria",
+      "texto": "Ciclofosfamida como primeira linha, restrição de sal e de proteína e biópsia renal ao final do tratamento",
       "correta": false
     }
   ],
-  "explicacao": "O edema periorbital matinal que progride para generalizado, associado a urina espumosa (proteinúria), aponta para queda da pressão oncótica plasmática por perda maciça de proteína pelo rim, e não para aumento da pressão hidrostática venosa como na insuficiência cardíaca (que cursaria com turgência jugular e estertores, ausentes aqui) ou na cirrose (que cursaria com estigmas hepáticos, também ausentes). A proteinúria maciça, a hipoalbuminemia e a hipercolesterolemia fecham a tríade da síndrome nefrótica. A ausência de infecção recente de garganta/pele torna a síndrome nefrítica pós-estreptocócica (que cursa com hematúria e hipertensão, não com esse padrão de proteinúria maciça) menos provável."
+  "explicacao": "O edema periorbital matinal que progride para generalizado, associado a urina espumosa (proteinúria), aponta para queda da pressão oncótica plasmática por perda maciça de proteína pelo rim, e não para aumento da pressão hidrostática venosa como na insuficiência cardíaca (que cursaria com turgência jugular e estertores, ausentes aqui) ou na cirrose (que cursaria com estigmas hepáticos, também ausentes). A proteinúria maciça, a hipoalbuminemia e a hipercolesterolemia fecham a tríade da síndrome nefrótica. A ausência de infecção recente de garganta/pele torna a síndrome nefrítica pós-estreptocócica (que cursa com hematúria e hipertensão, não com esse padrão de proteinúria maciça) menos provável. Na criança com quadro típico trata-se com corticoide antes de biopsiar; albumina de rotina arrisca sobrecarga e imunossupressor fica para resistência ou dependência."
 }

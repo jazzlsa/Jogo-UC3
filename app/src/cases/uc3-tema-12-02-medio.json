@@ -177,21 +177,21 @@
   ],
   "condutas": [
     {
-      "texto": "Protocolo de AVC: avaliar reperfusão e internar em unidade especializada",
+      "texto": "Acionar o protocolo de AVC, avaliar trombólise ou trombectomia e internar em unidade de AVC com vigilância neurológica",
       "correta": true
     },
     {
-      "texto": "Prescrever antivertiginoso e antiemético, observar por algumas horas e liberar com retorno ambulatorial",
+      "texto": "Acionar o protocolo de AVC, anticoagular em dose plena de imediato e internar em unidade de AVC",
       "correta": false
     },
     {
-      "texto": "Solicitar apenas tomografia de crânio e, por estar normal, encerrar a investigação",
+      "texto": "Internar em unidade de AVC com antiagregante, deixando a avaliação de reperfusão para depois de nova tomografia em 24 horas",
       "correta": false
     },
     {
-      "texto": "Apenas anticoagulação plena empírica antes de qualquer exame de imagem",
+      "texto": "Acionar o protocolo de AVC, reduzir a pressão para 120 por 80 de imediato e internar em unidade de AVC",
       "correta": false
     }
   ],
-  "explicacao": "Início súbito de ataxia, diplopia e vômitos numa paciente hipertensa mal controlada sugere um evento vascular de fossa posterior, não uma vertigem periférica (que tipicamente não causa diplopia nem incoordenação de membro). A tomografia de crânio sem contraste é pouco sensível para isquemia aguda de fossa posterior nas primeiras horas, podendo vir normal mesmo com AVC estabelecido, exatamente o que ocorreu aqui. A ressonância com sequência de difusão detecta a restrição da movimentação da água dentro das células isquêmicas muito precocemente, revelando a lesão que a tomografia ainda não mostrava e confirmando o AVC no território vertebrobasilar, o que muda completamente a conduta em relação a uma simples labirintite."
+  "explicacao": "Início súbito de ataxia, diplopia e vômitos numa paciente hipertensa mal controlada sugere um evento vascular de fossa posterior, não uma vertigem periférica (que tipicamente não causa diplopia nem incoordenação de membro). A tomografia de crânio sem contraste é pouco sensível para isquemia aguda de fossa posterior nas primeiras horas, podendo vir normal mesmo com AVC estabelecido, exatamente o que ocorreu aqui. A ressonância com sequência de difusão detecta a restrição da movimentação da água dentro das células isquêmicas muito precocemente, revelando a lesão que a tomografia ainda não mostrava e confirmando o AVC no território vertebrobasilar, o que muda completamente a conduta em relação a uma simples labirintite. A janela de reperfusão não espera nova tomografia; anticoagulação plena na fase aguda aumenta sangramento e baixar muito a pressão piora a penumbra."
 }

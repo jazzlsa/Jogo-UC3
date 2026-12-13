@@ -177,21 +177,21 @@
   ],
   "condutas": [
     {
-      "texto": "Imunoterapia com inibidor de ponto de checagem e reavaliação por imagem seriada",
+      "texto": "Imunoterapia anti-PD-1, com ou sem anti-CTLA-4, vigiando efeitos imunes e reavaliando por imagem",
       "correta": true
     },
     {
-      "texto": "Quimioterapia citotóxica convencional como primeira linha, reservando outras opções",
+      "texto": "Inibidor de BRAF com inibidor de MEK, vigiando efeitos adversos e reavaliando por imagem",
       "correta": false
     },
     {
-      "texto": "Indicar apenas radioterapia paliativa em todas as lesões",
+      "texto": "Imunoterapia anti-PD-1 associada a corticoide profilático em dose alta e reavaliação por imagem",
       "correta": false
     },
     {
-      "texto": "Manter apenas observação clínica, já que uma lesão regrediu sozinha antes",
+      "texto": "Interferon alfa em dose alta por um ano, vigiando efeitos adversos e reavaliando por imagem",
       "correta": false
     }
   ],
-  "explicacao": "O desaparecimento espontâneo de um nódulo antes do aparecimento dos outros mostra que o sistema imune desse paciente, em algum momento, reconheceu e atacou ativamente o melanoma. Mas tumores podem escapar desse ataque ao superexpressar um freio imunológico que normalmente existe pra limitar dano tecidual depois de uma resposta específica ativa: ao se ligar ao receptor correspondente no linfócito T, esse freio induz exaustão funcional da célula de defesa, mesmo que ela já tenha reconhecido o antígeno tumoral, explicando por que os linfócitos encontrados na biópsia infiltram o tumor mas não conseguem eliminá-lo. Bloquear justamente essa interação com um inibidor de ponto de checagem imunológico libera o freio e permite que o próprio linfócito T, já preparado, volte a atacar a célula tumoral, o que explica a resposta clínica frequentemente dramática desse tipo de imunoterapia em melanoma metastático, inclusive nos casos sem mutação BRAF, que não se beneficiam das terapias-alvo direcionadas a essa via."
+  "explicacao": "O desaparecimento espontâneo de um nódulo antes do aparecimento dos outros mostra que o sistema imune desse paciente, em algum momento, reconheceu e atacou ativamente o melanoma. Mas tumores podem escapar desse ataque ao superexpressar um freio imunológico que normalmente existe pra limitar dano tecidual depois de uma resposta específica ativa: ao se ligar ao receptor correspondente no linfócito T, esse freio induz exaustão funcional da célula de defesa, mesmo que ela já tenha reconhecido o antígeno tumoral, explicando por que os linfócitos encontrados na biópsia infiltram o tumor mas não conseguem eliminá-lo. Bloquear justamente essa interação com um inibidor de ponto de checagem imunológico libera o freio e permite que o próprio linfócito T, já preparado, volte a atacar a célula tumoral, o que explica a resposta clínica frequentemente dramática desse tipo de imunoterapia em melanoma metastático, inclusive nos casos sem mutação BRAF, que não se beneficiam das terapias-alvo direcionadas a essa via. Sem mutação BRAF a terapia-alvo não funciona; corticoide preventivo enfraquece a resposta e o interferon foi superado."
 }

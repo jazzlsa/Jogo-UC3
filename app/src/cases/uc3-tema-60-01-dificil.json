@@ -50,7 +50,7 @@
     "dicas": [
       "Releia com atenção o histórico da mãe durante a gestação e principalmente durante o parto, tinha alguma lesão ativa na hora?",
       "Pensa em como um exame simples e rápido, feito raspando a base de uma vesícula e olhando no microscópio, pode mostrar uma célula característica de infecção por vírus de uma família inteira, mas sem conseguir dizer sozinho qual vírus exato dessa família é.",
-      "Que exame, além dessa citologia simples, é necessário pra confirmar especificamente qual vírus da família herpes está causando essa infecção grave e disseminada num recém-nascido, orientando o antiviral certo sem esperar o resultado de uma cultura viral lenta?"
+      "A lâmina aponta a família. Falta o exame que dá o nome, e rápido."
     ]
   },
   "anamnese": [
@@ -193,21 +193,21 @@
   ],
   "condutas": [
     {
-      "texto": "Aciclovir venoso em dose alta imediatamente",
+      "texto": "Aciclovir venoso em dose alta por 21 dias, suporte intensivo e nova punção lombar antes de suspender",
       "correta": true
     },
     {
-      "texto": "Aguardar a cultura viral antes de iniciar o tratamento",
+      "texto": "Aciclovir venoso por 7 dias, suporte intensivo e suspensão quando as vesículas secarem, com alta após melhora clínica",
       "correta": false
     },
     {
-      "texto": "Tratar como impetigo, com oxacilina venosa",
+      "texto": "Aciclovir oral em dose ajustada ao peso, suporte e nova punção lombar ao final",
       "correta": false
     },
     {
-      "texto": "Apenas observação clínica, já que lesões de pele neonatais costumam ser benignas",
+      "texto": "Ganciclovir venoso por seis semanas, suporte intensivo e controle do hemograma",
       "correta": false
     }
   ],
-  "explicacao": "A citologia de Tzanck é um método direto rápido e barato que mostra células gigantes multinucleadas características de infecção por vírus da família herpes (HSV ou varicela-zóster), mas não diferencia qual desses vírus está envolvido, uma limitação importante desse método. A história de lesão genital materna ativa próxima ao parto, associada à via de parto vaginal, à idade de início das lesões e aos sinais de disseminação (letargia, hepatomegalia, icterícia, convulsão), aponta fortemente para herpes neonatal disseminado, confirmado especificamente pelo PCR para HSV em sangue, líquor e lesão de pele. Como a forma disseminada tem mortalidade muito alta sem tratamento rápido, o aciclovir endovenoso deve ser iniciado empiricamente assim que a suspeita clínica é forte, sem esperar a confirmação completa por métodos mais lentos como a cultura viral."
+  "explicacao": "A citologia de Tzanck é um método direto rápido e barato que mostra células gigantes multinucleadas características de infecção por vírus da família herpes (HSV ou varicela-zóster), mas não diferencia qual desses vírus está envolvido, uma limitação importante desse método. A história de lesão genital materna ativa próxima ao parto, associada à via de parto vaginal, à idade de início das lesões e aos sinais de disseminação (letargia, hepatomegalia, icterícia, convulsão), aponta fortemente para herpes neonatal disseminado, confirmado especificamente pelo PCR para HSV em sangue, líquor e lesão de pele. Como a forma disseminada tem mortalidade muito alta sem tratamento rápido, o aciclovir endovenoso deve ser iniciado empiricamente assim que a suspeita clínica é forte, sem esperar a confirmação completa por métodos mais lentos como a cultura viral. A forma disseminada exige via venosa e 21 dias, confirmando a negativação no líquor; ganciclovir é para citomegalovírus."
 }

@@ -50,7 +50,7 @@
     "dicas": [
       "Releia com atenção o trajeto exato que a dor faz, da lombar até o pé.",
       "Pensa em qual estrutura de partes moles, entre as vértebras, pode comprimir uma raiz nervosa específica quando se desloca do lugar.",
-      "Esse trajeto de dor combina com qual raiz lombar sendo comprimida, e qual exame enxerga disco e raiz nervosa, e não só o osso?"
+      "Desenhe o trajeto da dor. Que estrutura o explica, e que exame a enxerga?"
     ]
   },
   "anamnese": [
@@ -183,21 +183,21 @@
   ],
   "condutas": [
     {
-      "texto": "Analgesia e fisioterapia; operar só se falhar",
+      "texto": "Analgesia, manter-se ativo, fisioterapia e reavaliação, com cirurgia se o déficit progredir ou a dor não ceder em semanas",
       "correta": true
     },
     {
-      "texto": "Discectomia cirúrgica de urgência, antes de qualquer tentativa de tratamento conservador",
+      "texto": "Analgesia, repouso no leito por três semanas, colete lombar e reavaliação, com cirurgia se a dor não ceder",
       "correta": false
     },
     {
-      "texto": "Repouso absoluto prolongado no leito por várias semanas",
+      "texto": "Discectomia programada para as próximas semanas, pois a fraqueza já presente torna o tratamento clínico ineficaz",
       "correta": false
     },
     {
-      "texto": "Encaminhar direto para infiltração epidural de urgência, sem tentativa de tratamento conservador padrão",
+      "texto": "Infiltração epidural como primeiro passo, seguida de fisioterapia e cirurgia se forem necessárias três aplicações desde já",
       "correta": false
     }
   ],
-  "explicacao": "A dor com trajeto de choque da lombar até o pé, piorando com manobras que aumentam a pressão intratecal (tosse, esforço evacuatório), associada a Lasègue positivo, fraqueza de dorsiflexão e hipoestesia no dorso do pé, aponta pra compressão da raiz L5 por uma hérnia discal L4-L5. A radiografia simples mostra bem o osso, mas não visualiza disco intervertebral nem raiz nervosa comprimida; a ressonância magnética, ao explorar o sinal do próton de hidrogênio em diferentes tecidos moles, é o exame que realmente confirma o diagnóstico e localiza o nível exato da compressão."
+  "explicacao": "A dor com trajeto de choque da lombar até o pé, piorando com manobras que aumentam a pressão intratecal (tosse, esforço evacuatório), associada a Lasègue positivo, fraqueza de dorsiflexão e hipoestesia no dorso do pé, aponta pra compressão da raiz L5 por uma hérnia discal L4-L5. A radiografia simples mostra bem o osso, mas não visualiza disco intervertebral nem raiz nervosa comprimida; a ressonância magnética, ao explorar o sinal do próton de hidrogênio em diferentes tecidos moles, é o exame que realmente confirma o diagnóstico e localiza o nível exato da compressão. A maioria das radiculopatias melhora sem cirurgia; repouso prolongado atrasa a recuperação e déficit leve e estável não obriga operar de saída."
 }

@@ -177,21 +177,21 @@
   ],
   "condutas": [
     {
-      "texto": "Antifúngico tópico; a cor demora a voltar",
+      "texto": "Antifúngico tópico, explicando que a cor volta aos poucos e que pode haver recidiva",
       "correta": true
     },
     {
-      "texto": "Corticoide tópico de média potência por quatro semanas, com reavaliação das manchas depois",
+      "texto": "Griseofulvina oral por seis semanas, explicando que a cor volta aos poucos",
       "correta": false
     },
     {
-      "texto": "Iniciar poliquimioterapia para hanseníase",
+      "texto": "Antifúngico tópico associado a corticoide potente, repetido até a cor voltar ao normal",
       "correta": false
     },
     {
-      "texto": "Orientar apenas fotoproteção, sem tratar a causa fúngica",
+      "texto": "Terbinafina oral por três meses e nova raspagem até as manchas desaparecerem",
       "correta": false
     }
   ],
-  "explicacao": "Malassezia furfur/globosa é um fungo lipofílico que já habita normalmente a pele humana, tornando-se oportunista em condições de calor, umidade e oleosidade excessiva (como sudorese intensa pela prática esportiva). Ele interfere na produção local de melanina, causando máculas hipocrômicas que não bronzeiam ao sol, ao contrário da pele ao redor, o que as torna mais visíveis após exposição solar. A descamação furfurácea à raspagem, a fluorescência amarelo-dourada sob luz de Wood e o padrão característico de hifas e esporos no exame micológico direto confirmam o diagnóstico. A sensibilidade preservada na lesão e a ausência de espessamento de nervos periféricos são essenciais para descartar hanseníase indeterminada, um diagnóstico diferencial importante de mancha hipocrômica que exige conduta completamente diferente (poliquimioterapia, não antifúngico) e cujo atraso no reconhecimento tem consequências neurológicas sérias."
+  "explicacao": "Malassezia furfur/globosa é um fungo lipofílico que já habita normalmente a pele humana, tornando-se oportunista em condições de calor, umidade e oleosidade excessiva (como sudorese intensa pela prática esportiva). Ele interfere na produção local de melanina, causando máculas hipocrômicas que não bronzeiam ao sol, ao contrário da pele ao redor, o que as torna mais visíveis após exposição solar. A descamação furfurácea à raspagem, a fluorescência amarelo-dourada sob luz de Wood e o padrão característico de hifas e esporos no exame micológico direto confirmam o diagnóstico. A sensibilidade preservada na lesão e a ausência de espessamento de nervos periféricos são essenciais para descartar hanseníase indeterminada, um diagnóstico diferencial importante de mancha hipocrômica que exige conduta completamente diferente (poliquimioterapia, não antifúngico) e cujo atraso no reconhecimento tem consequências neurológicas sérias. Griseofulvina e terbinafina oral não funcionam contra Malassezia, e mancha clara depois do tratamento não significa falha."
 }

@@ -187,23 +187,23 @@
   ],
   "condutas": [
     {
-      "texto": "Drenagem torácica em selo d'água (ou aspiração simples) à direita, oxigênio e radiografia de controle",
+      "texto": "Drenagem torácica em selo d'água ou aspiração no hemitórax direito, oxigênio suplementar e radiografia de controle",
       "correta": true
     },
     {
-      "texto": "Angiotomografia de artérias pulmonares e anticoagulação plena com heparina",
+      "texto": "Oxigênio suplementar, analgesia e alta com radiografia de controle em uma semana, pela reabsorção espontânea do ar",
       "correta": false
     },
     {
-      "texto": "Alta com analgésico oral, repouso domiciliar e nova radiografia de tórax de controle em sete dias",
+      "texto": "Pleurodese química à direita na primeira abordagem, seguida de oxigênio suplementar e radiografia de controle",
       "correta": false
     },
     {
-      "texto": "Descompressão com agulha de grosso calibre e alta se houver melhora",
+      "texto": "Descompressão com agulha no segundo espaço intercostal direito, oxigênio suplementar e radiografia de controle",
       "correta": false
     }
   ],
-  "explicacao": "O pneumotórax espontâneo primário ocorre tipicamente em adultos jovens, altos e magros, devido à rotura de pequenas bolhas subpleurais (blebs). A tríade clássica do exame físico (hipertimpanismo, murmúrio vesicular abolido e FTV abolido) sugere fortemente a presença de ar na cavidade pleural. Como enfatizado nos conceitos de Radiologia, o médico deve priorizar o método diagnóstico mais simples, seguro e de menor custo que seja resolutivo: a Radiografia Simples de Tórax (RX de tórax PA e perfil) confirma a lâmina de ar pleural e o colapso pulmonar com alta acurácia, evitando exames de maior custo e alta dose de radiação ionizante como a Tomografia Computadorizada no primeiro atendimento.",
+  "explicacao": "O pneumotórax espontâneo primário ocorre tipicamente em adultos jovens, altos e magros, devido à rotura de pequenas bolhas subpleurais (blebs). A tríade clássica do exame físico (hipertimpanismo, murmúrio vesicular abolido e FTV abolido) sugere fortemente a presença de ar na cavidade pleural. Como enfatizado nos conceitos de Radiologia, o médico deve priorizar o método diagnóstico mais simples, seguro e de menor custo que seja resolutivo: a Radiografia Simples de Tórax (RX de tórax PA e perfil) confirma a lâmina de ar pleural e o colapso pulmonar com alta acurácia, evitando exames de maior custo e alta dose de radiação ionizante como a Tomografia Computadorizada no primeiro atendimento. A observação cabe em pneumotórax pequeno e paciente pouco sintomático; a pleurodese costuma ficar para recidiva; e a punção de alívio é para o hipertensivo.",
   "correlacao": [
     {
       "src": "assets/edisc-tc-pneumotorax.jpg",

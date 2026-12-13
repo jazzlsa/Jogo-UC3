@@ -48,8 +48,8 @@
     "piBaixo": "Cuidado com seus pontos de investigação! Se continuar pedindo exames às cegas, seu orçamento zera antes de você achar a pedra no caminho.",
     "fechamento": "Muito bem! Você percebeu que a ultrassonografia tem limitação por gás intestinal no ureter médio e que a TC sem contraste é o método de escolha aqui. É exatamente isso que a Profa. Claudia Leite mostra.",
     "dicas": [
-      "A dor em cólica que vai e volta, irradiando pra virilha, tem uma origem bem característica no trato urinário.",
-      "Pensa em qual exame de imagem identifica cálculo mesmo sem precisar de contraste endovenoso.",
+      "Caracterize a dor: como começou, como se comporta e para onde caminha.",
+      "Entre os exames de imagem, qual responde à sua pergunta com o menor risco?",
       "Hematúria microscópica reforça de onde vem o problema."
     ]
   },
@@ -173,21 +173,21 @@
   ],
   "condutas": [
     {
-      "texto": "Analgesia (AINE e, se preciso, opioide), hidratação, tansulosina para expulsão do cálculo e seguimento ambulatorial com imagem de controle em poucas semanas",
+      "texto": "Analgesia com anti-inflamatório, tansulosina, hidratação habitual e controle por imagem em poucas semanas, com retorno se houver febre ou dor refratária",
       "correta": true
     },
     {
-      "texto": "Internação para ureterolitotripsia de urgência com passagem de cateter duplo J, antes de qualquer tentativa de eliminação espontânea com tratamento clínico",
+      "texto": "Analgesia com anti-inflamatório, hidratação venosa forçada associada a furosemida e controle por imagem em poucas semanas, com retorno se houver febre",
       "correta": false
     },
     {
-      "texto": "Internação hospitalar, antibioticoterapia venosa de largo espectro e hidratação vigorosa com diurético até a eliminação espontânea do cálculo",
+      "texto": "Passagem de cateter duplo J na urgência, tansulosina e ureterolitotripsia programada para as próximas semanas, com antibiótico durante esse período",
       "correta": false
     },
     {
-      "texto": "Alta com hidratação oral abundante e retorno somente se houver febre, sem analgesia programada nem exame de controle",
+      "texto": "Litotripsia extracorpórea na urgência, analgesia com anti-inflamatório e antibiótico por sete dias, com controle por imagem em poucas semanas",
       "correta": false
     }
   ],
-  "explicacao": "A apresentação clínica de dor lombar súbita, cólica com irradiação inguinal e Giordano positivo aponta para cólica nefrética por obstrução ureteral. O exame de urina I confirma hematúria microscópica, típica do trauma urotelial pela passagem do cálculo. Sob a ótica das ferramentas radiológicas: embora a ultrassonografia seja acessível e sem radiação ionizante, ela possui limitação técnica importante por interposição de gás intestinal no terço médio do ureter. Por isso, a Tomografia Computadorizada de abdome e pelve SEM contraste é o método padrão-ouro de alta acurácia para caracterizar o tamanho, localização e densidade do cálculo, além de demonstrar sinais indiretos de obstrução (hidronefrose e densificação da gordura peri-ureteral). O manejo com AINE e alfa-bloqueador é adequado para cálculo < 10 mm sem sinais de infecção ou alteração da função renal."
+  "explicacao": "A apresentação clínica de dor lombar súbita, cólica com irradiação inguinal e Giordano positivo aponta para cólica nefrética por obstrução ureteral. O exame de urina I confirma hematúria microscópica, típica do trauma urotelial pela passagem do cálculo. Sob a ótica das ferramentas radiológicas: embora a ultrassonografia seja acessível e sem radiação ionizante, ela possui limitação técnica importante por interposição de gás intestinal no terço médio do ureter. Por isso, a Tomografia Computadorizada de abdome e pelve SEM contraste é o método padrão-ouro de alta acurácia para caracterizar o tamanho, localização e densidade do cálculo, além de demonstrar sinais indiretos de obstrução (hidronefrose e densificação da gordura peri-ureteral). O manejo com AINE e alfa-bloqueador é adequado para cálculo < 10 mm sem sinais de infecção ou alteração da função renal. Forçar diurese não acelera a saída do cálculo e aumenta a dor; drenagem de urgência é para infecção, obstrução com perda de função ou dor refratária."
 }

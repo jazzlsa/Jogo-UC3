@@ -45,7 +45,7 @@
   ],
   "burns": {
     "abertura": "Antes de escolher o remédio, pense em como enxergar o germe. O que a lâmina consegue dizer em poucos minutos?",
-    "piBaixo": "Seus pontos estão acabando. Uma boa lâmina e um meio de cultura bem escolhido valem mais que muitos exames.",
+    "piBaixo": "Seus pontos estão acabando. Escolha o que identifica o agente.",
     "fechamento": "Forma e cor na lâmina já estreitam muito as possibilidades. É o começo de toda identificação.",
     "dicas": [
       "Pense em quando isso começou e no que aconteceu antes.",
@@ -179,21 +179,21 @@
   ],
   "condutas": [
     {
-      "texto": "Ceftriaxona intramuscular, tratar parcerias e orientar camisinha",
+      "texto": "Ceftriaxona intramuscular, cobrir clamídia se não afastada, tratar parcerias e testar outras ISTs",
       "correta": true
     },
     {
-      "texto": "Nitrofurantoína por cinco dias, sem necessidade de avisar ou tratar as parcerias sexuais",
+      "texto": "Ciprofloxacino oral, cobrir clamídia se não afastada, tratar parcerias e testar outras ISTs",
       "correta": false
     },
     {
-      "texto": "Aciclovir oral por dez dias e reavaliação apenas se surgirem feridas na genitália",
+      "texto": "Penicilina benzatina, cobrir clamídia se não afastada, tratar parcerias e testar outras ISTs",
       "correta": false
     },
     {
-      "texto": "Aguardar todos os resultados antes de tratar, orientando apenas higiene local e mais líquidos",
+      "texto": "Ceftriaxona intramuscular, tratar as parcerias só se tiverem sintomas e testar outras ISTs",
       "correta": false
     }
   ],
-  "explicacao": "Secreção uretral purulenta poucos dias depois de relação sem camisinha, com diplococos Gram-negativos dentro de neutrófilos, é o quadro típico da uretrite por Neisseria gonorrhoeae. A cultura em Thayer-Martin, meio seletivo com antibióticos que seguram a microbiota, e a oxidase positiva confirmam. O tratamento é com ceftriaxona, incluindo as parcerias, e é preciso pesquisar outras infecções sexualmente transmissíveis."
+  "explicacao": "Secreção uretral purulenta poucos dias depois de relação sem camisinha, com diplococos Gram-negativos dentro de neutrófilos, é o quadro típico da uretrite por Neisseria gonorrhoeae. A cultura em Thayer-Martin, meio seletivo com antibióticos que seguram a microbiota, e a oxidase positiva confirmam. O tratamento é com ceftriaxona, incluindo as parcerias, e é preciso pesquisar outras infecções sexualmente transmissíveis. O gonococo tem resistência alta a quinolona, a penicilina benzatina é para sífilis e a parceria assintomática também transmite."
 }

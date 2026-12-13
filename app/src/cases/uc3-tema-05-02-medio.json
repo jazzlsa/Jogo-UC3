@@ -189,21 +189,21 @@
   ],
   "condutas": [
     {
-      "texto": "Craniotomia de urgência para drenar o hematoma",
+      "texto": "Proteção de via aérea, medidas para a pressão intracraniana e craniotomia de urgência para drenar o hematoma",
       "correta": true
     },
     {
-      "texto": "Observação clínica em leito comum, com escala de Glasgow a cada seis horas e nova tomografia no dia seguinte",
+      "texto": "Proteção de via aérea, medidas para a pressão intracraniana e drenagem por trepanação única sob anestesia local",
       "correta": false
     },
     {
-      "texto": "Manitol endovenoso em bolus repetidos e reavaliação neurológica em 12 horas antes de decidir sobre cirurgia",
+      "texto": "Proteção de via aérea, medidas para a pressão intracraniana e cateter de monitorização em UTI, operando se ela persistir alta",
       "correta": false
     },
     {
-      "texto": "Apenas hiperventilação controlada e cabeceira elevada, sem indicação cirúrgica",
+      "texto": "Proteção de via aérea, corticoide em dose alta para o edema e nova tomografia em seis horas para definir a cirurgia",
       "correta": false
     }
   ],
-  "explicacao": "O hematoma epidural clássico decorre da laceração da artéria meníngea média por uma fratura temporal, formando uma coleção de sangue arterial entre a dura-máter e o crânio, por isso tem formato biconvexo na tomografia (limitado pelas suturas, onde a dura está firmemente aderida) e progride rápido, já que é sangramento arterial sob pressão. O padrão clássico é o 'intervalo lúcido': o paciente perde a consciência no impacto, recupera-se e parece bem por minutos a horas, e então deteriora rapidamente conforme o hematoma cresce e comprime o parênquima. A anisocoria (pupila dilatada do lado do hematoma, por compressão do III nervo craniano na herniação uncal) e a hemiparesia contralateral são sinais de herniação iminente, junto com a tríade de Cushing (hipertensão, bradicardia, respiração irregular), que reflete a resposta do organismo ao aumento da pressão intracraniana. Esse é um quadro de neurocirurgia de urgência: a drenagem precisa ser rápida, porque o desfecho neurológico depende diretamente do tempo até a descompressão."
+  "explicacao": "O hematoma epidural clássico decorre da laceração da artéria meníngea média por uma fratura temporal, formando uma coleção de sangue arterial entre a dura-máter e o crânio, por isso tem formato biconvexo na tomografia (limitado pelas suturas, onde a dura está firmemente aderida) e progride rápido, já que é sangramento arterial sob pressão. O padrão clássico é o 'intervalo lúcido': o paciente perde a consciência no impacto, recupera-se e parece bem por minutos a horas, e então deteriora rapidamente conforme o hematoma cresce e comprime o parênquima. A anisocoria (pupila dilatada do lado do hematoma, por compressão do III nervo craniano na herniação uncal) e a hemiparesia contralateral são sinais de herniação iminente, junto com a tríade de Cushing (hipertensão, bradicardia, respiração irregular), que reflete a resposta do organismo ao aumento da pressão intracraniana. Esse é um quadro de neurocirurgia de urgência: a drenagem precisa ser rápida, porque o desfecho neurológico depende diretamente do tempo até a descompressão. Hematoma epidural com sinais de herniação pede evacuação aberta imediata: a trepanação simples serve ao subdural crônico, monitorizar adia o tratamento e o corticoide não tem benefício no trauma."
 }

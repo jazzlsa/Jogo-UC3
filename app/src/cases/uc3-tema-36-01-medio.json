@@ -49,7 +49,7 @@
     "fechamento": "Gram, catalase, coagulase e um disco no lugar certo. Com poucos passos você chega ao nome e ao remédio.",
     "dicas": [
       "Veja se há sinais de que a infecção subiu para o rim.",
-      "A lâmina e a catalase dizem o grupo.",
+      "O laboratório separa esse agente dos parecidos. Use o que ele informa.",
       "Entre os coagulase-negativos, um disco separa a espécie."
     ]
   },
@@ -179,21 +179,21 @@
   ],
   "condutas": [
     {
-      "texto": "Nitrofurantoína por cinco a sete dias e retorno se não melhorar",
+      "texto": "Nitrofurantoína por cinco dias, hidratação e retorno se não melhorar em 72 horas",
       "correta": true
     },
     {
-      "texto": "Internação para vancomicina venosa por catorze dias, pelo risco de o germe se espalhar pelo sangue",
+      "texto": "Ceftriaxona em dose única, hidratação e retorno se não melhorar em 72 horas",
       "correta": false
     },
     {
-      "texto": "Fluconazol em dose única e creme vaginal, sem necessidade de qualquer antibiótico",
+      "texto": "Ácido nalidíxico por sete dias, hidratação e retorno se não melhorar em 72 horas",
       "correta": false
     },
     {
-      "texto": "Apenas aumentar a ingestão de líquidos e repetir a cultura de urina daqui a um mês",
+      "texto": "Amoxicilina em dose única, hidratação e nova urocultura antes de qualquer outra dose",
       "correta": false
     }
   ],
-  "explicacao": "Sintomas de cistite em mulher jovem, sem febre, com cocos Gram-positivos em cachos, catalase positiva, coagulase negativa e resistência à novobiocina identificam o Staphylococcus saprophyticus. O nitrito costuma ser negativo porque ele não reduz nitrato. O antibiograma mostra sensibilidade a drogas orais, que se concentram na urina."
+  "explicacao": "Sintomas de cistite em mulher jovem, sem febre, com cocos Gram-positivos em cachos, catalase positiva, coagulase negativa e resistência à novobiocina identificam o Staphylococcus saprophyticus. O nitrito costuma ser negativo porque ele não reduz nitrato. O antibiograma mostra sensibilidade a drogas orais, que se concentram na urina. Staphylococcus saprophyticus responde mal à ceftriaxona em dose única e é naturalmente resistente ao ácido nalidíxico."
 }

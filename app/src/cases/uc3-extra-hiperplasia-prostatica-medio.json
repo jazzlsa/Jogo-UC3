@@ -187,23 +187,23 @@
   ],
   "condutas": [
     {
-      "texto": "Alfabloqueador como tansulosina, com finasterida pelo volume prostático e retorno para reavaliação dos sintomas",
+      "texto": "Alfabloqueador associado a inibidor da 5-alfarredutase, reavaliando sintomas e resíduo",
       "correta": true
     },
     {
-      "texto": "Prostatectomia radical com linfadenectomia, pois qualquer aumento prostático nessa idade deve ser tratado como câncer",
+      "texto": "Anticolinérgico isolado para reduzir a frequência urinária, reavaliando sintomas e resíduo",
       "correta": false
     },
     {
-      "texto": "Antibiótico por 28 dias, pois o quadro é de prostatite crônica e deve ser tratado empiricamente",
+      "texto": "Inibidor da 5-alfarredutase isolado, esperando alívio dos sintomas na primeira semana",
       "correta": false
     },
     {
-      "texto": "Apenas observar e orientar a reduzir líquidos, mesmo com resíduo pós-miccional elevado e sintomas incômodos",
+      "texto": "Ressecção transuretral como primeira medida, antes de qualquer tratamento com remédios",
       "correta": false
     }
   ],
-  "explicacao": "Jato fraco, noctúria e sensação de esvaziamento incompleto com próstata aumentada, lisa e fibroelástica ao toque indicam obstrução infravesical por hiperplasia prostática benigna, um crescimento dependente de di-hidrotestosterona que mantém o controle do crescimento. O PSA de 2,8 e a ausência de nódulos tornam o câncer pouco provável, a urina normal afasta infecção e a ultrassonografia mostra próstata de 62 g com resíduo de 180 mL, sem repercussão renal. O tratamento é clínico, com alfabloqueador para relaxar a musculatura e finasterida para reduzir o volume. Cirurgia radical é desproporcional, antibiótico sem infecção não ajuda e apenas observar deixa a obstrução crescer.",
+  "explicacao": "Jato fraco, noctúria e sensação de esvaziamento incompleto com próstata aumentada, lisa e fibroelástica ao toque indicam obstrução infravesical por hiperplasia prostática benigna, um crescimento dependente de di-hidrotestosterona que mantém o controle do crescimento. O PSA de 2,8 e a ausência de nódulos tornam o câncer pouco provável, a urina normal afasta infecção e a ultrassonografia mostra próstata de 62 g com resíduo de 180 mL, sem repercussão renal. O tratamento é clínico, com alfabloqueador para relaxar a musculatura e finasterida para reduzir o volume. Cirurgia radical é desproporcional, antibiótico sem infecção não ajuda e apenas observar deixa a obstrução crescer. Anticolinérgico com resíduo alto arrisca retenção, o inibidor da 5-alfarredutase demora meses e a cirurgia fica para falha ou complicação.",
   "correlacao": [
     {
       "src": "assets/livre-prostata-hiperplasia.jpg",

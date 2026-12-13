@@ -49,7 +49,7 @@
     "fechamento": "Excelente condução. A tomografia sem contraste é de fato o padrão-ouro aqui. Vamos revisar a física por trás disso. É exatamente isso que o Prof. Mauricio Moreira da Silva Filho mostra.",
     "dicas": [
       "Releia a queixa do paciente e repare no comportamento dele na maca, que é muito típico de um tipo específico de dor.",
-      "Pense nas densidades dos tecidos na escala Hounsfield: qual exame de imagem consegue ver um elemento muito denso sem precisar de contraste?",
+      "Que exame enxerga o que você procura sem criar uma segunda dúvida?",
       "Qual a causa mais comum de obstrução urinária aguda unilateral que cursa com dor lombar intensa irradiada para a virilha e hematúria?"
     ]
   },
@@ -177,21 +177,21 @@
   ],
   "condutas": [
     {
-      "texto": "Internação imediata para tratamento cirúrgico por via endoscópica",
+      "texto": "Analgesia com anti-inflamatório, hidratação venosa vigorosa, tansulosina e controle do cálculo em algumas semanas",
       "correta": false
     },
     {
-      "texto": "Sintomáticos, hidratação parcimoniosa e terapia médica expulsiva com tamsulosina",
+      "texto": "Analgesia com anti-inflamatório, hidratação habitual, tansulosina e controle do cálculo em algumas semanas",
       "correta": true
     },
     {
-      "texto": "Antibioticoterapia empírica por via oral por dez dias e repouso absoluto",
+      "texto": "Analgesia com anti-inflamatório, passagem de cateter duplo J e ureteroscopia programada em algumas semanas",
       "correta": false
     },
     {
-      "texto": "Litotripsia extracorpórea de urgência ainda hoje, sem tentativa de terapia médica expulsiva prévia",
+      "texto": "Analgesia com anti-inflamatório, litotripsia extracorpórea na mesma semana e controle do cálculo após o procedimento",
       "correta": false
     }
   ],
-  "explicacao": "A apresentação clínica de dor lombar súbita unilateral, irradiada para a região inguinal e acompanhada de hematúria, é típica de cólica nefrética por urolitíase. A tomografia computadorizada de abdome e pelve sem contraste é o exame padrão-ouro. Devido à alta densidade do cálcio (geralmente acima de 300 Unidades Hounsfield na escala HU), o cálculo aparece naturalmente hiperdenso (branco) na imagem. O uso de contraste intravenoso é contraindicado nessa fase porque o contraste excretado pelos rins também é hiperdenso, mascarando o cálculo dentro do ureter. Como o cálculo tem 5 mm e não há sinais de infecção ou perda de função renal, o manejo conservador com controle da dor e terapia médica expulsiva é a conduta inicial correta."
+  "explicacao": "A apresentação clínica de dor lombar súbita unilateral, irradiada para a região inguinal e acompanhada de hematúria, é típica de cólica nefrética por urolitíase. A tomografia computadorizada de abdome e pelve sem contraste é o exame padrão-ouro. Devido à alta densidade do cálcio (geralmente acima de 300 Unidades Hounsfield na escala HU), o cálculo aparece naturalmente hiperdenso (branco) na imagem. O uso de contraste intravenoso é contraindicado nessa fase porque o contraste excretado pelos rins também é hiperdenso, mascarando o cálculo dentro do ureter. Como o cálculo tem 5 mm e não há sinais de infecção ou perda de função renal, o manejo conservador com controle da dor e terapia médica expulsiva é a conduta inicial correta. Cálculo pequeno, sem infecção nem perda de função, tem boa chance de sair sozinho; hiper-hidratar não ajuda e intervir de início expõe a risco desnecessário."
 }

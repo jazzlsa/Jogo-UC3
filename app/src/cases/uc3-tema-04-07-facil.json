@@ -50,7 +50,7 @@
     "dicas": [
       "Pense no osso que mais quebra ao cair sobre a mão.",
       "Duas incidências, sempre.",
-      "Fratura por queda da própria altura levanta outra pergunta."
+      "Uma queda simples causar esse estrago levanta outra pergunta."
     ]
   },
   "anamnese": [
@@ -173,21 +173,21 @@
   ],
   "condutas": [
     {
-      "texto": "Reduzir, imobilizar e investigar osteoporose",
+      "texto": "Redução e imobilização, radiografia de controle e investigação de osteoporose",
       "correta": true
     },
     {
-      "texto": "Enfaixar com atadura elástica e liberar sem controle radiológico",
+      "texto": "Imobilização na posição atual, sem redução, e investigação de osteoporose",
       "correta": false
     },
     {
-      "texto": "Puncionar a articulação e iniciar antibiótico por via venosa",
+      "texto": "Redução e imobilização por doze semanas sem controle, depois fisioterapia",
       "correta": false
     },
     {
-      "texto": "Imobilizar o cotovelo e receitar apenas pomada anti-inflamatória",
+      "texto": "Fixação com placa em todos os casos e dispensa de investigar a osteoporose",
       "correta": false
     }
   ],
-  "explicacao": "Queda sobre a mão espalmada em mulher após a menopausa, com deformidade e fratura do rádio na radiografia, é fratura do rádio distal. Reduz-se, imobiliza-se e investiga-se osteoporose."
+  "explicacao": "Queda sobre a mão espalmada em mulher após a menopausa, com deformidade e fratura do rádio na radiografia, é fratura do rádio distal. Reduz-se, imobiliza-se e investiga-se osteoporose. Há deformidade a corrigir, o desvio pode voltar e precisa de controle, imobilizar demais enrijece e fratura por queda simples pede investigar o osso."
 }

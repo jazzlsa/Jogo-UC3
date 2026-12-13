@@ -183,21 +183,21 @@
   ],
   "condutas": [
     {
-      "texto": "Hidratar com soro fisiológico, insulina regular venosa contínua depois de checar o potássio e repor potássio, com glicemia horária",
+      "texto": "Soro fisiológico, depois insulina venosa contínua se potássio adequado, repondo potássio e glicose",
       "correta": true
     },
     {
-      "texto": "Infundir bicarbonato de sódio em bolus para corrigir o pH imediatamente e só depois aplicar insulina subcutânea em esquema habitual",
+      "texto": "Soro fisiológico, insulina venosa em bolus alto antes de saber o potássio e depois infusão contínua",
       "correta": false
     },
     {
-      "texto": "Aplicar insulina NPH subcutânea, liberar dieta e hidratação oral e acompanhar em casa, com retorno em dois dias se houver piora",
+      "texto": "Soro fisiológico, insulina venosa contínua suspensa assim que a glicemia chegar a 250 mg/dL",
       "correta": false
     },
     {
-      "texto": "Dar insulina regular venosa em dose alta já na admissão, antes de hidratar e de dosar o potássio, para baixar a glicose depressa",
+      "texto": "Soro fisiológico, bicarbonato para o pH, insulina venosa contínua e reposição de potássio se houver sintomas",
       "correta": false
     }
   ],
-  "explicacao": "A glicemia de 486 mg/dL com pH de 7,12, bicarbonato de 7 e cetonemia elevada, num diabético tipo 1 que ficou três dias sem insulina e agora respira em Kussmaul, fecha o diagnóstico de cetoacidose diabética. A desidratação é o primeiro problema a tratar: a reposição com soro fisiológico restaura a perfusão e já reduz a glicemia. A insulina regular venosa em infusão contínua só começa depois de saber o potássio, porque ela leva o potássio para dentro das células e, se ele estiver baixo, pode causar arritmia grave. O potássio é reposto de acordo com a dosagem, e a glicemia é medida de hora em hora. Bicarbonato não é rotina, e só se justifica com pH menor que 6,9. Insulina subcutânea em casa não trata o quadro e deixa a paciente em risco."
+  "explicacao": "A glicemia de 486 mg/dL com pH de 7,12, bicarbonato de 7 e cetonemia elevada, num diabético tipo 1 que ficou três dias sem insulina e agora respira em Kussmaul, fecha o diagnóstico de cetoacidose diabética. A desidratação é o primeiro problema a tratar: a reposição com soro fisiológico restaura a perfusão e já reduz a glicemia. A insulina regular venosa em infusão contínua só começa depois de saber o potássio, porque ela leva o potássio para dentro das células e, se ele estiver baixo, pode causar arritmia grave. O potássio é reposto de acordo com a dosagem, e a glicemia é medida de hora em hora. Bicarbonato não é rotina, e só se justifica com pH menor que 6,9. Insulina subcutânea em casa não trata o quadro e deixa a paciente em risco. A insulina joga potássio para dentro da célula; ela continua até fechar a cetoacidose (acrescentando glicose ao soro), e bicarbonato não é rotina."
 }

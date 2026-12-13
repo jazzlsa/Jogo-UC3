@@ -49,7 +49,7 @@
     "fechamento": "Os neutrófilos dele iam até o invasor, engoliam certinho, e paravam bem na hora de dar o golpe final. É exatamente isso que o Prof. Barbuto mostra.",
     "dicas": [
       "Releia com atenção que tipo de infecção ele já teve, abscesso profundo e infecção fúngica grave não é o padrão mais comum numa criança sem nenhum problema de base.",
-      "Pensa em como o neutrófilo, depois de engolir a bactéria, precisa gerar uma espécie de \"explosão\" de substâncias tóxicas dentro de si mesmo pra matá-la, e o que aconteceria se ele fagocitasse normalmente, mas não conseguisse completar essa etapa.",
+      "A célula chega e engole. O que ainda poderia dar errado depois?",
       "Que via enzimática dentro do neutrófilo, quando ausente, impede a produção dessas espécies reativas de oxigênio, deixando sobreviverem dentro da própria célula de defesa justamente os micro-organismos que produzem uma enzima capaz de neutralizar o pouco peróxido que ainda seria gerado?"
     ]
   },
@@ -187,21 +187,21 @@
   ],
   "condutas": [
     {
-      "texto": "Profilaxia contínua, interferon-gama e avaliar transplante se grave",
+      "texto": "Sulfametoxazol-trimetoprim e itraconazol contínuos, interferon gama e avaliação de transplante de medula",
       "correta": true
     },
     {
-      "texto": "Drenagem cirúrgica de cada abscesso à medida que surgir, sem profilaxia antimicrobiana contínua",
+      "texto": "Sulfametoxazol-trimetoprim e itraconazol durante os abscessos, fator estimulador de colônias e seguimento",
       "correta": false
     },
     {
-      "texto": "Corticoide isolado para tratar os granulomas",
+      "texto": "Sulfametoxazol-trimetoprim contínuo, corticoide crônico em dose alta para os granulomas e seguimento",
       "correta": false
     },
     {
-      "texto": "Reposição isolada de imunoglobulina intravenosa",
+      "texto": "Sulfametoxazol-trimetoprim e itraconazol contínuos, imunoglobulina mensal e seguimento sem indicar transplante",
       "correta": false
     }
   ],
-  "explicacao": "Depois de fagocitar um micro-organismo, o neutrófilo normalmente ativa o complexo NADPH oxidase pra gerar espécies reativas de oxigênio (explosão respiratória) e destruir o que foi engolido. Na doença granulomatosa crônica, esse complexo é defeituoso: a fagocitose ocorre normalmente (por isso a contagem de neutrófilos é normal), mas a morte intracelular falha especificamente contra micro-organismos catalase-positivos (como Staphylococcus aureus e certos fungos, como Aspergillus), que sobrevivem dentro da própria célula de defesa e disseminam a infecção, formando abscessos profundos e granulomas crônicos, inclusive obstruindo estruturas como a saída gástrica (explicando os vômitos pós-prandiais). IgE normal afasta síndrome de hiper-IgE, e a contagem normal de neutrófilos afasta neutropenia congênita, deixando o defeito da explosão respiratória, confirmado pelo teste de DHR, como a explicação que une todas as infecções e a obstrução."
+  "explicacao": "Depois de fagocitar um micro-organismo, o neutrófilo normalmente ativa o complexo NADPH oxidase pra gerar espécies reativas de oxigênio (explosão respiratória) e destruir o que foi engolido. Na doença granulomatosa crônica, esse complexo é defeituoso: a fagocitose ocorre normalmente (por isso a contagem de neutrófilos é normal), mas a morte intracelular falha especificamente contra micro-organismos catalase-positivos (como Staphylococcus aureus e certos fungos, como Aspergillus), que sobrevivem dentro da própria célula de defesa e disseminam a infecção, formando abscessos profundos e granulomas crônicos, inclusive obstruindo estruturas como a saída gástrica (explicando os vômitos pós-prandiais). IgE normal afasta síndrome de hiper-IgE, e a contagem normal de neutrófilos afasta neutropenia congênita, deixando o defeito da explosão respiratória, confirmado pelo teste de DHR, como a explicação que une todas as infecções e a obstrução. A profilaxia precisa ser contínua, o corticoide prolongado agrava a suscetibilidade, imunoglobulina não corrige a falha dos fagócitos e o transplante é a opção curativa."
 }

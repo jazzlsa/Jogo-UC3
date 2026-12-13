@@ -187,21 +187,21 @@
   ],
   "condutas": [
     {
-      "texto": "Intensificar o anti-hipertensivo (IECA/BRA + diurético) e reforçar a adesão",
+      "texto": "Associar inibidor do sistema renina-angiotensina a diurético, reduzir sal, revisar adesão e solicitar ecocardiograma",
       "correta": true
     },
     {
-      "texto": "Iniciar broncodilatador de longa duração e corticoide inalatório, tratando a dispneia como DPOC",
+      "texto": "Associar betabloqueador a vasodilatador direto, reduzir sal, revisar adesão e solicitar ecocardiograma",
       "correta": false
     },
     {
-      "texto": "Transfusão sanguínea empírica",
+      "texto": "Associar bloqueador de canal de cálcio não di-hidropiridínico a alfabloqueador e solicitar ecocardiograma, revisando a adesão",
       "correta": false
     },
     {
-      "texto": "Apenas anti-inflamatório para controle sintomático, sem otimizar o tratamento anti-hipertensivo",
+      "texto": "Associar inibidor da ECA a bloqueador do receptor de angiotensina, reduzir sal e solicitar ecocardiograma",
       "correta": false
     }
   ],
-  "explicacao": "A hipertensão arterial crônica e mal controlada aumenta a pós-carga (resistência que o ventrículo esquerdo precisa vencer pra ejetar sangue). Como o miócito cardíaco adulto tem capacidade de divisão muito limitada, a resposta adaptativa não é proliferar, e sim hipertrofiar: cada célula aumenta de volume, engrossando a parede ventricular (hipertrofia concêntrica). Isso mantém a função sistólica por um tempo, mas o ventrículo hipertrofiado fica mais rígido e relaxa pior (disfunção diastólica), o que explica a dispneia aos esforços, a ortopneia (dois travesseiros) e os estertores em base por congestão pulmonar. B4 reflete justamente a contração atrial contra um ventrículo pouco complacente."
+  "explicacao": "A hipertensão arterial crônica e mal controlada aumenta a pós-carga (resistência que o ventrículo esquerdo precisa vencer pra ejetar sangue). Como o miócito cardíaco adulto tem capacidade de divisão muito limitada, a resposta adaptativa não é proliferar, e sim hipertrofiar: cada célula aumenta de volume, engrossando a parede ventricular (hipertrofia concêntrica). Isso mantém a função sistólica por um tempo, mas o ventrículo hipertrofiado fica mais rígido e relaxa pior (disfunção diastólica), o que explica a dispneia aos esforços, a ortopneia (dois travesseiros) e os estertores em base por congestão pulmonar. B4 reflete justamente a contração atrial contra um ventrículo pouco complacente. O bloqueio do sistema renina-angiotensina reduz a hipertrofia e o diurético alivia a congestão; dois bloqueadores do mesmo sistema juntos aumentam lesão renal e hipercalemia."
 }

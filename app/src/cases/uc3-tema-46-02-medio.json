@@ -173,21 +173,21 @@
   ],
   "condutas": [
     {
-      "texto": "Analgesia, hidratação, calor e acompanhamento",
+      "texto": "Analgesia rápida com opioide se preciso, hidratação sem excesso, buscar gatilho e vigiar o tórax",
       "correta": true
     },
     {
-      "texto": "Compressa de gelo, restrição de líquidos e alta sem analgésico",
+      "texto": "Analgesia só com paracetamol, hidratação vigorosa em dobro, buscar gatilho e vigiar o tórax",
       "correta": false
     },
     {
-      "texto": "Puncionar a medula e iniciar quimioterapia no mesmo dia",
+      "texto": "Transfusão em toda crise, analgesia, hidratação sem excesso e buscar gatilho",
       "correta": false
     },
     {
-      "texto": "Penicilina benzatina a cada três semanas como único tratamento",
+      "texto": "Analgesia com opioide, oxigênio em alto fluxo de rotina, restrição de líquidos e alta",
       "correta": false
     }
   ],
-  "explicacao": "Crises de dor desde pequena, anemia com reticulócitos altos, icterícia e hemoglobina S predominante definem anemia falciforme em crise. Trata-se com analgesia, hidratação e acompanhamento."
+  "explicacao": "Crises de dor desde pequena, anemia com reticulócitos altos, icterícia e hemoglobina S predominante definem anemia falciforme em crise. Trata-se com analgesia, hidratação e acompanhamento. A dor é intensa e não se subtrata; excesso de volume favorece síndrome torácica, transfusão tem indicações específicas e oxigênio é para hipoxemia."
 }

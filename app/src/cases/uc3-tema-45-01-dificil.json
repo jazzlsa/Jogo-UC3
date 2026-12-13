@@ -175,21 +175,21 @@
   ],
   "condutas": [
     {
-      "texto": "Suspender o anti-TNF e tratar a tuberculose",
+      "texto": "Suspender o anti-TNF, iniciar o esquema antituberculose e reavaliar a imunossupressão depois",
       "correta": true
     },
     {
-      "texto": "Manter a terapia anti-TNF sem tratar a tuberculose",
+      "texto": "Manter o anti-TNF e iniciar o esquema antituberculose, para não perder o controle do Crohn",
       "correta": false
     },
     {
-      "texto": "Aumentar a dose do biológico, presumindo atividade da própria doença de Crohn",
+      "texto": "Suspender o anti-TNF e iniciar isoniazida em monoterapia por nove meses",
       "correta": false
     },
     {
-      "texto": "Apenas observação clínica, sem iniciar tratamento específico",
+      "texto": "Suspender o anti-TNF e iniciar anfotericina até o resultado das culturas",
       "correta": false
     }
   ],
-  "explicacao": "O TNF é essencial para manter a integridade estrutural e funcional do granuloma, a comunidade organizada de macrófagos e linfócitos T que contém uma infecção tuberculosa antiga em estado latente. Bloquear especificamente essa via com um medicamento anti-TNF (como o infliximabe) compromete essa contenção, permitindo a reativação da micobactéria mesmo anos depois da infecção original, exatamente o que ocorreu numa paciente sem rastreio adequado de tuberculose latente antes de iniciar a terapia biológica, uma falha reconhecida de manejo que as diretrizes recomendam evitar. O infiltrado cavitário em ápice pulmonar, o IGRA reagente e o TRM-TB positivo confirmam o diagnóstico, enquanto o antígeno urinário negativo para Histoplasma torna essa outra infecção oportunista clássica associada a anti-TNF menos provável. A conduta exige tratar a tuberculose antes de considerar retomar a imunossupressão biológica."
+  "explicacao": "O TNF é essencial para manter a integridade estrutural e funcional do granuloma, a comunidade organizada de macrófagos e linfócitos T que contém uma infecção tuberculosa antiga em estado latente. Bloquear especificamente essa via com um medicamento anti-TNF (como o infliximabe) compromete essa contenção, permitindo a reativação da micobactéria mesmo anos depois da infecção original, exatamente o que ocorreu numa paciente sem rastreio adequado de tuberculose latente antes de iniciar a terapia biológica, uma falha reconhecida de manejo que as diretrizes recomendam evitar. O infiltrado cavitário em ápice pulmonar, o IGRA reagente e o TRM-TB positivo confirmam o diagnóstico, enquanto o antígeno urinário negativo para Histoplasma torna essa outra infecção oportunista clássica associada a anti-TNF menos provável. A conduta exige tratar a tuberculose antes de considerar retomar a imunossupressão biológica. É doença ativa, que exige o esquema completo e não o de infecção latente, e o biológico deve ser interrompido."
 }

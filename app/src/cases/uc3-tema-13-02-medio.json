@@ -50,7 +50,7 @@
     "dicas": [
       "Releia com atenção como ela descreve a queda, o que aconteceu logo antes e se ela conseguia se levantar sozinha ultimamente.",
       "Pensa em como a massa e a força muscular mudam ao longo dos anos, mesmo sem nenhuma doença específica, e como isso afeta o equilíbrio.",
-      "Que perda progressiva, relacionada só à idade, reduz a reserva muscular a ponto de um tropeço virar queda com fratura?"
+      "O tropeço explica tudo, ou o corpo já estava mais frágil antes dele?"
     ]
   },
   "anamnese": [
@@ -171,21 +171,21 @@
   ],
   "condutas": [
     {
-      "texto": "Fixação cirúrgica, analgesia, reabilitação e prevenção de novas quedas",
+      "texto": "Cirurgia em até 48 horas após estabilização clínica, analgesia, profilaxia de trombose e reabilitação precoce",
       "correta": true
     },
     {
-      "texto": "Tratar apenas com repouso prolongado no leito, sem avaliação cirúrgica",
+      "texto": "Cirurgia após duas semanas de tração, para reduzir o edema, com analgesia, profilaxia de trombose e reabilitação",
       "correta": false
     },
     {
-      "texto": "Focar exclusivamente em investigação cardiológica extensa antes de tratar a fratura",
+      "texto": "Cirurgia após ecocardiograma, Holter e densitometria, com analgesia e profilaxia de trombose",
       "correta": false
     },
     {
-      "texto": "Adiar a cirurgia até que a osteoporose esteja controlada com bisfosfonato, mantendo repouso no leito",
+      "texto": "Tratamento conservador com analgesia, profilaxia de trombose e carga liberada conforme a consolidação",
       "correta": false
     }
   ],
-  "explicacao": "A perda progressiva de massa e força muscular relacionada à idade (sarcopenia) reduz a capacidade do corpo de corrigir um desequilíbrio antes que ele vire uma queda, o que combinado à fragilidade óssea da osteoporose já conhecida explica por que um tropeço banal resultou em fratura de fêmur, e não apenas um susto. A ausência de sintomas prévios sugestivos de síncope ou de déficit neurológico focal torna causas cardiogênicas ou vasculares centrais da queda menos prováveis. O tratamento não pode se limitar a corrigir a fratura: sem abordar a sarcopenia e o risco ambiental de queda, o risco de um novo episódio permanece alto."
+  "explicacao": "A perda progressiva de massa e força muscular relacionada à idade (sarcopenia) reduz a capacidade do corpo de corrigir um desequilíbrio antes que ele vire uma queda, o que combinado à fragilidade óssea da osteoporose já conhecida explica por que um tropeço banal resultou em fratura de fêmur, e não apenas um susto. A ausência de sintomas prévios sugestivos de síncope ou de déficit neurológico focal torna causas cardiogênicas ou vasculares centrais da queda menos prováveis. O tratamento não pode se limitar a corrigir a fratura: sem abordar a sarcopenia e o risco ambiental de queda, o risco de um novo episódio permanece alto. Operar cedo reduz mortalidade e complicações do imobilismo; exames que não mudam a conduta imediata não devem adiar a cirurgia."
 }

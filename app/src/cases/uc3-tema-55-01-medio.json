@@ -179,21 +179,21 @@
   ],
   "condutas": [
     {
-      "texto": "Antifúngico oral por semanas e tratar o gato",
+      "texto": "Griseofulvina oral por seis a oito semanas, xampu antifúngico e examinar o gato",
       "correta": true
     },
     {
-      "texto": "Somente creme antifúngico por sete dias, mantendo a pomada de corticoide no mesmo local",
+      "texto": "Creme de terbinafina por seis a oito semanas, xampu antifúngico e examinar o gato",
       "correta": false
     },
     {
-      "texto": "Antibiótico oral por dez dias e raspar toda a cabeça para retirar as crostas",
+      "texto": "Fluconazol em dose única, xampu antifúngico e examinar o gato",
       "correta": false
     },
     {
-      "texto": "Corticoide injetado na placa a cada mês, até o cabelo voltar a crescer",
+      "texto": "Cefalexina oral por dez dias, xampu antifúngico e examinar o gato",
       "correta": false
     }
   ],
-  "explicacao": "Placa com fios quebrados e descamação em criança que convive com filhote de gato, com fluorescência na lâmpada de Wood e conídios por fora do fio (ectothrix), é tinha do couro cabeludo por Microsporum. A colônia branca de verso amarelo-ouro e os macroconídios em fuso definem M. canis. A infecção do fio exige antifúngico oral, como griseofulvina, e o animal precisa ser tratado para não haver reinfecção. O corticoide só piora."
+  "explicacao": "Placa com fios quebrados e descamação em criança que convive com filhote de gato, com fluorescência na lâmpada de Wood e conídios por fora do fio (ectothrix), é tinha do couro cabeludo por Microsporum. A colônia branca de verso amarelo-ouro e os macroconídios em fuso definem M. canis. A infecção do fio exige antifúngico oral, como griseofulvina, e o animal precisa ser tratado para não haver reinfecção. O corticoide só piora. O creme não alcança o fungo dentro do fio, dose única é insuficiente e antibiótico não age em dermatófito."
 }

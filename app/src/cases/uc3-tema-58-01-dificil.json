@@ -50,7 +50,7 @@
     "dicas": [
       "Releia com atenção se ele realmente tomou o remédio certinho, e se em algum momento chegou a melhorar antes de piorar de novo, ou se só piorou direto, sem nunca melhorar.",
       "Pensa em como a enzima que copia o material genético de certos vírus não tem um sistema de revisão de erros, o que faz esses vírus mutarem muito rápido durante a própria replicação, às vezes rápido o suficiente pra escapar de um remédio no meio do próprio tratamento.",
-      "Que mutação específica, numa proteína viral alvo de um antiviral usado pra gripe, surge dessa alta taxa de erro na cópia do genoma e torna o vírus resistente a esse remédio mesmo durante o tratamento?"
+      "O remédio foi tomado certo e a carga não caiu. O que sobra?"
     ]
   },
   "anamnese": [
@@ -187,21 +187,21 @@
   ],
   "condutas": [
     {
-      "texto": "Trocar por antiviral de outro mecanismo (baloxavir) e manter o suporte",
+      "texto": "Trocar para baloxavir, manter precauções e suporte e notificar o caso de resistência",
       "correta": true
     },
     {
-      "texto": "Dobrar a dose do oseltamivir e estender o tratamento por mais dez dias",
+      "texto": "Trocar para zanamivir intravenoso ou dobrar o oseltamivir, mantendo precauções e suporte",
       "correta": false
     },
     {
-      "texto": "Iniciar antibiótico empírico de amplo espectro sem indicação clara de infecção bacteriana",
+      "texto": "Trocar para amantadina ou rimantadina, manter precauções e suporte e notificar o caso",
       "correta": false
     },
     {
-      "texto": "Suspender qualquer tratamento antiviral, aguardando resolução espontânea",
+      "texto": "Manter o oseltamivir por mais cinco dias, associar antibiótico e repetir a carga viral",
       "correta": false
     }
   ],
-  "explicacao": "A RNA polimerase dependente de RNA do vírus influenza não possui atividade de revisão (proofreading), gerando uma taxa de mutação muito alta a cada ciclo replicativo, uma característica geral de vírus RNA. Isso permite que, mesmo durante um único curso de tratamento, uma variante com mutação na neuraminidase (como a H275Y) surja e seja selecionada pela pressão do próprio antiviral, tornando o vírus resistente ao oseltamivir. A ausência de qualquer melhora inicial (diferente do padrão bifásico clássico de uma superinfecção bacteriana, que melhora e piora de novo), a ausência de consolidação focal nova na radiografia e a procalcitonina não elevada tornam pneumonia bacteriana secundária menos provável, enquanto a carga viral persistentemente alta e a mutação confirmada na neuraminidase fecham o diagnóstico de resistência antiviral, exigindo a troca para um agente com mecanismo de ação diferente."
+  "explicacao": "A RNA polimerase dependente de RNA do vírus influenza não possui atividade de revisão (proofreading), gerando uma taxa de mutação muito alta a cada ciclo replicativo, uma característica geral de vírus RNA. Isso permite que, mesmo durante um único curso de tratamento, uma variante com mutação na neuraminidase (como a H275Y) surja e seja selecionada pela pressão do próprio antiviral, tornando o vírus resistente ao oseltamivir. A ausência de qualquer melhora inicial (diferente do padrão bifásico clássico de uma superinfecção bacteriana, que melhora e piora de novo), a ausência de consolidação focal nova na radiografia e a procalcitonina não elevada tornam pneumonia bacteriana secundária menos provável, enquanto a carga viral persistentemente alta e a mutação confirmada na neuraminidase fecham o diagnóstico de resistência antiviral, exigindo a troca para um agente com mecanismo de ação diferente. A mutação H275Y afeta o oseltamivir em qualquer dose; adamantanas já não são usadas pela resistência disseminada."
 }

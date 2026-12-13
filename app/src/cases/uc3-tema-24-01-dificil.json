@@ -169,21 +169,21 @@
   ],
   "condutas": [
     {
-      "texto": "Afastar da fonte, oxigênio a 100% e ventilar a casa",
+      "texto": "Retirar da casa, oxigênio a 100% por máscara não reinalante, avaliar câmara hiperbárica e examinar a família",
       "correta": true
     },
     {
-      "texto": "Tratar como gastroenterite viral, com antiemético, hidratação e alta para repouso na própria casa",
+      "texto": "Retirar da casa, oxigênio por cateter nasal titulado pela oximetria de pulso e examinar a família",
       "correta": false
     },
     {
-      "texto": "Prescrever apenas analgésico, tratando como enxaqueca",
+      "texto": "Retirar da casa, azul de metileno venoso, oxigênio por máscara e examinar a família, com reavaliação clínica",
       "correta": false
     },
     {
-      "texto": "Iniciar antibioticoterapia empírica para meningite",
+      "texto": "Retirar da casa, hidroxocobalamina venosa como primeira medida, ar ambiente e examinar a família",
       "correta": false
     }
   ],
-  "explicacao": "O detalhe que fecha o diagnóstico é epidemiológico, não apenas clínico: três pessoas que compartilham o mesmo ambiente adoeceram ao mesmo tempo com sintomas inespecíficos (cefaleia, tontura, náusea, leve confusão), um padrão típico de exposição ambiental compartilhada, aqui um aquecedor a gás usado num quarto fechado. O monóxido de carbono se liga à hemoglobina com afinidade muito maior que o oxigênio, formando carboxi-hemoglobina e reduzindo o transporte real de oxigênio aos tecidos, mas o oxímetro de pulso comum não distingue as duas formas de hemoglobina e mostra uma saturação falsamente normal, um ponto perigoso porque pode atrasar o diagnóstico. A cooximetria na gasometria arterial é o exame que expõe essa discrepância e confirma a intoxicação, orientando a conduta de remoção da fonte e oxigenoterapia."
+  "explicacao": "O detalhe que fecha o diagnóstico é epidemiológico, não apenas clínico: três pessoas que compartilham o mesmo ambiente adoeceram ao mesmo tempo com sintomas inespecíficos (cefaleia, tontura, náusea, leve confusão), um padrão típico de exposição ambiental compartilhada, aqui um aquecedor a gás usado num quarto fechado. O monóxido de carbono se liga à hemoglobina com afinidade muito maior que o oxigênio, formando carboxi-hemoglobina e reduzindo o transporte real de oxigênio aos tecidos, mas o oxímetro de pulso comum não distingue as duas formas de hemoglobina e mostra uma saturação falsamente normal, um ponto perigoso porque pode atrasar o diagnóstico. A cooximetria na gasometria arterial é o exame que expõe essa discrepância e confirma a intoxicação, orientando a conduta de remoção da fonte e oxigenoterapia. A oximetria de pulso não enxerga a carboxi-hemoglobina, azul de metileno trata metemoglobinemia e hidroxocobalamina trata cianeto."
 }

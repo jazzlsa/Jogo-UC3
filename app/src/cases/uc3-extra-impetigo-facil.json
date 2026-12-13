@@ -193,21 +193,21 @@
   ],
   "condutas": [
     {
-      "texto": "Mupirocina tópica três vezes ao dia por cinco a sete dias, limpar as crostas, cortar as unhas e afastar da escola",
+      "texto": "Limpar as crostas, mupirocina tópica por cinco dias e voltar à escola após 24 horas de tratamento",
       "correta": true
     },
     {
-      "texto": "Penicilina benzatina intramuscular em dose única, para erradicar o estreptococo, sem tratamento local da pele",
+      "texto": "Limpar as crostas, neomicina com corticoide por cinco dias e voltar à escola após 24 horas de tratamento",
       "correta": false
     },
     {
-      "texto": "Prednisolona oral por cinco dias, para reduzir a inflamação da pele e a coceira, associada a hidratante",
+      "texto": "Limpar as crostas, aciclovir creme por cinco dias e voltar à escola quando secar",
       "correta": false
     },
     {
-      "texto": "Aciclovir oral por sete dias, para cobrir infecção por herpes simples, e manter a criança na escola",
+      "texto": "Limpar as crostas, penicilina benzatina em dose única e voltar à escola no mesmo dia",
       "correta": false
     }
   ],
-  "explicacao": "As crostas cor de mel ao redor do nariz e da boca, em uma criança com coriza e contato com outro colega afetado, caracterizam o impetigo crostoso. O Gram mostrando cocos Gram-positivos em cachos e a cultura com colônias douradas, catalase e coagulase positivas identificam o Staphylococcus aureus, diferenciando-o do estreptococo, que seria catalase negativo e formaria cadeias. Em lesões pouco extensas, o antibiótico tópico (mupirocina) basta, com limpeza das crostas e afastamento da escola até 24 horas depois de iniciar o tratamento. Penicilina benzatina não cobre o estafilococo produtor de penicilinase, corticoide piora a infecção e aciclovir não atua em bactéria."
+  "explicacao": "As crostas cor de mel ao redor do nariz e da boca, em uma criança com coriza e contato com outro colega afetado, caracterizam o impetigo crostoso. O Gram mostrando cocos Gram-positivos em cachos e a cultura com colônias douradas, catalase e coagulase positivas identificam o Staphylococcus aureus, diferenciando-o do estreptococo, que seria catalase negativo e formaria cadeias. Em lesões pouco extensas, o antibiótico tópico (mupirocina) basta, com limpeza das crostas e afastamento da escola até 24 horas depois de iniciar o tratamento. Penicilina benzatina não cobre o estafilococo produtor de penicilinase, corticoide piora a infecção e aciclovir não atua em bactéria. Penicilina benzatina não cobre bem o estafilococo, corticoide favorece a infecção e o creme antiviral não age em bactéria."
 }

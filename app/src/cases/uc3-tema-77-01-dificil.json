@@ -49,7 +49,7 @@
     "fechamento": "Não foi o álcool nem um vírus que fizeram isso com o fígado dele. Foi o que ele respirou todos os dias, por décadas, dentro daquela fábrica. É exatamente isso que eu falo nas minhas aulas de patologia.",
     "dicas": [
       "Releia com atenção o histórico ocupacional dele, especificamente com que substância ele trabalhava naquela fábrica de plástico, e há quanto tempo.",
-      "Pensa em como uma substância química pode agir diretamente sobre o DNA de células específicas do corpo, e por que a exposição ocupacional prolongada a ela apontaria pra um tumor bem raro do fígado, ao invés do câncer hepático mais comum.",
+      "Volte à história ocupacional. Ela muda a lista de possibilidades.",
       "Que composto químico industrial, usado na fabricação de plástico (PVC), é um carcinógeno reconhecido para um tumor maligno raro que nasce das células que revestem os vasos sanguíneos do fígado?"
     ]
   },
@@ -189,21 +189,21 @@
   ],
   "condutas": [
     {
-      "texto": "Avaliar ressecção com oncologia e cirurgia hepática",
+      "texto": "Estadiar e discutir em centro especializado: ressecção se localizado, quimioterapia se irressecável",
       "correta": true
     },
     {
-      "texto": "Manejar como cirrose alcoólica descompensada, com diurético, abstinência e sem investigação oncológica",
+      "texto": "Listar para transplante hepático, tratando o tumor como um carcinoma sobre fígado doente",
       "correta": false
     },
     {
-      "texto": "Indicar transplante hepático assumindo carcinoma hepatocelular dentro dos critérios de Milão",
+      "texto": "Quimioembolização transarterial repetida, como se faz no carcinoma hepatocelular intermediário",
       "correta": false
     },
     {
-      "texto": "Apenas paracentese de alívio, sem investigar a causa da ascite",
+      "texto": "Iniciar sorafenibe e repetir a imagem em seis meses, sem discutir abordagem cirúrgica",
       "correta": false
     }
   ],
-  "explicacao": "O monômero de cloreto de vinila, usado na fabricação de PVC, é um carcinógeno químico reconhecido que atua diretamente sobre o DNA de células endoteliais hepáticas, causando o angiossarcoma hepático, um tumor maligno raro derivado dos vasos sanguíneos do fígado, historicamente descrito em trabalhadores da indústria de plástico com exposição ocupacional prolongada, como Percival Pott já havia intuído ao ligar a fuligem ao câncer escrotal dos limpadores de chaminé, aqui com um agente químico industrial moderno. A ausência de hepatite viral, o consumo discreto de álcool, a alfafetoproteína normal (que tipicamente estaria elevada num carcinoma hepatocelular) e a instalação relativamente rápida do quadro, sem os estigmas típicos de hepatopatia crônica de longa data, apontam para essa etiologia incomum em vez das causas hepáticas mais frequentes. A biópsia confirmando proliferação de células de aspecto endotelial fecha o diagnóstico, que, dada a raridade e a agressividade do tumor, costuma ter prognóstico reservado mesmo com tratamento."
+  "explicacao": "O monômero de cloreto de vinila, usado na fabricação de PVC, é um carcinógeno químico reconhecido que atua diretamente sobre o DNA de células endoteliais hepáticas, causando o angiossarcoma hepático, um tumor maligno raro derivado dos vasos sanguíneos do fígado, historicamente descrito em trabalhadores da indústria de plástico com exposição ocupacional prolongada, como Percival Pott já havia intuído ao ligar a fuligem ao câncer escrotal dos limpadores de chaminé, aqui com um agente químico industrial moderno. A ausência de hepatite viral, o consumo discreto de álcool, a alfafetoproteína normal (que tipicamente estaria elevada num carcinoma hepatocelular) e a instalação relativamente rápida do quadro, sem os estigmas típicos de hepatopatia crônica de longa data, apontam para essa etiologia incomum em vez das causas hepáticas mais frequentes. A biópsia confirmando proliferação de células de aspecto endotelial fecha o diagnóstico, que, dada a raridade e a agressividade do tumor, costuma ter prognóstico reservado mesmo com tratamento. O angiossarcoma recidiva muito após transplante, que não é indicado, e não se trata com os protocolos do hepatocarcinoma."
 }

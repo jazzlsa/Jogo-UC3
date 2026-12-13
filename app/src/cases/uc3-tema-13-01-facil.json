@@ -187,23 +187,23 @@
   ],
   "condutas": [
     {
-      "texto": "Antibiótico para pneumonia, hidratação e monitorização do delirium",
+      "texto": "Antibiótico para pneumonia, escore de gravidade, hidratação, reorientação e revisão dos remédios em uso",
       "correta": true
     },
     {
-      "texto": "Prescrever antipsicótico em dose baixa para a agitação, orientar a família e liberar para casa",
+      "texto": "Antibiótico para pneumonia, haloperidol de horário até a confusão ceder, hidratação e contenção no leito",
       "correta": false
     },
     {
-      "texto": "Aguardar evolução espontânea sem investigar a causa da confusão",
+      "texto": "Antibiótico para pneumonia, benzodiazepínico à noite para regular o sono, hidratação e repouso no leito",
       "correta": false
     },
     {
-      "texto": "Investigar apenas causas neurológicas do delirium (tomografia de crânio), sem avaliar foco infeccioso",
+      "texto": "Antibiótico para pneumonia, anticolinesterásico para a confusão, hidratação e alta com retorno em um mês",
       "correta": false
     }
   ],
-  "explicacao": "No idoso frágil, a reserva funcional de múltiplos sistemas já está reduzida pelo próprio processo de envelhecimento celular e tecidual, então uma infecção que num adulto jovem causaria febre alta e tosse produtiva evidentes aqui se manifesta primeiro como delirium (confusão aguda), taquipneia e queda da saturação, muitas vezes sem febre importante. A ausculta pulmonar localizada e a radiografia de tórax confirmam o foco infeccioso real (pneumonia), enquanto a ausência de déficit focal e de sinais meníngeos torna AVC e meningite menos prováveis. Reconhecer que confusão aguda em idoso é, até prova em contrário, sinal de uma causa orgânica tratável, e não só \"coisa da idade\", é essencial pra não atrasar o tratamento.",
+  "explicacao": "No idoso frágil, a reserva funcional de múltiplos sistemas já está reduzida pelo próprio processo de envelhecimento celular e tecidual, então uma infecção que num adulto jovem causaria febre alta e tosse produtiva evidentes aqui se manifesta primeiro como delirium (confusão aguda), taquipneia e queda da saturação, muitas vezes sem febre importante. A ausculta pulmonar localizada e a radiografia de tórax confirmam o foco infeccioso real (pneumonia), enquanto a ausência de déficit focal e de sinais meníngeos torna AVC e meningite menos prováveis. Reconhecer que confusão aguda em idoso é, até prova em contrário, sinal de uma causa orgânica tratável, e não só \"coisa da idade\", é essencial pra não atrasar o tratamento. O delirium melhora tratando a causa e com medidas não farmacológicas; sedativos e contenção o agravam e anticolinesterásico não trata quadro agudo.",
   "correlacao": [
     {
       "src": "assets/livre-pneumonia.jpg",

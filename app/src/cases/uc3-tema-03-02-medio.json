@@ -44,12 +44,12 @@
     }
   ],
   "burns": {
-    "abertura": "Nem toda célula parecida é o mesmo tumor. Pense em qual ferramenta do patologista diferencia as possibilidades e use seus pontos com sabedoria.",
-    "piBaixo": "Economize seus recursos! Patologia de precisão exige saber exatamente qual marcador pedir na imunohistoquímica, não sair solicitando o painel inteiro sem raciocínio.",
+    "abertura": "Aparências enganam. Pense no que separa lesões que se parecem muito.",
+    "piBaixo": "Economize seus recursos. Antes de pedir, diga a si mesmo qual dúvida o resultado vai resolver.",
     "fechamento": "Excelente raciocínio. A hematoxilina-eosina mostrou tumor mesenquimal fusocelular, mas foi o marcador CD117 (c-KIT) na imunohistoquímica que carimbou o diagnóstico de GIST e abriu portas para o tratamento com inibidor de tirosina quinase. É exatamente isso que eu falo nas minhas aulas de patologia.",
     "dicas": [
       "Uma lesão que cresce por baixo da mucosa (não a partir dela) sugere uma origem diferente de um adenocarcinoma comum.",
-      "Pensa em qual camada da parede do tubo digestivo tem células com potencial de originar esse tipo de tumor.",
+      "De que camada da parede essa lesão parece nascer, e o que mora ali?",
       "A imuno-histoquímica tem um marcador bem característico pra confirmar esse diagnóstico."
     ]
   },
@@ -179,21 +179,21 @@
   ],
   "condutas": [
     {
-      "texto": "Ressecção cirúrgica da lesão e avaliação de Imatinibe adjuvante",
+      "texto": "Ressecção cirúrgica com margens livres, sem linfadenectomia extensa, e avaliação de imatinibe adjuvante conforme o risco",
       "correta": true
     },
     {
-      "texto": "Gastrectomia total com linfadenectomia D2 e quimioterapia citotóxica baseada em Fluorouracil e Cisplatina",
+      "texto": "Gastrectomia total com linfadenectomia D2 e quimioterapia adjuvante com platina e fluoropirimidina conforme o estádio",
       "correta": false
     },
     {
-      "texto": "Tratamento com inibidor de bomba de prótons em dose plena e erradicação de Helicobacter pylori, repetindo a endoscopia em oito semanas",
+      "texto": "Ressecção cirúrgica com margens livres e linfadenectomia D2, seguida de radioterapia adjuvante sobre o leito gástrico",
       "correta": false
     },
     {
-      "texto": "Acompanhamento endoscópico e ecoendoscópico semestral, indicando intervenção cirúrgica somente se houver crescimento da lesão",
+      "texto": "Erradicação do Helicobacter pylori com esquema tríplice e reavaliação endoscópica para definir quimioterapia",
       "correta": false
     }
   ],
-  "explicacao": "O quadro de massa submucosa gástrica ulcerada acompanhada de sangramento (melena) levanta a hipótese de neoplasia mesenquimal. Na análise morfológica básica por Hematoxilina-Eosina (HE), identificou-se proliferação de células fusiformes, achado comum ao Tumor Estromal Gastrointestinal (GIST), Leiomioma e Schwannoma. A diferenciação precisa exigiu a aplicação da imunohistoquímica, uma ferramenta patológica fundamental. A positividade para CD117 (expressão do receptor c-KIT com atividade tirosina quinase) e DOG-1, aliada à negatividade para Desmina (músculo liso) e S100 (origem neural), confirma que a lesão se origina das células intersticiais de Cajal, caracterizando o GIST. A patogênese do GIST é impulsionada por mutações ativadoras no gene KIT, o que torna essa neoplasia responsiva ao inibidor de tirosina quinase (Imatinibe), demonstrando como o diagnóstico patológico morfológico e molecular guia diretamente a terapia-alvo."
+  "explicacao": "O quadro de massa submucosa gástrica ulcerada acompanhada de sangramento (melena) levanta a hipótese de neoplasia mesenquimal. Na análise morfológica básica por Hematoxilina-Eosina (HE), identificou-se proliferação de células fusiformes, achado comum ao Tumor Estromal Gastrointestinal (GIST), Leiomioma e Schwannoma. A diferenciação precisa exigiu a aplicação da imunohistoquímica, uma ferramenta patológica fundamental. A positividade para CD117 (expressão do receptor c-KIT com atividade tirosina quinase) e DOG-1, aliada à negatividade para Desmina (músculo liso) e S100 (origem neural), confirma que a lesão se origina das células intersticiais de Cajal, caracterizando o GIST. A patogênese do GIST é impulsionada por mutações ativadoras no gene KIT, o que torna essa neoplasia responsiva ao inibidor de tirosina quinase (Imatinibe), demonstrando como o diagnóstico patológico morfológico e molecular guia diretamente a terapia-alvo. Esse tumor raramente vai para linfonodos e responde mal a quimioterapia e radioterapia; erradicar H. pylori é o tratamento do linfoma MALT."
 }

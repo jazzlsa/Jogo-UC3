@@ -50,7 +50,7 @@
     "dicas": [
       "Pense na sequência de eventos, da doença que começou tudo até o último problema antes do óbito.",
       "Perguntar se houve violência ou causa externa define quem pode assinar o documento.",
-      "Confirmar o agente da doença de base no prontuário dá o nome certo da causa básica."
+      "Antes de escrever, separe o que iniciou a cadeia do que apenas estava presente."
     ]
   },
   "anamnese": [
@@ -185,21 +185,21 @@
   ],
   "condutas": [
     {
-      "texto": "Médico assistente preenche e assina: SDRA, pneumonia viral e COVID-19 na Parte I, e hipertensão e diabetes na Parte II",
+      "texto": "Declaração pelo médico assistente: SDRA, devido a pneumonia viral, devido a COVID-19; comorbidades na Parte II",
       "correta": true
     },
     {
-      "texto": "Escrever parada cardiorrespiratória na linha a da Parte I e entregar a via à família para ir ao cartório sem outros dados",
+      "texto": "Declaração pelo médico assistente: COVID-19 na linha a, SDRA na linha final; comorbidades na Parte II",
       "correta": false
     },
     {
-      "texto": "Encaminhar o corpo ao IML, por ser doença de notificação compulsória, e só depois de uma perícia preencher a declaração",
+      "texto": "Declaração pelo médico assistente: SDRA, devido a pneumonia, devido a diabetes; COVID-19 na Parte II",
       "correta": false
     },
     {
-      "texto": "Encaminhar ao SVO para necropsia obrigatória, pois a COVID-19 é uma causa de morte infecciosa que exige confirmação",
+      "texto": "Declaração pelo SVO: SDRA, devido a pneumonia viral, devido a COVID-19; comorbidades na Parte II junto com a hipertensão",
       "correta": false
     }
   ],
-  "explicacao": "A morte foi natural, com causa conhecida e médico assistente que acompanhou o caso, então quem preenche e assina a Declaração de Óbito é o próprio médico assistente, sem IML nem SVO. O raciocínio vai da causa mais imediata para a doença de base: SDRA (a), consequência de pneumonia viral (b), consequência de COVID-19 (c), que é a causa básica e a que vai para as estatísticas. Hipertensão e diabetes entram na Parte II, porque contribuíram para a gravidade sem fazer parte da cadeia. Parada cardiorrespiratória nunca é causa, pois toda morte termina nela, e preencher assim é o erro mais comum e inutiliza o dado. O IML cuida das mortes violentas ou suspeitas, e o SVO, das naturais sem diagnóstico definido."
+  "explicacao": "A morte foi natural, com causa conhecida e médico assistente que acompanhou o caso, então quem preenche e assina a Declaração de Óbito é o próprio médico assistente, sem IML nem SVO. O raciocínio vai da causa mais imediata para a doença de base: SDRA (a), consequência de pneumonia viral (b), consequência de COVID-19 (c), que é a causa básica e a que vai para as estatísticas. Hipertensão e diabetes entram na Parte II, porque contribuíram para a gravidade sem fazer parte da cadeia. Parada cardiorrespiratória nunca é causa, pois toda morte termina nela, e preencher assim é o erro mais comum e inutiliza o dado. O IML cuida das mortes violentas ou suspeitas, e o SVO, das naturais sem diagnóstico definido. A causa básica é a que iniciou a cadeia e vai na última linha da Parte I; com diagnóstico conhecido e morte natural, quem assina é o médico assistente."
 }

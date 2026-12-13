@@ -193,21 +193,21 @@
   ],
   "condutas": [
     {
-      "texto": "Dieta sem glúten rigorosa e permanente, com seguimento nutricional",
+      "texto": "Dieta sem glúten permanente, orientação nutricional, repor carências e acompanhar a sorologia",
       "correta": true
     },
     {
-      "texto": "Antiparasitário empírico e dieta leve, tratando como giardíase",
+      "texto": "Dieta sem glúten até a sorologia negativar, repor carências e depois reintroduzir o glúten",
       "correta": false
     },
     {
-      "texto": "Iniciar corticoide isolado, sem retirar o glúten da dieta",
+      "texto": "Redução do glúten conforme os sintomas, repor carências e acompanhar a sorologia",
       "correta": false
     },
     {
-      "texto": "Suplementar apenas lactase, tratando como intolerância à lactose",
+      "texto": "Dieta sem lactose permanente, budesonida por três meses e acompanhar a sorologia",
       "correta": false
     }
   ],
-  "explicacao": "Na doença celíaca, a mucosa intestinal perde a tolerância à gliadina (fração do glúten), montando uma resposta imune mediada por linfócitos T que reconhecem o peptídeo modificado pela transglutaminase tecidual, apresentado via HLA-DQ2 ou DQ8. Essa resposta destrói progressivamente as vilosidades intestinais, causando má absorção (explicando a diarreia gordurosa, o emagrecimento e a anemia ferropriva refratária à reposição oral) e pode se manifestar na pele como dermatite herpetiforme, uma erupção vesicular pruriginosa em superfícies extensoras causada por depósito de IgA na pele. O anti-tTG positivo, com IgA total normal (excluindo falso-negativo), a biópsia com atrofia vilositária e a presença do HLA-DQ2 confirmam o diagnóstico. O tratamento não é medicamentoso, e sim a exclusão completa e permanente do glúten da dieta, o que costuma levar à regressão dos sintomas intestinais e cutâneos ao longo de semanas a meses."
+  "explicacao": "Na doença celíaca, a mucosa intestinal perde a tolerância à gliadina (fração do glúten), montando uma resposta imune mediada por linfócitos T que reconhecem o peptídeo modificado pela transglutaminase tecidual, apresentado via HLA-DQ2 ou DQ8. Essa resposta destrói progressivamente as vilosidades intestinais, causando má absorção (explicando a diarreia gordurosa, o emagrecimento e a anemia ferropriva refratária à reposição oral) e pode se manifestar na pele como dermatite herpetiforme, uma erupção vesicular pruriginosa em superfícies extensoras causada por depósito de IgA na pele. O anti-tTG positivo, com IgA total normal (excluindo falso-negativo), a biópsia com atrofia vilositária e a presença do HLA-DQ2 confirmam o diagnóstico. O tratamento não é medicamentoso, e sim a exclusão completa e permanente do glúten da dieta, o que costuma levar à regressão dos sintomas intestinais e cutâneos ao longo de semanas a meses. A exclusão é total e para a vida: pequenas quantidades mantêm a atrofia mesmo sem sintomas."
 }

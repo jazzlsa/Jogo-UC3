@@ -49,7 +49,7 @@
     "fechamento": "A bactéria dele não estava só infectando, estava mudando a química da urina a ponto de construir uma pedra do tamanho do próprio rim. É exatamente isso que a Profa. Elisabete Vicente mostra.",
     "dicas": [
       "Releia com atenção o cheiro da urina dele, e se essas infecções urinárias já vêm se repetindo há muito tempo.",
-      "Pensa em como certas bactérias conseguem quebrar a ureia da urina, liberando amônia e tornando o ambiente urinário alcalino, e o que esse ambiente alcalino favorece formar dentro do rim ao longo do tempo.",
+      "As infecções voltam sempre com o mesmo perfil. O que o agente faz com a urina?",
       "Que bactéria, produtora da enzima urease e reconhecida em cultura por um crescimento móvel característico em ondas concêntricas, alcaliniza a urina o suficiente pra formar um cálculo que pode chegar a preencher todo o sistema coletor renal?"
     ]
   },
@@ -187,21 +187,21 @@
   ],
   "condutas": [
     {
-      "texto": "Retirar o cálculo por via percutânea e dar antibiótico",
+      "texto": "Antibiótico conforme a cultura e retirada completa do cálculo por nefrolitotripsia percutânea",
       "correta": true
     },
     {
-      "texto": "Antibiótico oral prolongado em dose supressiva, mantendo o cálculo em acompanhamento",
+      "texto": "Antibiótico conforme a cultura e litotripsia extracorpórea repetida até a fragmentação do cálculo",
       "correta": false
     },
     {
-      "texto": "Apenas aumentar a ingestão hídrica e observar a evolução",
+      "texto": "Antibiótico conforme a cultura em dose supressiva contínua e acidificação da urina",
       "correta": false
     },
     {
-      "texto": "Realizar litotripsia extracorpórea isolada, sem cobertura antibiótica prévia",
+      "texto": "Antibiótico conforme a cultura e nefrectomia do lado acometido como primeira opção",
       "correta": false
     }
   ],
-  "explicacao": "Proteus mirabilis produz urease em grande quantidade, enzima que quebra a ureia da urina em amônia e dióxido de carbono, alcalinizando o pH urinário (aqui 8.0) e favorecendo a precipitação de fosfato de amônio e magnésio, formando cálculos de estruvita que podem crescer até preencher todo o sistema coletor renal (cálculo coraliforme). O teste de urease positivo e o crescimento característico em ondas concêntricas (swarming) na cultura identificam o gênero Proteus, diferente de E. coli, que mantém a urina mais ácida e não forma esse tipo de cálculo. Como o cálculo funciona como um reservatório físico protegido para a bactéria, antibiótico isolado tende a falhar em erradicar a infecção definitivamente, sendo necessária a remoção mecânica do cálculo associada ao tratamento antimicrobiano."
+  "explicacao": "Proteus mirabilis produz urease em grande quantidade, enzima que quebra a ureia da urina em amônia e dióxido de carbono, alcalinizando o pH urinário (aqui 8.0) e favorecendo a precipitação de fosfato de amônio e magnésio, formando cálculos de estruvita que podem crescer até preencher todo o sistema coletor renal (cálculo coraliforme). O teste de urease positivo e o crescimento característico em ondas concêntricas (swarming) na cultura identificam o gênero Proteus, diferente de E. coli, que mantém a urina mais ácida e não forma esse tipo de cálculo. Como o cálculo funciona como um reservatório físico protegido para a bactéria, antibiótico isolado tende a falhar em erradicar a infecção definitivamente, sendo necessária a remoção mecânica do cálculo associada ao tratamento antimicrobiano. Cálculo coraliforme precisa sair por inteiro, e a via percutânea é a primeira escolha; fragmentos residuais mantêm a infecção e nefrectomia fica para rim sem função."
 }

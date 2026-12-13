@@ -181,21 +181,21 @@
   ],
   "condutas": [
     {
-      "texto": "Oncologia pediátrica e ocular, aconselhamento genético e rastreio dos irmãos",
+      "texto": "Encaminhar com urgência à oncologia ocular pediátrica, tratar os olhos e testar a família",
       "correta": true
     },
     {
-      "texto": "Programar facectomia com implante de lente intraocular, tratando o reflexo branco como catarata",
+      "texto": "Biopsiar o tumor por punção intraocular antes de definir o tratamento e testar a família",
       "correta": false
     },
     {
-      "texto": "Iniciar antiparasitário para toxocaríase sem confirmação",
+      "texto": "Enuclear os dois olhos de imediato, dispensando quimioterapia e o rastreio dos familiares",
       "correta": false
     },
     {
-      "texto": "Apenas observação, sem encaminhamento oncológico",
+      "texto": "Radioterapia externa dos dois olhos como primeira linha e rastreio dos pais",
       "correta": false
     }
   ],
-  "explicacao": "O gene RB1 é um supressor tumoral clássico que funciona como freio do ciclo celular; segundo a hipótese dos dois eventos de Knudson, é necessária a perda funcional das duas cópias do gene numa mesma célula para o controle ser perdido e o tumor se formar. Na forma hereditária, o paciente já nasce com uma cópia mutada em todas as células (herdada do pai, que também teve a doença), bastando um segundo evento somático em qualquer célula retiniana para desenvolver o tumor, o que explica a apresentação bilateral e mais precoce, diferente da forma esporádica (unilateral, sem histórico familiar, exigindo os dois eventos ocorrerem por acaso na mesma célula). A leucocoria bilateral, o estrabismo, a confirmação por fundo de olho sob anestesia e a mutação germinativa em RB1 fecham o diagnóstico. Sorologia negativa para Toxocara e ausência de prematuridade relevante afastam os principais diferenciais infecciosos e de retinopatia da prematuridade."
+  "explicacao": "O gene RB1 é um supressor tumoral clássico que funciona como freio do ciclo celular; segundo a hipótese dos dois eventos de Knudson, é necessária a perda funcional das duas cópias do gene numa mesma célula para o controle ser perdido e o tumor se formar. Na forma hereditária, o paciente já nasce com uma cópia mutada em todas as células (herdada do pai, que também teve a doença), bastando um segundo evento somático em qualquer célula retiniana para desenvolver o tumor, o que explica a apresentação bilateral e mais precoce, diferente da forma esporádica (unilateral, sem histórico familiar, exigindo os dois eventos ocorrerem por acaso na mesma célula). A leucocoria bilateral, o estrabismo, a confirmação por fundo de olho sob anestesia e a mutação germinativa em RB1 fecham o diagnóstico. Sorologia negativa para Toxocara e ausência de prematuridade relevante afastam os principais diferenciais infecciosos e de retinopatia da prematuridade. Punção dissemina o tumor, o diagnóstico é clínico e por imagem, há terapias que preservam a visão e a radiação externa aumenta o risco de segundo tumor em quem tem mutação em RB1."
 }

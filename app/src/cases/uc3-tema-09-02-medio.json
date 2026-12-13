@@ -50,7 +50,7 @@
     "dicas": [
       "A dor com essas características (aperto, irradiação, sudorese) tem um padrão clássico que aponta pra uma síndrome específica.",
       "Depois de um certo tempo de isquemia total, a célula cardíaca passa de 'machucada mas viva' pra 'morta e sem volta'.",
-      "O eletrocardiograma tem um achado que indica oclusão completa e aguda de uma artéria, vale pedir ele logo."
+      "Há um exame de poucos minutos que muda a pressa de tudo."
     ]
   },
   "anamnese": [
@@ -183,23 +183,23 @@
   ],
   "condutas": [
     {
-      "texto": "Reperfusão imediata por angioplastia primária, com dupla antiagregação plaquetária e anticoagulação",
+      "texto": "Ácido acetilsalicílico, inibidor de P2Y12, anticoagulante e angioplastia primária, sem aguardar troponina",
       "correta": true
     },
     {
-      "texto": "Observação em leito monitorizado com nova dosagem de troponina em 6 horas antes de decidir sobre reperfusão",
+      "texto": "Ácido acetilsalicílico, inibidor de P2Y12, anticoagulante e cateterismo em até 24 horas, após a curva de troponina",
       "correta": false
     },
     {
-      "texto": "Analgesia, repouso e alta com encaminhamento prioritário para o ambulatório de cardiologia em uma semana",
+      "texto": "Ácido acetilsalicílico, inibidor de P2Y12, anticoagulante e fibrinólise, seguida de angioplastia primária imediata",
       "correta": false
     },
     {
-      "texto": "Apenas nitrato sublingual e observação, sem terapia de reperfusão",
+      "texto": "Ácido acetilsalicílico, anticoagulante, oxigênio de rotina, morfina e angioplastia se a dor persistir",
       "correta": false
     }
   ],
-  "explicacao": "No infarto agudo do miocárdio, a oclusão de uma artéria coronária interrompe o suprimento de oxigênio ao músculo cardíaco. Nos primeiros 20-40 minutos, a lesão ainda é potencialmente reversível, se o fluxo for restabelecido a tempo, os miócitos se recuperam. Além desse ponto, instala-se a necrose de coagulação: as proteínas estruturais e enzimáticas da célula são desnaturadas, mas a arquitetura básica do tecido é preservada por um tempo (diferente da necrose liquefativa, vista por exemplo no sistema nervoso central), o que permite reconhecer a área infartada histologicamente. Diferente da esteatose (lesão reversível vista no caso anterior), aqui não há volta: o tecido necrótico será substituído por cicatriz fibrótica, sem regeneração de miócitos funcionais. Por isso 'tempo é músculo', quanto mais rápido a artéria for reaberta (angioplastia primária), menor a área de necrose irreversível e melhor o prognóstico funcional do coração.",
+  "explicacao": "No infarto agudo do miocárdio, a oclusão de uma artéria coronária interrompe o suprimento de oxigênio ao músculo cardíaco. Nos primeiros 20-40 minutos, a lesão ainda é potencialmente reversível, se o fluxo for restabelecido a tempo, os miócitos se recuperam. Além desse ponto, instala-se a necrose de coagulação: as proteínas estruturais e enzimáticas da célula são desnaturadas, mas a arquitetura básica do tecido é preservada por um tempo (diferente da necrose liquefativa, vista por exemplo no sistema nervoso central), o que permite reconhecer a área infartada histologicamente. Diferente da esteatose (lesão reversível vista no caso anterior), aqui não há volta: o tecido necrótico será substituído por cicatriz fibrótica, sem regeneração de miócitos funcionais. Por isso 'tempo é músculo', quanto mais rápido a artéria for reaberta (angioplastia primária), menor a área de necrose irreversível e melhor o prognóstico funcional do coração. Com supradesnivelamento a artéria está ocluída: esperar marcador ou persistência da dor perde miocárdio, e fibrinólise é alternativa quando a angioplastia não está disponível a tempo.",
   "correlacao": [
     {
       "src": "assets/edisc-infarto.jpg",

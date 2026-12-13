@@ -177,21 +177,21 @@
   ],
   "condutas": [
     {
-      "texto": "Encaminhamento para colecistectomia videolaparoscópica eletiva e orientação dietética hipogordurosa",
+      "texto": "Orientação sobre a dieta e programação de colecistectomia videolaparoscópica eletiva, com retorno imediato se surgir dor contínua, febre ou icterícia",
       "correta": true
     },
     {
-      "texto": "Internação com jejum, antibioticoterapia venosa empírica de amplo espectro e colecistectomia de urgência nas primeiras 24 horas",
+      "texto": "Prescrição de ácido ursodesoxicólico por doze meses para dissolver os cálculos, com ultrassonografia de controle e cirurgia se não houver dissolução",
       "correta": false
     },
     {
-      "texto": "Alta com analgésicos e dieta hipogordurosa, indicando cirurgia apenas se surgirem icterícia ou febre",
+      "texto": "Internação para colecistectomia videolaparoscópica nas primeiras 72 horas, com antibiótico venoso iniciado antes do procedimento",
       "correta": false
     },
     {
-      "texto": "Internação para colangiopancreatografia retrógrada endoscópica (CPRE) com papilotomia e programação de nova avaliação em seis meses",
+      "texto": "Colangiopancreatografia retrógrada endoscópica com papilotomia antes de programar a colecistectomia videolaparoscópica eletiva",
       "correta": false
     }
   ],
-  "explicacao": "A apresentação clínica de dor em cólica no hipocôndrio direito deflagrada por refeições gordurosas, na ausência de febre, icterícia ou elevação de marcadores inflamatórios, caracteriza a colelitíase sintomática (cólica biliar). O estímulo colecistocinético pós-prandial faz a vesícula biliar se contrair contra uma obstrução transitória do óstio do ducto cístico por um cálculo. Na escolha do método de imagem, a Ultrassonografia (USG) é o exame de primeira linha e padrão-ouro: possui alta sensibilidade para cálculos biliares (visualizados como estruturas hiperecogênicas com sombra acústica posterior), é um método inócuo (sem radiação ionizante), rápido e de menor custo comparado à Tomografia ou Ressonância Magnética. Como não há inflamação aguda da parede (colecistite) ou obstrução da via biliar principal (coledocolitíase), o tratamento indicado é a colecistectomia videolaparoscópica eletiva."
+  "explicacao": "A apresentação clínica de dor em cólica no hipocôndrio direito deflagrada por refeições gordurosas, na ausência de febre, icterícia ou elevação de marcadores inflamatórios, caracteriza a colelitíase sintomática (cólica biliar). O estímulo colecistocinético pós-prandial faz a vesícula biliar se contrair contra uma obstrução transitória do óstio do ducto cístico por um cálculo. Na escolha do método de imagem, a Ultrassonografia (USG) é o exame de primeira linha e padrão-ouro: possui alta sensibilidade para cálculos biliares (visualizados como estruturas hiperecogênicas com sombra acústica posterior), é um método inócuo (sem radiação ionizante), rápido e de menor custo comparado à Tomografia ou Ressonância Magnética. Como não há inflamação aguda da parede (colecistite) ou obstrução da via biliar principal (coledocolitíase), o tratamento indicado é a colecistectomia videolaparoscópica eletiva. A dissolução oral tem baixa eficácia e alta recorrência; cirurgia em 72 horas com antibiótico é conduta de colecistite aguda; e a CPRE fica para cálculo na via biliar."
 }

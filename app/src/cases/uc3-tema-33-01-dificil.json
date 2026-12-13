@@ -50,7 +50,7 @@
     "dicas": [
       "Releia com atenção quando exatamente os sintomas começaram, em relação a quando ela voltou a se alimentar depois de tanto tempo desnutrida.",
       "Pensa em como o corpo muda de um estado que queima reservas (jejum prolongado) pra um estado que volta a guardar energia assim que a comida chega de novo, e o que o hormônio que surge nesse momento faz com certos minerais dentro das células.",
-      "Que mineral, essencial pra produção de energia (ATP) e pra função muscular e cardíaca, entra maciçamente pra dentro da célula assim que esse hormônio aumenta na realimentação, podendo cair perigosamente no sangue de quem estava desnutrido?"
+      "Ela piorou depois que começou a melhorar a oferta. O que mudou dentro das células?"
     ]
   },
   "anamnese": [
@@ -189,21 +189,21 @@
   ],
   "condutas": [
     {
-      "texto": "Reduzir a oferta calórica, repor fósforo, potássio e magnésio e monitorar eletrólitos de perto",
+      "texto": "Reduzir as calorias, dar tiamina, repor fósforo, potássio e magnésio e monitorar ECG e balanço",
       "correta": true
     },
     {
-      "texto": "Continuar progredindo a oferta calórica rapidamente para acelerar a recuperação do peso",
+      "texto": "Suspender toda a nutrição por 48 horas, repor eletrólitos e retomar na meta calórica plena",
       "correta": false
     },
     {
-      "texto": "Iniciar diurético para tratar suposta sobrecarga de volume",
+      "texto": "Manter as calorias, repor fósforo se houver sintomas graves e dosar eletrólitos a cada três dias",
       "correta": false
     },
     {
-      "texto": "Aplicar insulina em bolus, tratando como hiperglicemia",
+      "texto": "Reduzir as calorias, correr soro glicosado, repor potássio e dar diurético em dose alta",
       "correta": false
     }
   ],
-  "explicacao": "Após jejum prolongado, o corpo reduz a secreção de insulina e depende de reservas de gordura e proteína. Ao reintroduzir alimentação, especialmente rica em carboidrato, a insulina volta a subir abruptamente e direciona fósforo, potássio e magnésio para dentro das células junto com a glicose, drenando esses minerais do sangue em quem já tinha reservas corporais depletadas pela desnutrição. A hipofosfatemia grave compromete diretamente a produção de ATP e a função muscular e cardíaca, explicando a fraqueza e a arritmia, e o quadro tipicamente aparece dias após o início da realimentação, não antes, como visto aqui. Glicemia normal sem cetose afasta cetoacidose diabética, e a ausência de sinais infecciosos ou cardíacos prévios torna sepse e insuficiência cardíaca primária menos prováveis."
+  "explicacao": "Após jejum prolongado, o corpo reduz a secreção de insulina e depende de reservas de gordura e proteína. Ao reintroduzir alimentação, especialmente rica em carboidrato, a insulina volta a subir abruptamente e direciona fósforo, potássio e magnésio para dentro das células junto com a glicose, drenando esses minerais do sangue em quem já tinha reservas corporais depletadas pela desnutrição. A hipofosfatemia grave compromete diretamente a produção de ATP e a função muscular e cardíaca, explicando a fraqueza e a arritmia, e o quadro tipicamente aparece dias após o início da realimentação, não antes, como visto aqui. Glicemia normal sem cetose afasta cetoacidose diabética, e a ausência de sinais infecciosos ou cardíacos prévios torna sepse e insuficiência cardíaca primária menos prováveis. Parar tudo gera hipoglicemia e manter a oferta agrava o consumo intracelular de fósforo; glicose sem tiamina e diurético vigoroso pioram o quadro."
 }

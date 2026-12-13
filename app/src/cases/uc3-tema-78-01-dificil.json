@@ -50,7 +50,7 @@
     "dicas": [
       "Releia com atenção a velocidade com que essa massa abdominal cresceu, e como está a adesão dele à TARV ultimamente.",
       "Pensa em como um vírus extremamente comum, que a maioria das pessoas carrega sem nunca adoecer por causa dele, pode contribuir pra imortalizar uma célula infectada, deixando faltar só mais uma alteração genética independente pra ela virar uma neoplasia de crescimento muito acelerado, principalmente quando o sistema imune está comprometido.",
-      "Que neoplasia linfoide, favorecida por um vírus da família herpes em pacientes imunossuprimidos e por uma translocação envolvendo um gene regulador central da proliferação celular, é conhecida por ser um dos tumores humanos que mais dobra de tamanho rápido?"
+      "A velocidade do crescimento é a sua maior pista."
     ]
   },
   "anamnese": [
@@ -193,21 +193,21 @@
   ],
   "condutas": [
     {
-      "texto": "Quimioterapia intensiva, prevenir lise tumoral e retomar a TARV",
+      "texto": "Quimioimunoterapia intensiva com profilaxia do sistema nervoso, hidratação, rasburicase e TARV",
       "correta": true
     },
     {
-      "texto": "Iniciar o esquema usado em linfomas indolentes, com ciclos espaçados e seguimento trimestral",
+      "texto": "Citorredução cirúrgica máxima antes da quimioterapia, com hidratação, alopurinol e TARV",
       "correta": false
     },
     {
-      "texto": "Indicar apenas ressecção cirúrgica isolada da massa abdominal",
+      "texto": "Esquema CHOP em intervalos habituais, sem profilaxia do sistema nervoso, com alopurinol e TARV",
       "correta": false
     },
     {
-      "texto": "Manter apenas observação clínica até a próxima consulta de infectologia",
+      "texto": "Quimioimunoterapia em dose reduzida por causa do HIV, suspendendo a TARV durante os ciclos",
       "correta": false
     }
   ],
-  "explicacao": "O vírus Epstein-Barr, um carcinógeno biológico, contribui para a linfomagênese ao imortalizar linfócitos B infectados, um efeito ainda mais relevante na forma associada à imunodeficiência dessa neoplasia, favorecida pela adesão irregular à TARV. Essa imortalização, por si só, não é suficiente: o evento que realmente desencadeia o linfoma de Burkitt é uma translocação envolvendo o cromossomo 8, que ativa de forma constitutiva um gene central de proliferação celular, explicando o índice de proliferação extremamente alto (Ki-67 próximo de 100%) e o crescimento tumoral que literalmente dobra de tamanho em poucos dias, muito mais rápido que a maioria dos tumores sólidos. O padrão histológico em \"céu estrelado\" reflete exatamente esse turnover altíssimo: macrófagos fagocitando continuamente as células tumorais que morrem por apoptose na mesma velocidade em que outras proliferam. Justamente por esse crescimento acelerado, o tratamento exige quimioterapia intensiva com profilaxia agressiva de síndrome de lise tumoral, já que a destruição maciça e rápida das células tumorais libera grandes quantidades de potássio, fósforo e ácido úrico na circulação."
+  "explicacao": "O vírus Epstein-Barr, um carcinógeno biológico, contribui para a linfomagênese ao imortalizar linfócitos B infectados, um efeito ainda mais relevante na forma associada à imunodeficiência dessa neoplasia, favorecida pela adesão irregular à TARV. Essa imortalização, por si só, não é suficiente: o evento que realmente desencadeia o linfoma de Burkitt é uma translocação envolvendo o cromossomo 8, que ativa de forma constitutiva um gene central de proliferação celular, explicando o índice de proliferação extremamente alto (Ki-67 próximo de 100%) e o crescimento tumoral que literalmente dobra de tamanho em poucos dias, muito mais rápido que a maioria dos tumores sólidos. O padrão histológico em \"céu estrelado\" reflete exatamente esse turnover altíssimo: macrófagos fagocitando continuamente as células tumorais que morrem por apoptose na mesma velocidade em que outras proliferam. Justamente por esse crescimento acelerado, o tratamento exige quimioterapia intensiva com profilaxia agressiva de síndrome de lise tumoral, já que a destruição maciça e rápida das células tumorais libera grandes quantidades de potássio, fósforo e ácido úrico na circulação. O Burkitt exige esquema intensivo e proteção do sistema nervoso; a cirurgia atrasa o que de fato trata, e o HIV não é motivo para reduzir dose nem parar a TARV."
 }

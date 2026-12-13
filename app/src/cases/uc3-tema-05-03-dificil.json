@@ -48,9 +48,9 @@
     "piBaixo": "Sua pontuação de investigação está baixa. Pense muito bem antes de pedir o próximo exame, cada escolha agora é crítica.",
     "fechamento": "Excelente raciocínio. Compreender as fases de contraste e a física da tomografia evitou uma cirurgia desnecessária e garantiu o tratamento correto. Muito bem. É exatamente isso que o Prof. Mauricio Moreira da Silva Filho mostra.",
     "dicas": [
-      "Releia a queixa do paciente e preste atenção na presença de sangue na urina após o trauma lombar.",
-      "Lembre-se de como os diferentes fluidos se comportam na escala de densidade Hounsfield e como o contraste é eliminado pelo rim.",
-      "Qual fase da tomografia computadorizada permite ver o contraste misturado à urina saindo da via coletora renal rompida?"
+      "Releia a queixa e junte o que mudou depois do trauma.",
+      "Depois de achar a lesão, falta saber o que está vazando.",
+      "O momento em que a imagem é feita muda o que ela consegue mostrar."
     ]
   },
   "anamnese": [
@@ -173,21 +173,21 @@
   ],
   "condutas": [
     {
-      "texto": "Tratamento conservador com repouso e vigilância hemodinâmica; duplo J se houver piora",
+      "texto": "Manejo não operatório com repouso, vigilância clínica e imagem de controle, drenando a via urinária se o extravasamento persistir",
       "correta": true
     },
     {
-      "texto": "Laparotomia exploradora imediata com nefrectomia total do rim acometido",
+      "texto": "Exploração cirúrgica precoce com rafia da via coletora e drenagem, para evitar a formação de urinoma infectado do espaço perirrenal",
       "correta": false
     },
     {
-      "texto": "Arteriografia de urgência com embolização da artéria renal",
+      "texto": "Arteriografia com embolização seletiva do ramo lesado, seguida de vigilância clínica e imagem de controle",
       "correta": false
     },
     {
-      "texto": "Indicar nefrectomia parcial eletiva em 6 semanas, independente da evolução clínica",
+      "texto": "Nefrostomia percutânea imediata em todos os casos com extravasamento, seguida de repouso e imagem de controle",
       "correta": false
     }
   ],
-  "explicacao": "O paciente apresenta um trauma renal grau IV estável. A chave do diagnóstico reside nos princípios físicos da tomografia computadorizada. A tomografia sem contraste mostra uma coleção peri-renal com baixa atenuação (10 Unidades Hounsfield), o que sugere urina ou fluido livre, mas não diferencia com precisão de um hematoma antigo ou líquido inflamatório. As fases arterial e portal excluem sangramento arterial ativo pela ausência de extravasamento de contraste precoce. A confirmação da rotura da via coletora só é possível na fase tardia ou excretora (10 minutos após o contraste), momento em que o rim filtra o meio de contraste iodado e o elimina pela urina. A imagem mostra o contraste de alta densidade vazando para o espaço peri-renal. O tratamento inicial do trauma renal fechado em paciente estável, mesmo com urinoma, é conservador, frequentemente auxiliado pela passagem de cateter duplo J para facilitar a cicatrização da via urinária."
+  "explicacao": "O paciente apresenta um trauma renal grau IV estável. A chave do diagnóstico reside nos princípios físicos da tomografia computadorizada. A tomografia sem contraste mostra uma coleção peri-renal com baixa atenuação (10 Unidades Hounsfield), o que sugere urina ou fluido livre, mas não diferencia com precisão de um hematoma antigo ou líquido inflamatório. As fases arterial e portal excluem sangramento arterial ativo pela ausência de extravasamento de contraste precoce. A confirmação da rotura da via coletora só é possível na fase tardia ou excretora (10 minutos após o contraste), momento em que o rim filtra o meio de contraste iodado e o elimina pela urina. A imagem mostra o contraste de alta densidade vazando para o espaço peri-renal. O tratamento inicial do trauma renal fechado em paciente estável, mesmo com urinoma, é conservador, frequentemente auxiliado pela passagem de cateter duplo J para facilitar a cicatrização da via urinária. Sem instabilidade nem sangramento ativo não há o que embolizar ou explorar, e a maioria dos extravasamentos fecha sozinha; a derivação fica para quando não fecha."
 }

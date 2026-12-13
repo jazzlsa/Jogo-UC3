@@ -45,12 +45,12 @@
   ],
   "burns": {
     "abertura": "Pense nos princípios físicos de cada método de imagem antes de pedir exames complexos.",
-    "piBaixo": "Cuidado com a cota de investigação. Use a radiografia simples com sabedoria anatômica.",
+    "piBaixo": "Cuidado com a cota. Um exame simples bem lido vale muito.",
     "fechamento": "Excelente raciocínio. A perda da interface entre estruturas de mesma densidade radiológica confirma a consolidação no lobo correto. É exatamente isso que o Prof. Raphael Oliveira mostra.",
     "dicas": [
       "Releia com atenção a descrição dos achados auscultatórios e a localização da dor no tórax do paciente.",
       "Pensa em como o preenchimento dos alvéolos por exsudato inflamatório altera a densidade radiológica do parênquima pulmonar e apaga a interface com estruturas adjacentes.",
-      "Qual processo infeccioso parenquimatoso causa consolidação com broncograma aéreo e apagamento do bordo cardíaco direito na radiografia de tórax?"
+      "Que estruturas vizinhas perdem o contorno, e o que isso diz sobre a localização?"
     ]
   },
   "anamnese": [
@@ -187,23 +187,23 @@
   ],
   "condutas": [
     {
-      "texto": "Encaminhamento para angiotomografia de tórax e anticoagulação",
+      "texto": "Antibiótico para pneumonia comunitária, internação obrigatória pelo aspecto lobar e reavaliação em 48–72 horas",
       "correta": false
     },
     {
-      "texto": "Antibiótico para pneumonia comunitária e sintomáticos",
+      "texto": "Antibiótico para pneumonia comunitária, escolha do local de tratamento por escore de gravidade e reavaliação em 48–72 horas",
       "correta": true
     },
     {
-      "texto": "Toracocentese imediata de alívio e drenagem pleural fechada",
+      "texto": "Antibiótico com cobertura para Pseudomonas e MRSA, escolha do local por escore de gravidade e reavaliação em 48–72 horas",
       "correta": false
     },
     {
-      "texto": "Repouso, hidratação oral e sintomáticos em casa, aguardando o resultado da cultura de escarro para decidir sobre antibiótico",
+      "texto": "Antibiótico para pneumonia comunitária, escolha do local por escore de gravidade e tomografia de controle em uma semana",
       "correta": false
     }
   ],
-  "explicacao": "O quadro clínico de febre, tosse produtiva e dor pleurítica sugere infecção respiratória baixa. Na radiografia de tórax, a substituição do ar alveolar por exsudato inflamatório aumenta a densidade radiológica do parênquima (opacidade/consolidação com broncogramas aéreos). Como o lobo médio direito é anatomicamente contíguo ao bordo cardíaco direito, a presença de densidade de partes moles em ambos apaga a interface entre eles, caracterizando o clássico sinal da silhueta. Isso confirma o diagnóstico de pneumonia lobar aguda em lobo médio direito.",
+  "explicacao": "O quadro clínico de febre, tosse produtiva e dor pleurítica sugere infecção respiratória baixa. Na radiografia de tórax, a substituição do ar alveolar por exsudato inflamatório aumenta a densidade radiológica do parênquima (opacidade/consolidação com broncogramas aéreos). Como o lobo médio direito é anatomicamente contíguo ao bordo cardíaco direito, a presença de densidade de partes moles em ambos apaga a interface entre eles, caracterizando o clássico sinal da silhueta. Isso confirma o diagnóstico de pneumonia lobar aguda em lobo médio direito. Quem decide internação é a gravidade, não o padrão radiológico; cobertura para Pseudomonas e MRSA exige fator de risco; e a boa evolução dispensa tomografia de controle.",
   "correlacao": [
     {
       "src": "assets/edisc-pneumonia-lobar.jpg",

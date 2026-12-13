@@ -181,21 +181,21 @@
   ],
   "condutas": [
     {
-      "texto": "Antibiótico anti-ESBL e isolamento de contato",
+      "texto": "Carbapenêmico ajustado à função renal, precauções de contato e descalonamento conforme o antibiograma",
       "correta": true
     },
     {
-      "texto": "Repetir a mesma cefalosporina em dose mais alta e por um período mais prolongado",
+      "texto": "Piperacilina-tazobactam em dose padrão, precauções padrão e descalonamento conforme o antibiograma",
       "correta": false
     },
     {
-      "texto": "Aguardar sem iniciar antibiótico, esperando resolução espontânea",
+      "texto": "Cefepima em dose alta, precauções de contato e descalonamento conforme o antibiograma",
       "correta": false
     },
     {
-      "texto": "Iniciar antifúngico empírico",
+      "texto": "Polimixina com tigeciclina, precauções de contato e manutenção do esquema até o fim",
       "correta": false
     }
   ],
-  "explicacao": "A perda súbita de resposta a uma cefalosporina que sempre funcionou, logo após uma internação em que a paciente dividiu quarto com outra colonizada por bactéria multirresistente, sugere transferência horizontal de um plasmídeo carregando o gene de uma beta-lactamase de espectro estendido (ESBL), em vez de uma mutação cromossômica espontânea, que tenderia a ser mais gradual e não dependeria de contato com outro paciente resistente. O teste de sinergismo de disco confirma a produção de ESBL, enquanto o teste para carbapenemase negativo e a sensibilidade mantida a carbapenêmico no antibiograma afastam um mecanismo de resistência mais grave (CRE). Esse cenário reforça a importância do controle de infecção hospitalar, já que plasmídeos de resistência podem se espalhar entre bactérias diferentes dentro do mesmo ambiente, independentemente de qualquer antibiótico ao qual aquele paciente específico tenha sido exposto."
+  "explicacao": "A perda súbita de resposta a uma cefalosporina que sempre funcionou, logo após uma internação em que a paciente dividiu quarto com outra colonizada por bactéria multirresistente, sugere transferência horizontal de um plasmídeo carregando o gene de uma beta-lactamase de espectro estendido (ESBL), em vez de uma mutação cromossômica espontânea, que tenderia a ser mais gradual e não dependeria de contato com outro paciente resistente. O teste de sinergismo de disco confirma a produção de ESBL, enquanto o teste para carbapenemase negativo e a sensibilidade mantida a carbapenêmico no antibiograma afastam um mecanismo de resistência mais grave (CRE). Esse cenário reforça a importância do controle de infecção hospitalar, já que plasmídeos de resistência podem se espalhar entre bactérias diferentes dentro do mesmo ambiente, independentemente de qualquer antibiótico ao qual aquele paciente específico tenha sido exposto. Na infecção com febre por ESBL o carbapenêmico é a escolha; cefalosporinas são hidrolisadas e polimixina fica para germes resistentes a carbapenêmicos."
 }

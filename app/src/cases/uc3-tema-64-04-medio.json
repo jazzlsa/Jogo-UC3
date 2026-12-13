@@ -173,21 +173,21 @@
   ],
   "condutas": [
     {
-      "texto": "Anti-histamínico, observar e evitar o alimento",
+      "texto": "Anti-histamínico de segunda geração, observar, orientar sinais de anafilaxia e evitar camarão",
       "correta": true
     },
     {
-      "texto": "Adrenalina na veia em dose alta e internação em terapia intensiva",
+      "texto": "Corticoide oral por três semanas, observar, orientar sinais de anafilaxia e evitar camarão",
       "correta": false
     },
     {
-      "texto": "Antibiótico por sete dias e creme de corticoide no corpo todo",
+      "texto": "Adrenalina intramuscular de rotina, anti-histamínico e liberar consumo de camarão cozido",
       "correta": false
     },
     {
-      "texto": "Liberar para casa sem orientação, pois as placas somem sozinhas",
+      "texto": "Anti-histamínico creme nas placas, observar e testar novamente o camarão em casa",
       "correta": false
     }
   ],
-  "explicacao": "Placas pruriginosas e fugazes minutos depois de comer camarão, sem acometimento respiratório nem queda de pressão, são urticária aguda alérgica. Trata-se com anti-histamínico, observação e orientação para evitar o alimento."
+  "explicacao": "Placas pruriginosas e fugazes minutos depois de comer camarão, sem acometimento respiratório nem queda de pressão, são urticária aguda alérgica. Trata-se com anti-histamínico, observação e orientação para evitar o alimento. Sem sinais de anafilaxia a adrenalina não é indicada, corticoide prolongado é desnecessário e reexposição em casa é perigosa."
 }

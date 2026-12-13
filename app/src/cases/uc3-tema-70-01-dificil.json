@@ -48,7 +48,7 @@
     "piBaixo": "Cuidado com a cota de investigação, doutor(a). Vai com calma nos pedidos.",
     "fechamento": "O corpo dela estava, ao mesmo tempo, entupindo vasinhos pequenos e ficando sem fator de coagulação nenhum sobrando. As duas coisas juntas, pela mesma causa. É exatamente isso que eu falo nas minhas aulas de patologia.",
     "dicas": [
-      "Releia com atenção se tem um foco de infecção grave por trás desse choque, e observa bem se ela está sangrando e formando coágulo ao mesmo tempo, em lugares diferentes do corpo.",
+      "Sangrar e coagular ao mesmo tempo pede uma explicação única.",
       "Pensa em como uma ativação descontrolada da coagulação no corpo inteiro pode, ao mesmo tempo, formar microtrombos que entopem vasos pequenos e consumir tanto os fatores de coagulação que sobra sangramento, tudo simultaneamente, causado pela mesma doença de base grave.",
       "Que exame de coagulação, quando vem alterado (tempo de protrombina e TTPA prolongados, fibrinogênio baixo), diferencia esse distúrbio de consumo de fatores de coagulação de uma condição parecida (que também causa trombos pequenos e plaqueta baixa), mas que tem esse mesmo exame normal?"
     ]
@@ -181,21 +181,21 @@
   ],
   "condutas": [
     {
-      "texto": "Tratar o choque séptico e repor hemocomponentes conforme o sangramento",
+      "texto": "Antibiótico e ressuscitação do choque, repondo plaquetas e fibrinogênio se houver sangramento",
       "correta": true
     },
     {
-      "texto": "Iniciar plasmaférese diária e evitar transfusão de plaquetas, tratando como PTT",
+      "texto": "Antibiótico, ressuscitação do choque e transfusão profilática para normalizar TP e plaquetas",
       "correta": false
     },
     {
-      "texto": "Repor apenas vitamina K",
+      "texto": "Antibiótico, ressuscitação do choque e anticoagulação plena para interromper o consumo",
       "correta": false
     },
     {
-      "texto": "Suspender qualquer anticoagulante em uso, tratando como trombocitopenia induzida por heparina",
+      "texto": "Antibiótico, ressuscitação do choque e antifibrinolítico para conter o sangramento",
       "correta": false
     }
   ],
-  "explicacao": "No choque séptico, toxinas bacterianas e citocinas inflamatórias ativam maciçamente a cascata de coagulação em todo o corpo, formando microtrombos que obstruem a microcirculação (explicando a cianose e o frio nas extremidades) e, ao mesmo tempo, consumindo plaquetas, fibrinogênio e outros fatores de coagulação a ponto de causar sangramento simultâneo em múltiplos sítios (petéquias, sangramento em local de punção, hematúria), a definição de CIVD como distúrbio trombo-hemorrágico secundário. O TP e o TTPA prolongados, junto ao fibrinogênio baixo, diferenciam a CIVD da púrpura trombocitopênica trombótica, que também causa trombos pequenos e plaquetopenia, mas tipicamente com coagulograma normal (o consumo ali é mais localizado aos multímeros de fator de von Willebrand, não da cascata inteira). Tratar a causa de base (a sepse) é essencial, já que a CIVD é sempre secundária a outra condição grave, junto com suporte transfusional guiado pela gravidade do sangramento."
+  "explicacao": "No choque séptico, toxinas bacterianas e citocinas inflamatórias ativam maciçamente a cascata de coagulação em todo o corpo, formando microtrombos que obstruem a microcirculação (explicando a cianose e o frio nas extremidades) e, ao mesmo tempo, consumindo plaquetas, fibrinogênio e outros fatores de coagulação a ponto de causar sangramento simultâneo em múltiplos sítios (petéquias, sangramento em local de punção, hematúria), a definição de CIVD como distúrbio trombo-hemorrágico secundário. O TP e o TTPA prolongados, junto ao fibrinogênio baixo, diferenciam a CIVD da púrpura trombocitopênica trombótica, que também causa trombos pequenos e plaquetopenia, mas tipicamente com coagulograma normal (o consumo ali é mais localizado aos multímeros de fator de von Willebrand, não da cascata inteira). Tratar a causa de base (a sepse) é essencial, já que a CIVD é sempre secundária a outra condição grave, junto com suporte transfusional guiado pela gravidade do sangramento. Transfunde-se pelo sangramento e não pelo número; anticoagulação plena com sangramento e antifibrinolítico, que mantém microtrombos, são perigosos."
 }

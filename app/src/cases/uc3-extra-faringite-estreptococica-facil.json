@@ -50,7 +50,7 @@
     "dicas": [
       "Tosse e coriza costumam falar a favor de vírus. A ausência delas muda a probabilidade.",
       "Olhe a garganta e o pescoço: o aspecto das amígdalas e dos linfonodos tem peso grande na decisão.",
-      "Existe um teste rápido que identifica o antígeno da bactéria em minutos, na própria consulta."
+      "A clínica sugere, mas antes de prescrever há como ter mais certeza ali mesmo."
     ]
   },
   "anamnese": [
@@ -193,21 +193,21 @@
   ],
   "condutas": [
     {
-      "texto": "Penicilina benzatina intramuscular em dose única, com analgésico e antitérmico, e orientar retorno se houver piora",
+      "texto": "Penicilina benzatina em dose única, analgésico e orientar retorno se houver piora",
       "correta": true
     },
     {
-      "texto": "Amoxicilina com clavulanato por 14 dias, associada a corticoide em dose alta para reduzir o edema das amígdalas",
+      "texto": "Azitromicina por três dias como primeira escolha, analgésico e orientar retorno",
       "correta": false
     },
     {
-      "texto": "Apenas sintomáticos (dipirona e gargarejos), sem antibiótico, pois a maioria das faringites é viral e se resolve sozinha",
+      "texto": "Sulfametoxazol-trimetoprim por sete dias, analgésico e orientar retorno",
       "correta": false
     },
     {
-      "texto": "Ciprofloxacino oral por sete dias, para cobrir bactérias Gram-negativas, e liberar o paciente para as atividades",
+      "texto": "Analgésico apenas, iniciando antibiótico se a febre passar de dez dias",
       "correta": false
     }
   ],
-  "explicacao": "Febre alta, exsudato amigdaliano, linfonodos cervicais anteriores dolorosos e ausência de tosse reúnem os quatro critérios de Centor, o que torna a etiologia estreptocócica muito provável. O teste rápido positivo e a cultura, com beta-hemólise e cocos Gram-positivos em cadeias catalase negativos, confirmam Streptococcus pyogenes. O tratamento é penicilina, que continua eficaz porque a bactéria nunca desenvolveu resistência, e seu objetivo principal é prevenir a febre reumática e complicações supurativas. Outros antibióticos de amplo espectro não acrescentam nada, corticoide em dose alta não tem indicação e deixar sem tratamento só vale quando o quadro é viral."
+  "explicacao": "Febre alta, exsudato amigdaliano, linfonodos cervicais anteriores dolorosos e ausência de tosse reúnem os quatro critérios de Centor, o que torna a etiologia estreptocócica muito provável. O teste rápido positivo e a cultura, com beta-hemólise e cocos Gram-positivos em cadeias catalase negativos, confirmam Streptococcus pyogenes. O tratamento é penicilina, que continua eficaz porque a bactéria nunca desenvolveu resistência, e seu objetivo principal é prevenir a febre reumática e complicações supurativas. Outros antibióticos de amplo espectro não acrescentam nada, corticoide em dose alta não tem indicação e deixar sem tratamento só vale quando o quadro é viral. Macrolídeo é reservado à alergia, o estreptococo não responde bem a sulfa e tratar tarde perde a janela de prevenção da febre reumática."
 }

@@ -48,7 +48,7 @@
     "piBaixo": "Cuidado com a cota de investigação, doutor(a). Vai com calma nos pedidos.",
     "fechamento": "O granuloma dela estava organizado igualzinho, só faltava aquele centro morto que a tuberculose sempre deixa pra trás. É exatamente isso que eu falo nas minhas aulas de patologia.",
     "dicas": [
-      "Releia com atenção se há histórico de contato com tuberculose ou exposição ocupacional a metais, e observa bem a pele das pernas dela.",
+      "Releia exposições e exame físico. O achado na pele não está ali por acaso.",
       "Pensa na diferença entre um granuloma com uma área central de morte celular visível (necrose) e um granuloma organizado sem essa necrose central, e o que isso pode sugerir sobre a causa por trás dele.",
       "Pensa em que tipo de doença inflamatória forma acúmulos organizados de células de defesa mesmo sem nenhum agente infeccioso identificável causando aquilo, e por que ela conseguiria afetar ao mesmo tempo os pulmões e a pele de formas tão diferentes."
     ]
@@ -175,21 +175,21 @@
   ],
   "condutas": [
     {
-      "texto": "Observar se estável; corticoide apenas se sintomática ou progressiva",
+      "texto": "Acompanhar com função pulmonar, avaliar olhos, coração e cálcio e tratar se houver progressão ou órgão em risco",
       "correta": true
     },
     {
-      "texto": "Iniciar esquema RIPE empiricamente por seis meses, mesmo sem confirmação microbiológica",
+      "texto": "Prednisona por doze meses para evitar fibrose, com função pulmonar ao final do tratamento com nova tomografia de tórax",
       "correta": false
     },
     {
-      "texto": "Orientar afastamento ocupacional imediato, tratando como beriliose sem exposição confirmada",
+      "texto": "Metotrexato como primeira linha, com função pulmonar e hemograma periódicos",
       "correta": false
     },
     {
-      "texto": "Iniciar quimioterapia para linfoma sem biópsia definitiva confirmando esse diagnóstico",
+      "texto": "Acompanhar com radiografia anual e pedir outros exames quando houver tosse",
       "correta": false
     }
   ],
-  "explicacao": "A linfonodomegalia hilar bilateral simétrica, o eritema nodoso, a artralgia leve e a enzima conversora de angiotensina elevada compõem um quadro clássico de sarcoidose. O achado histológico chave é o granuloma não caseoso (sem necrose central) e sem organismos identificáveis (BAAR e cultura negativos), diferente do granuloma caseoso característico da tuberculose, que apresenta necrose central por morte celular, refletindo a resposta a um bacilo vivo e persistente. A ausência de contato com tuberculose, PPD/IGRA negativos e ausência de exposição ocupacional a berílio tornam esses diagnósticos alternativos menos prováveis. Por ser frequentemente autolimitada, a sarcoidose assintomática ou leve pode ser apenas observada, reservando corticoide para casos sintomáticos, uma conduta bem diferente do tratamento prolongado exigido pela tuberculose."
+  "explicacao": "A linfonodomegalia hilar bilateral simétrica, o eritema nodoso, a artralgia leve e a enzima conversora de angiotensina elevada compõem um quadro clássico de sarcoidose. O achado histológico chave é o granuloma não caseoso (sem necrose central) e sem organismos identificáveis (BAAR e cultura negativos), diferente do granuloma caseoso característico da tuberculose, que apresenta necrose central por morte celular, refletindo a resposta a um bacilo vivo e persistente. A ausência de contato com tuberculose, PPD/IGRA negativos e ausência de exposição ocupacional a berílio tornam esses diagnósticos alternativos menos prováveis. Por ser frequentemente autolimitada, a sarcoidose assintomática ou leve pode ser apenas observada, reservando corticoide para casos sintomáticos, uma conduta bem diferente do tratamento prolongado exigido pela tuberculose. Assintomático costuma regredir sem remédio, mas é preciso procurar acometimento ocular, cardíaco e do cálcio, que pode ser silencioso."
 }

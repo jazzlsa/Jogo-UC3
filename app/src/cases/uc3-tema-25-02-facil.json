@@ -173,21 +173,21 @@
   ],
   "condutas": [
     {
-      "texto": "Repor ferro e tratar a perda menstrual",
+      "texto": "Ferro oral, investigar e tratar a perda de sangue e controlar hemograma e ferritina",
       "correta": true
     },
     {
-      "texto": "Transfundir duas bolsas de sangue no mesmo dia",
+      "texto": "Ferro venoso de rotina, liberar a alta e dispensar a investigação da perda de sangue",
       "correta": false
     },
     {
-      "texto": "Aplicar vitamina B12 no músculo uma vez por mês",
+      "texto": "Ferro oral só até a hemoglobina normalizar, sem controle de ferritina",
       "correta": false
     },
     {
-      "texto": "Receitar antidepressivo e reavaliar em seis meses",
+      "texto": "Ácido fólico e vitamina B12, investigar a perda de sangue e controlar o hemograma",
       "correta": false
     }
   ],
-  "explicacao": "Cansaço, vontade de mastigar gelo, menstruação intensa e pouca carne, com hemácias pequenas e ferritina baixa, definem anemia ferropriva. Repõe-se ferro e trata-se a causa da perda."
+  "explicacao": "Cansaço, vontade de mastigar gelo, menstruação intensa e pouca carne, com hemácias pequenas e ferritina baixa, definem anemia ferropriva. Repõe-se ferro e trata-se a causa da perda. Ferro venoso é para intolerância ou falha; parar antes de encher o estoque leva à recaída, e folato não repõe ferro."
 }

@@ -183,21 +183,21 @@
   ],
   "condutas": [
     {
-      "texto": "Início empírico de tuberculostático com rifampicina, isoniazida, pirazinamida e etambutol, reavaliando o linfonodo em dois meses",
+      "texto": "Estadiamento com PET-CT e quimioterapia com esquema R-CHOP, ajustando ciclos e radioterapia conforme a resposta",
       "correta": false
     },
     {
-      "texto": "Estadiamento clínico com exames de imagem e planejamento de quimioterapia (esquema ABVD)",
+      "texto": "Estadiamento com PET-CT e quimioterapia com esquema ABVD, ajustando ciclos e radioterapia conforme a resposta",
       "correta": true
     },
     {
-      "texto": "Monoterapia com anticorpo anti-CD20 (rituximabe), com avaliação de resposta por exames de imagem após o quarto ciclo",
+      "texto": "Estadiamento cirúrgico com laparotomia e esplenectomia, seguido de radioterapia em campo estendido",
       "correta": false
     },
     {
-      "texto": "Corticoterapia sistêmica em dose alta com desmame gradual, tratando o quadro como sarcoidose e reavaliando em três meses",
+      "texto": "Estadiamento com PET-CT e radioterapia exclusiva sobre a cadeia acometida, reservando quimioterapia para recidiva",
       "correta": false
     }
   ],
-  "explicacao": "A apresentação clínica de adenopatia indolor com sintomas B em paciente jovem impõe diagnósticos diferenciais entre processos infecciosos granulomatosos e neoplasias linfoides. A biópsia excisional é a ferramenta ouro da patologia diagnóstica. O exame anatomopatológico evidenciou arquitetura alterada por traves fibrosas e células gigantes atípicas em meio a um microambiente inflamatório. A imuno-histoquímica definiu o diagnóstico ao demonstrar a expressão de CD30 e CD15 e a ausência de CD45 e CD20 nas células atípicas. Isso confirma a variante esclerose nodular do Linfoma de Hodgkin Clássico, descartando o Linfoma Difuso de Grandes Células B (que expressaria CD20 e CD45), a Tuberculose (que exibiria granulomas caseosos ZN positivos) e a Sarcoidose."
+  "explicacao": "A apresentação clínica de adenopatia indolor com sintomas B em paciente jovem impõe diagnósticos diferenciais entre processos infecciosos granulomatosos e neoplasias linfoides. A biópsia excisional é a ferramenta ouro da patologia diagnóstica. O exame anatomopatológico evidenciou arquitetura alterada por traves fibrosas e células gigantes atípicas em meio a um microambiente inflamatório. A imuno-histoquímica definiu o diagnóstico ao demonstrar a expressão de CD30 e CD15 e a ausência de CD45 e CD20 nas células atípicas. Isso confirma a variante esclerose nodular do Linfoma de Hodgkin Clássico, descartando o Linfoma Difuso de Grandes Células B (que expressaria CD20 e CD45), a Tuberculose (que exibiria granulomas caseosos ZN positivos) e a Sarcoidose. O R-CHOP é o esquema de linfomas B CD20 positivos; a laparotomia de estadiamento foi abandonada; e há sintomas sistêmicos, que pedem tratamento com quimioterapia."
 }

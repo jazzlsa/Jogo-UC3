@@ -49,8 +49,8 @@
     "fechamento": "A bombinha azul alivia a crise. O que evita a próxima é tratar a inflamação.",
     "dicas": [
       "Ouça o pulmão na saída do ar.",
-      "Meça antes e depois da bombinha.",
-      "Pense no que falta para evitar a próxima crise."
+      "Medir ajuda mais do que impressão.",
+      "Tratar a noite de hoje não basta."
     ]
   },
   "anamnese": [
@@ -173,21 +173,21 @@
   ],
   "condutas": [
     {
-      "texto": "Broncodilatador, corticoide oral e plano de controle",
+      "texto": "Beta-agonista inalado repetido, corticoide oral, reavaliar e prescrever corticoide inalado na alta",
       "correta": true
     },
     {
-      "texto": "Antibiótico por dez dias e xarope para tosse, sem broncodilatador",
+      "texto": "Beta-agonista inalado repetido, antibiótico, reavaliar e prescrever o mesmo broncodilatador na alta",
       "correta": false
     },
     {
-      "texto": "Calmante para reduzir a falta de ar e observação em casa",
+      "texto": "Beta-agonista de longa ação isolado, reavaliar e manter só ele na alta",
       "correta": false
     },
     {
-      "texto": "Intubação imediata e internação em terapia intensiva",
+      "texto": "Aminofilina venosa como primeira linha, reavaliar e prescrever corticoide oral contínuo",
       "correta": false
     }
   ],
-  "explicacao": "Chiado recorrente, pior à noite e no frio, desencadeado por resfriado, com pico de fluxo que melhora após broncodilatador, é crise de asma. Trata-se com broncodilatador, corticoide e plano de controle com corticoide inalatório."
+  "explicacao": "Chiado recorrente, pior à noite e no frio, desencadeado por resfriado, com pico de fluxo que melhora após broncodilatador, é crise de asma. Trata-se com broncodilatador, corticoide e plano de controle com corticoide inalatório. Longa ação sem corticoide aumenta o risco de morte, antibiótico não trata broncoespasmo e aminofilina tem pouca margem de segurança."
 }

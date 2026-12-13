@@ -49,8 +49,8 @@
     "fechamento": "Excelente raciocínio! A Tomografia foi o exame preciso aqui, pois a ultrassonografia é limitada pelo gás das alças intestinais. Saber indicar o método correto economiza recursos e fecha o diagnóstico. É exatamente isso que a Profa. Claudia Leite mostra.",
     "dicas": [
       "Releia onde exatamente a dor está localizada e há quanto tempo ela vem incomodando.",
-      "Pensa em como o aumento de pressão dentro do cólon, ao longo dos anos, pode formar pontos fracos na parede intestinal.",
-      "A obstrução de um desses pontos fracos por fezes endurecidas pode inflamar e até microperfurar, em qual segmento do cólon isso é mais comum no ocidente?"
+      "Pense no que os anos de hábito intestinal podem ter feito com a parede do tubo digestivo.",
+      "Localização, tempo de evolução e sinais inflamatórios: o que os três juntos sugerem?"
     ]
   },
   "anamnese": [
@@ -185,21 +185,21 @@
   ],
   "condutas": [
     {
-      "texto": "Internação, dieta líquida, analgesia e antibiótico sistêmico",
+      "texto": "Internação, dieta líquida, analgesia e antibiótico venoso, com colonoscopia programada para algumas semanas após a resolução do quadro",
       "correta": true
     },
     {
-      "texto": "Laparotomia de urgência com colectomia à Hartmann, colostomia terminal e reconstrução do trânsito intestinal em segundo tempo",
+      "texto": "Internação, dieta líquida, analgesia e antibiótico venoso, com colonoscopia nas primeiras 48 horas para avaliar o segmento inflamado",
       "correta": false
     },
     {
-      "texto": "Alta hospitalar apenas com antiespasmódico oral e orientação de retorno se piorar",
+      "texto": "Internação, jejum, antibiótico venoso e sigmoidectomia na mesma internação, para evitar novos episódios de inflamação",
       "correta": false
     },
     {
-      "texto": "Colonoscopia com preparo completo nas primeiras horas para confirmar o diagnóstico e biopsiar o segmento antes de iniciar o tratamento",
+      "texto": "Internação, dieta rica em fibras, laxativo osmótico e anti-inflamatório, com colonoscopia programada após a resolução",
       "correta": false
     }
   ],
-  "explicacao": "A diverticulite aguda do sigmóide é a inflamação de um ou mais divertículos, gerada pela microperfuração da parede colônica devido à obstrução por fecalitos. Clinicamente, manifesta-se por dor contínua na fossa ilíaca esquerda ('apendicite do lado esquerdo'), febre e leucocitose. Como abordado nas aulas sobre Ferramentas de Diagnóstico Radiológico, a Ultrassonografia possui importante limitação física na presença de gás intestinal, que reflete e atenua o feixe ultrassônico. Por isso, a Tomografia Computadorizada (TC) de abdome e pelve com contraste é o exame de escolha, pois avalia detalhadamente o espessamento da parede colônica, a gordura pericólica e descarta complicações como perfuração ou abscessos. O quadro de Hinchey Ia exige tratamento conservador com suporte e antibioticoterapia."
+  "explicacao": "A diverticulite aguda do sigmóide é a inflamação de um ou mais divertículos, gerada pela microperfuração da parede colônica devido à obstrução por fecalitos. Clinicamente, manifesta-se por dor contínua na fossa ilíaca esquerda ('apendicite do lado esquerdo'), febre e leucocitose. Como abordado nas aulas sobre Ferramentas de Diagnóstico Radiológico, a Ultrassonografia possui importante limitação física na presença de gás intestinal, que reflete e atenua o feixe ultrassônico. Por isso, a Tomografia Computadorizada (TC) de abdome e pelve com contraste é o exame de escolha, pois avalia detalhadamente o espessamento da parede colônica, a gordura pericólica e descarta complicações como perfuração ou abscessos. O quadro de Hinchey Ia exige tratamento conservador com suporte e antibioticoterapia. A colonoscopia na fase aguda arrisca perfurar; a cirurgia não é indicada no primeiro episódio não complicado; e fibras e laxantes ficam para depois da crise."
 }

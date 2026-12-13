@@ -50,7 +50,7 @@
     "dicas": [
       "Releia com atenção como essa dor no peito vinha evoluindo nas últimas semanas antes de piorar hoje, e quais fatores de risco cardiovascular ele já tem.",
       "Pensa em como uma inflamação de baixo grau, que nunca se resolve de verdade dentro da parede de uma artéria, pode ir acumulando células cheias de gordura por anos até formar uma estrutura instável, pronta pra romper a qualquer momento.",
-      "Que evento agudo, causado pela ruptura repentina dessa placa inflamatória crônica dentro da parede arterial coronariana, expõe material trombogênico e forma um coágulo que obstrui o fluxo sanguíneo do próprio coração?"
+      "A dor era de um jeito e passou a ser de outro. O que mudou dentro do vaso?"
     ]
   },
   "anamnese": [
@@ -187,21 +187,21 @@
   ],
   "condutas": [
     {
-      "texto": "Antitrombóticos, revascularização e estatina",
+      "texto": "Dupla antiagregação, anticoagulante, estatina potente, angioplastia da lesão culpada e reabilitação",
       "correta": true
     },
     {
-      "texto": "Anti-inflamatório em dose alta e colchicina, com reavaliação ambulatorial em uma semana",
+      "texto": "Anticoagulante oral isolado, estatina potente, angioplastia da lesão culpada e reabilitação",
       "correta": false
     },
     {
-      "texto": "Realizar pericardiocentese",
+      "texto": "Dupla antiagregação, anticoagulante, estatina após três meses de dieta e tratamento sem revascularizar",
       "correta": false
     },
     {
-      "texto": "Indicar apenas repouso, sem qualquer intervenção",
+      "texto": "Dupla antiagregação, fibrinolítico após o cateterismo, estatina potente e reabilitação",
       "correta": false
     }
   ],
-  "explicacao": "A aterosclerose é o exemplo clássico de inflamação crônica não resolvida: macrófagos recrutados para a parede arterial tentam continuamente eliminar partículas de LDL oxidado, mas não conseguem resolver o processo, acumulando-se como células espumosas e mantendo uma inflamação de baixo grau por anos, formando uma placa com um núcleo lipídico e uma capa fibrosa. Quando essa capa se rompe (frequentemente numa placa que nem era a mais obstrutiva, mas a mais inflamada e instável), o material trombogênico exposto ativa a cascata de coagulação, formando um trombo que obstrui o fluxo coronariano agudamente, uma síndrome coronariana aguda. O padrão de angina progressiva nas últimas semanas antes da piora aguda de hoje (angina instável evoluindo para infarto), a ausência de assimetria de pulsos (contra dissecção de aorta) e de atrito pericárdico (contra pericardite), junto à troponina em curva ascendente e à angiografia mostrando trombo sobre placa rota, fecham o diagnóstico."
+  "explicacao": "A aterosclerose é o exemplo clássico de inflamação crônica não resolvida: macrófagos recrutados para a parede arterial tentam continuamente eliminar partículas de LDL oxidado, mas não conseguem resolver o processo, acumulando-se como células espumosas e mantendo uma inflamação de baixo grau por anos, formando uma placa com um núcleo lipídico e uma capa fibrosa. Quando essa capa se rompe (frequentemente numa placa que nem era a mais obstrutiva, mas a mais inflamada e instável), o material trombogênico exposto ativa a cascata de coagulação, formando um trombo que obstrui o fluxo coronariano agudamente, uma síndrome coronariana aguda. O padrão de angina progressiva nas últimas semanas antes da piora aguda de hoje (angina instável evoluindo para infarto), a ausência de assimetria de pulsos (contra dissecção de aorta) e de atrito pericárdico (contra pericardite), junto à troponina em curva ascendente e à angiografia mostrando trombo sobre placa rota, fecham o diagnóstico. Trombo arterial é rico em plaquetas, a estatina começa já e fibrinolítico não se soma a quem tem a anatomia acessível por cateter."
 }

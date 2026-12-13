@@ -185,21 +185,21 @@
   ],
   "condutas": [
     {
-      "texto": "Internação, hemoculturas, antibioticoterapia venosa empírica e avaliação neurocirúrgica urgente para uma possível descompressão",
+      "texto": "Internação, hemoculturas, antibiótico venoso cobrindo estafilococo e avaliação neurocirúrgica de urgência para descompressão",
       "correta": true
     },
     {
-      "texto": "Analgesia otimizada com opioides por via oral, repouso no leito e alta hospitalar com tomografia de controle em 14 dias",
+      "texto": "Internação, biópsia guiada por tomografia em até uma semana e início do antibiótico conforme o resultado da cultura",
       "correta": false
     },
     {
-      "texto": "Infiltração epidural de corticoide guiada por fluoroscopia, seguida de alta com analgésicos e retorno em duas semanas",
+      "texto": "Internação, hemoculturas, antibiótico venoso cobrindo estafilococo e corticoide em dose alta para reduzir o edema medular",
       "correta": false
     },
     {
-      "texto": "Corticoterapia oral em dose alta com desmame em três semanas, fisioterapia motora e acompanhamento ambulatorial com a ortopedia",
+      "texto": "Internação, hemoculturas, antibiótico oral de amplo espectro por seis semanas e nova ressonância ao fim do tratamento",
       "correta": false
     }
   ],
-  "explicacao": "A espondilodiscite acompanhada de abscesso epidural é uma urgência médica que exige diagnóstico precoce. O quadro clínico de dor lombar de caráter inflamatório (piora no repouso/noite), associado a febre, elevação marcante de PCR/VHS e déficits neurológicos (paresia e hipoestesia perineal) indica comprometimento infeccioso expansivo na coluna. Sob a ótica das Ferramentas de Diagnóstico Radiológico, a Radiografia simples e a Tomografia Computadorizada sem contraste apresentam baixa sensibilidade inicial para tecidos moles e conteúdo intracanal. A Ressonância Magnética (RM) com contraste é o exame de escolha devido à sua altíssima resolução para partes moles, sendo capaz de caracterizar a inflamação discal, a extensão aos corpos vertebrais e o abscesso epidural. O manejo correto envolve internação imediata, colheita de culturas, antibioticoterapia parenteral cobrindo estafilococos e avaliação urgente da neurocirurgia para drenagem e descompressão."
+  "explicacao": "A espondilodiscite acompanhada de abscesso epidural é uma urgência médica que exige diagnóstico precoce. O quadro clínico de dor lombar de caráter inflamatório (piora no repouso/noite), associado a febre, elevação marcante de PCR/VHS e déficits neurológicos (paresia e hipoestesia perineal) indica comprometimento infeccioso expansivo na coluna. Sob a ótica das Ferramentas de Diagnóstico Radiológico, a Radiografia simples e a Tomografia Computadorizada sem contraste apresentam baixa sensibilidade inicial para tecidos moles e conteúdo intracanal. A Ressonância Magnética (RM) com contraste é o exame de escolha devido à sua altíssima resolução para partes moles, sendo capaz de caracterizar a inflamação discal, a extensão aos corpos vertebrais e o abscesso epidural. O manejo correto envolve internação imediata, colheita de culturas, antibioticoterapia parenteral cobrindo estafilococos e avaliação urgente da neurocirurgia para drenagem e descompressão. Com abscesso epidural há risco de dano neurológico rápido: não se espera biópsia para tratar, o corticoide atrapalha o controle da infecção e a via oral é insuficiente no início."
 }

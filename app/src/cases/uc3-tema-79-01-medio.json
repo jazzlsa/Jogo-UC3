@@ -48,7 +48,7 @@
     "piBaixo": "Cuidado com a cota de investigação, doutor(a). Vai com calma nos pedidos.",
     "fechamento": "Aquele pólipo antigo não virou câncer da noite pro dia. Foram anos de pequenas mutações se somando, uma de cada vez, até a última peça se encaixar. É exatamente isso que eu falo nas minhas aulas de patologia.",
     "dicas": [
-      "Releia com atenção o histórico de pólipos removidos dele e há quanto tempo ele deveria ter repetido a colonoscopia de seguimento, e como estão as fezes e o hábito intestinal agora.",
+      "Releia o passado dele e compare com o que mudou agora.",
       "Pensa em como um tumor raramente surge de uma mutação genética única, e sim de várias alterações independentes se acumulando ao longo do tempo em genes que controlam o ciclo celular e o reparo do DNA, cada uma abrindo caminho pra próxima.",
       "Que sequência clássica de lesões, começando num pólipo benigno e terminando numa neoplasia maligna invasiva do intestino grosso, é o exemplo mais estudado de acúmulo progressivo de mutações ao longo de anos?"
     ]
@@ -199,21 +199,21 @@
   ],
   "condutas": [
     {
-      "texto": "Colectomia oncológica com estadiamento, avaliar quimioterapia adjuvante e manter colonoscopias de vigilância",
+      "texto": "Estadiar, colectomia com linfadenectomia, quimioterapia conforme o estádio e vigilância",
       "correta": true
     },
     {
-      "texto": "Tratar apenas como doença hemorroidária, com pomadas e dieta rica em fibras",
+      "texto": "Ressecção endoscópica da lesão, quimioterapia para todos os casos e vigilância",
       "correta": false
     },
     {
-      "texto": "Antibiótico para diverticulite, dieta com fibras e retorno clínico em seis meses, sem nova endoscopia",
+      "texto": "Radioterapia e quimioterapia neoadjuvantes, colectomia depois e vigilância",
       "correta": false
     },
     {
-      "texto": "Repetir apenas a colonoscopia em três anos, sem tratar a lesão atual",
+      "texto": "Colectomia segmentar sem linfadenectomia, CEA periódico e dispensa de nova colonoscopia",
       "correta": false
     }
   ],
-  "explicacao": "A carcinogênese colorretal é o exemplo clássico de processo multistep: um epitélio normal evolui pra um adenoma inicial após a perda de um gene supressor de tumor, progride pra um adenoma intermediário com a ativação de um oncogene, e finalmente pra carcinoma invasivo com a perda de outro gene supressor de tumor, um acúmulo sequencial e independente de mutações que costuma levar anos para se completar. O pólipo removido deste paciente há oito anos provavelmente já carregava as primeiras alterações dessa sequência, e a ausência de seguimento colonoscópico permitiu que as mutações seguintes se acumulassem sem interrupção, até a transição visível entre tecido adenomatoso residual e carcinoma invasivo encontrada na biópsia. A anemia ferropriva por perda sanguínea crônica, a mudança no calibre das fezes (por obstrução parcial do lúmen) e o emagrecimento são consequências diretas do crescimento tumoral já estabelecido. Esse caso reforça por que a colonoscopia de vigilância após polipectomia existe: interromper essa sequência numa etapa ainda benigna evita exatamente esse desfecho."
+  "explicacao": "A carcinogênese colorretal é o exemplo clássico de processo multistep: um epitélio normal evolui pra um adenoma inicial após a perda de um gene supressor de tumor, progride pra um adenoma intermediário com a ativação de um oncogene, e finalmente pra carcinoma invasivo com a perda de outro gene supressor de tumor, um acúmulo sequencial e independente de mutações que costuma levar anos para se completar. O pólipo removido deste paciente há oito anos provavelmente já carregava as primeiras alterações dessa sequência, e a ausência de seguimento colonoscópico permitiu que as mutações seguintes se acumulassem sem interrupção, até a transição visível entre tecido adenomatoso residual e carcinoma invasivo encontrada na biópsia. A anemia ferropriva por perda sanguínea crônica, a mudança no calibre das fezes (por obstrução parcial do lúmen) e o emagrecimento são consequências diretas do crescimento tumoral já estabelecido. Esse caso reforça por que a colonoscopia de vigilância após polipectomia existe: interromper essa sequência numa etapa ainda benigna evita exatamente esse desfecho. Os linfonodos definem o estádio e a necessidade de adjuvância; neoadjuvância com radiação é do câncer de reto."
 }

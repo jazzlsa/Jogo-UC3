@@ -173,21 +173,21 @@
   ],
   "condutas": [
     {
-      "texto": "Estimulação precoce e acompanhamento multiprofissional",
+      "texto": "Estimulação precoce, rastreio de coração, tireoide, visão e audição e apoio à família",
       "correta": true
     },
     {
-      "texto": "Aguardar até os cinco anos para iniciar qualquer terapia",
+      "texto": "Estimulação após o primeiro ano, rastreio de coração e tireoide se houver sintomas",
       "correta": false
     },
     {
-      "texto": "Repor hormônio da tireoide mesmo com exames normais",
+      "texto": "Estimulação precoce, radiografia cervical anual desde já como único rastreio",
       "correta": false
     },
     {
-      "texto": "Indicar repouso e evitar estímulos para não cansar o bebê",
+      "texto": "Estimulação precoce, hormônio de crescimento e suplementos para o desenvolvimento cognitivo",
       "correta": false
     }
   ],
-  "explicacao": "Hipotonia, traços faciais típicos, prega palmar única e cariótipo com três cromossomos 21 definem síndrome de Down. Indica-se estimulação precoce e rastreio de coração, tireoide, visão e audição."
+  "explicacao": "Hipotonia, traços faciais típicos, prega palmar única e cariótipo com três cromossomos 21 definem síndrome de Down. Indica-se estimulação precoce e rastreio de coração, tireoide, visão e audição. Cardiopatia e hipotireoidismo podem ser silenciosos, esperar perde a fase mais plástica e não há suplemento que mude o quadro."
 }

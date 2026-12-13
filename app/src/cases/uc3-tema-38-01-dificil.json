@@ -195,21 +195,21 @@
   ],
   "condutas": [
     {
-      "texto": "Drenar a articulação e iniciar antibiótico venoso imediatamente",
+      "texto": "Drenagem da articulação e antibiótico venoso cobrindo estafilococo, ajustado pela cultura",
       "correta": true
     },
     {
-      "texto": "Tratar com anti-inflamatório e colchicina, como crise de gota, e reavaliar em 72 horas",
+      "texto": "Anti-inflamatório, colchicina e repouso, iniciando antibiótico se a cultura for positiva",
       "correta": false
     },
     {
-      "texto": "Iniciar anticoagulação empírica, tratando como trombose venosa profunda",
+      "texto": "Corticoide intra-articular e antibiótico venoso cobrindo estafilococo, ajustado pela cultura",
       "correta": false
     },
     {
-      "texto": "Tratar apenas com antibiótico oral ambulatorial, sem drenagem",
+      "texto": "Antibiótico venoso cobrindo Gram-negativos, sem drenagem, com nova punção em uma semana",
       "correta": false
     }
   ],
-  "explicacao": "Os cinco sinais cardinais de inflamação aguda (dor, calor, rubor, edema, perda de função) estão presentes tanto na artrite séptica quanto na gota aguda, então eles sozinhos não diferenciam as duas causas. A febre alta com calafrio, a presença de uma porta de entrada cutânea próxima (lesão de psoríase manipulada), a ausência de fatores de risco e história prévia de gota, e principalmente a análise do líquido sinovial (leucocitose neutrofílica intensa, Gram positivo, ausência de cristais) confirmam artrite séptica bacteriana, não uma artropatia por cristal. Essa distinção é urgente: artrite séptica não tratada rapidamente destrói a cartilagem articular em poucos dias, exigindo drenagem e antibiótico imediatos, ao contrário da gota, que responderia a anti-inflamatório isolado, uma escolha que aqui atrasaria perigosamente o tratamento correto."
+  "explicacao": "Os cinco sinais cardinais de inflamação aguda (dor, calor, rubor, edema, perda de função) estão presentes tanto na artrite séptica quanto na gota aguda, então eles sozinhos não diferenciam as duas causas. A febre alta com calafrio, a presença de uma porta de entrada cutânea próxima (lesão de psoríase manipulada), a ausência de fatores de risco e história prévia de gota, e principalmente a análise do líquido sinovial (leucocitose neutrofílica intensa, Gram positivo, ausência de cristais) confirmam artrite séptica bacteriana, não uma artropatia por cristal. Essa distinção é urgente: artrite séptica não tratada rapidamente destrói a cartilagem articular em poucos dias, exigindo drenagem e antibiótico imediatos, ao contrário da gota, que responderia a anti-inflamatório isolado, uma escolha que aqui atrasaria perigosamente o tratamento correto. Há bactéria no líquido: corticoide local é contraindicado, a drenagem protege a cartilagem e o Gram orienta a cobertura."
 }

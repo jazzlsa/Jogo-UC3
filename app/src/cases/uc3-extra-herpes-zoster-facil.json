@@ -187,21 +187,21 @@
   ],
   "condutas": [
     {
-      "texto": "Aciclovir ou valaciclovir oral por sete dias, com analgésico para a dor e cuidado local das lesões",
+      "texto": "Valaciclovir oral por sete dias, analgesia escalonada, lesões limpas e cobertas e sinais de alarme",
       "correta": true
     },
     {
-      "texto": "Corticoide tópico potente e anti-histamínico oral, aguardando a regressão espontânea das lesões",
+      "texto": "Aciclovir creme por sete dias, analgesia escalonada, lesões limpas e cobertas e sinais de alarme",
       "correta": false
     },
     {
-      "texto": "Cefalexina oral por dez dias para tratar uma infecção bacteriana da pele, sem antiviral",
+      "texto": "Valaciclovir oral por sete dias, prednisona em dose alta isolada para a dor e lesões cobertas",
       "correta": false
     },
     {
-      "texto": "Apenas observar, sem antiviral, pois a doença é autolimitada e o remédio só serve para imunossuprimidos",
+      "texto": "Aciclovir venoso com internação por quatorze dias, analgesia escalonada e isolamento",
       "correta": false
     }
   ],
-  "explicacao": "A dor em queimação que precedeu as lesões e as vesículas agrupadas sobre base eritematosa em faixa torácica unilateral, que não cruza a linha média, são o quadro típico do herpes-zóster. O Tzanck com células gigantes multinucleadas e o PCR com DNA do vírus varicela-zóster confirmam a reativação, e o eletrocardiograma normal afasta a causa cardíaca da dor. Num paciente com mais de 50 anos e menos de 72 horas de lesão, o antiviral oral (aciclovir ou valaciclovir) reduz a duração e o risco de neuralgia pós-herpética, e a dor é tratada ao mesmo tempo. Corticoide tópico não age no vírus, antibiótico só serve para infecção bacteriana secundária e esperar sem antiviral perde a janela do tratamento."
+  "explicacao": "A dor em queimação que precedeu as lesões e as vesículas agrupadas sobre base eritematosa em faixa torácica unilateral, que não cruza a linha média, são o quadro típico do herpes-zóster. O Tzanck com células gigantes multinucleadas e o PCR com DNA do vírus varicela-zóster confirmam a reativação, e o eletrocardiograma normal afasta a causa cardíaca da dor. Num paciente com mais de 50 anos e menos de 72 horas de lesão, o antiviral oral (aciclovir ou valaciclovir) reduz a duração e o risco de neuralgia pós-herpética, e a dor é tratada ao mesmo tempo. Corticoide tópico não age no vírus, antibiótico só serve para infecção bacteriana secundária e esperar sem antiviral perde a janela do tratamento. Creme antiviral não muda o curso, corticoide não substitui analgesia nem é rotina e via venosa fica para imunossuprimidos ou formas complicadas."
 }

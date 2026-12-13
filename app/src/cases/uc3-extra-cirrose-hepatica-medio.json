@@ -189,21 +189,21 @@
   ],
   "condutas": [
     {
-      "texto": "Restringir sódio, espironolactona com furosemida, abstinência alcoólica e endoscopia para rastrear varizes",
+      "texto": "Sal restrito, espironolactona com furosemida, abstinência, paracentese diagnóstica e endoscopia",
       "correta": true
     },
     {
-      "texto": "Fazer paracentese de grande volume todos os dias, sem repor albumina, como tratamento principal da ascite",
+      "texto": "Restrição hídrica rigorosa, furosemida isolada em dose alta, abstinência e endoscopia",
       "correta": false
     },
     {
-      "texto": "Prescrever antibiótico venoso por cinco dias e dar alta com orientações gerais, sem tratar a ascite nem falar do álcool",
+      "texto": "Sal restrito, anti-inflamatório para o desconforto, espironolactona, abstinência e endoscopia",
       "correta": false
     },
     {
-      "texto": "Usar furosemida isolada em dose alta e liberar a ingestão livre de líquidos e de sal para manter a diurese",
+      "texto": "Sal restrito, propranolol em dose alta no lugar dos diuréticos, abstinência e nova consulta em seis meses",
       "correta": false
     }
   ],
-  "explicacao": "Mais de vinte anos de uso pesado de álcool, ascite com circulação colateral, aranhas vasculares, eritema palmar, icterícia, asterixis e plaquetopenia mostram uma hepatopatia crônica avançada. A albumina baixa e o INR alto mostram a falência sintética, e o ultrassom com fígado nodular, baço aumentado e veia porta dilatada mostra a hipertensão portal. O líquido ascítico com GASA de 1,6 g/dL confirma a origem portal e, sem polimorfonucleares acima de 250/mm³, afasta peritonite bacteriana espontânea. O tratamento é restringir sódio, usar espironolactona com furosemida, suspender o álcool de vez e rastrear varizes esofágicas, porque a melena recente mostra risco de sangramento. Paracentese de grande volume sem albumina piora a função renal, antibiótico isolado não trata a ascite e liberar sal e líquidos agrava o quadro."
+  "explicacao": "Mais de vinte anos de uso pesado de álcool, ascite com circulação colateral, aranhas vasculares, eritema palmar, icterícia, asterixis e plaquetopenia mostram uma hepatopatia crônica avançada. A albumina baixa e o INR alto mostram a falência sintética, e o ultrassom com fígado nodular, baço aumentado e veia porta dilatada mostra a hipertensão portal. O líquido ascítico com GASA de 1,6 g/dL confirma a origem portal e, sem polimorfonucleares acima de 250/mm³, afasta peritonite bacteriana espontânea. O tratamento é restringir sódio, usar espironolactona com furosemida, suspender o álcool de vez e rastrear varizes esofágicas, porque a melena recente mostra risco de sangramento. Paracentese de grande volume sem albumina piora a função renal, antibiótico isolado não trata a ascite e liberar sal e líquidos agrava o quadro. Restringir água só na hiponatremia, anti-inflamatório precipita lesão renal e betabloqueador não mobiliza ascite."
 }

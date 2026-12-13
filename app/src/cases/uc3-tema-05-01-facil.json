@@ -193,21 +193,21 @@
   ],
   "condutas": [
     {
-      "texto": "Alta com orientação dos sinais de alarme e retorno imediato se piorar",
+      "texto": "Observação clínica por algumas horas e alta com acompanhante, orientação de sinais de alarme e retorno gradual às atividades",
       "correta": true
     },
     {
-      "texto": "Tomografia de crânio de urgência antes de qualquer decisão sobre a liberação do paciente",
+      "texto": "Tomografia de crânio antes da alta e, se normal, retorno ao esporte no dia seguinte, com orientação de sinais de alarme",
       "correta": false
     },
     {
-      "texto": "Internação para observação neurológica por 48 horas",
+      "texto": "Alta com acompanhante, repouso absoluto em quarto escuro por duas semanas e ressonância de controle antes do retorno",
       "correta": false
     },
     {
-      "texto": "Internação para tomografia de crânio seriada a cada 6 horas, mesmo sem sinais de alarme",
+      "texto": "Observação clínica por algumas horas e alta com acompanhante, liberando o retorno ao jogo assim que a dor de cabeça passar",
       "correta": false
     }
   ],
-  "explicacao": "Regras de decisão clínica (como a Canadian CT Head Rule) existem justamente pra evitar tomografias desnecessárias em TCE leve, que expõem o paciente a radiação e custam caro ao sistema sem mudar a conduta na maioria dos casos. Critérios de alto risco incluem Glasgow <15 duas horas após o trauma, suspeita de fratura de crânio, vômitos repetidos, idade avançada, uso de anticoagulante e amnésia pré-trauma prolongada, nenhum presente aqui. Um paciente jovem, Glasgow 15, sem perda de consciência, sem vômito e sem uso de anticoagulante tem risco extremamente baixo de lesão intracraniana que exija intervenção, e pode ser observado clinicamente com segurança. Saber identificar quem NÃO precisa de tomografia é tão parte do raciocínio clínico quanto saber pedir na hora certa."
+  "explicacao": "Regras de decisão clínica (como a Canadian CT Head Rule) existem justamente pra evitar tomografias desnecessárias em TCE leve, que expõem o paciente a radiação e custam caro ao sistema sem mudar a conduta na maioria dos casos. Critérios de alto risco incluem Glasgow <15 duas horas após o trauma, suspeita de fratura de crânio, vômitos repetidos, idade avançada, uso de anticoagulante e amnésia pré-trauma prolongada, nenhum presente aqui. Um paciente jovem, Glasgow 15, sem perda de consciência, sem vômito e sem uso de anticoagulante tem risco extremamente baixo de lesão intracraniana que exija intervenção, e pode ser observado clinicamente com segurança. Saber identificar quem NÃO precisa de tomografia é tão parte do raciocínio clínico quanto saber pedir na hora certa. Tomografia não é necessária sem critérios de risco, repouso absoluto prolongado atrasa a recuperação e a volta ao esporte é gradual, em etapas."
 }

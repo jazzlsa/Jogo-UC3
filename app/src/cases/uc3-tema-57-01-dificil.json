@@ -183,21 +183,21 @@
   ],
   "condutas": [
     {
-      "texto": "Suporte intensivo em isolamento, notificar e fazer profilaxia dos contatos",
+      "texto": "Isolamento, sedação e suporte intensivo, notificação imediata e profilaxia das pessoas expostas",
       "correta": true
     },
     {
-      "texto": "Administrar soro antitetânico, desbridar o ferimento antigo e internar em ambiente silencioso",
+      "texto": "Vacina antirrábica em esquema acelerado como tratamento, alta precoce e notificação após confirmação",
       "correta": false
     },
     {
-      "texto": "Iniciar aciclovir venoso e internar em enfermaria comum, tratando como encefalite herpética",
+      "texto": "Soro antirrábico em dose alta como cura, internação em enfermaria e notificação após confirmação",
       "correta": false
     },
     {
-      "texto": "Iniciar benzodiazepínico isolado, tratando como abstinência alcoólica",
+      "texto": "Soro antitetânico, metronidazol, desbridamento, ambiente silencioso e suporte intensivo",
       "correta": false
     }
   ],
-  "explicacao": "O vírus da raiva, após inoculado pela saliva de um animal mordedor, se replica localmente e depois viaja de forma retrógrada pelos nervos periféricos até o sistema nervoso central, um processo que pode levar semanas a meses, período de incubação silenciosa em que o hospedeiro permanece assintomático e a resposta imune humoral muitas vezes ainda não se desenvolveu, explicando por que a sorologia pode vir negativa mesmo com a doença já estabelecida. A hidrofobia (espasmo ao tentar engolir água) e a aerofobia são achados praticamente patognomônicos, e a ausência de trismo/rigidez generalizada ajuda a descartar tétano. A ausência de profilaxia pós-exposição adequada após a mordida (vacina e, se indicado, soro antirrábico) permitiu a progressão para a forma sintomática, que é quase universalmente fatal, tornando essencial o cuidado de suporte e, principalmente, a profilaxia imediata de qualquer outra pessoa com exposição de risco ao mesmo animal."
+  "explicacao": "O vírus da raiva, após inoculado pela saliva de um animal mordedor, se replica localmente e depois viaja de forma retrógrada pelos nervos periféricos até o sistema nervoso central, um processo que pode levar semanas a meses, período de incubação silenciosa em que o hospedeiro permanece assintomático e a resposta imune humoral muitas vezes ainda não se desenvolveu, explicando por que a sorologia pode vir negativa mesmo com a doença já estabelecida. A hidrofobia (espasmo ao tentar engolir água) e a aerofobia são achados praticamente patognomônicos, e a ausência de trismo/rigidez generalizada ajuda a descartar tétano. A ausência de profilaxia pós-exposição adequada após a mordida (vacina e, se indicado, soro antirrábico) permitiu a progressão para a forma sintomática, que é quase universalmente fatal, tornando essencial o cuidado de suporte e, principalmente, a profilaxia imediata de qualquer outra pessoa com exposição de risco ao mesmo animal. Iniciados os sintomas, vacina e soro não curam; a prioridade é suporte, notificação e proteger os expostos."
 }

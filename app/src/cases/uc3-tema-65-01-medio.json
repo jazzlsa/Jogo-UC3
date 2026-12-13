@@ -183,21 +183,21 @@
   ],
   "condutas": [
     {
-      "texto": "Repor vitamina C e melhorar a dieta",
+      "texto": "Vitamina C oral, orientação alimentar e investigação de outras carências associadas",
       "correta": true
     },
     {
-      "texto": "Transfundir plaquetas",
+      "texto": "Vitamina K parenteral, orientação alimentar e controle do coagulograma",
       "correta": false
     },
     {
-      "texto": "Repor vitamina K",
+      "texto": "Vitamina B12 e folato, orientação alimentar e controle do hemograma e nova consulta em um mês",
       "correta": false
     },
     {
-      "texto": "Iniciar prednisona em dose alta, tratando como vasculite",
+      "texto": "Corticoide oral, orientação alimentar e controle das lesões em um mês",
       "correta": false
     }
   ],
-  "explicacao": "A vitamina C é cofator essencial das enzimas prolil e lisil-hidroxilase, responsáveis por formar as ligações cruzadas que dão estabilidade e resistência às fibras de colágeno. Sem esse cofator, o colágeno produzido é estruturalmente frágil, comprometendo a cicatrização de feridas (explicando a ferida cirúrgica que nunca fechou direito), a integridade da parede de pequenos vasos ao redor dos folículos capilares (as petéquias perifoliculares características, com pelos em saca-rolha) e o tecido conjuntivo gengival (sangramento e edema gengival). Plaquetas e coagulograma normais afastam causas plaquetárias ou de coagulação para o sangramento, e a biópsia mostrando apenas extravasamento de hemácias, sem vasculite verdadeira, reforça que o problema é estrutural (colágeno defeituoso), não inflamatório. A reposição de vitamina C costuma trazer melhora clínica notável em poucas semanas, incluindo a cicatrização da ferida antiga."
+  "explicacao": "A vitamina C é cofator essencial das enzimas prolil e lisil-hidroxilase, responsáveis por formar as ligações cruzadas que dão estabilidade e resistência às fibras de colágeno. Sem esse cofator, o colágeno produzido é estruturalmente frágil, comprometendo a cicatrização de feridas (explicando a ferida cirúrgica que nunca fechou direito), a integridade da parede de pequenos vasos ao redor dos folículos capilares (as petéquias perifoliculares características, com pelos em saca-rolha) e o tecido conjuntivo gengival (sangramento e edema gengival). Plaquetas e coagulograma normais afastam causas plaquetárias ou de coagulação para o sangramento, e a biópsia mostrando apenas extravasamento de hemácias, sem vasculite verdadeira, reforça que o problema é estrutural (colágeno defeituoso), não inflamatório. A reposição de vitamina C costuma trazer melhora clínica notável em poucas semanas, incluindo a cicatrização da ferida antiga. O defeito é a hidroxilação do colágeno, que depende de vitamina C; coagulograma normal não pede vitamina K."
 }

@@ -189,21 +189,21 @@
   ],
   "condutas": [
     {
-      "texto": "Antipsicótico adequado aos sintomas negativos e reabilitação psicossocial",
+      "texto": "Antipsicótico de segunda geração, como a cariprazina, com treino de habilidades e apoio familiar",
       "correta": true
     },
     {
-      "texto": "Iniciar antidepressivo isolado em dose plena, tratando o quadro como episódio depressivo maior",
+      "texto": "Antipsicótico de primeira geração em dose alta, aumentando-a até os sintomas negativos cederem",
       "correta": false
     },
     {
-      "texto": "Reposição de levotiroxina empírica sem exame confirmatório",
+      "texto": "Antidepressivo com psicoterapia como base, introduzindo antipsicótico se surgirem delírios",
       "correta": false
     },
     {
-      "texto": "Orientar apenas suspensão de eventual uso de substância, sem tratamento psiquiátrico específico",
+      "texto": "Eletroconvulsoterapia de início, seguida de benzodiazepínico de manutenção e apoio familiar",
       "correta": false
     }
   ],
-  "explicacao": "O quadro é dominado por sintomas negativos (embotamento afetivo, alogia, avolição), que isoladamente se confundem facilmente com depressão maior, hipotireoidismo ou até traço de personalidade esquizoide. O que fecha o diagnóstico é a presença, ainda que discreta, de um sintoma positivo genuíno: a crença vaga de que pensamentos são \"colocados\" em sua cabeça (inserção de pensamento), um fenômeno psicótico, não apenas desânimo. TSH normal exclui hipotireoidismo, o toxicológico negativo exclui síndrome amotivacional por cannabis, e a ausência de humor deprimido sustentado (a paciente não relata tristeza, e sim ausência de sentimentos) torna depressão maior com sintomas psicóticos menos consistente. A duração de 1 ano e meio de sintomas contínuos preenche com folga o critério temporal da esquizofrenia."
+  "explicacao": "O quadro é dominado por sintomas negativos (embotamento afetivo, alogia, avolição), que isoladamente se confundem facilmente com depressão maior, hipotireoidismo ou até traço de personalidade esquizoide. O que fecha o diagnóstico é a presença, ainda que discreta, de um sintoma positivo genuíno: a crença vaga de que pensamentos são \"colocados\" em sua cabeça (inserção de pensamento), um fenômeno psicótico, não apenas desânimo. TSH normal exclui hipotireoidismo, o toxicológico negativo exclui síndrome amotivacional por cannabis, e a ausência de humor deprimido sustentado (a paciente não relata tristeza, e sim ausência de sentimentos) torna depressão maior com sintomas psicóticos menos consistente. A duração de 1 ano e meio de sintomas contínuos preenche com folga o critério temporal da esquizofrenia. Bloqueio dopaminérgico intenso piora os sintomas negativos, e tratar só o humor deixa a psicose sem tratamento."
 }

@@ -189,21 +189,21 @@
   ],
   "condutas": [
     {
-      "texto": "Nistatina em suspensão oral, enxaguar a boca após o corticoide inalatório e higienizar a prótese",
+      "texto": "Nistatina suspensão, lavar a boca após o inalador, usar espaçador e higienizar a prótese à noite",
       "correta": true
     },
     {
-      "texto": "Suspender o corticoide inalatório de vez e trocar por corticoide oral contínuo para controlar a asma",
+      "texto": "Fluconazol venoso, trocar o corticoide inalatório por oral e higienizar a prótese à noite",
       "correta": false
     },
     {
-      "texto": "Internar para fluconazol venoso em dose alta por 14 dias, pois a infecção pode atingir os órgãos internos",
+      "texto": "Aciclovir oral, lavar a boca após o inalador, usar espaçador e higienizar a prótese à noite",
       "correta": false
     },
     {
-      "texto": "Aciclovir oral por sete dias e retorno para reavaliação, pois as lesões são de origem viral",
+      "texto": "Antibiótico oral, clorexidina, lavar a boca após o inalador e dormir com a prótese limpa",
       "correta": false
     }
   ],
-  "explicacao": "As placas brancas cremosas que se destacam à raspagem e deixam base avermelhada, em um paciente que usa corticoide inalatório sem enxaguar a boca, tomou antibiótico há pouco e dorme com a prótese, definem a candidíase oral pseudomembranosa. O exame direto com KOH mostrando blastoconídios e pseudo-hifas e a cultura com colônias cremosas de leveduras e tubo germinativo positivo identificam Candida albicans. Em quadros localizados o antifúngico tópico (nistatina) basta, e o essencial é corrigir o que favoreceu o fungo: enxaguar a boca depois do inalador e higienizar a prótese. Suspender o inalatório descontrola a asma, tratamento venoso é exagero e aciclovir não atua em fungo."
+  "explicacao": "As placas brancas cremosas que se destacam à raspagem e deixam base avermelhada, em um paciente que usa corticoide inalatório sem enxaguar a boca, tomou antibiótico há pouco e dorme com a prótese, definem a candidíase oral pseudomembranosa. O exame direto com KOH mostrando blastoconídios e pseudo-hifas e a cultura com colônias cremosas de leveduras e tubo germinativo positivo identificam Candida albicans. Em quadros localizados o antifúngico tópico (nistatina) basta, e o essencial é corrigir o que favoreceu o fungo: enxaguar a boca depois do inalador e higienizar a prótese. Suspender o inalatório descontrola a asma, tratamento venoso é exagero e aciclovir não atua em fungo. É fungo localizado: antibiótico o favorece, antiviral não age e a prótese deve ser retirada para dormir."
 }

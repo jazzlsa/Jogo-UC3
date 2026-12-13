@@ -187,21 +187,21 @@
   ],
   "condutas": [
     {
-      "texto": "Reposição de levotiroxina, ajustando a dose gradualmente conforme dosagens seriadas de TSH",
+      "texto": "Levotiroxina em jejum, com dose conforme peso, idade e coração, reavaliando o TSH em seis a oito semanas",
       "correta": true
     },
     {
-      "texto": "Betabloqueador para controle da frequência cardíaca",
+      "texto": "Levotiroxina em jejum, com dose conforme peso, idade e coração, ajustando semanalmente pelo TSH",
       "correta": false
     },
     {
-      "texto": "Iodo radioativo para ablação da tireoide",
+      "texto": "Liotironina em duas tomadas diárias, ajustando a dose pelos níveis de T3 a cada duas semanas",
       "correta": false
     },
     {
-      "texto": "Acompanhamento clínico e dosagem de TSH em 6 meses, sem reposição hormonal até lá",
+      "texto": "Levotiroxina associada a iodo e selênio, reavaliando o TSH e os anticorpos em um ano até estabilizar",
       "correta": false
     }
   ],
-  "explicacao": "O eixo hipotálamo-hipófise-tireoide regula a taxa metabólica basal do corpo: o hipotálamo libera TRH, que estimula a hipófise a secretar TSH, que por sua vez estimula a tireoide a produzir T3/T4. Na tireoidite de Hashimoto, autoanticorpos (anti-TPO) atacam progressivamente a glândula, reduzindo sua capacidade de produzir hormônio, a hipófise, sensível à queda de T4 livre, aumenta a secreção de TSH numa tentativa de compensação, por isso o TSH alto é o marcador mais sensível de hipotireoidismo primário. Clinicamente, a redução do metabolismo basal explica todo o quadro: fadiga, ganho de peso, intolerância ao frio (menor termogênese), bradicardia, pele seca e reflexos lentificados (menor renovação celular e menor sensibilidade adrenérgica). O tratamento é simples e eficaz, reposição de levotiroxina, titulada pelo TSH até normalização."
+  "explicacao": "O eixo hipotálamo-hipófise-tireoide regula a taxa metabólica basal do corpo: o hipotálamo libera TRH, que estimula a hipófise a secretar TSH, que por sua vez estimula a tireoide a produzir T3/T4. Na tireoidite de Hashimoto, autoanticorpos (anti-TPO) atacam progressivamente a glândula, reduzindo sua capacidade de produzir hormônio, a hipófise, sensível à queda de T4 livre, aumenta a secreção de TSH numa tentativa de compensação, por isso o TSH alto é o marcador mais sensível de hipotireoidismo primário. Clinicamente, a redução do metabolismo basal explica todo o quadro: fadiga, ganho de peso, intolerância ao frio (menor termogênese), bradicardia, pele seca e reflexos lentificados (menor renovação celular e menor sensibilidade adrenérgica). O tratamento é simples e eficaz, reposição de levotiroxina, titulada pelo TSH até normalização. O TSH demora semanas para estabilizar após cada ajuste, por isso não se mede antes; T3 não é a reposição de escolha."
 }

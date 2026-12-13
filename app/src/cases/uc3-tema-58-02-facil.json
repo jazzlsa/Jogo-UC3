@@ -173,21 +173,21 @@
   ],
   "condutas": [
     {
-      "texto": "Controlar a coceira e a febre e afastar da escola",
+      "texto": "Higiene, unhas curtas, anti-histamínico, paracetamol e afastamento até virarem crostas",
       "correta": true
     },
     {
-      "texto": "Ácido acetilsalicílico para a febre e pomada de corticoide nas bolhas",
+      "texto": "Higiene, unhas curtas, anti-histamínico, ibuprofeno e afastamento até a febre passar",
       "correta": false
     },
     {
-      "texto": "Antibiótico por via venosa e internação em isolamento",
+      "texto": "Higiene, unhas curtas, corticoide oral, paracetamol e afastamento até virarem crostas",
       "correta": false
     },
     {
-      "texto": "Permetrina na criança e em todos os moradores da casa",
+      "texto": "Higiene, unhas curtas, vacina agora na criança doente e afastamento até a febre passar",
       "correta": false
     }
   ],
-  "explicacao": "Lesões em vários estágios, começando no tronco, em criança não vacinada com contato na escola, são varicela. O cuidado é sintomático, sem ácido acetilsalicílico, com afastamento até todas virarem crosta."
+  "explicacao": "Lesões em vários estágios, começando no tronco, em criança não vacinada com contato na escola, são varicela. O cuidado é sintomático, sem ácido acetilsalicílico, com afastamento até todas virarem crosta. Anti-inflamatório e corticoide aumentam complicações, a vacina não trata quem já adoeceu e há transmissão até as crostas."
 }

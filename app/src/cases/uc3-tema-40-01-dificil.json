@@ -48,8 +48,8 @@
     "piBaixo": "Cuidado com a cota de investigação, doutor(a). Vai com calma nos pedidos.",
     "fechamento": "O coração dele estava calmo demais pra uma febre daquelas. Esse descompasso sozinho já apontava um caminho bem específico. É exatamente isso que a Profa. Elisabete Vicente mostra.",
     "dicas": [
-      "Releia com atenção como é o padrão dessa febre ao longo dos dias, e compara a frequência cardíaca dele com a temperatura, tem algo estranho nessa combinação.",
-      "Pensa em qual bactéria, ingerida pela água ou comida contaminada, se aloja no intestino delgado e depois cai na circulação, causando febre prolongada e crescendo bem devagar em cultura, precisando de meios especiais pra identificação bioquímica.",
+      "Releia os sinais vitais juntos, não um de cada vez.",
+      "Água, comida e dias de evolução: o que une essa história?",
       "Que prova bioquímica clássica, observando a cor de um meio de cultura inclinado (ágar tríplice açúcar-ferro), mostra produção de gás sulfídrico enegrecendo o meio, uma pista típica dessa bactéria entérica específica?"
     ]
   },
@@ -177,21 +177,21 @@
   ],
   "condutas": [
     {
-      "texto": "Antibiótico dirigido pela sensibilidade, isolamento entérico e notificação compulsória",
+      "texto": "Ceftriaxona ou azitromicina até o antibiograma, precaução entérica e notificação",
       "correta": true
     },
     {
-      "texto": "Hidratação e sintomáticos em casa, aguardando a resolução espontânea do quadro",
+      "texto": "Ciprofloxacino empírico mantido independentemente do antibiograma, precaução entérica e notificação",
       "correta": false
     },
     {
-      "texto": "Iniciar antimalárico empírico",
+      "texto": "Penicilina cristalina por sete dias, precaução respiratória e notificação",
       "correta": false
     },
     {
-      "texto": "Iniciar corticoide isolado, sem antibiótico",
+      "texto": "Cloranfenicol com corticoide de rotina por três semanas, precaução entérica e notificação",
       "correta": false
     }
   ],
-  "explicacao": "A febre escalonada e prolongada, a bradicardia relativa (sinal de Faget), as roséolas no abdome e a esplenomegalia, associadas a exposição a água e alimento de saneamento precário, formam o quadro clássico de febre tifoide. A identificação laboratorial segue as etapas clássicas de bacteriologia: cultura (hemocultura, mais sensível a mielocultura em fases avançadas) seguida de provas bioquímicas específicas, como o ágar tríplice açúcar-ferro, no qual a Salmonella Typhi produz um padrão característico (fermentação de glicose sem fermentar lactose/sacarose, associada a produção de gás sulfídrico que enegrece o meio), permitindo a identificação da espécie mesmo antes de testes moleculares. Gota espessa e sorologia de dengue negativas, e a ausência de icterícia, dor retro-orbital intensa ou exposição a água de enchente, tornam malária, dengue, hepatite e leptospirose menos prováveis."
+  "explicacao": "A febre escalonada e prolongada, a bradicardia relativa (sinal de Faget), as roséolas no abdome e a esplenomegalia, associadas a exposição a água e alimento de saneamento precário, formam o quadro clássico de febre tifoide. A identificação laboratorial segue as etapas clássicas de bacteriologia: cultura (hemocultura, mais sensível a mielocultura em fases avançadas) seguida de provas bioquímicas específicas, como o ágar tríplice açúcar-ferro, no qual a Salmonella Typhi produz um padrão característico (fermentação de glicose sem fermentar lactose/sacarose, associada a produção de gás sulfídrico que enegrece o meio), permitindo a identificação da espécie mesmo antes de testes moleculares. Gota espessa e sorologia de dengue negativas, e a ausência de icterícia, dor retro-orbital intensa ou exposição a água de enchente, tornam malária, dengue, hepatite e leptospirose menos prováveis. Há resistência frequente a quinolonas, penicilina não trata Salmonella Typhi e corticoide fica para casos graves."
 }

@@ -44,13 +44,13 @@
     }
   ],
   "burns": {
-    "abertura": "Para fechar a causa exata, as técnicas do patologista serão fundamentais. Pense em qual coloração ou método responde à sua dúvida.",
-    "piBaixo": "Sua cota de pontos está acabando. Selecione com cautela os exames histopatológicos e laboratoriais restantes.",
+    "abertura": "Uma imagem não dá nome ao agente. O que falta para dar?",
+    "piBaixo": "Seus pontos estão acabando. Escolha com cautela o que ainda falta.",
     "fechamento": "Excelente raciocínio. A identificação do agente etiológico por coloração especial confirmou o que a morfologia granulomatosa já sugeria. É exatamente isso que eu falo nas minhas aulas de patologia.",
     "dicas": [
       "Releia com atenção o padrão dos sintomas sistêmicos e a evolução relatada pelo paciente na anamnese.",
       "Pense na resposta imune celular que tenta conter infecções intracelulares formando lesões granulomatosas com necrose tecidual.",
-      "Qual técnica de coloração histoquímica específica permite ao patologista visualizar microrganismos ácido álcool resistentes no tecido?"
+      "Se o agente não aparece na rotina, pense no que o torna diferente dos outros."
     ]
   },
   "anamnese": [
@@ -197,21 +197,21 @@
   ],
   "condutas": [
     {
-      "texto": "Corticoterapia sistêmica em altas doses e acompanhamento ambulatorial",
+      "texto": "Iniciar rifampicina e isoniazida por seis meses, notificar o caso, testar para HIV e avaliar os contatos",
       "correta": false
     },
     {
-      "texto": "Iniciar RIPE e notificar o caso",
+      "texto": "Iniciar rifampicina, isoniazida, pirazinamida e etambutol, notificar o caso, testar para HIV e avaliar os contatos",
       "correta": true
     },
     {
-      "texto": "Lobectomia pulmonar direita de urgência com margens amplas",
+      "texto": "Iniciar o esquema com quatro fármacos após o resultado da cultura, notificar o caso e manter isolamento até lá",
       "correta": false
     },
     {
-      "texto": "Iniciar apenas isoniazida isolada, sem os demais fármacos do esquema",
+      "texto": "Iniciar isoniazida por nove meses, notificar o caso, testar para HIV e tratar os contatos com o esquema completo",
       "correta": false
     }
   ],
-  "explicacao": "A patogênese da doença envolve a inalação do Mycobacterium tuberculosis, o agente etiológico que se aloja nos alvéolos e desencadeia uma resposta imune mediada por células T e macrófagos. A incapacidade de erradicar o bacilo leva à formação de granulomas caseosos, caracterizados por necrose central amorfa e células gigantes de Langhans. A ferramenta anatomo-patológica essencial para o diagnóstico definitivo é a histoquímica especial com coloração de Ziehl-Neelsen, que evidencia a propriedade de acidorresistência da parede celular lipídica do microrganismo, diferenciando-o de doenças granulomatosas não infecciosas como a sarcoidose."
+  "explicacao": "A patogênese da doença envolve a inalação do Mycobacterium tuberculosis, o agente etiológico que se aloja nos alvéolos e desencadeia uma resposta imune mediada por células T e macrófagos. A incapacidade de erradicar o bacilo leva à formação de granulomas caseosos, caracterizados por necrose central amorfa e células gigantes de Langhans. A ferramenta anatomo-patológica essencial para o diagnóstico definitivo é a histoquímica especial com coloração de Ziehl-Neelsen, que evidencia a propriedade de acidorresistência da parede celular lipídica do microrganismo, diferenciando-o de doenças granulomatosas não infecciosas como a sarcoidose. Na fase intensiva são quatro fármacos; a baciloscopia positiva basta para começar sem esperar cultura; e isoniazida isolada é tratamento de infecção latente, o que se oferece a contatos, não ao doente."
 }

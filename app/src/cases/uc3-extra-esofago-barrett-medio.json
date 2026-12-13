@@ -49,7 +49,7 @@
     "fechamento": "Uma adaptação do tecido ao ácido protege no curto prazo, mas aumenta o risco de câncer no longo prazo. O seguimento depende do que a biópsia mostrar.",
     "dicas": [
       "Pergunte sobre sinais de alarme: dificuldade para engolir, perda de peso e sangramento.",
-      "Um exame que permite olhar o esôfago por dentro e colher fragmentos é o caminho.",
+      "Sintoma antigo que mudou pede mais do que trocar o remédio.",
       "O laudo do patologista define se há apenas metaplasia ou algo além, e isso muda o seguimento."
     ]
   },
@@ -193,21 +193,21 @@
   ],
   "condutas": [
     {
-      "texto": "Inibidor de bomba de prótons contínuo, perder peso, parar de fumar e vigilância endoscópica com biópsias",
+      "texto": "Inibidor de bomba de prótons contínuo, medidas de estilo de vida e vigilância endoscópica com biópsias",
       "correta": true
     },
     {
-      "texto": "Esofagectomia imediata para remover o epitélio metaplásico, antes que ele evolua para adenocarcinoma esofágico",
+      "texto": "Inibidor de bomba de prótons por oito semanas, medidas de estilo de vida e endoscopia se piorar",
       "correta": false
     },
     {
-      "texto": "Alta com antiácido a critério, sem novo exame, pois a metaplasia desaparece sozinha ao se tratar a azia com remédio",
+      "texto": "Ablação endoscópica imediata da metaplasia, suspendendo depois o remédio e a vigilância",
       "correta": false
     },
     {
-      "texto": "Quimioterapia e radioterapia concomitantes, como em câncer de esôfago, mesmo sem displasia na biópsia",
+      "texto": "Antiácido conforme os sintomas, medidas de estilo de vida e radiografia contrastada anual para ver a regressão",
       "correta": false
     }
   ],
-  "explicacao": "A azia diária por mais de dez anos com disfagia e perda de peso exige endoscopia. A mucosa em línguas de cor salmão acima da junção esofagogástrica e a biópsia com epitélio colunar com células caliciformes no lugar do epitélio escamoso caracterizam o esôfago de Barrett, uma metaplasia intestinal causada pelo refluxo ácido crônico. A metaplasia é adaptativa e reversível em teoria, mas favorece displasia e adenocarcinoma, por isso se trata o refluxo com inibidor de bomba, corrigem-se fatores de risco e mantém-se vigilância endoscópica com biópsias. Esofagectomia sem displasia é desproporcional, não tratar ignora o risco e quimiorradioterapia só se aplica a câncer comprovado."
+  "explicacao": "A azia diária por mais de dez anos com disfagia e perda de peso exige endoscopia. A mucosa em línguas de cor salmão acima da junção esofagogástrica e a biópsia com epitélio colunar com células caliciformes no lugar do epitélio escamoso caracterizam o esôfago de Barrett, uma metaplasia intestinal causada pelo refluxo ácido crônico. A metaplasia é adaptativa e reversível em teoria, mas favorece displasia e adenocarcinoma, por isso se trata o refluxo com inibidor de bomba, corrigem-se fatores de risco e mantém-se vigilância endoscópica com biópsias. Esofagectomia sem displasia é desproporcional, não tratar ignora o risco e quimiorradioterapia só se aplica a câncer comprovado. O tratamento e a vigilância são contínuos; sem displasia não se faz ablação de rotina, e a radiografia não vê displasia."
 }

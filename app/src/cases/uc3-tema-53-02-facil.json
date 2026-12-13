@@ -50,7 +50,7 @@
     "dicas": [
       "Olhe o baço e o tipo de linfócito.",
       "Note o que surgiu depois do antibiótico.",
-      "A sorologia fecha."
+      "Releia o que mudou depois do remédio."
     ]
   },
   "anamnese": [
@@ -173,21 +173,21 @@
   ],
   "condutas": [
     {
-      "texto": "Suspender o antibiótico, repousar e evitar esportes de contato",
+      "texto": "Suspender a amoxicilina, sintomáticos, hidratação e evitar esportes de contato por semanas",
       "correta": true
     },
     {
-      "texto": "Trocar por outro antibiótico mais forte e manter as atividades físicas",
+      "texto": "Manter a amoxicilina até completar dez dias, sintomáticos e liberar esportes após a febre",
       "correta": false
     },
     {
-      "texto": "Iniciar quimioterapia depois de uma tomografia do corpo todo",
+      "texto": "Trocar a amoxicilina por ampicilina, sintomáticos e evitar esportes de contato",
       "correta": false
     },
     {
-      "texto": "Esquema para tuberculose por seis meses, com retorno mensal",
+      "texto": "Suspender a amoxicilina, aciclovir e corticoide de rotina e liberar esportes após a febre",
       "correta": false
     }
   ],
-  "explicacao": "Febre, faringite, gânglios cervicais posteriores, baço palpável, linfócitos atípicos e IgM para Epstein-Barr definem mononucleose. As manchas após amoxicilina são típicas. Evitam-se esportes de contato pelo risco de ruptura do baço."
+  "explicacao": "Febre, faringite, gânglios cervicais posteriores, baço palpável, linfócitos atípicos e IgM para Epstein-Barr definem mononucleose. As manchas após amoxicilina são típicas. Evitam-se esportes de contato pelo risco de ruptura do baço. É vírus: antibiótico não ajuda e aminopenicilina provoca exantema; o baço segue vulnerável mesmo depois que a febre passa."
 }

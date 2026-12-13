@@ -50,7 +50,7 @@
     "dicas": [
       "Releia com atenção o histórico familiar de problemas nos nervos e no coração, e se ele já teve síndrome do túnel do carpo dos dois lados, isso não é comum acontecer nos dois ao mesmo tempo por acaso.",
       "Pensa em como seria possível, sem editar o DNA nem trocar o gene defeituoso, impedir que a célula sequer produza a proteína errada, degradando especificamente a mensagem genética antes dela virar proteína.",
-      "Que tipo de molécula terapêutica, feita de um pequeno RNA de fita dupla, se liga especificamente ao RNA mensageiro de uma proteína (aqui, a transtirretina) e o direciona pra degradação, silenciando a produção tanto da forma mutante quanto da forma normal dessa proteína?"
+      "Se a proteína é o problema, em que ponto do caminho dela dá para agir?"
     ]
   },
   "anamnese": [
@@ -189,21 +189,21 @@
   ],
   "condutas": [
     {
-      "texto": "siRNA contra a transtirretina e seguimento",
+      "texto": "Terapia contra a transtirretina (RNA de interferência), avaliação cardíaca e rastreio genético familiar",
       "correta": true
     },
     {
-      "texto": "Operar o túnel do carpo e seguir com a ortopedia, sem investigar causa sistêmica",
+      "texto": "Transplante de medula autólogo após quimioterapia, avaliação cardíaca e rastreio genético familiar",
       "correta": false
     },
     {
-      "texto": "Iniciar insulina, tratando como neuropatia diabética",
+      "texto": "Imunoglobulina venosa mensal, descompressão dos nervos e avaliação cardíaca periódica",
       "correta": false
     },
     {
-      "texto": "Iniciar quimioterapia para mieloma múltiplo sem confirmação de amiloidose AL",
+      "texto": "Betabloqueador, digoxina e bloqueador de cálcio para o coração, além de fisioterapia",
       "correta": false
     }
   ],
-  "explicacao": "A combinação de neuropatia periférica simétrica progressiva, síndrome do túnel do carpo bilateral (achado precoce característico), disautonomia e cardiomiopatia infiltrativa num paciente com histórico familiar sugestivo aponta para amiloidose hereditária por transtirretina, confirmada pela biópsia com vermelho Congo positivo e pela genotipagem do gene TTR. Ausência de componente monoclonal nas eletroforeses afasta amiloidose AL, e a ausência de diabetes torna a neuropatia diabética menos provável. Como a doença é causada pela deposição de uma proteína transtirretina mutante (e também da forma normal) mal dobrada em forma de fibrilas amiloides, uma estratégia terapêutica moderna usa um pequeno RNA de interferência (siRNA) que se liga especificamente ao RNA mensageiro da transtirretina no fígado (principal fonte da proteína circulante) e o direciona para degradação, reduzindo drasticamente a produção da proteína antes mesmo dela ser traduzida, silenciando tanto a forma mutante quanto a normal e reduzindo a progressão da doença."
+  "explicacao": "A combinação de neuropatia periférica simétrica progressiva, síndrome do túnel do carpo bilateral (achado precoce característico), disautonomia e cardiomiopatia infiltrativa num paciente com histórico familiar sugestivo aponta para amiloidose hereditária por transtirretina, confirmada pela biópsia com vermelho Congo positivo e pela genotipagem do gene TTR. Ausência de componente monoclonal nas eletroforeses afasta amiloidose AL, e a ausência de diabetes torna a neuropatia diabética menos provável. Como a doença é causada pela deposição de uma proteína transtirretina mutante (e também da forma normal) mal dobrada em forma de fibrilas amiloides, uma estratégia terapêutica moderna usa um pequeno RNA de interferência (siRNA) que se liga especificamente ao RNA mensageiro da transtirretina no fígado (principal fonte da proteína circulante) e o direciona para degradação, reduzindo drasticamente a produção da proteína antes mesmo dela ser traduzida, silenciando tanto a forma mutante quanto a normal e reduzindo a progressão da doença. A proteína vem do fígado, não de plasmócitos; e na cardiopatia amiloide digoxina e bloqueador de cálcio costumam ser mal tolerados."
 }

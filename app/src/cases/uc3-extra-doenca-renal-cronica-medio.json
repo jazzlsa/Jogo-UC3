@@ -193,21 +193,21 @@
   ],
   "condutas": [
     {
-      "texto": "Indicar hemodiálise por síndrome urêmica e hipercalemia, tratar a hipercalemia na hora e encaminhar para acesso vascular",
+      "texto": "Tratar a hipercalemia já, iniciar diálise e programar o acesso vascular definitivo",
       "correta": true
     },
     {
-      "texto": "Fazer hidratação vigorosa com soro fisiológico e reavaliar a creatinina em 48 horas antes de decidir qualquer outra coisa",
+      "texto": "Tratar a hipercalemia com resina e dieta e aguardar a fístula amadurecer para dialisar",
       "correta": false
     },
     {
-      "texto": "Ajustar o anti-hipertensivo, orientar dieta e marcar retorno ambulatorial em três meses com novos exames",
+      "texto": "Confeccionar a fístula arteriovenosa agora e usá-la para a primeira diálise na mesma semana",
       "correta": false
     },
     {
-      "texto": "Usar furosemida venosa em dose alta para forçar a diurese e adiar a diálise o máximo possível",
+      "texto": "Expandir com soro, tratar a hipercalemia e repetir a função renal antes de indicar diálise",
       "correta": false
     }
   ],
-  "explicacao": "Vinte e dois anos de diabetes e vinte e cinco de hipertensão, uma creatinina que já estava em 3, rins pequenos e hiperecogênicos no ultrassom e a taxa de filtração de 6 mL/min mostram doença renal crônica estágio 5, sem componente agudo reversível. O paciente tem sintomas urêmicos (náuseas, prurido), hipercalemia com alterações no eletrocardiograma, acidose metabólica e sobrecarga de volume, que são indicações de terapia renal substitutiva. A hipercalemia é tratada de imediato (gluconato de cálcio, insulina com glicose e outras medidas) e a hemodiálise é organizada com acesso vascular. Hidratar vigorosamente piora a sobrecarga, diurético não restaura a função de um rim esclerosado e esperar três meses é perigoso. Contraste iodado deve ser evitado."
+  "explicacao": "Vinte e dois anos de diabetes e vinte e cinco de hipertensão, uma creatinina que já estava em 3, rins pequenos e hiperecogênicos no ultrassom e a taxa de filtração de 6 mL/min mostram doença renal crônica estágio 5, sem componente agudo reversível. O paciente tem sintomas urêmicos (náuseas, prurido), hipercalemia com alterações no eletrocardiograma, acidose metabólica e sobrecarga de volume, que são indicações de terapia renal substitutiva. A hipercalemia é tratada de imediato (gluconato de cálcio, insulina com glicose e outras medidas) e a hemodiálise é organizada com acesso vascular. Hidratar vigorosamente piora a sobrecarga, diurético não restaura a função de um rim esclerosado e esperar três meses é perigoso. Contraste iodado deve ser evitado. Há uremia e hipercalemia, que não esperam; a fístula leva semanas para amadurecer, e a diálise começa por cateter."
 }

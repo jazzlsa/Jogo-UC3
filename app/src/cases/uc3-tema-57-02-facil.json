@@ -173,21 +173,21 @@
   ],
   "condutas": [
     {
-      "texto": "Hidratação, analgésico sem anti-inflamatório e retorno",
+      "texto": "Hidratação oral calculada pelo peso, dipirona ou paracetamol, sinais de alarme e reavaliação",
       "correta": true
     },
     {
-      "texto": "Anti-inflamatório a cada oito horas e repouso, sem necessidade de retorno",
+      "texto": "Hidratação conforme a sede, ácido acetilsalicílico para a febre, sinais de alarme e reavaliação",
       "correta": false
     },
     {
-      "texto": "Antibiótico de largo espectro e internação em terapia intensiva",
+      "texto": "Internação com soro venoso vigoroso, dipirona e hemograma a cada quatro horas",
       "correta": false
     },
     {
-      "texto": "Transfusão de plaquetas e corticoide em dose alta por cinco dias",
+      "texto": "Hidratação oral calculada pelo peso, paracetamol e retorno se a febre passar de sete dias",
       "correta": false
     }
   ],
-  "explicacao": "Febre alta, dor retro-orbitária, mialgia, manchas e casos na vizinhança, com NS1 reagente, são dengue. Sem sinais de alarme, trata-se com hidratação, analgésico e retorno, evitando anti-inflamatórios."
+  "explicacao": "Febre alta, dor retro-orbitária, mialgia, manchas e casos na vizinhança, com NS1 reagente, são dengue. Sem sinais de alarme, trata-se com hidratação, analgésico e retorno, evitando anti-inflamatórios. Anti-inflamatório e aspirina aumentam sangramento, a fase crítica vem quando a febre cede e sem alarme não se interna."
 }

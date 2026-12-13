@@ -173,21 +173,21 @@
   ],
   "condutas": [
     {
-      "texto": "Corticoide nasal, anti-histamínico e controle da poeira",
+      "texto": "Corticoide nasal diário, anti-histamínico se preciso e controle de ácaros",
       "correta": true
     },
     {
-      "texto": "Antibiótico por dez dias e inalação com vapor três vezes ao dia",
+      "texto": "Descongestionante nasal diário, anti-histamínico se preciso e controle de ácaros",
       "correta": false
     },
     {
-      "texto": "Descongestionante nasal todos os dias, por tempo indeterminado",
+      "texto": "Corticoide oral por um mês, anti-histamínico se preciso e controle de ácaros",
       "correta": false
     },
     {
-      "texto": "Cirurgia do septo nasal, sem necessidade de tratamento com remédios",
+      "texto": "Antibiótico por dez dias, lavagem nasal e controle de ácaros",
       "correta": false
     }
   ],
-  "explicacao": "Espirros, coceira e coriza clara desencadeados por poeira, mucosa nasal pálida, história familiar de alergia e sensibilização ao ácaro definem rinite alérgica. O tratamento é corticoide nasal, anti-histamínico e redução do contato com o ácaro."
+  "explicacao": "Espirros, coceira e coriza clara desencadeados por poeira, mucosa nasal pálida, história familiar de alergia e sensibilização ao ácaro definem rinite alérgica. O tratamento é corticoide nasal, anti-histamínico e redução do contato com o ácaro. Descongestionante contínuo causa rinite de rebote, corticoide oral prolongado tem efeitos sistêmicos e não há infecção bacteriana."
 }

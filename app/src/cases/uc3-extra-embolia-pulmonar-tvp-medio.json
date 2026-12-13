@@ -49,8 +49,8 @@
     "fechamento": "Estase, lesão da parede do vaso e sangue mais coagulável: quando os três se juntam, o trombo aparece. O tratamento é anticoagular.",
     "dicas": [
       "Procure fatores de risco: cirurgia, imobilização, hormônios e câncer.",
-      "Examine as panturrilhas: assimetria de volume e dor são pistas de trombose.",
-      "Uma tomografia com contraste dos vasos pulmonares mostra diretamente o coágulo."
+      "A queixa está no peito, mas a origem pode não estar. Examine o resto.",
+      "Escolha o exame que mostra a causa, não só o efeito."
     ]
   },
   "anamnese": [
@@ -189,21 +189,21 @@
   ],
   "condutas": [
     {
-      "texto": "Anticoagulação plena imediata com heparina e oxigênio, seguida de anticoagulante oral por três meses",
+      "texto": "Anticoagulação plena imediata, oxigênio, monitorização e anticoagulante por ao menos três meses",
       "correta": true
     },
     {
-      "texto": "Antibiótico venoso por pneumonia, oxigênio e reavaliar em 72 horas, sem iniciar anticoagulante",
+      "texto": "Anticoagulação em dose profilática, oxigênio, monitorização e anticoagulante por ao menos três meses",
       "correta": false
     },
     {
-      "texto": "Fibrinolítico em dose plena para todos, pois qualquer embolia pulmonar exige dissolver o coágulo o quanto antes",
+      "texto": "Trombólise sistêmica imediata, oxigênio, monitorização e anticoagulante por ao menos três meses",
       "correta": false
     },
     {
-      "texto": "Analgésico, repouso absoluto e alta, pois a dor pleurítica é benigna e passa em poucos dias",
+      "texto": "Anticoagulação plena imediata, oxigênio, monitorização e suspensão na alta, após melhorar",
       "correta": false
     }
   ],
-  "explicacao": "O pós-operatório de quadril com imobilização, a terapia de reposição hormonal e a panturrilha esquerda inchada reúnem os três elementos da tríade de Virchow, e a dispneia súbita com dor pleurítica, taquicardia, hipoxemia e hemoptise é a apresentação clássica de embolia pulmonar. A angiotomografia com falha de enchimento no ramo lobar inferior direito e o Doppler com veia poplítea não compressível confirmam o êmbolo e sua origem. A paciente está estável, sem hipotensão, então o tratamento é anticoagulação plena imediata com heparina, depois anticoagulante oral por pelo menos três meses. Fibrinolítico fica reservado a instabilidade hemodinâmica, antibiótico não trata coágulo e alta sem anticoagular é arriscada."
+  "explicacao": "O pós-operatório de quadril com imobilização, a terapia de reposição hormonal e a panturrilha esquerda inchada reúnem os três elementos da tríade de Virchow, e a dispneia súbita com dor pleurítica, taquicardia, hipoxemia e hemoptise é a apresentação clássica de embolia pulmonar. A angiotomografia com falha de enchimento no ramo lobar inferior direito e o Doppler com veia poplítea não compressível confirmam o êmbolo e sua origem. A paciente está estável, sem hipotensão, então o tratamento é anticoagulação plena imediata com heparina, depois anticoagulante oral por pelo menos três meses. Fibrinolítico fica reservado a instabilidade hemodinâmica, antibiótico não trata coágulo e alta sem anticoagular é arriscada. Dose profilática não trata trombo instalado, trombólise é para instabilidade e parar na alta leva a recorrência."
 }

@@ -181,21 +181,21 @@
   ],
   "condutas": [
     {
-      "texto": "Imunossupressão sistêmica e avaliar transplante de medula",
+      "texto": "Suporte nutricional e insulina, imunossupressor como ponte e transplante de medula",
       "correta": true
     },
     {
-      "texto": "Controlar a glicemia com insulina e manter seguimento só com a endocrinologia",
+      "texto": "Suporte nutricional e insulina, imunoglobulina mensal como tratamento definitivo",
       "correta": false
     },
     {
-      "texto": "Iniciar dieta isenta de glúten isolada, sem imunossupressão",
+      "texto": "Suporte nutricional e insulina, fator estimulador de colônias e vacinas de vírus vivos",
       "correta": false
     },
     {
-      "texto": "Repor apenas imunoglobulina intravenosa isolada",
+      "texto": "Suporte nutricional e insulina, dieta sem glúten e reavaliação do quadro em um ano",
       "correta": false
     }
   ],
-  "explicacao": "Os linfócitos T reguladores (Treg), cujo desenvolvimento depende do gene FOXP3, são responsáveis por manter a tolerância imunológica, impedindo que o sistema imune ataque antígenos próprios. Na síndrome IPEX, uma mutação no FOXP3 (ligada ao X) impede o desenvolvimento funcional dessas células, levando a autoimunidade grave e precoce em múltiplos órgãos: diabetes tipo 1 de início muito precoce (por ataque autoimune às células beta pancreáticas), enteropatia autoimune grave (diarreia que não melhora com exclusão alimentar, diferente da doença celíaca) e eczema extenso. A ausência de sangramento fácil e a contagem de plaquetas normal afastam a síndrome de Wiskott-Aldrich, outra imunodeficiência ligada ao X com eczema, mas que cursa com trombocitopenia. A confirmação genética da mutação em FOXP3 fecha o diagnóstico, e o tratamento definitivo, dada a gravidade multissistêmica, é o transplante de células-tronco hematopoiéticas, com imunossupressão sistêmica como ponte até lá."
+  "explicacao": "Os linfócitos T reguladores (Treg), cujo desenvolvimento depende do gene FOXP3, são responsáveis por manter a tolerância imunológica, impedindo que o sistema imune ataque antígenos próprios. Na síndrome IPEX, uma mutação no FOXP3 (ligada ao X) impede o desenvolvimento funcional dessas células, levando a autoimunidade grave e precoce em múltiplos órgãos: diabetes tipo 1 de início muito precoce (por ataque autoimune às células beta pancreáticas), enteropatia autoimune grave (diarreia que não melhora com exclusão alimentar, diferente da doença celíaca) e eczema extenso. A ausência de sangramento fácil e a contagem de plaquetas normal afastam a síndrome de Wiskott-Aldrich, outra imunodeficiência ligada ao X com eczema, mas que cursa com trombocitopenia. A confirmação genética da mutação em FOXP3 fecha o diagnóstico, e o tratamento definitivo, dada a gravidade multissistêmica, é o transplante de células-tronco hematopoiéticas, com imunossupressão sistêmica como ponte até lá. Falta a célula T reguladora (FOXP3): é preciso conter a autoimunidade e, de forma definitiva, substituir o sistema imune."
 }

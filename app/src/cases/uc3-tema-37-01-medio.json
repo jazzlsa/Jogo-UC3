@@ -163,23 +163,23 @@
   ],
   "condutas": [
     {
-      "texto": "Antibiótico, observação e apendicectomia eletiva semanas depois",
+      "texto": "Antibiótico, reavaliação seriada e, após a resolução, discutir apendicectomia de intervalo e colonoscopia",
       "correta": true
     },
     {
-      "texto": "Apendicectomia de urgência por via aberta nas próximas horas, mesmo com a massa já formada",
+      "texto": "Apendicectomia videolaparoscópica nas primeiras horas, com antibiótico iniciado na indução anestésica",
       "correta": false
     },
     {
-      "texto": "Apenas observação clínica, sem antibiótico",
+      "texto": "Drenagem percutânea guiada por tomografia, antibiótico e apendicectomia na mesma internação",
       "correta": false
     },
     {
-      "texto": "Realizar colonoscopia imediatamente, antes de tratar a fase aguda",
+      "texto": "Antibiótico por 48 horas e, mesmo com melhora, apendicectomia antes da alta hospitalar",
       "correta": false
     }
   ],
-  "explicacao": "A evolução mais arrastada (seis dias, não as 24-48 horas típicas de apendicite aguda não complicada), a febre que já diminuiu espontaneamente e a massa bem delimitada e palpável, sem sinais de irritação peritoneal difusa, indicam que o corpo conteve o processo inflamatório apendicular formando uma massa com omento e alças adjacentes ao redor do apêndice inflamado (plastrão), em vez de o processo evoluir para peritonite generalizada. A tomografia confirma o achado, mostrando uma massa delimitada e sem coleção purulenta livre organizada, o que a distingue de um abscesso apendicular franco. Operar de urgência nesse cenário aumenta o risco de lesão de estruturas adjacentes já aderidas à massa inflamatória, por isso o tratamento conservador com antibiótico e cirurgia eletiva posterior é a conduta recomendada, ao contrário do manejo padrão da apendicite aguda não complicada, que é cirúrgico imediato.",
+  "explicacao": "A evolução mais arrastada (seis dias, não as 24-48 horas típicas de apendicite aguda não complicada), a febre que já diminuiu espontaneamente e a massa bem delimitada e palpável, sem sinais de irritação peritoneal difusa, indicam que o corpo conteve o processo inflamatório apendicular formando uma massa com omento e alças adjacentes ao redor do apêndice inflamado (plastrão), em vez de o processo evoluir para peritonite generalizada. A tomografia confirma o achado, mostrando uma massa delimitada e sem coleção purulenta livre organizada, o que a distingue de um abscesso apendicular franco. Operar de urgência nesse cenário aumenta o risco de lesão de estruturas adjacentes já aderidas à massa inflamatória, por isso o tratamento conservador com antibiótico e cirurgia eletiva posterior é a conduta recomendada, ao contrário do manejo padrão da apendicite aguda não complicada, que é cirúrgico imediato. Operar sobre o plastrão aumenta a chance de ressecção ileocecal, e não há coleção para drenar; no adulto, o cólon deve ser examinado depois.",
   "correlacao": [
     {
       "src": "assets/edisc-apendicite.jpg",

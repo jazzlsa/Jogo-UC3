@@ -183,21 +183,21 @@
   ],
   "condutas": [
     {
-      "texto": "Restrição de sal e líquidos, furosemida e controle diário de pressão, peso e diurese, com penicilina para erradicar o estreptococo",
+      "texto": "Restrição de sal e água, diurético de alça, controle de pressão e diurese e penicilina",
       "correta": true
     },
     {
-      "texto": "Prednisona em dose alta por quatro semanas, que é o tratamento de base desse tipo de síndrome renal, com redução gradual depois",
+      "texto": "Albumina venosa associada a diurético, controle de pressão e diurese e penicilina",
       "correta": false
     },
     {
-      "texto": "Pulsoterapia com metilprednisolona e ciclofosfamida para conter a inflamação imunológica, com internação em unidade de terapia intensiva",
+      "texto": "Hidratação venosa para lavar o rim, inibidor da ECA, controle de diurese e penicilina",
       "correta": false
     },
     {
-      "texto": "Alta com amoxicilina oral e retorno só se piorar, sem controle da pressão arterial nem seguimento da função renal nos primeiros dias",
+      "texto": "Prednisona em dose alta, restrição de sal, controle de pressão e diurese e penicilina",
       "correta": false
     }
   ],
-  "explicacao": "O quadro de urina escura, edema periorbitário e pressão alta, duas semanas depois de uma faringite, é a apresentação clássica da glomerulonefrite pós-estreptocócica. O sedimento urinário com hemácias dismórficas e cilindros hemáticos confirma o dano glomerular, o C3 baixo mostra consumo de complemento por imunocomplexos e o ASLO elevado prova a infecção recente. A doença costuma se resolver sozinha, então o tratamento é de suporte: restrição de sal e água, diurético de alça para o edema e a hipertensão, vigilância da função renal e antibiótico para eliminar o foco e proteger os contactantes. Corticoide e imunossupressor não têm papel no quadro típico, e a biópsia fica para casos atípicos, como C3 baixo por mais de oito semanas ou queda rápida da função renal."
+  "explicacao": "O quadro de urina escura, edema periorbitário e pressão alta, duas semanas depois de uma faringite, é a apresentação clássica da glomerulonefrite pós-estreptocócica. O sedimento urinário com hemácias dismórficas e cilindros hemáticos confirma o dano glomerular, o C3 baixo mostra consumo de complemento por imunocomplexos e o ASLO elevado prova a infecção recente. A doença costuma se resolver sozinha, então o tratamento é de suporte: restrição de sal e água, diurético de alça para o edema e a hipertensão, vigilância da função renal e antibiótico para eliminar o foco e proteger os contactantes. Corticoide e imunossupressor não têm papel no quadro típico, e a biópsia fica para casos atípicos, como C3 baixo por mais de oito semanas ou queda rápida da função renal. Há excesso de volume: albumina e soro o aumentam; inibidor da ECA na fase oligúrica pode elevar o potássio; e corticoide não muda o curso."
 }
