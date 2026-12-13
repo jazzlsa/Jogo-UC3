@@ -15,7 +15,7 @@ const AVATAR_OPCOES = [
   ["tamanho", "Tamanho do cabelo", ["Curto", "Médio", "Longo"]],
   ["penteado", "Penteado", ["Solto", "Coque", "Rabo de cavalo", "Trança", "Duas tranças", "Dois coques", "Meio preso"]],
   ["roupa", "Roupa", ["Jaleco", "Scrub"]],
-  ["calcado", "Calçado", ["Tênis", "Sapato fechado"]],
+  ["calcado", "Calçado", ["Tênis", "Crocs"]],
   ["cracha", "Crachá no bolso", ["", "#2466c9", "#1f8a70", "#c0392b", "#d6457f"], true],
   ["mascara", "Máscara", ["Nenhuma", "No rosto", "No queixo"]],
   ["luvas", "Luvas", ["Nenhuma", "Azuis", "Roxas"]],
@@ -32,12 +32,13 @@ const AVATAR_OPCOES = [
   ["cilios", "Cílios", ["Discretos", "Marcados"]],
   ["lente", "Lente (escura para quem tem fotossensibilidade)", ["", "#23232b", "#6b4226", "#1f3f7a", "#245c45", "#8e2f6b"], true],
   ["mao", "Na mão", ["Nada", "Diapasão", "Oxímetro", "Cilindro de O₂", "Bisturi", "Martelo de reflexo", "Prancheta", "Seringa", "Café", "Otoscópio"]],
+  ["pins", "Pins do Crocs", ["Sem", "Coração", "Estrela", "Flor", "Arco-íris", "Pulmões", "Lua", "Patinha", "Carinha", "Misturados"]],
 ];
 const SECOES = [
   ["Rosto", ["pele", "expressao", "olhos", "cilios", "sardas", "batom", "barba", "corpo"]],
   ["Cabelo", ["cabelo", "tamanho", "penteado", "corCabelo"]],
   ["Óculos", ["oculos", "armacao", "corOculos", "lente"]],
-  ["Roupa", ["roupa", "camisa", "calca", "calcado", "tenis"]],
+  ["Roupa", ["roupa", "camisa", "calca", "calcado", "tenis", "pins"]],
   ["Adereços", ["mao", "esteto", "cracha", "chapeu", "mascara", "luvas", "adesivo"]],
 ];
 
@@ -279,11 +280,11 @@ function oculos(g, tipo, tamanho, aro, escura) {
 }
 
 // Bóton redondo preso no jaleco: aro colorido, fundo claro e um desenho no meio.
-function adesivo(g, tipo) {
+function adesivo(g, tipo, x = 15.6, y = 53.5, k = 1) {
   if (!tipo) return;
   const aro = ["", "#e0413a", "#e8a817", "#d6457f", "#2f7ee0", "#e8737a", "#7a4fc4", "#8a5a2b", "#1f8a70", "#e8590c"][tipo];
   const coracao = (cor, k) => forma(g, cor, () => { g.moveTo(0, 2.3 * k); g.bezierCurveTo(-3.8 * k, -.2 * k, -2.2 * k, -3.2 * k, 0, -1.2 * k); g.bezierCurveTo(2.2 * k, -3.2 * k, 3.8 * k, -.2 * k, 0, 2.3 * k); }, null);
-  g.save(); g.translate(15.6, 53.5);
+  g.save(); g.translate(x, y); g.scale(k, k);
   circulo(g, "rgba(40,30,20,.18)", .35, .6, 4.4, null);
   circulo(g, aro, 0, 0, 4.4, tom(aro, .55), .6);
   circulo(g, tipo === 6 ? "#2c2a55" : "#fffdf6", 0, 0, 3.5, null);
@@ -399,10 +400,24 @@ function desenharAvatar(g, x, y, p, a) {
 
   // pernas e calçado
   [15.5, 25].forEach(px => bloco(g, calca, px, 55, 7.5, 12, 2));
-  [18.5, 29.5].forEach(px => {
-    oval(g, tenis, px, 68, 5.8, 3.2);
-    if (a.calcado === 1) risco(g, "rgba(255,255,255,.35)", .8, () => g.arc(px, 68.5, 3.8, 3.7, 5.2));
-    else risco(g, "rgba(255,255,255,.6)", .9, () => { g.moveTo(px - 3, 66.8); g.lineTo(px + 1.5, 66.2); });
+  [18.5, 29.5].forEach((px, pe) => {
+    if (a.calcado !== 1) { // tênis
+      forma(g, tenis, () => { g.moveTo(px - 4, 65); g.bezierCurveTo(px - 7, 66, px - 6.6, 69.5, px - 5.4, 70); g.lineTo(px + 5.4, 70); g.bezierCurveTo(px + 6.6, 69.5, px + 7, 66, px + 4, 65); g.quadraticCurveTo(px, 64, px - 4, 65); });
+      bloco(g, "#f4f4f4", px - 6, 69, 12, 2.4, 1.2, "#8a98a5");
+      [65.6, 67, 68.2].forEach(cy => risco(g, "#ffffff", .65, () => { g.moveTo(px - 1.9, cy - .3); g.lineTo(px + 1.9, cy + .3); }));
+      return;
+    }
+    // Crocs: bico largo e redondo, furinhos e a tira de trás
+    forma(g, tenis, () => { g.moveTo(px - 4.6, 64.8); g.bezierCurveTo(px - 8, 67, px - 7, 71.8, px, 71.8); g.bezierCurveTo(px + 7, 71.8, px + 8, 67, px + 4.6, 64.8); g.quadraticCurveTo(px, 63.4, px - 4.6, 64.8); });
+    risco(g, tom(tenis, .5), 1.7, () => { g.moveTo(px - 4.8, 65.4); g.quadraticCurveTo(px, 63.2, px + 4.8, 65.4); });
+    risco(g, tom(tenis, 1.25), .7, () => { g.moveTo(px - 4.8, 65.4); g.quadraticCurveTo(px, 63.2, px + 4.8, 65.4); });
+    risco(g, tom(tenis, .6), .5, () => { g.moveTo(px - 6, 69.6); g.quadraticCurveTo(px, 71, px + 6, 69.6); });
+    [[-3.6, 67], [-1.2, 66.3], [1.2, 66.3], [3.6, 67], [-2.4, 68.9], [0, 68.6], [2.4, 68.9]].forEach(([dx, fy]) => circulo(g, tom(tenis, .45), px + dx, fy, .65, null));
+    [-1, 1].forEach(l => circulo(g, "#cfd8e0", px + l * 4.9, 65.7, .75, "#56626e", .4));
+    if (a.pins) {
+      const desenhos = a.pins === 9 ? [[1, 2, 5], [7, 3, 9]][pe] : Array(3).fill([0, 1, 2, 3, 4, 5, 6, 7, 9][a.pins]);
+      [[-2.9, 68], [.2, 66.6], [2.9, 68.6]].forEach(([dx, fy], i) => adesivo(g, desenhos[i], px + dx, fy, .37));
+    }
   });
 
   // braços, mãos e tronco (jaleco sobre a blusa, ou scrub de manga curta)
@@ -610,6 +625,10 @@ function wireAvatar() {
   document.querySelectorAll("[data-av]").forEach(b => b.addEventListener("click", () => {
     const a = lerAvatar();
     a[b.dataset.av] = Number(b.dataset.i);
+    if (b.dataset.av === "pins" && a.pins) {
+      a.calcado = 1;
+      document.querySelectorAll('[data-av="calcado"]').forEach(x => x.setAttribute("aria-pressed", x.dataset.i === "1"));
+    }
     localStorage.setItem(AVATAR_KEY, textoAvatar(a));
     document.querySelectorAll(`[data-av="${b.dataset.av}"]`).forEach(x => x.setAttribute("aria-pressed", x === b));
     b.closest("fieldset").querySelector(".livre")?.setAttribute("aria-pressed", false);
