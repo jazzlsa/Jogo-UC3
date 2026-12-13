@@ -10,7 +10,7 @@ const AVATAR_OPCOES = [
   ["tenis", "Cor do calçado", ["#26262e", "#f4f4f4", "#c0392b", "#2466c9", "#e05a9b", "#3fae6a", "#f4c542", "#7a4fc4"], true],
   ["chapeu", "Na cabeça", ["Nada", "Touca cirúrgica", "Boné", "Gorro", "Capelo"]],
   ["oculos", "Formato dos óculos", ["Nenhum", "Redondo", "Quadrado", "Arredondado", "Gatinho", "Aviador"]],
-  ["adesivo", "Bóton", ["Nenhum", "Coração", "Estrela", "Flor", "Arco-íris", "Pulmões", "Lua", "Patinha", "ECG", "Carinha"]],
+  ["adesivo", "Bóton", ["Nenhum", "Coração", "Estrela", "Flor", "Arco-íris", "Pulmões", "Lua", "Patinha", "ECG", "Carinha", "Bisturi", "Tesoura cirúrgica", "Cruz", "Pílula", "Seringa", "Cérebro", "DNA", "Curativo", "Gota de sangue"]],
   ["esteto", "Estetoscópio", ["#4a5563", "#2466c9", "#d6457f", "#8e2f4f", ""], true],
   ["tamanho", "Tamanho do cabelo", ["Curto", "Médio", "Longo"]],
   ["penteado", "Penteado", ["Solto", "Coque", "Rabo de cavalo", "Trança", "Duas tranças", "Dois coques", "Meio preso"]],
@@ -32,7 +32,7 @@ const AVATAR_OPCOES = [
   ["cilios", "Cílios", ["Discretos", "Marcados"]],
   ["lente", "Lente (escura para quem tem fotossensibilidade)", ["", "#23232b", "#6b4226", "#1f3f7a", "#245c45", "#8e2f6b"], true],
   ["mao", "Na mão", ["Nada", "Diapasão", "Oxímetro", "Cilindro de O₂", "Bisturi", "Martelo de reflexo", "Prancheta", "Seringa", "Café", "Otoscópio"]],
-  ["pins", "Pins do Crocs", ["Sem", "Coração", "Estrela", "Flor", "Arco-íris", "Pulmões", "Lua", "Patinha", "Carinha", "Misturados"]],
+  ["pins", "Pins do Crocs", ["Sem", "Coração", "Estrela", "Flor", "Arco-íris", "Pulmões", "Lua", "Patinha", "Carinha", "Misturados", "Onda do coração", "Bisturi", "Tesoura cirúrgica", "Cruz", "Pílula", "Seringa", "Cérebro", "DNA", "Curativo", "Gota de sangue"]],
 ];
 const SECOES = [
   ["Rosto", ["pele", "expressao", "olhos", "cilios", "sardas", "batom", "barba", "corpo"]],
@@ -282,7 +282,8 @@ function oculos(g, tipo, tamanho, aro, escura) {
 // Bóton redondo preso no jaleco: aro colorido, fundo claro e um desenho no meio.
 function adesivo(g, tipo, x = 14.9, y = 43.6, k = .76) {
   if (!tipo) return;
-  const aro = ["", "#e0413a", "#e8a817", "#d6457f", "#2f7ee0", "#e8737a", "#7a4fc4", "#8a5a2b", "#1f8a70", "#e8590c"][tipo];
+  const aro = ["", "#e0413a", "#e8a817", "#d6457f", "#2f7ee0", "#e8737a", "#7a4fc4", "#8a5a2b", "#1f8a70", "#e8590c",
+    "#2f8f9e", "#2f7a5a", "#c0392b", "#e8590c", "#4a7fc4", "#c2648a", "#3f4fc4", "#b98452", "#a8243a"][tipo];
   const coracao = (cor, k) => forma(g, cor, () => { g.moveTo(0, 2.3 * k); g.bezierCurveTo(-3.8 * k, -.2 * k, -2.2 * k, -3.2 * k, 0, -1.2 * k); g.bezierCurveTo(2.2 * k, -3.2 * k, 3.8 * k, -.2 * k, 0, 2.3 * k); }, null);
   g.save(); g.translate(x, y); g.scale(k, k);
   circulo(g, "rgba(40,30,20,.18)", .35, .6, 4.4, null);
@@ -312,6 +313,51 @@ function adesivo(g, tipo, x = 14.9, y = 43.6, k = .76) {
     circulo(g, "#f4c542", 0, 0, 2.8, null);
     [-1, 1].forEach(x => circulo(g, "#3a2a10", x, -.8, .42, null));
     risco(g, "#3a2a10", .5, () => g.arc(0, .1, 1.5, .4, 2.75));
+  }
+  const linha = (cor, l, f) => risco(g, cor, l, f);
+  if (tipo === 10) { // bisturi
+    linha("#56626e", 1.3, () => { g.moveTo(-2.2, 2.2); g.lineTo(.2, -.2); });
+    forma(g, "#cfd8e0", () => { g.moveTo(-.4, -.4); g.lineTo(2.9, -2.9); g.quadraticCurveTo(2.5, -.1, .4, .5); g.closePath(); }, "#56626e", .35);
+  }
+  if (tipo === 11) { // tesoura cirúrgica
+    linha("#56626e", .7, () => { g.moveTo(-1.3, 1.2); g.lineTo(1.7, -2.8); g.moveTo(1.3, 1.2); g.lineTo(-1.7, -2.8); });
+    [-1.55, 1.55].forEach(x => linha("#2f7a5a", .65, () => g.arc(x, 1.9, .95, 0, 7)));
+    circulo(g, "#56626e", 0, -.55, .4, null);
+  }
+  if (tipo === 12) { bloco(g, "#e0413a", -.95, -2.7, 1.9, 5.4, .3, null); bloco(g, "#e0413a", -2.7, -.95, 5.4, 1.9, .3, null); }
+  if (tipo === 13) { // pílula
+    g.save(); g.rotate(-.7);
+    bloco(g, "#ffffff", -2.9, -1.25, 5.8, 2.5, 1.25, null);
+    forma(g, "#e8590c", () => g.roundRect(-2.9, -1.25, 2.9, 2.5, [1.25, 0, 0, 1.25]), null);
+    bloco(g, null, -2.9, -1.25, 5.8, 2.5, 1.25, "#8a4a1a");
+    g.restore();
+  }
+  if (tipo === 14) { // seringa
+    g.save(); g.rotate(.75);
+    linha("#56626e", .35, () => { g.moveTo(0, -2.2); g.lineTo(0, -3.3); });
+    bloco(g, "#eaf7ff", -.95, -2.2, 1.9, 3.8, .3, "#2a4a70");
+    bloco(g, "#4a9be8", -.65, -.4, 1.3, 1.8, .1, null);
+    linha("#2a4a70", .55, () => { g.moveTo(-1.4, 1.7); g.lineTo(1.4, 1.7); g.moveTo(0, 1.7); g.lineTo(0, 2.8); g.moveTo(-.9, 2.9); g.lineTo(.9, 2.9); });
+    g.restore();
+  }
+  if (tipo === 15) { // cérebro
+    [[-1.4, -.9], [0, -1.5], [1.4, -.9], [-1.7, .5], [1.7, .5], [-.6, .9], [.7, .9]].forEach(([x, y]) => circulo(g, "#ee8fb0", x, y, 1.15, null));
+    linha("#a8446a", .35, () => { g.moveTo(0, -2.5); g.quadraticCurveTo(-.6, -.6, .2, .3); g.quadraticCurveTo(.5, 1.2, 0, 2); g.moveTo(-2.3, -.1); g.quadraticCurveTo(-1.2, -.6, -.9, .5); g.moveTo(2.3, -.1); g.quadraticCurveTo(1.2, -.6, .9, .5); });
+  }
+  if (tipo === 16) { // DNA
+    [[-1, -.5, .5], [0, -1.6, 1.6], [1, -.5, .5]].forEach(([y, x1, x2]) => linha("#e8a817", .4, () => { g.moveTo(x1, y * 1.3); g.lineTo(x2, y * 1.3); }));
+    [[-1, "#3f4fc4"], [1, "#d6457f"]].forEach(([l, c]) => linha(c, .65, () => { g.moveTo(l * 1.5, -2.8); g.bezierCurveTo(l * 1.5, -1.2, -l * 1.5, -1.2, -l * 1.5, 0); g.bezierCurveTo(-l * 1.5, 1.2, l * 1.5, 1.2, l * 1.5, 2.8); }));
+  }
+  if (tipo === 17) { // curativo
+    g.save(); g.rotate(-.7);
+    bloco(g, "#e8b48f", -3, -1.3, 6, 2.6, 1.3, "#8a5a3a");
+    bloco(g, "#f7d8bd", -1.1, -1.1, 2.2, 2.2, .2, null);
+    [[-.4, -.4], [.4, -.4], [-.4, .4], [.4, .4]].forEach(([x, y]) => circulo(g, "#8a5a3a", x, y, .18, null));
+    g.restore();
+  }
+  if (tipo === 18) { // gota de sangue
+    forma(g, "#c81e3a", () => { g.moveTo(0, -3); g.bezierCurveTo(1, -1.4, 2.2, -.2, 2.2, .9); g.bezierCurveTo(2.2, 3.6, -2.2, 3.6, -2.2, .9); g.bezierCurveTo(-2.2, -.2, -1, -1.4, 0, -3); }, null);
+    linha("rgba(255,255,255,.7)", .45, () => g.arc(0, 1, 1.3, 2, 3.2));
   }
   g.restore();
 }
@@ -415,7 +461,8 @@ function desenharAvatar(g, x, y, p, a) {
     [[-3.6, 67], [-1.2, 66.3], [1.2, 66.3], [3.6, 67], [-2.4, 68.9], [0, 68.6], [2.4, 68.9]].forEach(([dx, fy]) => circulo(g, tom(tenis, .45), px + dx, fy, .65, null));
     [-1, 1].forEach(l => circulo(g, "#cfd8e0", px + l * 4.9, 65.7, .75, "#56626e", .4));
     if (a.pins) {
-      const desenhos = a.pins === 9 ? [[1, 2, 5], [7, 3, 9]][pe] : Array(3).fill([0, 1, 2, 3, 4, 5, 6, 7, 9][a.pins]);
+      // posições antigas ficam como estavam; os desenhos novos entram depois de "Misturados"
+      const desenhos = a.pins === 9 ? [[1, 10, 8], [5, 12, 3]][pe] : Array(3).fill([0, 1, 2, 3, 4, 5, 6, 7, 9, 0, 8, 10, 11, 12, 13, 14, 15, 16, 17, 18][a.pins]);
       [[-2.9, 68], [.2, 66.6], [2.9, 68.6]].forEach(([dx, fy], i) => adesivo(g, desenhos[i], px + dx, fy, .37));
     }
   });
