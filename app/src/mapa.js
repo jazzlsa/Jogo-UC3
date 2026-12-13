@@ -1494,10 +1494,10 @@ function previsao(zona, p) {
 const rumo = p => p.para.map(d => NOME_DESTINO[d]).join(" e ");
 function horariosHTML() {
   if (!LUGARES[lugar].zona) return "";
-  return `<p class="como-pegar"><strong>Para pegar o ônibus:</strong> toque no ponto (a placa com os minutos) e espere no ponto até ele chegar.</p><p class="horarios"><strong>701U-10</strong>${EMBARQUE[lugar].map(p => {
+  return `<p class="horarios"><strong>701U-10</strong>${EMBARQUE[lugar].map(p => {
     const v = previsao(lugar, p);
     return `<span>para ${rumo(p)} <b style="background:${v.cor}">${v.texto}</b>${v.atrasado && v.min ? " <em>atrasado</em>" : ""}</span>`;
-  }).join("")}</p>`;
+  }).join("")}</p><p class="como-pegar">Clique no ponto para esperar nele e pegar o ônibus a tempo.</p>`;
 }
 // Placa com os minutos embaixo de cada ponto.
 function marcarHorarios(g) {
