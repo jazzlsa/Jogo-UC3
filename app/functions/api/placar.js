@@ -138,7 +138,7 @@ export async function onRequestPost({ request, env }) {
 
   // Único sem contar acento, maiúscula, espaço ou pontuação: "Jéssica" = "jes sica".
   const min = semAcento(apelido).replace(/[^\p{L}\p{N}]/gu, "");
-  const avatar = /^\d(-\d){8,39}$/.test(d.avatar) ? d.avatar : null;
+  const avatar = /^\d(-\d){8,39}(~[a-zA-Z]{3,12}\.[0-9a-f]{6}){0,12}$/.test(d.avatar) ? d.avatar : null;
   const dono = await env.DB.prepare("SELECT chave FROM placar WHERE apelido_min = ?").bind(min).first();
   if (dono && dono.chave !== chave) return resposta(409, { erro: "Esse apelido já está em uso. Escolha outro." });
   try {

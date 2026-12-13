@@ -112,7 +112,8 @@ function arcoIris(g, x, y, c) {
 }
 
 function desenharAvatar(g, x, y, p, a) {
-  const cor = chave => AVATAR_OPCOES.find(o => o[0] === chave)[2][a[chave]];
+  // número = cor pronta; texto "#rrggbb" = cor escolhida no seletor
+  const cor = chave => typeof a[chave] === "string" ? a[chave] : AVATAR_OPCOES.find(o => o[0] === chave)[2][a[chave]];
   const pele = cor("pele"), fio = cor("corCabelo"), blusa = cor("camisa"), calca = cor("calca"), tenis = cor("tenis");
   const escura = (hex, f) => { const n = parseInt(hex.slice(1), 16); return `rgb(${[16, 8, 0].map(b => Math.round(((n >> b) & 255) * f)).join(",")})`; };
   const c = p / 2;
@@ -273,15 +274,21 @@ const CABELO_ANTIGO = [[0, 0, 0], [0, 2, 0], [2, 0, 0], [3, 1, 0], [0, 1, 1], [0
 
 function lerAvatar(texto) {
   if (texto === undefined) texto = localStorage.getItem(AVATAR_KEY);
-  const n = String(texto || "").split("-");
+  const [base, ...livres] = String(texto || "").split("~");
+  const n = base.split("-");
   const a = {};
   AVATAR_OPCOES.forEach(([chave, , itens], i) => { const v = Number(n[i]); a[chave] = v >= 0 && v < itens.length ? Math.floor(v) : 0; });
   if (n.length <= 10) [a.cabelo, a.tamanho, a.penteado] = CABELO_ANTIGO[Number(n[1]) || 0] || CABELO_ANTIGO[0];
   // antes a cor da armação vinha junto do formato
   if (n.length <= 18) a.corOculos = a.oculos === 1 ? 1 : a.oculos === 2 ? 2 : 0;
+  livres.forEach(par => {
+    const [chave, hex] = par.split(".");
+    if (AVATAR_OPCOES.some(o => o[0] === chave && o[3]) && /^[0-9a-f]{6}$/i.test(hex || "")) a[chave] = "#" + hex.toLowerCase();
+  });
   return a;
 }
-const textoAvatar = a => AVATAR_OPCOES.map(([chave]) => a[chave]).join("-");
+const textoAvatar = a => AVATAR_OPCOES.map(([chave]) => (typeof a[chave] === "string" ? 0 : a[chave])).join("-") +
+  AVATAR_OPCOES.filter(([chave]) => typeof a[chave] === "string").map(([chave]) => `~${chave}.${a[chave].slice(1)}`).join("");
 
 const retratos = new Map();
 function retratoAvatar(texto) {
@@ -304,15 +311,26 @@ function avatarHTML() {
     ${SECOES.map(([titulo, chaves]) => `<h3 class="avatar-secao">${titulo}</h3>${chaves.map(k => AVATAR_OPCOES.find(o => o[0] === k)).map(([chave, rotulo, itens, ehCor]) => `
       <fieldset class="avatar-grupo"><legend>${rotulo}</legend>${itens.map((item, i) => ehCor
         ? `<button class="avatar-cor" style="--cor:${item}" data-av="${chave}" data-i="${i}" aria-pressed="${a[chave] === i}" aria-label="${item ? `${rotulo} ${i + 1}` : "Sem " + rotulo.toLowerCase()}">${item ? "" : "✕"}</button>`
-        : `<button class="avatar-item" data-av="${chave}" data-i="${i}" aria-pressed="${a[chave] === i}">${item}</button>`).join("")}</fieldset>`).join("")}`).join("")}`;
+        : `<button class="avatar-item" data-av="${chave}" data-i="${i}" aria-pressed="${a[chave] === i}">${item}</button>`).join("")}${ehCor ? `<label class="avatar-cor livre" title="Escolher qualquer cor" aria-pressed="${typeof a[chave] === "string"}" style="--cor:${typeof a[chave] === "string" ? a[chave] : "transparent"}"><input type="color" data-av-livre="${chave}" value="${typeof a[chave] === "string" ? a[chave] : itens.find(Boolean)}" aria-label="${rotulo}: qualquer cor"></label>` : ""}</fieldset>`).join("")}`).join("")}`;
 }
 
 function wireAvatar() {
+  document.querySelectorAll("[data-av-livre]").forEach(campo => campo.addEventListener("input", () => {
+    const a = lerAvatar(), chave = campo.dataset.avLivre;
+    a[chave] = campo.value;
+    localStorage.setItem(AVATAR_KEY, textoAvatar(a));
+    retratos.clear();
+    campo.closest("fieldset").querySelectorAll("[data-av]").forEach(x => x.setAttribute("aria-pressed", false));
+    campo.parentElement.setAttribute("aria-pressed", true);
+    campo.parentElement.style.setProperty("--cor", campo.value);
+    document.querySelector("[data-avatar-img]").src = retratoAvatar(textoAvatar(a));
+  }));
   document.querySelectorAll("[data-av]").forEach(b => b.addEventListener("click", () => {
     const a = lerAvatar();
     a[b.dataset.av] = Number(b.dataset.i);
     localStorage.setItem(AVATAR_KEY, textoAvatar(a));
     document.querySelectorAll(`[data-av="${b.dataset.av}"]`).forEach(x => x.setAttribute("aria-pressed", x === b));
+    b.closest("fieldset").querySelector(".livre")?.setAttribute("aria-pressed", false);
     document.querySelector("[data-avatar-img]").src = retratoAvatar(textoAvatar(a));
   }));
 }

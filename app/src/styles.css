@@ -443,3 +443,6 @@ footer.note { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--b
 .capa-retrato { position: relative; display: flex; }
 .avatar-secao { font: 400 20px "Lilita One", "IBM Plex Sans", sans-serif; color: #d6457f; border-bottom: 2px solid var(--border); margin: 20px 0 12px; }
 .materia-aula { margin: 10px 0 0; font-size: 14px; }
+/* bolinha de cor livre: aro colorido que abre o seletor do aparelho */
+.avatar-cor.livre { position: relative; overflow: hidden; cursor: pointer; background: linear-gradient(var(--cor), var(--cor)) padding-box, conic-gradient(red, #ff0, #0f0, #0ff, #00f, #f0f, red) border-box; border: 6px solid transparent; }
+.avatar-cor.livre input { position: absolute; inset: -6px; width: 40px; height: 40px; opacity: 0; cursor: pointer; }
