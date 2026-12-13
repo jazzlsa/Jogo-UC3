@@ -9,7 +9,7 @@ const AVATAR_OPCOES = [
   ["calca", "Calça", ["#3d4f6b", "#26262e", "#7b5a3c", "#2f6b4f", "#8e2f4f", "#8f98a5", "#1f8a70", "#2466c9"], true],
   ["tenis", "Cor do calçado", ["#26262e", "#f4f4f4", "#c0392b", "#2466c9", "#e05a9b", "#3fae6a", "#f4c542", "#7a4fc4"], true],
   ["chapeu", "Na cabeça", ["Nada", "Touca cirúrgica", "Boné", "Gorro", "Capelo"]],
-  ["oculos", "Óculos", ["Nenhum", "Redondo", "Quadrado", "Escuro"]],
+  ["oculos", "Formato dos óculos", ["Nenhum", "Redondo", "Quadrado", "Escuro", "Gatinho", "Aviador"]],
   ["adesivo", "Adesivo", ["Nenhum", "Coração", "Estrela", "Flor", "Arco-íris"]],
   ["esteto", "Estetoscópio", ["#4a5563", "#2466c9", "#d6457f", "#8e2f4f", ""], true],
   ["tamanho", "Tamanho do cabelo", ["Curto", "Médio", "Longo"]],
@@ -20,9 +20,21 @@ const AVATAR_OPCOES = [
   ["mascara", "Máscara", ["Nenhuma", "No rosto", "No queixo"]],
   ["luvas", "Luvas", ["Nenhuma", "Azuis", "Roxas"]],
   ["brinco", "Brinco", ["Nenhum", "Argola", "Pontinho"]],
+  ["olhos", "Cor dos olhos", ["#4a2c17", "#171210", "#a5691f", "#2f8f4e", "#2f7ee0", "#7d8a96"], true],
+  ["armacao", "Tamanho dos óculos", ["Médio", "Pequeno", "Grande"]],
+  ["corOculos", "Cor dos óculos", ["#111116", "#c78a0e", "#1f63d6", "#c0392b", "#d6457f", "#1f8a70", "#7a4fc4", "#8a5a2b", "#b9c6d1", "#f4f4f4"], true],
+  ["barba", "Barba e bigode", ["Nenhum", "Por fazer", "Bigode", "Cavanhaque", "Barba cheia"]],
+  ["sardas", "Sardas", ["Sem", "Com"]],
+  ["batom", "Batom", ["", "#c2324d", "#e0548c", "#7d2e4a", "#e8734a"], true],
+  ["corpo", "Corpo", ["Médio", "Fino", "Largo"]],
 ];
-const ORDEM_TELA = ["pele", "cabelo", "tamanho", "penteado", "corCabelo", "roupa", "camisa", "calca", "calcado", "tenis",
-  "esteto", "cracha", "chapeu", "mascara", "luvas", "oculos", "brinco", "adesivo"];
+const SECOES = [
+  ["Rosto", ["pele", "olhos", "sardas", "batom", "barba", "corpo"]],
+  ["Cabelo", ["cabelo", "tamanho", "penteado", "corCabelo"]],
+  ["Óculos", ["oculos", "armacao", "corOculos"]],
+  ["Roupa", ["roupa", "camisa", "calca", "calcado", "tenis"]],
+  ["Adereços", ["esteto", "cracha", "chapeu", "mascara", "luvas", "brinco", "adesivo"]],
+];
 
 /* Pixel art numa grade de 24 x 36 (chapéus sobem até a linha -4). Cada parte é
    uma camada de quadradinhos com o próprio contorno, para não se misturarem. */
@@ -130,17 +142,19 @@ function desenharAvatar(g, x, y, p, a) {
 
   // tronco: jaleco sobre a blusa, ou scrub de manga curta
   const roupa = scrub ? blusa : jaleco;
-  if (scrub) pintar(camada().ret(3, 5, 25, 26, pele).ret(18, 20, 25, 26, pele));
-  pintar(camada().ret(3, 5, 23, scrub ? 24 : 26, roupa).ret(18, 20, 23, scrub ? 24 : 26, roupa).ret(4, 5, 22, 22, roupa).ret(18, 19, 22, 22, roupa));
-  pintar(camada().ret(3, 4, 27, 28, mao).ret(19, 20, 27, 28, mao));
-  const corpo = camada().meio({ 21: 5, 22: 6, 23: 6, 24: 6, 25: 6, 26: 6, 27: 6, 28: scrub ? 6 : 7, 29: scrub ? 6 : 7 }, roupa);
+  const d = [0, -1, 1][a.corpo];
+  const braco = (y1, y2, tinta) => camada().ret(3 - d, 5 - d, y1, y2, tinta).ret(18 + d, 20 + d, y1, y2, tinta);
+  if (scrub) pintar(braco(25, 26, pele));
+  pintar(braco(23, scrub ? 24 : 26, roupa).ret(4 - d, 5 - d, 22, 22, roupa).ret(18 + d, 19 + d, 22, 22, roupa));
+  pintar(camada().ret(3 - d, 4 - d, 27, 28, mao).ret(19 + d, 20 + d, 27, 28, mao));
+  const corpo = camada().meio({ 21: 5 + d, 22: 6 + d, 23: 6 + d, 24: 6 + d, 25: 6 + d, 26: 6 + d, 27: 6 + d, 28: (scrub ? 6 : 7) + d, 29: (scrub ? 6 : 7) + d }, roupa);
   if (scrub) {
     const dobra = escura(blusa, .72);
-    corpo.ret(16, 17, 23, 29, dobra).meio({ 21: 3, 22: 2, 23: 1 }, pele);
+    corpo.ret(16 + d, 17 + d, 23, 29, dobra).meio({ 21: 3, 22: 2, 23: 1 }, pele);
     [[8, 21], [9, 22], [10, 23], [11, 24], [12, 24], [13, 23], [14, 22], [15, 21]].forEach(([i, j]) => corpo.px(i, j, dobra));
-    corpo.ret(13, 15, 26, 26, dobra).ret(6, 17, 29, 29, dobra);
+    corpo.ret(13, 15, 26, 26, dobra).ret(6 - d, 17 + d, 29, 29, dobra);
   } else {
-    corpo.ret(16, 17, 23, 29, "#d5dfe6").meio({ 21: 3, 22: 2, 23: 2, 24: 1, 25: 1 }, blusa);
+    corpo.ret(16 + d, 17 + d, 23, 29, "#d5dfe6").meio({ 21: 3, 22: 2, 23: 2, 24: 1, 25: 1 }, blusa);
     [[8, 21], [9, 22], [9, 23], [10, 24], [10, 25], [11, 26], [15, 21], [14, 22], [14, 23], [13, 24], [13, 25], [12, 26]].forEach(([i, j]) => corpo.px(i, j, "#93a5b2"));
     corpo.ret(11, 11, 27, 29, "#b7c4cd").px(10, 28, "#7d909d");
   }
@@ -175,12 +189,30 @@ function desenharAvatar(g, x, y, p, a) {
 
   // rosto
   const sobr = escura(a.cabelo === 4 ? "#4a2f22" : fio, .65);
+  const iris = cor("olhos");
   const rosto = camada().ret(6, 9, 9, 9, sobr).ret(14, 17, 9, 9, sobr);
-  [7, 15].forEach(ex => rosto.ret(ex, ex + 1, 11, 13, "#221a17").px(ex, 11, "#ffffff"));
+  [6, 14].forEach(ex => rosto
+    .ret(ex, ex + 3, 11, 12, "#ffffff").ret(ex + 1, ex + 2, 11, 13, iris)
+    .px(ex + 2, 12, "#120d0b").px(ex + 1, 11, "#ffffff").ret(ex, ex + 3, 10, 10, escura(pele, .55)));
   rosto.ret(5, 6, 15, 15, "rgba(232,86,104,.45)").ret(17, 18, 15, 15, "rgba(232,86,104,.45)");
   rosto.ret(11, 12, 14, 14, escura(pele, .75));
-  rosto.ret(10, 13, 16, 16, "#8c2f39").ret(11, 12, 17, 17, "#8c2f39").px(9, 15, "#8c2f39").px(14, 15, "#8c2f39");
+  if (a.sardas) [[5, 14], [7, 14], [6, 15], [8, 15], [16, 14], [18, 14], [17, 15], [15, 15]].forEach(([i, j]) => rosto.px(i, j, escura(pele, .66)));
   pintar(rosto, false);
+
+  const pelo = a.cabelo === 4 ? "#4a2f22" : fio;
+  if (a.barba === 1) {
+    const b = camada();
+    for (let j = 15; j <= 19; j++) for (let i = 6; i <= 17; i++) if ((i + j) % 2 === 0 && (j < 19 || (i > 8 && i < 15))) b.px(i, j, "rgba(40,28,22,.45)");
+    pintar(b, false);
+  }
+  if (a.barba === 2 || a.barba === 3) pintar(camada().ret(9, 14, 15, 15, pelo).px(8, 16, pelo).px(15, 16, pelo), false);
+  if (a.barba === 3) pintar(camada().ret(10, 13, 18, 19, pelo), false);
+  if (a.barba === 4) pintar(camada().ret(4, 5, 13, 16, pelo).ret(18, 19, 13, 16, pelo).ret(5, 18, 16, 17, pelo).ret(6, 17, 18, 18, pelo).ret(8, 15, 19, 20, pelo).ret(9, 14, 15, 15, pelo), false);
+
+  const labio = cor("batom") || "#8c2f39";
+  const boca = camada().ret(10, 13, 16, 16, labio).ret(11, 12, 17, 17, labio);
+  if (!a.barba) boca.px(9, 15, labio).px(14, 15, labio);
+  pintar(boca, false);
 
   if (a.cabelo === 4) pintar(camada().ret(7, 9, 6, 6, "rgba(255,255,255,.5)").px(6, 7, "rgba(255,255,255,.5)"), false);
   pintar(frente);
@@ -201,16 +233,29 @@ function desenharAvatar(g, x, y, p, a) {
 
   // óculos
   if (a.oculos) {
-    const aro = ["", "#c78a0e", "#1f63d6", "#111116"][a.oculos];
+    const aro = cor("corOculos");
+    const [y1, y2, larg] = [[10, 14, 6], [11, 14, 6], [9, 15, 7]][a.armacao];
     const lentes = camada();
-    [5, 13].forEach(ox => {
-      if (a.oculos === 3) lentes.ret(ox, ox + 5, 10, 12, "#22222a").ret(ox + 1, ox + 4, 13, 13, "#22222a").px(ox + 1, 11, "#ffffff").px(ox + 2, 10, "#ffffff");
-      else {
-        lentes.ret(ox + 1, ox + 4, 10, 10, aro).ret(ox + 1, ox + 4, 14, 14, aro).ret(ox, ox, 11, 13, aro).ret(ox + 5, ox + 5, 11, 13, aro);
-        if (a.oculos === 2) [[0, 10], [5, 10], [0, 14], [5, 14]].forEach(([dx, j]) => lentes.px(ox + dx, j, aro));
+    [[11 - larg, false], [13, true]].forEach(([x1, direita]) => {
+      const x2 = x1 + larg - 1;
+      const forma = a.oculos;
+      const canto = (i, j) => (i === x1 || i === x2) && (j === y1 || j === y2);
+      const fora = direita ? x2 : x1;
+      for (let j = y1; j <= y2; j++) for (let i = x1; i <= x2; i++) {
+        const borda = i === x1 || i === x2 || j === y1 || j === y2;
+        if (forma === 1 && canto(i, j)) continue;
+        if (forma === 4 && j === y2 && (i === x1 || i === x2)) continue;
+        if (forma === 5 && ((j === y2 && (i <= x1 + 1 || i >= x2 - 1)) || (j === y2 - 1 && (i === x1 || i === x2)))) continue;
+        const quina = (forma === 1 && (i === x1 + 1 || i === x2 - 1) && (j === y1 + 1 || j === y2 - 1)) ||
+          (forma === 5 && ((j === y2 - 1 && (i === x1 + 1 || i === x2 - 1))));
+        if (borda || quina) lentes.px(i, j, aro);
+        else if (forma === 3) lentes.px(i, j, "#22222a");
       }
+      if (forma === 3) lentes.px(x1 + 1, y1 + 1, "#ffffff").px(x1 + 2, y1 + 1, "#ffffff");
+      if (forma === 4) lentes.px(direita ? fora + 1 : fora - 1, y1 - 1, aro).px(fora, y1 - 1, aro);
     });
-    lentes.ret(11, 12, 11, 11, aro).ret(3, 4, 11, 11, aro).ret(19, 20, 11, 11, aro);
+    lentes.ret(11, 12, y1 + 1, y1 + 1, aro).ret(3, 11 - larg - 1, y1 + 1, y1 + 1, aro).ret(13 + larg, 20, y1 + 1, y1 + 1, aro);
+    if (a.oculos === 5) lentes.ret(11, 12, y1, y1, aro);
     pintar(lentes, false);
   }
 
@@ -235,6 +280,8 @@ function lerAvatar(texto) {
   const a = {};
   AVATAR_OPCOES.forEach(([chave, , itens], i) => { const v = Number(n[i]); a[chave] = v >= 0 && v < itens.length ? Math.floor(v) : 0; });
   if (n.length <= 10) [a.cabelo, a.tamanho, a.penteado] = CABELO_ANTIGO[Number(n[1]) || 0] || CABELO_ANTIGO[0];
+  // antes a cor da armação vinha junto do formato
+  if (n.length <= 18) a.corOculos = a.oculos === 1 ? 1 : a.oculos === 2 ? 2 : 0;
   return a;
 }
 const textoAvatar = a => AVATAR_OPCOES.map(([chave]) => a[chave]).join("-");
@@ -257,10 +304,10 @@ function avatarHTML() {
     <h1 class="stage-title">Meu boneco</h1>
     <p class="stage-hint">É ele que anda pelo mapa e aparece ao lado do seu apelido no ranking.</p>
     <div class="avatar-palco"><img src="${retratoAvatar(textoAvatar(a))}" alt="Seu boneco" data-avatar-img></div>
-    ${ORDEM_TELA.map(k => AVATAR_OPCOES.find(o => o[0] === k)).map(([chave, rotulo, itens, ehCor]) => `
+    ${SECOES.map(([titulo, chaves]) => `<h3 class="avatar-secao">${titulo}</h3>${chaves.map(k => AVATAR_OPCOES.find(o => o[0] === k)).map(([chave, rotulo, itens, ehCor]) => `
       <fieldset class="avatar-grupo"><legend>${rotulo}</legend>${itens.map((item, i) => ehCor
         ? `<button class="avatar-cor" style="--cor:${item}" data-av="${chave}" data-i="${i}" aria-pressed="${a[chave] === i}" aria-label="${item ? `${rotulo} ${i + 1}` : "Sem " + rotulo.toLowerCase()}">${item ? "" : "✕"}</button>`
-        : `<button class="avatar-item" data-av="${chave}" data-i="${i}" aria-pressed="${a[chave] === i}">${item}</button>`).join("")}</fieldset>`).join("")}`;
+        : `<button class="avatar-item" data-av="${chave}" data-i="${i}" aria-pressed="${a[chave] === i}">${item}</button>`).join("")}</fieldset>`).join("")}`).join("")}`;
 }
 
 function wireAvatar() {
