@@ -37,9 +37,9 @@ const area = (zona, x, y, w, h, nome, tipo) => ({ zona, x, y, w, h, estilo: { no
 const PREDIOS = [
   // Cidade Universitária, trecho leste (norte em cima): ICB II de um lado da
   // Av. Prof. Lineu Prestes, o ponto "Biomédicas" do outro.
-  { zona: "butanta", porta: "I", x: 6, y: 2, w: 6, h: 3, dx: 8 },
-  ref("butanta", 1, 2, 4, 3, "ICB IV", 40, "#d5d2c6", "#a8a598", "#bdbaac", "#4f6d5a", "fita"),
-  ref("butanta", 13, 2, 3, 3, "ICB I", 40, "#d9d6cc", "#aaa79b", "#bcb9ad", "#4f6d5a", "fita"),
+  { zona: "butanta", porta: "I", x: 6, y: 1, w: 6, h: 2, dx: 8 },
+  ref("butanta", 1, 3, 4, 2, "ICB IV", 26, "#d5d2c6", "#a8a598", "#bdbaac", "#4f6d5a", "fita"),
+  ref("butanta", 1, 1, 4, 2, "ICB I", 34, "#d9d6cc", "#aaa79b", "#bcb9ad", "#4f6d5a", "fita"),
   area("butanta", 1, 9, 4, 3, "Praça do Pôr do Sol", "praca"),
   area("butanta", 10, 10, 6, 2, "Praça dos Museus", "praca"),
   // Trecho oeste: o HU, longe do ponto, e os vizinhos.
@@ -476,6 +476,7 @@ function renderMapa() {
         <p class="stage-hint"><strong>${avisoFase()}</strong></p>
         <p class="stage-hint">${LUGARES[lugar].zona ? "Ande com as setas ou WASD, ou toque no mapa. Entre pela porta. Pra pegar o 701U-10, vá até a placa do ponto e espere. " + ({ pinheiros: "O da Cidade Universitária fica do outro lado da Av. Dr. Arnaldo: atravesse pela entrada do metrô.", butanta: "Na porta do ICB II ele vai pro HU; do outro lado da rua, pras Clínicas.", huRua: "Na porta do HU ele vai pro ICB II ou pras Clínicas." }[lugar]) : "Chegue ao lado de um caso pra atender. Pra sair, use a porta."}</p>
         ${avisoPacientes()}
+        <div data-horarios>${horariosHTML()}</div>
         <canvas data-mapa width="${m[0].length * TILE * NITIDEZ}" height="${m.length * TILE * NITIDEZ}" style="width:100%;height:auto;border-radius:8px;touch-action:manipulation;cursor:pointer"></canvas>
         ${LUGARES[lugar].zona ? '<div class="actions"><button class="btn primary" data-onibus hidden>Pular viagem</button></div>' : ""}
         <div data-painel aria-live="polite" style="position:fixed;left:8px;right:8px;margin:0 auto;max-width:520px;max-height:55vh;overflow:auto;z-index:20;border-radius:12px;box-shadow:0 8px 30px rgba(0,0,0,.3);background:var(--surface,#fff)" hidden></div>
@@ -510,6 +511,7 @@ function wireMapa() {
   const embarcar = document.querySelector("[data-onibus]");
   if (embarcar) embarcar.addEventListener("click", () => { if (viagem) pularViagem(); });
   desenharMapa();
+  ligarRelogioOnibus();
   atualizarPainel();
   carregarLeitos().catch(e => console.error("Falha ao carregar os leitos", e));
 }
@@ -683,6 +685,7 @@ function desenharMapa() {
       g.fillStyle = "#fff"; g.font = "bold 14px sans-serif"; g.textAlign = "center"; g.fillText(n, bx, by + 5);
     });
     marcarPontoCerto(g);
+    marcarHorarios(g);
     texto(LUGARES[lugar].nome.toUpperCase(), 8.5, .7, "#fff");
     // Nome do rio em pé, pra caber dentro da água.
     if (RIO[lugar].length) {
@@ -1189,6 +1192,22 @@ function entradaMetro(g, x, y) {
   g.fillStyle = "#fff"; g.font = "bold 10px sans-serif"; g.fillText("CLÍNICAS", x + 35, y + 47);
 }
 
+// Estacionamento na frente do ICB II, com as vagas e alguns carros.
+function estacionamento(g, x, y, w, h) {
+  caixa(g, x + 3, y + 3, w - 6, h - 6, 6, "#8f9499");
+  for (let i = 0; i <= 8; i++) {
+    const vx = x + 10 + i * (w - 20) / 8;
+    pintar(g, "#fff", vx, y + 8, 2, 24); pintar(g, "#fff", vx, y + h - 30, 2, 22);
+  }
+  [[0, 0, "#c0392b"], [2, 0, "#f4f4f4"], [3, 0, "#2466c9"], [6, 0, "#3b3f46"], [1, 1, "#e8a817"], [5, 1, "#f4f4f4"], [7, 1, "#1f8a70"]].forEach(([i, fila, cor]) => {
+    const cx = x + 14 + i * (w - 20) / 8, cy = fila ? y + h - 31 : y + 9;
+    caixa(g, cx, cy, 18, 24, 5, cor);
+    pintar(g, "#bfe3f7", cx + 3, cy + 5, 12, 5); pintar(g, "#bfe3f7", cx + 3, cy + 16, 12, 4);
+  });
+  caixa(g, x + w / 2 - 9, y + h / 2 - 8, 18, 16, 3, "#1f5fbf");
+  g.fillStyle = "#fff"; g.font = "bold 12px sans-serif"; g.textAlign = "center"; g.fillText("P", x + w / 2, y + h / 2 + 4);
+}
+
 function enfeitarCidade(g) {
   const T = TILE;
   const calcada = (x1, y1, x2, y2) => pintar(g, "#e6dcc3", x1 * T + 6, y1 * T + 6, (x2 - x1 + 1) * T - 12, (y2 - y1 + 1) * T - 12);
@@ -1206,6 +1225,7 @@ function enfeitarCidade(g) {
     [5, 8].forEach(y => pintar(g, "#e6dcc3", pas.x * T, y * T + 6, T, T - 12));
     avenida(); faixaDePedestre(lugar === "butanta" ? 8 : 4);
     nome("AV. PROF. LINEU PRESTES", lugar === "butanta" ? 3.6 : 9, 6.6);
+    if (lugar === "butanta") estacionamento(g, 6 * T, 3 * T, 6 * T, 2 * T);
     if (lugar === "butanta") { placaRua("← HU", .3, 8.4, 56); placaRua("CLÍNICAS →", 12.6, 8.4, 90); }
     else placaRua("ICB II →", 14.1, 4.2, 70);
   } else {
@@ -1455,6 +1475,73 @@ function desenharViagem(g, destino, avanco, t) {
 let pularViagem = null; // encerra a viagem em andamento
 
 /* Espera no ponto, o ônibus encosta, leva até a outra região e vai embora. */
+/* Previsão do 701U-10 em cada ponto. O intervalo (20 a 30 min em dia útil) é o da
+   linha de verdade; o horário é simulado, e um minuto do jogo dura dois segundos.
+   Verde: no horário. Laranja: atrasou alguns minutos, mas vem. */
+const MINUTO_ONIBUS = 2000, NO_PONTO = 6000;
+const previsoes = {};
+function previsao(zona, p) {
+  const chave = `${zona}:${p.x},${p.y}`, agora = Date.now();
+  let v = previsoes[chave];
+  if (!v || agora > v.chega + NO_PONTO) {
+    const atraso = Math.random() < .3 ? 3 + Math.floor(Math.random() * 6) : 0;
+    const min = v ? 20 + Math.floor(Math.random() * 11) : 2 + Math.floor(Math.random() * 20);
+    v = previsoes[chave] = { chega: agora + (min + atraso) * MINUTO_ONIBUS, atrasado: atraso > 0, chave };
+  }
+  const min = Math.max(0, Math.ceil((v.chega - agora) / MINUTO_ONIBUS));
+  return { ...v, min, texto: min ? min + " min" : "no ponto", cor: v.atrasado ? "#d9730d" : "#1e8e3e" };
+}
+const rumo = p => p.para.map(d => NOME_DESTINO[d]).join(" e ");
+function horariosHTML() {
+  if (!LUGARES[lugar].zona) return "";
+  return `<p class="horarios"><strong>701U-10</strong>${EMBARQUE[lugar].map(p => {
+    const v = previsao(lugar, p);
+    return `<span>para ${rumo(p)} <b style="background:${v.cor}">${v.texto}</b>${v.atrasado && v.min ? " <em>atrasado</em>" : ""}</span>`;
+  }).join("")}</p>`;
+}
+// Placa com os minutos embaixo de cada ponto.
+function marcarHorarios(g) {
+  if (viagem) return;
+  EMBARQUE[lugar].forEach(p => {
+    const v = previsao(lugar, p), cx = (p.x + .5) * TILE, y = (p.y + 1) * TILE - 11;
+    g.font = "bold 11px sans-serif"; g.textAlign = "center";
+    const l = g.measureText(v.texto).width + 12;
+    caixa(g, cx - l / 2, y, l, 15, 5, v.cor);
+    g.fillStyle = "#fff"; g.fillText(v.texto, cx, y + 11);
+  });
+}
+// A cada segundo o relógio anda, na tela e nas placas.
+let relogioOnibus = 0;
+function ligarRelogioOnibus() {
+  clearInterval(relogioOnibus);
+  relogioOnibus = setInterval(() => {
+    const quadro = document.querySelector("[data-horarios]");
+    if (state.screen !== "mapa" || !quadro) return clearInterval(relogioOnibus);
+    if (viagem) return;
+    quadro.innerHTML = horariosHTML();
+    desenharMapa();
+  }, 1000);
+}
+// Parado no ponto, espera até o ônibus chegar; saindo da placa, desiste.
+let esperaOnibus = 0;
+function esperarOnibus(stop, destino) {
+  clearInterval(esperaOnibus);
+  const painel = document.querySelector("[data-painel]");
+  const avisar = () => {
+    if (state.screen !== "mapa" || viagem || jogador.x !== stop.x || jogador.y !== stop.y) return clearInterval(esperaOnibus);
+    const v = previsao(lugar, stop);
+    if (!v.min) { clearInterval(esperaOnibus); return chamarOnibus(destino, true); }
+    if (!painel) return;
+    painel.dataset.chave = "onibus";
+    painel.innerHTML = `<div class="intro-panel"><p class="intro-panel-title">701U-10 para ${NOME_DESTINO[destino]}</p><p>Chega em <b style="color:${v.cor}">${v.min} min</b>${v.atrasado ? " (atrasado)" : ""}. Espere no ponto.</p></div>`;
+    painel.hidden = false;
+    painel.style.top = "auto"; painel.style.bottom = "8px";
+  };
+  desenharMapa();
+  avisar();
+  esperaOnibus = setInterval(avisar, 500);
+}
+
 function escolherDestino(stop) {
   const painel = document.querySelector("[data-painel]");
   if (!painel) return;
@@ -1466,12 +1553,14 @@ function escolherDestino(stop) {
   painel.querySelectorAll("[data-descer]").forEach(b => b.addEventListener("click", () => chamarOnibus(b.dataset.descer)));
 }
 
-function chamarOnibus(escolhido) {
+function chamarOnibus(escolhido, chegou) {
   if (viagem) return;
   const stop = EMBARQUE[lugar]?.find(p => p.x === jogador.x && p.y === jogador.y);
   if (!stop) return;
-  if (!escolhido && stop.para.length > 1) return escolherDestino(stop);
+  if (!escolhido && stop.para.length > 1) { desenharMapa(); return escolherDestino(stop); }
   const origem = lugar, destino = escolhido || stop.para[0];
+  if (!chegou && previsao(lugar, stop).min) return esperarOnibus(stop, destino);
+  delete previsoes[previsao(lugar, stop).chave]; // este já passou
   const rota = destino === "pinheiros" ? "pinheiros"
     : origem === "pinheiros" ? (destino === "butanta" ? "icb" : "butanta")
     : destino === "butanta" ? "huIcb" : "icbHu";
