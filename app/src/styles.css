@@ -452,3 +452,15 @@ footer.note { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--b
 .horarios b { color: #fff; border-radius: 6px; padding: 1px 7px; margin-left: 4px; }
 .horarios em { color: #d9730d; font-size: 12px; }
 .como-pegar { margin: 0 0 8px; padding: 8px 12px; font-size: 14px; background: #e3f0ff; color: #12355f; border-left: 4px solid #1f5fbf; border-radius: 6px; }
+
+/* ---------------- Formatura ---------------- */
+.formatura { position: relative; }
+.formatura-numeros { padding: 26px 20px 0; text-align: left; }
+.formatura .actions { justify-content: center; padding: 0 20px; }
+.confete { position: absolute; inset: 0; overflow: hidden; pointer-events: none; z-index: 5; }
+.confete i { position: absolute; top: -14px; width: 8px; height: 13px; border-radius: 2px; animation: cair linear infinite; }
+@keyframes cair { to { top: 100%; transform: rotate(720deg); } }
+@media (prefers-reduced-motion: reduce) { .confete { display: none; } }
+.formatura .capa-fala span { display: block; text-wrap: pretty; }
+.formatura .capa-fala span + span { margin-top: 7px; }
+@media (min-width: 701px) { .formatura .capa-fala { left: 52%; width: 290px; } }

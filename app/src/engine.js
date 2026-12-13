@@ -646,6 +646,15 @@ function desenhar() {
     return;
   }
 
+  if (state.screen === "formatura") {
+    ultimaEtapaRolada = null;
+    if (typeof calar === "function") calar();
+    app.innerHTML = `<div class="game-window">${formaturaHTML()}</div>`;
+    wireFormatura();
+    window.scrollTo({ top: 0, behavior: "instant" });
+    return;
+  }
+
   if (state.screen === "pesquisa") {
     ultimaEtapaRolada = null;
     app.innerHTML = `
@@ -1128,7 +1137,7 @@ function jornadaHTML() {
         const dif = antes ? r.media - antes.media : 0;
         return `<li class="ranking-item"><span class="ranking-pos">Fase ${r.fase}</span><span class="ranking-pontos ${r.passou ? "" : "reprovado"}">${r.media.toFixed(1)}</span><span class="ranking-meta">${dif > 0 ? "▲ " + dif.toFixed(1) + " · " : dif < 0 ? "▼ " + (-dif).toFixed(1) + " · " : ""}${new Date(r.data).toLocaleDateString("pt-BR")}</span></li>`;
       }).join("")}</ol>` : ""}
-      ${c.atual.length ? "" : `<div class="actions"><button class="btn primary" data-recomecar>Recomeçar o mapa</button></div>`}
+      ${c.atual.length ? "" : `<div class="actions"><button class="btn primary" data-ver-formatura>Ver minha formatura</button> <button class="btn ghost" data-recomecar>Recomeçar o mapa</button></div>`}
     </section>`;
 }
 
@@ -1154,6 +1163,8 @@ function renderRanking() {
 
 function wireRanking() {
   wirePlacar();
+  const formatura = document.querySelector("[data-ver-formatura]");
+  if (formatura) formatura.addEventListener("click", () => { state = { screen: "formatura" }; render(); });
   const recomecar = document.querySelector("[data-recomecar]");
   if (recomecar) recomecar.addEventListener("click", () => { recomecarCampanha(); render(); });
   const voltar = document.querySelector("[data-voltar-home]");
@@ -1487,6 +1498,8 @@ function wireStage(stage) {
     state.stageIdx++;
     render();
   });
+  const diploma = document.querySelector("[data-formatura]");
+  if (diploma) diploma.addEventListener("click", () => { state = { screen: "formatura" }; render(); });
   const again = document.querySelector("[data-again]");
   if (again) again.addEventListener("click", () => novoJogo(caso, null, state.arquivo));
   const menu = document.querySelector("[data-menu]");
@@ -1619,7 +1632,8 @@ function renderResultado() {
     ${state.mostrarRevisao ? revisaoDetalhadaHTML(diagCorretoIdx, diagCerto, condutaCerta) : ""}
     ${state.modoAvaliacao ? avaliacaoResultActionsHTML() : `
     <div class="actions">
-      <button class="btn primary" data-again>Jogar de novo</button>
+      ${veioDoMapa && jogoZerado() ? `<button class="btn primary" data-formatura>Receber meu diploma</button>` : ""}
+      <button class="btn ${veioDoMapa && jogoZerado() ? "ghost" : "primary"}" data-again>Jogar de novo</button>
       <button class="btn ghost" data-menu>${veioDoMapa ? "Voltar ao mapa" : "Escolher outro caso"}</button>
     </div>`}
   `;
