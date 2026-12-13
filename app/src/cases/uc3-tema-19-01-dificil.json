@@ -160,13 +160,25 @@
       "texto": "Radiografia de tórax",
       "custo": 10,
       "relevante": true,
-      "resposta": "Área radiotransparente extensa sem trama vascular na base direita."
+      "resposta": "Área radiotransparente extensa sem trama vascular no terço superior do hemitórax direito.",
+      "imagem": [
+        {
+          "src": "assets/livre-bolha-rx.jpg",
+          "legenda": "Radiografia de tórax em PA. Imagem de outro paciente. Hellerhoff, CC BY-SA 4.0, Wikimedia Commons (recortada)."
+        }
+      ]
     },
     {
       "texto": "Tomografia de tórax",
       "custo": 18,
       "relevante": true,
-      "resposta": "Espaço aéreo de parede fina bem definida, comprimindo o parênquima adjacente."
+      "resposta": "Espaço aéreo de parede fina bem definida, comprimindo o parênquima adjacente.",
+      "imagem": [
+        {
+          "src": "assets/livre-bolha-tc.jpg",
+          "legenda": "Tomografia de tórax, cortes axial e coronal. Imagem de outro paciente. Hellerhoff, CC BY-SA 4.0, Wikimedia Commons (recortada)."
+        }
+      ]
     },
     {
       "texto": "Hemograma completo e PCR",
