@@ -11,9 +11,9 @@ const TECNICAS = [
   [/jobert|loja hepática/i, [[80, 112], [79, 128], [78, 144]], ["Paciente deitado.", "Percuta a linha hemiclavicular e axilar direita, sobre o fígado.", "O normal é maciço; timpanismo ali sugere ar livre."]],
   [/frêmito/i, PULMAO, ["Encoste a borda ulnar da mão no tórax.", "Peça para o paciente falar “trinta e três”.", "Compare a vibração dos dois lados."]],
   [/murphy/i, [[80, 146]], ["Dedos sob o rebordo costal direito, na linha hemiclavicular.", "Peça uma inspiração profunda.", "Positivo se a dor interromper a inspiração."]],
-  [/descompressão|blumberg/i, [[82, 188]], ["Comprima devagar e fundo o abdome.", "Retire a mão de uma vez.", "Dor maior na retirada indica irritação do peritônio."]],
-  [/hidroaéreos/i, [[80, 164], [120, 164], [80, 192], [120, 192]], ["Ausculte antes de palpar.", "Estetoscópio de leve em cada quadrante.", "Conte os ruídos por pelo menos um minuto antes de dizer que não há."]],
-  [/palpação (do |de )?abdo|palpação abdominal|fossa ilíaca|hipocôndrio/i, [[78, 160], [100, 156], [122, 160], [80, 190], [100, 194], [120, 190]], ["Paciente deitado, pernas semifletidas, mãos aquecidas.", "Palpação superficial e depois profunda.", "Comece longe da dor e deixe o ponto dolorido por último."]],
+  [/descompressão|blumberg/i, [[84, 176]], ["Comprima devagar e fundo o abdome.", "Retire a mão de uma vez.", "Dor maior na retirada indica irritação do peritônio."]],
+  [/hidroaéreos/i, [[82, 144], [118, 144], [82, 174], [118, 174]], ["Ausculte antes de palpar.", "Estetoscópio de leve em cada quadrante.", "Conte os ruídos por pelo menos um minuto antes de dizer que não há."]],
+  [/palpação (do |de )?abdo|palpação abdominal|fossa ilíaca|hipocôndrio/i, [[80, 144], [100, 140], [120, 144], [80, 174], [100, 180], [120, 174]], ["Paciente deitado, pernas semifletidas, mãos aquecidas.", "Palpação superficial e depois profunda.", "Comece longe da dor e deixe o ponto dolorido por último."]],
   [/giordano/i, [[76, 162], [124, 162]], ["Paciente sentado, de costas para você.", "Punho-percussão leve na região lombar, um lado de cada vez.", "Positivo se provocar dor aguda."]],
   [/linfonod|virchow/i, [[84, 50], [116, 50], [76, 68], [124, 68], [56, 100], [144, 100]], ["Use as polpas dos dedos, em movimentos circulares.", "Cervicais, supraclaviculares e axilares.", "Anote tamanho, consistência, mobilidade e dor."]],
   [/rigidez de nuca|meníng/i, [[100, 52]], ["Paciente deitado, sem travesseiro.", "Flexione a cabeça em direção ao peito.", "Resistência ou dor sugerem irritação meníngea."]],
@@ -51,6 +51,7 @@ function bonecoSVG(pontos) {
     <path d="M62 68Q100 56 138 68L128 150L134 206Q100 222 66 206L72 150Z" fill="${pele}" stroke="${traco}"/>
     <rect x="91" y="44" width="18" height="22" fill="${pele}"/>
     <circle cx="100" cy="30" r="22" fill="${pele}" stroke="${traco}"/>
+    <circle cx="100" cy="160" r="2.5" fill="${traco}"/>
     ${pontos.map(([x, y], i) => `<circle cx="${x}" cy="${y}" r="8" fill="#0f7a66"/><text x="${x}" y="${y + 3.5}" fill="#fff" font-size="10" font-weight="bold" text-anchor="middle">${i + 1}</text>`).join("")}
   </svg>`;
 }

@@ -55,16 +55,16 @@
   },
   "anamnese": [
     {
-      "texto": "Bateu direto no lado direito das costas?",
+      "texto": "Sentiu tontura, fraqueza ou a vista escurecer desde a queda?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Bati, sim. Caí de moto e o lado direito das costas bateu direto no meio-fio."
+      "resposta": "Não, estou em pé normal, sem tontura. O que incomoda é a dor."
     },
     {
-      "texto": "O xixi saiu vermelho logo depois do acidente?",
+      "texto": "Desde o acidente, como tem sido para urinar?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Não, o primeiro xixi saiu normal. Só que os últimos três vieram bem vermelhos, com uns coágulos."
+      "resposta": "O primeiro xixi depois da queda saiu normal. Os últimos três vieram com uns coágulos, mas consigo urinar."
     },
     {
       "texto": "Sente dor em mais algum lugar, tipo peito ou barriga da frente?",

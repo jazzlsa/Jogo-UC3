@@ -44,7 +44,7 @@
     }
   ],
   "burns": {
-    "abertura": "Antes de pedir uma tomografia de cara, use a propedêutica e os métodos de imagem mais acessíveis.",
+    "abertura": "Barriga distendida em paciente idoso pede método: escute a história, examine com calma e só então pense nos exames.",
     "piBaixo": "Seu orçamento de investigação está quase no fim. Escolha com sabedoria ou teremos que tratar no escuro.",
     "fechamento": "Excelente raciocínio. O raio-X simples nos deu o diagnóstico de forma rápida e barata, aproveitando o próprio gás como contraste natural. Um belo exemplo de física aplicada. É exatamente isso que o Prof. Raphael Oliveira mostra.",
     "dicas": [
@@ -152,7 +152,7 @@
       "texto": "Radiografia de abdome simples",
       "custo": 15,
       "relevante": true,
-      "resposta": "Presença de uma grande alça colônica muito distendida, em formato de U invertido, assemelhando-se a um grão de café gigante, subindo da pelve até o epigástrio, sem ar no reto."
+      "resposta": "Presença de uma grande alça colônica muito distendida, em formato de U invertido, subindo da pelve até o epigástrio, sem ar no reto.", "imagem": [{"src": "assets/livre-rx-volvulo.jpg", "legenda": "Radiografia de abdome em decúbito. Imagem de exemplo, não é deste paciente. Hellerhoff, CC BY-SA 3.0, Wikimedia Commons."}]
     },
     {
       "texto": "Ultrassonografia de abdome",

@@ -96,7 +96,7 @@
       "texto": "Avaliação do nível de consciência e da perfusão periférica",
       "custo": 3,
       "relevante": true,
-      "resposta": "Confusa, extremidades frias, enchimento capilar lento (>4s), sinais de choque."
+      "resposta": "Confusa, extremidades frias, enchimento capilar de 5 segundos."
     },
     {
       "texto": "Pesquisa de petéquias ou púrpura na pele",
@@ -150,13 +150,13 @@
       "texto": "Hemograma completo com contagem de plaquetas",
       "custo": 8,
       "relevante": true,
-      "resposta": "Leucocitose intensa com desvio à esquerda e plaquetopenia."
+      "resposta": "Leucócitos 24.800/mm³ com 18% de bastões, plaquetas 52.000/mm³. Valores de referência: leucócitos 4.000–11.000/mm³; bastões até 5%; plaquetas 150.000–450.000/mm³."
     },
     {
       "texto": "Hemocultura",
       "custo": 10,
       "relevante": true,
-      "resposta": "Coletada; resultado pendente, mas a suspeita clínica de bactéria encapsulada já direciona a conduta imediata, sem esperar o resultado pra tratar."
+      "resposta": "Duas amostras colhidas antes do antibiótico. Resultado após 24 horas: diplococos Gram-positivos nas duas; identificação em andamento."
     },
     {
       "texto": "Lactato sérico",
@@ -168,13 +168,13 @@
       "texto": "TC de crânio",
       "custo": 14,
       "relevante": false,
-      "resposta": "Sem alterações agudas, não é isso que está causando o quadro."
+      "resposta": "Sem sangramento, efeito de massa ou outras alterações agudas."
     },
     {
       "texto": "Coagulograma",
       "custo": 10,
       "relevante": true,
-      "resposta": "Alterado, com fibrinogênio baixo e D-dímero elevado."
+      "resposta": "INR 2,1, TTPa 58 s, fibrinogênio 90 mg/dL, D-dímero 8.500 ng/mL. Valores de referência: INR 0,8–1,2; TTPa 25–35 s; fibrinogênio 200–400 mg/dL; D-dímero até 500 ng/mL."
     }
   ],
   "condutas": [

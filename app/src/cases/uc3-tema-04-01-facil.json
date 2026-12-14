@@ -61,10 +61,10 @@
       "resposta": "Não melhorou com remédio de azia."
     },
     {
-      "texto": "A dor tem a ver com comida gordurosa?",
+      "texto": "Quanto tempo dura cada crise de dor?",
       "custo": 2,
       "relevante": true,
-      "resposta": "Tem, sim. Sempre piora depois de comer coisa gordurosa."
+      "resposta": "Costuma durar de meia hora a umas três horas e depois vai passando."
     },
     {
       "texto": "A dor vai pra algum outro lugar, tipo ombro ou costas?",
