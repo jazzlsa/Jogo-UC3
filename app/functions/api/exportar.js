@@ -14,10 +14,20 @@ function celula(v) {
   return /[",\n\r]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
 }
 
+// Compara em tempo constante: o tempo de resposta não revela quanto do token
+// bateu. O hash antes iguala os tamanhos, então o comprimento também não vaza.
+async function mesmoToken(a, b) {
+  const hash = async s => new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(s)));
+  const [x, y] = await Promise.all([hash(a), hash(b)]);
+  let diferenca = 0;
+  for (let i = 0; i < x.length; i++) diferenca |= x[i] ^ y[i];
+  return diferenca === 0;
+}
+
 export async function onRequestGet({ request, env }) {
   const esperado = env.EXPORT_TOKEN;
   const recebido = (request.headers.get("Authorization") || "").replace(/^Bearer\s+/i, "");
-  if (!esperado || recebido !== esperado) return new Response("não autorizado", { status: 401 });
+  if (!esperado || !(await mesmoToken(recebido, esperado))) return new Response("não autorizado", { status: 401 });
 
   const { results } = await env.DB.prepare(`SELECT ${COLUNAS.join(", ")} FROM registros ORDER BY codigo, ts`).all();
   const linhas = [COLUNAS.join(","), ...results.map(r => COLUNAS.map(c => celula(r[c])).join(","))];
