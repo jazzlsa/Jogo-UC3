@@ -9,6 +9,8 @@ const CORS = {
 };
 const CLIENT_ID = "1034071660002-lrh4sn0vm7057f0ob0a9hiqv8ngcs2mt.apps.googleusercontent.com";
 const MAX_DADOS = 300000, MAX_CONTAS = 5000;
+// A sessão vence depois deste tempo sem uso; cada uso renova (no máximo 1 vez por dia).
+const DIA = 86400000, VALIDADE_SESSAO = 90 * DIA;
 
 const resposta = (status, corpo) => new Response(JSON.stringify(corpo), {
   status, headers: { "Content-Type": "application/json", "Cache-Control": "no-store", ...CORS },
@@ -75,8 +77,12 @@ export async function onRequestPost({ request, env }) {
 
   // Daqui para baixo precisa de sessão aberta.
   const token = await sha256(String(d.token || ""));
-  const c = await env.DB.prepare("SELECT c.* FROM sessoes s JOIN contas c ON c.chave = s.chave WHERE s.token = ?").bind(token).first();
+  const c = await env.DB.prepare("SELECT c.*, s.criado AS usada FROM sessoes s JOIN contas c ON c.chave = s.chave WHERE s.token = ? AND s.criado > ?")
+    .bind(token, new Date(Date.now() - VALIDADE_SESSAO).toISOString()).first();
   if (!c) return resposta(401, { erro: "Sessão encerrada. Entre de novo." });
+  if (Date.now() - Date.parse(c.usada) > DIA) {
+    await env.DB.prepare("UPDATE sessoes SET criado = ? WHERE token = ?").bind(agora, token).run();
+  }
 
   if (d.acao === "ler") return resposta(200, { rev: c.rev, dados: JSON.parse(c.dados) });
 

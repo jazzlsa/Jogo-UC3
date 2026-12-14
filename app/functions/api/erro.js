@@ -12,6 +12,10 @@ const txt = (v, n) => (typeof v === "string" ? v.slice(0, n) : null);
 const MAX_ANEXOS = 3;
 const MAX_BASE64 = 1400000;          // ~1 MB de arquivo (a linha do D1 vai até 2 MB)
 const COTA_ANEXOS = 100 * 1024 * 1024; // teto de todos juntos, pra não lotar o banco da pesquisa
+// Teto de relatos de todo mundo junto (não guardamos IP), pra ninguém encher o banco.
+const MAX_POR_HORA = 30, MAX_POR_DIA = 100;
+const ANEXOS_POR_DIA = 20 * 1024 * 1024;
+const haHoras = h => new Date(Date.now() - h * 3600000).toISOString();
 // O começo do base64 precisa bater com o tipo declarado.
 const ASSINATURAS = { "image/jpeg": "/9j/", "image/png": "iVBOR", "application/pdf": "JVBER" };
 
@@ -31,9 +35,16 @@ export async function onRequestPost({ request, env }) {
   if (!texto || texto.trim().length < 3) return resp(400, { erro: "descreva o erro" });
   const anexos = Array.isArray(r.anexos) ? r.anexos : [];
   if (anexos.length > MAX_ANEXOS || !anexos.every(anexoValido)) return resp(400, { erro: "anexo inválido" });
+  const { hora, dia } = await env.DB.prepare(
+    "SELECT COALESCE(SUM(recebido_em > ?), 0) AS hora, COUNT(*) AS dia FROM erros WHERE recebido_em > ?"
+  ).bind(haHoras(1), haHoras(24)).first();
+  if (hora >= MAX_POR_HORA || dia >= MAX_POR_DIA) return resp(429, { erro: "muitos relatos agora, tente mais tarde" });
   if (anexos.length) {
-    const { total } = await env.DB.prepare("SELECT COALESCE(SUM(LENGTH(dados)), 0) AS total FROM erros_anexos").first();
-    if (total > COTA_ANEXOS) return resp(507, { erro: "sem espaço para anexos" });
+    const novo = anexos.reduce((n, a) => n + a.dados.length, 0);
+    const { total, hoje } = await env.DB.prepare(
+      "SELECT COALESCE(SUM(LENGTH(a.dados)), 0) AS total, COALESCE(SUM(CASE WHEN e.recebido_em > ? THEN LENGTH(a.dados) END), 0) AS hoje FROM erros_anexos a LEFT JOIN erros e ON e.id = a.erro_id"
+    ).bind(haHoras(24)).first();
+    if (total + novo > COTA_ANEXOS || hoje + novo > ANEXOS_POR_DIA) return resp(507, { erro: "sem espaço para anexos" });
   }
   const { meta } = await env.DB.prepare(
     "INSERT INTO erros (recebido_em, caso_id, tela, item, versao, plataforma, texto, nome) VALUES (?, ?, ?, ?, ?, ?, ?, ?)"
